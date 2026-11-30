@@ -3293,23 +3293,51 @@ const fx = s => esc(s)
   .replace(/Δ_(fus|vap|sub|mix|f|r|c)([HGSU])/g, "Δ<sub>$1</sub>$2")
   .replace(/n_g(RT)/g, "n<sub>g</sub>$1")
   .replace(/([A-Za-zΔ°)\]])_\{?([A-Za-z0-9+\-]+(?:,m)?)\}?/g, "$1<sub>$2</sub>");
-// Match-the-list questions: show List-I and List-II as a two-column table
+// Match-the-list questions: show List-I and List-II as a two-column table (any common label style)
+const MFAM = [["A","B","C","D","E","F"],["a","b","c","d","e","f"],["P","Q","R","S","T","U"],["I","II","III","IV","V","VI"],["i","ii","iii","iv","v","vi"],["1","2","3","4","5","6"]];
+const matchItems = (seg, need) => {
+  for (const fam of MFAM) for (const strict of [true, false]) {
+    const dl = strict ? "(?:\\.(?=\\s|$)|[):])" : "(?:\\.(?=\\s|$)|[):]|\\s)";
+    const first = new RegExp("^\\(?" + fam[0] + dl).exec(seg); if (!first) continue;
+    const pos = [{ s: 0, e: first[0].length }]; let from = first[0].length;
+    for (let k = 1; k < fam.length && (!need || k < need); k++) {
+      const re = new RegExp("(?:^|[\\s;|,])\\(?" + fam[k] + dl, "g"); re.lastIndex = from; const m = re.exec(seg); if (!m) break;
+      const s = m.index + (/^[\s;|,]/.test(m[0]) ? 1 : 0); pos.push({ s, e: m.index + m[0].length }); from = m.index + m[0].length; }
+    if (pos.length < 3 || (need && pos.length !== need)) continue;
+    return pos.map((p, i) => ({ l: seg.slice(p.s, p.e).trim().replace(/\s+$/, ""), t: seg.slice(p.e, i + 1 < pos.length ? pos[i + 1].s : seg.length) }));
+  } return null; };
+const matchHead = seg => { const m = /^\s*(?:\(([^)]{4,})\))?\s*([:|])?[ \t]*/.exec(seg); let note = m[1] || "", rest = seg.slice(m[0].length);
+  if (!note && m[2]) { const ln = rest.split("\n")[0]; if (/[A-Za-z]{3}/.test(ln) && !/^\(?(?:[A-Za-z]|\d{1,2})[.):\s]/.test(ln)) { note = ln.replace(/[\s;:.]+$/, ""); rest = rest.slice(ln.length); } }
+  return { note, rest }; };
 const matchParse = t => {
-  const L = String(t ?? "").split("\n"); let a = -1, b = -1;
-  L.forEach((l, i) => { const s = l.trim(); if (a < 0 && /^List-I(?!I)/.test(s)) a = i; else if (a >= 0 && b < 0 && /^List-II/.test(s)) b = i; });
-  if (a < 0 || b < 0) return null;
-  const h1 = L[a].trim(), h2 = L[b].trim(), left = [], right = []; let i = a + 1;
-  for (; i < b; i++) { const s = L[i].trim(); if (!s) continue; if (!/^[A-E]\.\s/.test(s)) return null; left.push(s); }
-  for (i = b + 1; i < L.length; i++) { const s = L[i].trim(); if (!s) continue; if (!/^(?:I{1,3}|IV|V)\.\s/.test(s)) break; right.push(s); }
-  if (left.length < 3 || left.length !== right.length) return null;
-  return { intro: L.slice(0, a).join("\n").trim(), outro: L.slice(i).join("\n").trim(), h1, h2, left, right };
-};
+  t = String(t ?? ""); const re = /list[\s\u2010-\u2015-]*(II|I)(?![A-Za-z])/gi, occ = []; let m;
+  while ((m = re.exec(t))) occ.push({ n: m[1].toUpperCase() === "II" ? 2 : 1, s: m.index, e: m.index + m[0].length });
+  const pairs = []; for (const a of occ.filter(o => o.n === 1)) for (const b of occ.filter(o => o.n === 2 && o.s > a.e)) pairs.push([a, b]);
+  const cl = x => x.t.replace(/\s*\n\s*/g, " ").replace(/[\s;|]+$/, "").trim();
+  const heads = (h1, h2) => ({ h1: "List-I" + (h1 ? " (" + h1 + ")" : ""), h2: "List-II" + (h2 ? " (" + h2 + ")" : "") });
+  const split = txt => { const L = txt.split("\n"), pick = L.filter(l => /^\s*(Choose|Select)\b/.test(l)); return { text: L.filter(l => !/^\s*(Choose|Select)\b/.test(l)).join("\n").trim(), pick }; };
+  const build = (intro, h, left, right, outro) => { const L = left.map(x => ({ l: x.l, t: cl(x) })), R = right.map(x => ({ l: x.l, t: cl(x) }));
+    if ([...L, ...R].some(x => !x.t)) return null; return { intro, outro, ...h, left: L, right: R }; };
+  for (const [a, b] of [...pairs].reverse()) {   // normal: List-I items, then List-II items
+    const h1 = matchHead(t.slice(a.e, b.s)), left = matchItems(h1.rest.trim(), 0); if (!left) continue;
+    const h2 = matchHead(t.slice(b.e)), right = matchItems(h2.rest.replace(/^\s+/, ""), 0); if (!right) continue;
+    const last = right[right.length - 1], nl = last.t.indexOf("\n"), cut = nl >= 0 ? nl : last.t.search(/\s+(?=(?:Choose|Select|Which|Find|Identify)\b)/);
+    let outro = ""; if (cut >= 0) { outro = last.t.slice(cut).trim(); last.t = last.t.slice(0, cut); }
+    const r = build(t.slice(0, a.s).trim(), heads(h1.note, h2.note), left, right, outro); if (r) return r; }
+  for (const [a, b] of [...pairs].reverse()) {   // both headings first, then all List-I items, then all List-II items
+    const h1 = matchHead(t.slice(a.e, b.s)), h2 = matchHead(t.slice(b.e)), L = h2.rest.split("\n"); let off = 0;
+    for (let i = 0; i < L.length; off += L[i].length + 1, i++) { const left = matchItems(h2.rest.slice(off), 0); if (!left) continue;
+      const last = left[left.length - 1], nl = last.t.indexOf("\n"); if (nl < 0) break;
+      const right = matchItems(last.t.slice(nl + 1).trim(), 0); last.t = last.t.slice(0, nl); if (!right) break;
+      const lr = right[right.length - 1], n2 = lr.t.indexOf("\n"); let tail = ""; if (n2 >= 0) { tail = lr.t.slice(n2).trim(); lr.t = lr.t.slice(0, n2); }
+      const a1 = split(t.slice(0, a.s)), a2 = split(h2.rest.slice(0, off));
+      const r = build(a1.text, heads(h1.note, h2.note), left, right, [...a1.pick, ...a2.pick, a2.text, tail].filter(Boolean).join("\n")); if (r) return r; break; } }
+  return null; };
 const matchHTML = t => { const m = matchParse(t); if (!m) return null;
-  const cell = s => { const k = s.match(/^(\S+)\s+(.*)$/); return `<td><b>${esc(k[1])}</b> ${fx(k[2])}</td>`; };
-  return (m.intro ? `<div style="white-space:pre-line">${fx(m.intro)}</div>` : "") +
+  const cell = x => !x ? "<td></td>" : `<td><b>${esc(x.l)}</b> ${fx(x.t)}</td>`, para = s => `<div style="white-space:pre-line">${fx(s)}</div>`;
+  return (m.intro ? para(m.intro) : "") +
     `<table class="mtab"><thead><tr><th>${fx(m.h1)}</th><th>${fx(m.h2)}</th></tr></thead><tbody>` +
-    m.left.map((l, i) => `<tr>${cell(l)}${cell(m.right[i])}</tr>`).join("") + `</tbody></table>` +
-    (m.outro ? `<div style="white-space:pre-line">${fx(m.outro)}</div>` : ""); };
+    Array.from({ length: Math.max(m.left.length, m.right.length) }, (_, i) => `<tr>${cell(m.left[i])}${cell(m.right[i])}</tr>`).join("") + `</tbody></table>` + (m.outro ? para(m.outro) : ""); };
 const LEVELS = ["easy","medium","hard"], LN = {easy:"Easy",medium:"Medium",hard:"Hard"};
 const me = () => (ME && !ME.profileMissing) ? ME : null;
 const DAY = 864e5, REVISE_DAYS = 15;
