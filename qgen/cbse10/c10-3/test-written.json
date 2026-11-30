@@ -1,0 +1,113 @@
+[
+ {
+  "id": "c10-3-TW1",
+  "type": "written",
+  "test": true,
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "marks": 2,
+  "q": "Neha drops a strip of aluminium foil into a test tube of dilute hydrochloric acid. For about a minute almost nothing happens. Then the strip starts fizzing vigorously and the test tube becomes warm.\n(a) Why is there almost no reaction at the start?\n(b) Write balanced chemical equations for the two reactions that take place in the test tube.",
+  "answer": "(a) Aluminium is always covered with a thin protective layer of aluminium oxide (Al₂O₃) formed by reaction with oxygen of air. This layer does not let the acid reach the metal at first. Al₂O₃ is amphoteric, so the acid slowly dissolves this layer; only then does the fresh aluminium react and give hydrogen gas. (1)\n(b) Oxide layer dissolves: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O (½)\nAluminium reacts: 2Al + 6HCl → 2AlCl₃ + 3H₂ (½)",
+  "keywords": [
+   "protective oxide layer / Al₂O₃ layer",
+   "acid dissolves oxide layer first / amphoteric oxide reacts with acid",
+   "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O",
+   "2Al + 6HCl → 2AlCl₃ + 3H₂",
+   "hydrogen gas / H₂ evolved"
+  ],
+  "explain": "The protective Al₂O₃ layer must first be dissolved by the acid before aluminium itself can react and give hydrogen."
+ },
+ {
+  "id": "c10-3-TW2",
+  "type": "written",
+  "test": true,
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "marks": 2,
+  "q": "Element X has atomic number 19 and element Y has atomic number 16.\n(a) Show, by writing electron-transfer lines with electronic configurations, how X and Y form ions.\n(b) Write the formula of the compound formed between X and Y, and name the two ions present in it.",
+  "answer": "X is potassium (2,8,8,1); Y is sulphur (2,8,6).\n(a) K (2,8,8,1) → K⁺ (2,8,8) + e⁻ (½)\nS (2,8,6) + 2e⁻ → S²⁻ (2,8,8) (½)\nTwo potassium atoms each give one electron to one sulphur atom, so both ions get the argon configuration 2,8,8.\n(b) 2K⁺ + S²⁻ → K₂S; formula K₂S (½). Ions: potassium ion (K⁺) and sulphide ion (S²⁻) (½).",
+  "keywords": [
+   "K (2,8,8,1) → K⁺ (2,8,8) + e⁻ / potassium loses one electron",
+   "S (2,8,6) + 2e⁻ → S²⁻ (2,8,8) / sulphur gains two electrons",
+   "K₂S / two K⁺ for one S²⁻",
+   "potassium ion / K⁺",
+   "sulphide ion / S²⁻"
+  ],
+  "explain": "A metal atom loses and a non-metal atom gains electrons to reach a noble gas octet; the charges decide the formula K₂S."
+ },
+ {
+  "id": "c10-3-TW3",
+  "type": "written",
+  "test": true,
+  "topic": "3.4 Occurrence of metals",
+  "level": "hard",
+  "marks": 3,
+  "q": "Lead is a metal of middle reactivity. A factory obtains lead from an ore that is mainly lead sulphide (PbS).\n(a) Name the first step used to change the ore into lead oxide (PbO) and write its balanced equation.\n(b) Write the balanced equation for getting lead by heating lead oxide with carbon. In this reaction, which substance is oxidised and which is reduced?\n(c) To save money, the owner suggests heating lead oxide with copper powder instead of carbon. Will this work? Give a reason.",
+  "answer": "(a) Roasting: the sulphide ore is heated strongly in excess of air. (½)\n2PbS + 3O₂ → 2PbO + 2SO₂ (heat) (½)\n(b) PbO + C → Pb + CO (heat) (½)\nCarbon is oxidised (to CO) and lead oxide is reduced (to Pb). (½)\n(c) No, it will not work. (½) Copper is less reactive than lead (it lies below lead in the reactivity series), so copper cannot remove oxygen from lead oxide, i.e. it cannot displace lead. (½)",
+  "keywords": [
+   "roasting / heating in excess air",
+   "2PbS + 3O₂ → 2PbO + 2SO₂",
+   "PbO + C → Pb + CO",
+   "carbon oxidised / PbO reduced",
+   "copper less reactive than lead / Cu below Pb in reactivity series",
+   "no displacement / cannot reduce PbO"
+  ],
+  "explain": "A sulphide ore is roasted to the oxide, which is reduced by carbon; only a more reactive substance can take oxygen away from a metal oxide."
+ },
+ {
+  "id": "c10-3-TW4",
+  "type": "written",
+  "test": true,
+  "topic": "3.5 Corrosion",
+  "level": "hard",
+  "marks": 3,
+  "q": "A builder has to protect three things in a new house from corrosion:\n(i) aluminium window frames\n(ii) the iron hinges of doors, which move every day\n(iii) iron sheets used for the roof of a shed, which stay out in the rain\nFor each, name the most suitable method of protection and explain in one or two lines how it protects the metal.",
+  "answer": "(i) Anodising: the aluminium frame is made the anode during electrolysis, so a thick layer of aluminium oxide forms on it. This thick oxide layer protects the metal from further corrosion (and can be dyed for a good finish). (1)\n(ii) Oiling or greasing: a layer of oil/grease keeps air and moisture away from the iron, so it cannot rust. Paint is not suitable because it rubs or cracks off moving parts, while oil also lets the hinge move smoothly. (1)\n(iii) Galvanising: the iron sheets are coated with a thin layer of zinc. Zinc keeps air and water away from iron, and even if the zinc coating gets scratched, the iron remains protected (zinc is more reactive than iron). (1)",
+  "keywords": [
+   "anodising / thick aluminium oxide layer",
+   "oiling / greasing",
+   "keeps away air and moisture / cuts off air and water",
+   "galvanising / coating with zinc",
+   "protected even if zinc coating is scratched / zinc more reactive than iron"
+  ],
+  "explain": "Choose the method to suit the article: anodising for aluminium, oil or grease for moving iron parts, galvanising for iron exposed to rain."
+ },
+ {
+  "id": "c10-3-TW5",
+  "type": "written",
+  "test": true,
+  "topic": "3.2 Chemical properties of metals",
+  "level": "hard",
+  "marks": 5,
+  "q": "A small electroplating workshop wants to store four solutions in metal tanks. The manager's plan is:\nTank P (iron): copper sulphate solution\nTank Q (copper): zinc sulphate solution\nTank R (copper): silver nitrate solution\nTank S (aluminium): sodium hydroxide solution\n(a) Which tank can be used safely? Give a reason.\n(b) What would be observed in tank P after a few days? Write the balanced equation for the reaction.\n(c) Explain, with a balanced equation in each case, why tanks R and S are not safe.",
+  "answer": "(a) Only tank Q is safe. (½) Copper is less reactive than zinc, so copper cannot displace zinc from zinc sulphate solution; no reaction takes place. (½)\n(b) Iron is more reactive than copper, so it displaces copper. The blue colour of the solution fades and turns pale green (iron sulphate), and a reddish-brown layer of copper is deposited on the tank; the tank wall slowly gets eaten away and may develop holes. (1)\nFe + CuSO₄ → FeSO₄ + Cu (1)\n(c) Tank R: copper is more reactive than silver, so it displaces silver; the solution turns blue and silver is deposited while the copper tank is eaten away. (½)\nCu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag (½)\nTank S: the protective aluminium oxide layer is amphoteric and dissolves in sodium hydroxide, forming sodium aluminate; the aluminium underneath is then exposed and the tank gets corroded. (½)\nAl₂O₃ + 2NaOH → 2NaAlO₂ + H₂O (½)",
+  "keywords": [
+   "tank Q safe / copper less reactive than zinc",
+   "Fe + CuSO₄ → FeSO₄ + Cu",
+   "blue to pale green / reddish-brown copper deposited",
+   "Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag / silver deposited, solution turns blue",
+   "Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O / sodium aluminate",
+   "amphoteric oxide layer dissolves / aluminium exposed"
+  ],
+  "explain": "A metal container reacts with a salt solution only if the metal is more reactive than the metal in the salt; aluminium's amphoteric oxide layer is attacked by alkali."
+ },
+ {
+  "id": "c10-3-TW6",
+  "type": "written",
+  "test": true,
+  "topic": "3.4 Occurrence of metals",
+  "level": "hard",
+  "marks": 5,
+  "q": "Read the passage and answer the questions.\nCalcium is a very reactive metal. It cannot be obtained by heating calcium oxide with carbon. Instead, calcium chloride is first melted (its melting point is about 1045 K) and an electric current is passed through the molten compound. Calcium metal is collected at one electrode and chlorine gas is given off at the other.\n(a) Calcium (atomic number 20) and chlorine (atomic number 17) form calcium chloride. Show, by electron-transfer lines with electronic configurations, how calcium chloride is formed from its atoms.\n(b) Solid calcium chloride does not conduct electricity, but molten calcium chloride does. Explain why.\n(c) (i) Write the reactions taking place at the cathode and at the anode.\n(ii) Why can carbon not be used to obtain calcium from calcium oxide?",
+  "answer": "(a) Ca (2,8,8,2) → Ca²⁺ (2,8,8) + 2e⁻ (½)\nCl (2,8,7) + e⁻ → Cl⁻ (2,8,8); two chlorine atoms each take one of the two electrons. (½)\nCa²⁺ + 2Cl⁻ → CaCl₂ (calcium chloride); one Ca atom transfers two electrons, one to each of two Cl atoms, and all ions get the argon configuration 2,8,8. (1)\n(b) Calcium chloride is an ionic compound. In the solid, the ions are held in fixed positions by strong electrostatic forces and cannot move, so it does not conduct. On melting, the ions become free to move and carry current, so molten CaCl₂ conducts. (1)\n(c)(i) At the cathode (negative electrode): Ca²⁺ + 2e⁻ → Ca (½)\nAt the anode (positive electrode): 2Cl⁻ → Cl₂ + 2e⁻ (½)\n(ii) Calcium is high in the reactivity series and has more affinity for oxygen than carbon, so carbon cannot remove oxygen from calcium oxide. (1)",
+  "keywords": [
+   "Ca (2,8,8,2) → Ca²⁺ (2,8,8) + 2e⁻",
+   "Cl (2,8,7) + e⁻ → Cl⁻ (2,8,8) / two Cl atoms each gain one electron",
+   "ions fixed in solid / ions free to move when molten",
+   "Ca²⁺ + 2e⁻ → Ca at cathode",
+   "2Cl⁻ → Cl₂ + 2e⁻ at anode",
+   "more affinity for oxygen than carbon / calcium more reactive than carbon"
+  ],
+  "explain": "Very reactive metals are obtained by electrolysis of molten chlorides: the ions must be free to move, metal forms at the cathode and chlorine at the anode."
+ }
+]
