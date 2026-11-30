@@ -301,6 +301,9 @@ body.examon main{max-width:1120px}
 .lstep{font-size:13px;font-weight:600;padding:6px 10px;border-radius:8px;border:2px solid var(--line);background:#fff;color:var(--ink)}
 .lstep.done{border-color:var(--green);background:var(--greenbg);color:var(--green)} .lstep.cur{border-color:var(--blue);background:var(--blue);color:#fff}
 .lstep.lock{color:var(--muted,#777)} .lstep.soon{border-style:dashed;color:#999;font-weight:500}
+.lstep{text-align:center;line-height:1.2}.lstep small{display:block;font-size:10.5px;font-weight:500;opacity:.85}
+.introc{text-align:center}.introc .big{font-size:44px;margin:4px 0 6px}.introc .dots{display:flex;gap:6px;justify-content:center;margin:14px 0}.introc .dots span{width:8px;height:8px;border-radius:50%;background:var(--line)}.introc .dots span.on{background:var(--blue)}.introc ul{text-align:left;margin:10px 0 0 18px;display:grid;gap:6px}
+
 .lgrid td,.lgrid th{text-align:center;padding:4px 6px;font-size:12px;white-space:nowrap} .lgrid td:first-child{text-align:left}
 .lg-ok{background:var(--greenbg)} .lg-on{background:#eef4ff} .lg-stuck{background:var(--redbg);color:var(--red);font-weight:700}
 /* welcome redesign 17 Nov */
@@ -3260,6 +3263,8 @@ const Store = {
     const {F, db} = FB;
     return F.setDoc(F.doc(db, "users", u.uid), {name:u.name, email:u.email, phone:u.phone||"", cls:u.cls||"", courses:u.courses||[], created:u.created||Date.now()}, {merge:true});
   },
+  saveIntro(u){ try { localStorage.setItem("ap_intro_" + u.uid, "1"); } catch(e){}
+    const {F, db} = FB; return F.setDoc(F.doc(db, "users", u.uid), {introSeen: true}, {merge:true}); },
   saveLadder(u){ const {F, db} = FB; return F.setDoc(F.doc(db, "users", u.uid), {ladder: u.ladder || {}}, {merge:true}); },
   saveAttempt(att){ const {F, db} = FB; return F.setDoc(F.doc(db, "users", ME.uid, "attempts", att.id), att); },
   report(r){ const {F, db} = FB; return F.addDoc(F.collection(db, "reports"), r); },
@@ -3620,7 +3625,7 @@ function header(){
   const db = $("dashBtn"); if (db) db.onclick = () => { location.hash = "#teacher"; go("teacherLock"); };
   $("foot").style.display = VIEW.name === "quiz" ? "none" : "";
 }
-const NEEDS_STUDENT = ["ladder","catalogue","pay","home","course","chapter","report","analysis","errors","examIntro"];
+const NEEDS_STUDENT = ["intro","ladder","catalogue","pay","home","course","chapter","report","analysis","errors","examIntro"];
 function render(){
   if (NEEDS_STUDENT.includes(VIEW.name) && !me()) VIEW = {name: AUTH_USER ? (ME && ME.profileMissing ? "profile" : "loading") : "welcome"};
   header(); const app = $("app");
@@ -3632,6 +3637,22 @@ function checkTeacherHash(){ if (location.hash === "#teacher" && !(Q && Q.active
 window.addEventListener("hashchange", checkTeacherHash);
 
 const Views = {};
+
+/* ---------- First-time intro: 3 cards, compulsory once ---------- */
+function introSeen(u){ if (!u || isTeacher()) return true; if (u.introSeen) return true; try { return localStorage.getItem("ap_intro_" + u.uid) === "1"; } catch(e){ return false; } }
+const INTRO_CARDS = [
+  {e:"⚗️", h:"Welcome to ACE POINT", b:"<p>Practise chemistry chapter by chapter. Every answer is explained, and every mistake is saved so you can fix it later.</p>"},
+  {e:"🪜", h:"What are Ladders?", b:"<p>Each concept has <b>5 steps</b>, from Easy to Hard.</p><ul><li>Answer <b>every</b> question in a step to open the next one.</li><li>A 🔒 means finish the step before it first.</li><li>Not finished? Read the solutions and try again.</li></ul>"},
+  {e:"⏱️", h:"Quiz rules", b:"<ul><li>Each question has a timer.</li><li>Stay on the quiz screen. Leaving it, switching apps or split screen gives a warning.</li><li><b>3 warnings</b> submits the quiz.</li></ul><p style=\"margin-top:10px\"><button class=\"link\" id=\"introVid\">▶ Watch the 45-second video</button></p>"}];
+Views.intro = () => { const i = VIEW.i || 0, c = INTRO_CARDS[i], last = i === INTRO_CARDS.length - 1;
+  return `<div class="card introc"><div class="big">${c.e}</div><h1>${c.h}</h1><div class="muted" style="margin-top:6px">${c.b}</div>
+    <div class="dots">${INTRO_CARDS.map((_, k) => `<span class="${k === i ? "on" : ""}"></span>`).join("")}</div>
+    <button class="btn block" id="introNext">${last ? "Got it, let's start" : "Next"}</button></div>`; };
+Views.intro.after = () => { const i = VIEW.i || 0, last = i === INTRO_CARDS.length - 1;
+  if ($("introVid")) $("introVid").onclick = showHowVideo;
+  $("introNext").onclick = async () => { if (!last) return go("intro", {i:i+1, then:VIEW.then});
+    const u = me(); u.introSeen = true; try { await Store.saveIntro(u); } catch(e){ console.warn(e); }
+    go(VIEW.then || (u.courses.length ? "home" : "catalogue"), {onboarding: !u.courses.length}); }; };
 
 /* ---------- Loading / offline ---------- */
 Views.loading = () => `<div class="card" style="text-align:center"><p class="muted">Loading ACE POINT…</p></div>`;
@@ -3716,7 +3737,7 @@ Views.profile.after = () => {
     $("su_err").textContent = e; if (e) return;
     const btn = $("su_go"); btn.disabled = true;
     const u = {uid:ME.uid, email:ME.email, name, phone: cc + " " + phone, cls, courses:[], created:Date.now(), attempts:[], homework:[]};
-    try { await Store.saveProfile(u); ME = u; try { await Store.startSession(); } catch(e){ console.warn(e); } go("catalogue", {onboarding:true}); }
+    try { await Store.saveProfile(u); ME = u; try { await Store.startSession(); } catch(e){ console.warn(e); } go("intro", {then:"catalogue"}); }
     catch(err){ console.error(err); btn.disabled = false; $("su_err").textContent = "Couldn't save. Please check your internet and try again."; }
   };
 };
@@ -4772,6 +4793,9 @@ Views.teacherLock.after = async () => {
    Pass a step = every question answered, right or wrong (Gunjan, 7 Nov; was: every question right). Concepts open in order: the next one opens when every step that exists is done.
    Progress: users/{uid}.ladder["cid_chid"][c] = {s: steps passed, f: failed tries on the current step, o: 1 once opened, t: time} */
 const RUNGS = ["L1","L2","L3","L4","L5"];
+const RUNG_NAME = {L1:"Step 1", L2:"Step 2", L3:"Step 3", L4:"Step 4", L5:"Step 5"};
+const RUNG_WORD = {L1:"Easy", L2:"Medium 1", L3:"Medium 2", L4:"Hard 1", L5:"Hard 2"};
+const rungTxt = (r, pre) => `${pre || ""}${RUNG_NAME[r]}<small>${RUNG_WORD[r]}</small>`;
 /* Shared JEE ladder (8 Nov 2026): a JEE Main chapter and the JEE Advanced chapter of the same unit share ONE ladder and ONE
    progress record, so a JEE student never repeats a question. L1–L3 live in JEE Main; L4–L5 (and every step of an
    Advanced-only concept) live in JEE Advanced. ch.ladPair = the partner chapter, ch.ladOther = {cid, chid} of the partner. */
@@ -4828,7 +4852,7 @@ Views.ladder = () => { const u = me(), {cid, chid} = VIEW, ch = chapterOf(cid, c
   const oth = ch.ladOther ? LAD_SHORT[ch.ladOther.cid] : "";
   return `<button class="back" id="bk">← ${esc(ch.name)}</button>
   <div class="card"><h1>🪜 Ladder</h1>
-    <details class="hiw" style="margin:0 0 8px"><summary>ⓘ How the ladder works</summary><p class="small">Climb one concept at a time. Each step is a short quiz of 2–3 questions: <b>answer every question</b> to open the next step (right or wrong — read the solutions for any you miss). Finish all the steps of a concept to open the next concept.</p>${ch.ladPair ? `<p class="small">One ladder for JEE: steps L1–L3 are in JEE Main and L4–L5 in JEE Advanced (concepts asked only in JEE Advanced have all their steps there). Your progress is shared, so you never see a question twice.</p>` : ""}</details>
+    <details class="hiw" open style="margin:0 0 8px"><summary>ⓘ How the ladder works</summary><p class="small">Climb one concept at a time. Each concept has up to 5 steps, from Easy to Hard. Each step is a short quiz of 2–3 questions: <b>answer every question</b> to open the next step (right or wrong — read the solutions for any you miss). A 🔒 means finish the step before it first. Finish all the steps of a concept to open the next concept.</p>${ch.ladPair ? `<p class="small">One ladder for JEE: Steps 1–3 are in JEE Main and Steps 4–5 in JEE Advanced (concepts asked only in JEE Advanced have all their steps there). Your progress is shared, so you never see a question twice.</p>` : ""}</details>
     <div class="progress"><div style="width:${Math.round(done/Math.max(1,LL.length)*100)}%"></div></div>
     <p class="small"><b>${done} of ${LL.length} concepts cleared</b></p>
     ${nx ? `<button class="btn" id="ladGo">▶ Next step: ${esc(nx.name)} · Step ${nx.r+1}${nx.here ? "" : ` (in ${oth})`}</button>` : `<p><b>🏆 You have cleared every concept in this ladder!</b></p>`}</div>
@@ -4836,12 +4860,12 @@ Views.ladder = () => { const u = me(), {cid, chid} = VIEW, ch = chapterOf(cid, c
     const ph = x.part && (i === 0 || L[i-1].part !== x.part) ? `<h2 class="lpart" style="margin:${i?"18px":"0"} 0 8px">${esc(x.part)}</h2>` : "";
     return `${ph}<div class="lrow${open ? "" : " locked"}"><div class="lname">${i+1}. ${esc(x.name)} ${cl ? (steps.length === 5 && ladNeed(ch, x.c) === 5 ? "⭐" : "✅") : ""}</div>
       <div class="lsteps">${RUNGS.map(r => { const k = steps.indexOf(r);
-        if (k < 0) return `<span class="lstep soon" title="Coming soon">${r} soon</span>`;
+        if (k < 0) return `<span class="lstep soon" title="Coming soon">${RUNG_NAME[r]}<small>soon</small></span>`;
         const here = ladHere(ch, x.c, r), tag = here ? "" : ` <span class="small">${esc(oth)}</span>`;
-        if (!open) return `<span class="lstep lock">🔒 ${r}${tag}</span>`;
-        if (k < s) return here ? `<button class="lstep done" data-c="${esc(x.c)}" data-k="${k}">✅ ${r}</button>` : `<span class="lstep done">✅ ${r}${tag}</span>`;
-        if (k === s) return here ? `<button class="lstep cur" data-c="${esc(x.c)}" data-k="${k}">▶ ${r}</button>` : `<button class="lstep cur" data-go="1">▶ ${r}${tag}</button>`;
-        return `<span class="lstep lock">🔒 ${r}${tag}</span>`; }).join("")}</div>
+        if (!open) return `<span class="lstep lock">${rungTxt(r, "🔒 ")}${tag}</span>`;
+        if (k < s) return here ? `<button class="lstep done" data-c="${esc(x.c)}" data-k="${k}">${rungTxt(r, "✅ ")}</button>` : `<span class="lstep done">${rungTxt(r, "✅ ")}${tag}</span>`;
+        if (k === s) return here ? `<button class="lstep cur" data-c="${esc(x.c)}" data-k="${k}">${rungTxt(r, "▶ ")}</button>` : `<button class="lstep cur" data-go="1">${rungTxt(r, "▶ ")}${tag}</button>`;
+        return `<span class="lstep lock">${rungTxt(r, "🔒 ")}${tag}</span>`; }).join("")}</div>
       ${open && f >= 3 && !cl ? `<div class="small" style="color:var(--red)">Tried ${f} times. Read the solutions of your last try, or ask your teacher.</div>` : ""}</div>`; }).join("")}</div>`; };
 Views.ladder.after = () => { const {cid, chid} = VIEW, ch = chapterOf(cid, chid);
   $("bk").onclick = () => go("chapter", {cid, chid});
@@ -5039,6 +5063,7 @@ function routeAfterAuth(){
   if (!AUTH_USER) return go("welcome");
   if (ME && ME.profileMissing) return go("profile");
   if (!ME) return go("offline");
+  if (!introSeen(ME)) return go("intro", {then: ME.courses.length ? "home" : "catalogue"});
   go(ME.courses.length ? "home" : "catalogue", {onboarding: !ME.courses.length});
 }
 go("loading");
