@@ -1,0 +1,651 @@
+[
+ {
+  "id": "c10-3-P1-01",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-02",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-03",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-04",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-05",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-06",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-07",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-08",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-09",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-10",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-11",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-12",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": [
+   "Near-duplicate of P1-18 (both: gallium melts on palm); consider dropping one"
+  ]
+ },
+ {
+  "id": "c10-3-P1-13",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-14",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-15",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-16",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-17",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-18",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": [
+   "Near-duplicate of P1-12; the data version is fine on its own"
+  ]
+ },
+ {
+  "id": "c10-3-P1-19",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-20",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-21",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-22",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-23",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-24",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-25",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-26",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-27",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-28",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-29",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-30",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-31",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-32",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-33",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-34",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": [
+   "R (iodine is lustrous) is true but argues against A rather than for it; option B is the intended key, but some students may find 'not the correct explanation' framing odd. Acceptable."
+  ]
+ },
+ {
+  "id": "c10-3-P1-35",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-36",
+  "pick": 3,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-37",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-38",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-39",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-40",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 50,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-41",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 50,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-42",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-43",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 50,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-44",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-45",
+  "pick": 3,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P1-46",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": [
+   "Option A: gallium is a solid at room temperature (m.p. ~30 °C); the NCERT exception is mercury, so A is wrong. Students who recall 'gallium melts in palm' may be tempted; fine as a distractor but keep as is only if intended"
+  ]
+ },
+ {
+  "id": "c10-3-P3-01",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-02",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-03",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-04",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-05",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-06",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-07",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-08",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-09",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-10",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-11",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-12",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-13",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-14",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-15",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-16",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-17",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-18",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-19",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-20",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-21",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-22",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-23",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": [
+   "Needs recall of NCERT Table 3.3 melting points (MgO 2850 °C) or charge-size reasoning beyond Class 10; borderline in scope, keep only if Table 3.3 values are taught"
+  ]
+ },
+ {
+  "id": "c10-3-P3-24",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-25",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-26",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-27",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-28",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-29",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-30",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-31",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": [
+   "R adds 'transfer of two electrons' detail; key is A (R explains A) via strong electrostatic forces. OK, but charge-magnitude argument is implicit"
+  ]
+ },
+ {
+  "id": "c10-3-P3-32",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-33",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-34",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 50,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-35",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-36",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-37",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-38",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-39",
+  "pick": 3,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-40",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-41",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 50,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-42",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 50,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-43",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-44",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P3-45",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ }
+]

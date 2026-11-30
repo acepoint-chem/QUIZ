@@ -1,0 +1,1156 @@
+[
+ {
+  "id": "c10-3-P2-01",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "metal oxides are basic (litmus test)",
+  "q": "A student burns a metal in air and shakes the ash with water. The solution turns red litmus blue. What is the nature of this metal oxide?",
+  "options": [
+   "Acidic",
+   "Basic",
+   "Neutral",
+   "Same as that of sulphur dioxide"
+  ],
+  "answer": 1,
+  "explain": "A solution that turns red litmus blue is basic. Most metals form basic oxides, which react with water (if soluble) to give an alkali, for example MgO + H₂O → Mg(OH)₂.",
+  "mistakes": {
+   "0": "Acidic solutions turn blue litmus red, not red litmus blue. Tip: red → blue means base.",
+   "2": "A neutral solution would not change either litmus. Tip: any colour change rules out neutral.",
+   "3": "Sulphur dioxide is a non-metal oxide and is acidic. Tip: non-metal oxides are generally acidic, metal oxides basic."
+  }
+ },
+ {
+  "id": "c10-3-P2-02",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "copper heated in air forms black CuO",
+  "q": "An electrician heats the bare end of a copper wire strongly in a flame. After cooling, the heated part is covered with a coating. The coating is:",
+  "options": [
+   "a green layer of basic copper carbonate",
+   "a white layer of copper sulphate",
+   "a black layer of copper(II) oxide",
+   "a shiny layer of copper hydroxide"
+  ],
+  "answer": 2,
+  "explain": "Copper does not burn, but on strong heating it combines with oxygen to form a black coating of copper(II) oxide: 2Cu + O₂ → 2CuO.",
+  "mistakes": {
+   "0": "The green layer forms slowly on copper left in moist air (with CO₂), not on heating. Tip: heating copper in air → black CuO.",
+   "1": "Copper sulphate needs sulphuric acid or a sulphate; air has none. Tip: metal + oxygen gives an oxide only.",
+   "3": "Hydroxides form with water, not by heating in dry flame. Tip: heating in air gives the oxide."
+  }
+ },
+ {
+  "id": "c10-3-P2-03",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Na and K stored under kerosene",
+  "q": "In a school laboratory, which pair of metals is stored under kerosene oil?",
+  "options": [
+   "Magnesium and aluminium",
+   "Sodium and potassium",
+   "Sodium and magnesium",
+   "Calcium and zinc"
+  ],
+  "answer": 1,
+  "explain": "Sodium and potassium react so vigorously with oxygen (and moisture) in air that they catch fire if kept in the open. So they are kept immersed in kerosene oil.",
+  "mistakes": {
+   "0": "Mg and Al form a protective oxide layer and are safe in air. Tip: only the most reactive metals, K and Na, go under kerosene.",
+   "2": "Magnesium does not catch fire in air at room temperature. Tip: kerosene storage is for K and Na.",
+   "3": "Calcium and zinc are much less reactive than Na and K. Tip: remember K and Na at the top of the series."
+  }
+ },
+ {
+  "id": "c10-3-P2-04",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Mg burns with dazzling white flame",
+  "q": "Which metal, when its ribbon is lit, burns in air with a dazzling white flame?",
+  "options": [
+   "Copper",
+   "Iron",
+   "Silver",
+   "Magnesium"
+  ],
+  "answer": 3,
+  "explain": "Magnesium burns in air with a dazzling white flame to form white magnesium oxide: 2Mg + O₂ → 2MgO.",
+  "mistakes": {
+   "0": "Copper does not burn; it only turns black (CuO) on heating. Tip: dazzling white flame = Mg.",
+   "1": "An iron nail does not burn in a flame; only fine iron filings do. Tip: think of the Mg ribbon activity.",
+   "2": "Silver does not react with oxygen even at high temperature. Tip: Ag and Au stay unchanged on heating."
+  }
+ },
+ {
+  "id": "c10-3-P2-05",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Au/Ag do not react with oxygen even on heating",
+  "q": "A jeweller heats an old ring strongly in a flame. After cooling, its surface is exactly as bright as before. The ring is most likely made of:",
+  "options": [
+   "gold",
+   "copper",
+   "iron",
+   "zinc"
+  ],
+  "answer": 0,
+  "explain": "Gold and silver do not react with oxygen even at high temperatures, so the ring keeps its shine. Copper, iron and zinc would form an oxide coating on heating.",
+  "mistakes": {
+   "1": "Copper forms a black CuO coating when heated. Tip: only Au and Ag (and Pt) stay unchanged.",
+   "2": "Iron gets an oxide coating on strong heating. Tip: reactive metals lose their shine when heated in air.",
+   "3": "Zinc forms a white ZnO coating on heating. Tip: look for the least reactive metal."
+  }
+ },
+ {
+  "id": "c10-3-P2-06",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "amphoteric oxide definition (ZnO, Al₂O₃)",
+  "q": "Which of these oxides reacts with dilute hydrochloric acid as well as with sodium hydroxide solution to form salt and water?",
+  "options": [
+   "Magnesium oxide",
+   "Calcium oxide",
+   "Zinc oxide",
+   "Potassium oxide"
+  ],
+  "answer": 2,
+  "explain": "Zinc oxide is amphoteric: it reacts with acids and with bases. ZnO + 2HCl → ZnCl₂ + H₂O and ZnO + 2NaOH → Na₂ZnO₂ + H₂O.",
+  "mistakes": {
+   "0": "MgO is basic; it reacts with acids only. Tip: amphoteric oxides to remember are ZnO and Al₂O₃.",
+   "1": "CaO is basic and reacts only with acids. Tip: 'amphi' = both; only ZnO and Al₂O₃ here.",
+   "3": "K₂O is strongly basic and forms an alkali in water. Tip: it will not react with NaOH."
+  }
+ },
+ {
+  "id": "c10-3-P2-07",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "soluble metal oxides (Na₂O, K₂O) form alkalis",
+  "q": "Which metal oxide dissolves in water to form an alkali?",
+  "options": [
+   "Copper(II) oxide",
+   "Potassium oxide",
+   "Aluminium oxide",
+   "Zinc oxide"
+  ],
+  "answer": 1,
+  "explain": "Most metal oxides are insoluble in water, but a few like Na₂O and K₂O dissolve to form alkalis: K₂O + H₂O → 2KOH.",
+  "mistakes": {
+   "0": "CuO is basic but insoluble in water. Tip: an alkali is a water-soluble base.",
+   "2": "Al₂O₃ is amphoteric and insoluble in water. Tip: only oxides of very reactive metals (Na, K) dissolve.",
+   "3": "ZnO is amphoteric and insoluble in water. Tip: look for an oxide of a metal at the top of the series."
+  }
+ },
+ {
+  "id": "c10-3-P2-08",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Na/K with cold water: exothermic, H₂ catches fire",
+  "q": "When a small piece of potassium is dropped into cold water, the gas given off catches fire. This happens because:",
+  "options": [
+   "the reaction gives out so much heat that the hydrogen catches fire",
+   "potassium burns in the oxygen of water",
+   "the potassium hydroxide formed is a fuel",
+   "water contains dissolved oxygen that explodes"
+  ],
+  "answer": 0,
+  "explain": "2K + 2H₂O → 2KOH + H₂ + heat. The reaction is so violent and exothermic that the hydrogen evolved catches fire immediately.",
+  "mistakes": {
+   "1": "Water's oxygen is combined; potassium forms KOH, it does not 'burn in water'. Tip: the gas that burns is hydrogen.",
+   "2": "KOH is an alkali, not a fuel. Tip: the burning gas is H₂.",
+   "3": "The small amount of dissolved oxygen does not explode. Tip: heat of reaction ignites the H₂."
+  }
+ },
+ {
+  "id": "c10-3-P2-09",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "metals that do not react with water at all (Pb, Cu, Ag, Au)",
+  "q": "Which metal does not react with water at all, not even with steam?",
+  "options": [
+   "Iron",
+   "Zinc",
+   "Aluminium",
+   "Copper"
+  ],
+  "answer": 3,
+  "explain": "Lead, copper, silver and gold do not react with water at all. Iron, zinc and aluminium react with steam to give their oxides and hydrogen.",
+  "mistakes": {
+   "0": "Iron reacts with steam: 3Fe + 4H₂O → Fe₃O₄ + 4H₂. Tip: 'no reaction with cold water' does not mean 'no reaction with steam'.",
+   "1": "Zinc reacts with steam to give ZnO and H₂. Tip: Al, Fe, Zn react only with steam.",
+   "2": "Aluminium reacts with steam to give Al₂O₃ and H₂. Tip: metals below hydrogen (Cu, Ag, Au) do not react with water."
+  }
+ },
+ {
+  "id": "c10-3-P2-10",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "metal + dilute acid gives H₂ (pop test)",
+  "q": "Zinc granules are added to dilute sulphuric acid. The gas evolved burns with a pop sound when a burning splinter is brought near. The gas is:",
+  "options": [
+   "Oxygen",
+   "Sulphur dioxide",
+   "Hydrogen",
+   "Carbon dioxide"
+  ],
+  "answer": 2,
+  "explain": "Metals above hydrogen in the reactivity series displace hydrogen from dilute acids: Zn + H₂SO₄ → ZnSO₄ + H₂. Hydrogen burns with a pop sound.",
+  "mistakes": {
+   "0": "Oxygen makes a glowing splinter relight; it does not pop. Tip: pop sound = hydrogen.",
+   "1": "Dilute H₂SO₄ with zinc gives H₂, not SO₂. Tip: metal + dilute acid → salt + hydrogen.",
+   "3": "CO₂ comes from carbonates with acids and puts out flames. Tip: zinc is a metal, not a carbonate."
+  }
+ },
+ {
+  "id": "c10-3-P2-11",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Cu does not react with dilute HCl",
+  "q": "Strips of four metals are placed in separate test tubes of dilute hydrochloric acid. In which tube will no gas bubbles be seen?",
+  "options": [
+   "Magnesium",
+   "Copper",
+   "Zinc",
+   "Iron"
+  ],
+  "answer": 1,
+  "explain": "Copper is below hydrogen in the reactivity series, so it cannot displace hydrogen from dilute HCl. Mg, Zn and Fe are above hydrogen and give H₂.",
+  "mistakes": {
+   "0": "Magnesium reacts fastest of all with dilute HCl. Tip: Mg is near the top of the series.",
+   "2": "Zinc readily gives H₂ with dilute HCl. Tip: Zn is above hydrogen.",
+   "3": "Iron reacts slowly but does give bubbles. Tip: slow is not the same as no reaction."
+  }
+ },
+ {
+  "id": "c10-3-P2-12",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "aqua regia composition 3:1",
+  "q": "Aqua regia is prepared by mixing, freshly:",
+  "options": [
+   "concentrated nitric acid and concentrated hydrochloric acid in the ratio 3:1",
+   "concentrated hydrochloric acid and concentrated sulphuric acid in the ratio 3:1",
+   "concentrated sulphuric acid and concentrated nitric acid in the ratio 3:1",
+   "concentrated hydrochloric acid and concentrated nitric acid in the ratio 3:1"
+  ],
+  "answer": 3,
+  "explain": "Aqua regia ('royal water') is a freshly prepared mixture of concentrated HCl and concentrated HNO₃ in the ratio 3:1. It is a highly corrosive, fuming liquid.",
+  "mistakes": {
+   "0": "The ratio is reversed. Tip: three parts HCl, one part HNO₃.",
+   "1": "Sulphuric acid is not used. Tip: aqua regia = HCl + HNO₃.",
+   "2": "Sulphuric acid is not a part of aqua regia. Tip: remember 3 HCl : 1 HNO₃."
+  }
+ },
+ {
+  "id": "c10-3-P2-13",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "aqua regia dissolves Au and Pt",
+  "q": "Aqua regia is one of the few reagents that can dissolve which pair of metals?",
+  "options": [
+   "Gold and platinum",
+   "Sodium and potassium",
+   "Zinc and iron",
+   "Magnesium and aluminium"
+  ],
+  "answer": 0,
+  "explain": "Gold and platinum do not react with ordinary acids, but aqua regia (3:1 conc. HCl and conc. HNO₃) dissolves them.",
+  "mistakes": {
+   "1": "Na and K react even with water; no special reagent is needed. Tip: aqua regia is famous for noble metals.",
+   "2": "Zn and Fe dissolve in dilute HCl itself. Tip: aqua regia is needed only for metals that resist ordinary acids.",
+   "3": "Mg and Al react with dilute acids easily. Tip: think 'king of metals' — gold."
+  }
+ },
+ {
+  "id": "c10-3-P2-14",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "position of metals in reactivity series (above/below H)",
+  "q": "Which metal is placed below hydrogen in the reactivity series?",
+  "options": [
+   "Lead",
+   "Iron",
+   "Mercury",
+   "Zinc"
+  ],
+  "answer": 2,
+  "explain": "The series reads K, Na, Ca, Mg, Al, Zn, Fe, Pb, [H], Cu, Hg, Ag, Au. Mercury comes after hydrogen, so it cannot displace hydrogen from dilute acids.",
+  "mistakes": {
+   "0": "Lead is just above hydrogen. Tip: the order near H is Fe, Pb, [H], Cu, Hg.",
+   "1": "Iron is above hydrogen and gives H₂ with dilute acids. Tip: Fe comes before Pb and H.",
+   "3": "Zinc is well above hydrogen. Tip: below H are Cu, Hg, Ag, Au."
+  }
+ },
+ {
+  "id": "c10-3-P2-15",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Fe + CuSO₄ colour change",
+  "q": "An iron nail is dipped in copper sulphate solution for about 20 minutes. The colour of the solution changes from:",
+  "options": [
+   "blue to light green",
+   "light green to blue",
+   "colourless to blue",
+   "blue to colourless"
+  ],
+  "answer": 0,
+  "explain": "Iron is more reactive than copper and displaces it: Fe + CuSO₄ → FeSO₄ + Cu. Blue CuSO₄ changes to light green FeSO₄, and reddish-brown copper coats the nail.",
+  "mistakes": {
+   "1": "This is the reverse; copper cannot displace iron. Tip: the solution ends as iron(II) sulphate, which is green.",
+   "2": "Copper sulphate solution is blue at the start, not colourless. Tip: start = blue CuSO₄.",
+   "3": "Colourless happens with zinc (ZnSO₄). Tip: iron gives green FeSO₄."
+  }
+ },
+ {
+  "id": "c10-3-P2-16",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "anodising = thick oxide layer on Al",
+  "q": "Anodising is a process in which:",
+  "options": [
+   "iron is coated with a thin layer of zinc",
+   "a thick protective oxide layer is formed on aluminium",
+   "the oxide layer on aluminium is removed",
+   "aluminium is coated with chromium"
+  ],
+  "answer": 1,
+  "explain": "In anodising, an aluminium article is made the anode in electrolysis with dilute sulphuric acid. The oxygen formed at the anode reacts with aluminium to make a thicker protective oxide layer.",
+  "mistakes": {
+   "0": "Coating iron with zinc is galvanising. Tip: anodising is for aluminium.",
+   "2": "Anodising makes the oxide layer thicker, not removes it. Tip: thicker layer = better protection.",
+   "3": "Coating with chromium is chrome plating. Tip: anodising uses the metal's own oxide."
+  }
+ },
+ {
+  "id": "c10-3-P2-17",
+  "level": "easy",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "protective oxide layer on Al/Mg/Zn/Pb",
+  "q": "An aluminium foil left in air does not go on reacting with oxygen. This is because:",
+  "options": [
+   "aluminium is less reactive than gold",
+   "aluminium does not react with oxygen at all",
+   "a thin layer of aluminium oxide forms and stops further oxidation",
+   "air contains too little oxygen to react with aluminium"
+  ],
+  "answer": 2,
+  "explain": "Metals like Mg, Al, Zn and Pb get covered with a thin oxide layer in air. This layer protects the metal from further oxidation.",
+  "mistakes": {
+   "0": "Aluminium is far more reactive than gold. Tip: Al is high in the reactivity series.",
+   "1": "Aluminium does react with oxygen: 4Al + 3O₂ → 2Al₂O₃. Tip: the reaction stops only because of the oxide coat.",
+   "3": "Air has enough oxygen (about one-fifth). Tip: the protection comes from the oxide layer."
+  }
+ },
+ {
+  "id": "c10-3-P2-18",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "balancing metal + oxygen equations (Al)",
+  "q": "Which is the correct balanced equation for aluminium combining with oxygen of air?",
+  "options": [
+   "2Al + 3O₂ → 2Al₂O₃",
+   "4Al + 3O₂ → 2Al₂O₃",
+   "Al + O₂ → AlO₂",
+   "2Al + O₂ → 2AlO"
+  ],
+  "answer": 1,
+  "explain": "Aluminium has valency 3 and oxygen 2, so the oxide is Al₂O₃. Balancing: 4 Al and 6 O on each side gives 4Al + 3O₂ → 2Al₂O₃.",
+  "mistakes": {
+   "0": "Formula is right, but Al is not balanced (2 on left, 4 on right). Tip: count each atom on both sides.",
+   "2": "AlO₂ is a wrong formula. Tip: cross the valencies 3 and 2 to get Al₂O₃.",
+   "3": "AlO assumes aluminium has valency 2. Tip: Al is trivalent."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-19",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Al₂O₃ + NaOH → NaAlO₂ (amphoteric with base)",
+  "q": "Aluminium oxide is warmed with sodium hydroxide solution. The salt formed is:",
+  "options": [
+   "aluminium chloride, AlCl₃",
+   "aluminium hydroxide, Al(OH)₃",
+   "no salt, as Al₂O₃ does not react with bases",
+   "sodium aluminate, NaAlO₂"
+  ],
+  "answer": 3,
+  "explain": "Al₂O₃ is amphoteric, so it behaves like an acidic oxide with a base: Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O. The salt is sodium aluminate.",
+  "mistakes": {
+   "0": "AlCl₃ forms with hydrochloric acid, not NaOH. Tip: with a base, the salt contains sodium.",
+   "1": "Al(OH)₃ is a base, not the salt formed here. Tip: acid-like oxide + base → salt + water.",
+   "2": "Al₂O₃ is amphoteric and does react with bases. Tip: not all metal oxides are only basic."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-20",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "ZnO + NaOH → Na₂ZnO₂",
+  "q": "Complete the equation: ZnO + 2NaOH → ______ + H₂O",
+  "options": [
+   "Zn(OH)₂",
+   "Na₂ZnO₂",
+   "NaZnO",
+   "ZnNa₂"
+  ],
+  "answer": 1,
+  "explain": "Zinc oxide is amphoteric. With sodium hydroxide it forms the salt sodium zincate: ZnO + 2NaOH → Na₂ZnO₂ + H₂O.",
+  "mistakes": {
+   "0": "Zn(OH)₂ is not a salt and would leave sodium unaccounted. Tip: the two Na atoms must appear in the product.",
+   "2": "NaZnO does not balance (only one Na). Tip: count Na, Zn and O on both sides.",
+   "3": "ZnNa₂ has no oxygen and is not a salt. Tip: the product is sodium zincate."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-21",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Mg + hot water → Mg(OH)₂ + H₂, floats",
+  "q": "A magnesium ribbon is placed in hot water. Bubbles slowly form and the ribbon starts to float. The products are:",
+  "options": [
+   "MgO and O₂",
+   "Mg(OH)₂ and O₂",
+   "Mg(OH)₂ and H₂",
+   "MgH₂ and O₂"
+  ],
+  "answer": 2,
+  "explain": "Magnesium does not react with cold water but reacts with hot water: Mg + 2H₂O → Mg(OH)₂ + H₂. Hydrogen bubbles stick to the ribbon and make it float.",
+  "mistakes": {
+   "0": "Metals take oxygen from water and set hydrogen free, not oxygen. Tip: metal + water always gives H₂.",
+   "1": "Hydroxide is right but the gas is wrong. Tip: the gas from metals and water is hydrogen.",
+   "3": "Magnesium hydride does not form here. Tip: hot water + Mg → hydroxide + hydrogen."
+  }
+ },
+ {
+  "id": "c10-3-P2-22",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Ca floats because H₂ bubbles stick",
+  "q": "When calcium is put in water, it starts floating after some time. The best reason is:",
+  "options": [
+   "calcium is lighter than water",
+   "bubbles of hydrogen gas stick to the surface of calcium",
+   "the reaction is so violent that calcium is thrown upwards",
+   "calcium hydroxide formed is a gas"
+  ],
+  "answer": 1,
+  "explain": "Ca + 2H₂O → Ca(OH)₂ + H₂. Bubbles of hydrogen gas formed stick to the calcium and carry it to the surface, so it floats.",
+  "mistakes": {
+   "0": "Calcium sinks at first, so it is not lighter than water. Tip: it floats only after bubbles form.",
+   "2": "Calcium reacts less violently than sodium; nothing is 'thrown'. Tip: floating is due to gas bubbles.",
+   "3": "Ca(OH)₂ is a solid that partly dissolves, not a gas. Tip: the gas is hydrogen."
+  }
+ },
+ {
+  "id": "c10-3-P2-23",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Fe + steam → Fe₃O₄ (not Fe₂O₃)",
+  "q": "Steam is passed over red-hot iron filings. Which balanced equation correctly shows the reaction?",
+  "options": [
+   "2Fe + 3H₂O → Fe₂O₃ + 3H₂",
+   "Fe + 2H₂O → Fe(OH)₂ + H₂",
+   "4Fe + 3H₂O → 2Fe₂O₃ + 3H₂",
+   "3Fe + 4H₂O → Fe₃O₄ + 4H₂"
+  ],
+  "answer": 3,
+  "explain": "Iron does not react with cold or hot water but reacts with steam to give iron(II, III) oxide, Fe₃O₄, and hydrogen: 3Fe + 4H₂O → Fe₃O₄ + 4H₂.",
+  "mistakes": {
+   "0": "The oxide formed with steam is Fe₃O₄, not Fe₂O₃. Tip: Fe₂O₃ is linked to rust, not to steam.",
+   "1": "Metals reacting with steam give oxides, not hydroxides. Tip: steam → oxide + H₂.",
+   "2": "Wrong oxide and the equation is not balanced. Tip: check O: 3 on left, 6 on right."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-24",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Al and Zn react only with steam",
+  "q": "Which pair of metals does not react with cold or hot water but reacts with steam?",
+  "options": [
+   "Sodium and potassium",
+   "Calcium and magnesium",
+   "Aluminium and zinc",
+   "Copper and silver"
+  ],
+  "answer": 2,
+  "explain": "Aluminium, iron and zinc react neither with cold nor with hot water, but react with steam to form the metal oxide and hydrogen, for example 2Al + 3H₂O → Al₂O₃ + 3H₂.",
+  "mistakes": {
+   "0": "Na and K react violently with cold water itself. Tip: these are the most reactive.",
+   "1": "Ca reacts with cold water and Mg with hot water. Tip: steam-only metals are Al, Fe, Zn.",
+   "3": "Cu and Ag do not react with water at all, even steam. Tip: they are below hydrogen."
+  }
+ },
+ {
+  "id": "c10-3-P2-25",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Na + water balanced equation",
+  "q": "Which is the correct balanced equation for sodium reacting with cold water?",
+  "options": [
+   "2Na + 2H₂O → 2NaOH + H₂",
+   "Na + H₂O → NaOH + H₂",
+   "2Na + H₂O → Na₂O + H₂",
+   "Na + 2H₂O → Na(OH)₂ + H₂"
+  ],
+  "answer": 0,
+  "explain": "Sodium forms sodium hydroxide and hydrogen. Balancing H: 2Na + 2H₂O → 2NaOH + H₂ (4 H on each side). The reaction is violent and exothermic.",
+  "mistakes": {
+   "1": "Products are right but H is not balanced (2 left, 3 right). Tip: double Na and H₂O.",
+   "2": "With water, sodium forms the hydroxide, not the oxide. Tip: Na + water → NaOH + H₂.",
+   "3": "Sodium has valency 1, so Na(OH)₂ is impossible. Tip: write NaOH."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-26",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "order Mg > Al > Zn > Fe with dilute HCl",
+  "q": "Clean strips of the same size of Mg, Zn, Fe and Al are placed in equal volumes of the same dilute HCl. Which order shows the rate of bubbling from fastest to slowest?",
+  "options": [
+   "Al > Mg > Fe > Zn",
+   "Mg > Al > Zn > Fe",
+   "Zn > Fe > Mg > Al",
+   "Fe > Zn > Al > Mg"
+  ],
+  "answer": 1,
+  "explain": "The rate of hydrogen evolution follows reactivity: Mg > Al > Zn > Fe. Magnesium bubbles most vigorously and iron the least.",
+  "mistakes": {
+   "0": "Mg is more reactive than Al, and Zn more than Fe. Tip: recall K Na Ca Mg Al Zn Fe.",
+   "2": "This puts the least reactive metals first. Tip: Mg leads among these four.",
+   "3": "This is the reverse order. Tip: fastest bubbling = most reactive = Mg."
+  }
+ },
+ {
+  "id": "c10-3-P2-27",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Fe + dilute HCl → FeCl₂ + H₂",
+  "q": "Iron filings react with dilute hydrochloric acid. The products are:",
+  "options": [
+   "FeCl₂ and H₂",
+   "FeO and Cl₂",
+   "Fe(OH)₂ and Cl₂",
+   "FeCl₂ and O₂"
+  ],
+  "answer": 0,
+  "explain": "A metal above hydrogen gives a salt and hydrogen with a dilute acid: Fe + 2HCl → FeCl₂ + H₂. The pale green solution is iron(II) chloride.",
+  "mistakes": {
+   "1": "Chlorine is not released from dilute HCl by a metal. Tip: metal + acid → salt + H₂.",
+   "2": "Hydroxides do not form with acids. Tip: the hydrogen of the acid is set free.",
+   "3": "The gas is hydrogen, not oxygen. Tip: HCl has no oxygen at all."
+  }
+ },
+ {
+  "id": "c10-3-P2-28",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "HNO₃ gives no H₂: oxidising agent",
+  "q": "Hydrogen gas is usually not evolved when a metal reacts with nitric acid because:",
+  "options": [
+   "nitric acid contains no hydrogen",
+   "nitric acid is a strong oxidising agent and oxidises the hydrogen formed to water",
+   "metals do not react with nitric acid at all",
+   "nitric acid is a very weak acid"
+  ],
+  "answer": 1,
+  "explain": "HNO₃ is a strong oxidising agent. It oxidises the H₂ produced to water and is itself reduced to oxides of nitrogen (N₂O, NO, NO₂).",
+  "mistakes": {
+   "0": "HNO₃ does contain hydrogen. Tip: read the formula H-N-O₃.",
+   "2": "Metals do react with HNO₃, but give oxides of nitrogen instead of H₂. Tip: reaction happens, H₂ does not survive.",
+   "3": "Nitric acid is a strong acid. Tip: the reason is its oxidising nature."
+  }
+ },
+ {
+  "id": "c10-3-P2-29",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Mg/Mn with very dilute HNO₃ give H₂",
+  "q": "Which metal can give hydrogen gas when it reacts with very dilute nitric acid?",
+  "options": [
+   "Copper",
+   "Iron",
+   "Zinc",
+   "Magnesium"
+  ],
+  "answer": 3,
+  "explain": "Normally HNO₃ oxidises H₂ to water. But magnesium and manganese react with very dilute HNO₃ to evolve hydrogen gas.",
+  "mistakes": {
+   "0": "Copper is below hydrogen and does not give H₂ with any dilute acid. Tip: the exceptions are Mg and Mn.",
+   "1": "Iron gives H₂ with dilute HCl, but not with HNO₃. Tip: only Mg and Mn are exceptions.",
+   "2": "Zinc gives H₂ with dilute HCl and H₂SO₄, not with HNO₃. Tip: remember 'Mg and Mn'."
+  }
+ },
+ {
+  "id": "c10-3-P2-30",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "aqua regia as test for gold",
+  "q": "A metal sample does not dissolve in concentrated hydrochloric acid or in concentrated nitric acid separately. It dissolves in a freshly made 3:1 mixture of the two. The metal is most likely:",
+  "options": [
+   "aluminium",
+   "platinum",
+   "zinc",
+   "magnesium"
+  ],
+  "answer": 1,
+  "explain": "A freshly made 3:1 mixture of conc. HCl and conc. HNO₃ is aqua regia. It dissolves gold and platinum, which resist each acid separately.",
+  "mistakes": {
+   "0": "Aluminium dissolves in HCl itself. Tip: the metal must resist both acids separately.",
+   "2": "Zinc dissolves in HCl easily. Tip: only noble metals need aqua regia.",
+   "3": "Magnesium reacts readily with HCl. Tip: look for Au or Pt."
+  }
+ },
+ {
+  "id": "c10-3-P2-31",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "predicting displacement from reactivity series",
+  "q": "In which case will a displacement reaction take place?",
+  "options": [
+   "Copper turnings in zinc sulphate solution",
+   "Silver wire in copper sulphate solution",
+   "Zinc granules in silver nitrate solution",
+   "Lead shot in magnesium chloride solution"
+  ],
+  "answer": 2,
+  "explain": "A more reactive metal displaces a less reactive metal from its salt solution. Zinc is more reactive than silver: Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag.",
+  "mistakes": {
+   "0": "Cu is less reactive than Zn and cannot displace it. Tip: the free metal must be higher in the series.",
+   "1": "Ag is less reactive than Cu. Tip: Ag is near the bottom of the series.",
+   "3": "Pb is far less reactive than Mg. Tip: check which metal is higher."
+  }
+ },
+ {
+  "id": "c10-3-P2-32",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Cu + AgNO₃: blue solution, silver deposit",
+  "q": "A clean copper wire is hung in colourless silver nitrate solution for some time. What is observed?",
+  "options": [
+   "No change, as copper is below hydrogen",
+   "The solution turns light green and a brown layer forms",
+   "Hydrogen bubbles appear and the wire dissolves",
+   "The solution turns blue and a shiny greyish-white layer forms on the wire"
+  ],
+  "answer": 3,
+  "explain": "Copper is more reactive than silver: Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag. Copper nitrate makes the solution blue and silver deposits on the wire.",
+  "mistakes": {
+   "0": "Being below hydrogen matters for acids, not here; Cu is still above Ag. Tip: compare the two metals, not H.",
+   "1": "Light green is the colour of iron(II) salts. Tip: copper salts are blue.",
+   "2": "No acid is present, so no hydrogen forms. Tip: this is metal–metal displacement."
+  }
+ },
+ {
+  "id": "c10-3-P2-33",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Zn + CuSO₄: blue to colourless",
+  "q": "Zinc dust is stirred into blue copper sulphate solution. After some time the solution becomes:",
+  "options": [
+   "colourless, with a reddish-brown deposit",
+   "light green, with a grey deposit",
+   "dark blue, with no deposit",
+   "colourless, with a white deposit of zinc"
+  ],
+  "answer": 0,
+  "explain": "Zn + CuSO₄ → ZnSO₄ + Cu. Zinc sulphate is colourless, and reddish-brown copper is deposited.",
+  "mistakes": {
+   "1": "Light green is the colour with iron. Tip: zinc salts are colourless.",
+   "2": "The blue fades as Cu²⁺ is used up. Tip: Zn is above Cu, so a reaction happens.",
+   "3": "The deposit is copper (reddish-brown), not zinc. Tip: the displaced metal is deposited."
+  }
+ },
+ {
+  "id": "c10-3-P2-34",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "choosing a safe container for a salt solution",
+  "q": "A school lab needs to store zinc sulphate solution in a metal container for a few weeks. Which metal container is safe?",
+  "options": [
+   "Aluminium",
+   "Magnesium",
+   "Iron coated with magnesium",
+   "Copper"
+  ],
+  "answer": 3,
+  "explain": "A container is safe only if its metal is less reactive than zinc, so no displacement takes place. Copper is below zinc and will not react with ZnSO₄.",
+  "mistakes": {
+   "0": "Aluminium is above zinc and would displace it. Tip: container metal must be below Zn.",
+   "1": "Magnesium is above zinc and would react. Tip: Mg > Al > Zn.",
+   "2": "The magnesium coating would react with ZnSO₄. Tip: check the surface metal."
+  }
+ },
+ {
+  "id": "c10-3-P2-35",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Mg ribbon cleaned to remove oxide layer",
+  "q": "Before burning a magnesium ribbon, a student rubs it with sandpaper. This is done to:",
+  "options": [
+   "remove the layer of magnesium oxide on its surface",
+   "make the ribbon thinner so it burns faster",
+   "coat the ribbon with sand to make the flame bright",
+   "remove the moisture from the ribbon"
+  ],
+  "answer": 0,
+  "explain": "Magnesium gets a thin layer of magnesium oxide in air, which slows further reaction. Rubbing with sandpaper removes this layer so the metal burns easily.",
+  "mistakes": {
+   "1": "Thickness hardly changes on rubbing. Tip: the target is the oxide coating.",
+   "2": "Sand does not stick or help burning. Tip: sandpaper cleans the surface.",
+   "3": "The ribbon is not wet. Tip: Mg, Al, Zn, Pb get a protective oxide layer."
+  }
+ },
+ {
+  "id": "c10-3-P2-36",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "iron filings burn but nail does not (surface area)",
+  "q": "An iron nail held in a burner flame does not burn, but iron filings sprinkled into the flame burn with sparks. This is mainly because:",
+  "options": [
+   "filings are made of a different metal",
+   "filings have much larger surface area exposed to oxygen",
+   "the nail has a protective coating of gold",
+   "iron reacts with oxygen only when it is cold"
+  ],
+  "answer": 1,
+  "explain": "Iron does not burn on heating as a lump, but iron filings burn vigorously in the flame. The fine particles expose a much larger surface to oxygen, so the reaction is faster.",
+  "mistakes": {
+   "0": "Both are iron. Tip: same metal, different size.",
+   "2": "Iron nails are not gold-plated. Tip: think about particle size.",
+   "3": "Heating speeds up the reaction with oxygen. Tip: more surface = faster reaction."
+  }
+ },
+ {
+  "id": "c10-3-P2-37",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "metal placed between two others from displacement clues",
+  "q": "A metal P displaces copper from copper sulphate solution but does not displace iron from iron(II) sulphate solution. P could be:",
+  "options": [
+   "Zinc",
+   "Silver",
+   "Lead",
+   "Magnesium"
+  ],
+  "answer": 2,
+  "explain": "P must lie below iron but above copper in the reactivity series. Lead fits: Fe > Pb > Cu. So lead displaces copper but not iron.",
+  "mistakes": {
+   "0": "Zinc is above iron and would displace it too. Tip: P lies between Fe and Cu.",
+   "1": "Silver is below copper and cannot displace it. Tip: P must be above Cu.",
+   "3": "Magnesium would displace both copper and iron. Tip: P must be below Fe."
+  }
+ },
+ {
+  "id": "c10-3-P2-38",
+  "level": "medium",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "Al reactive yet does not corrode (oxide layer)",
+  "q": "Aluminium is more reactive than iron, yet aluminium window frames last for years without corroding away. The reason is:",
+  "options": [
+   "aluminium does not react with oxygen",
+   "aluminium is less reactive than hydrogen",
+   "a tough layer of aluminium oxide on the surface protects the metal",
+   "aluminium window frames are coated with silver"
+  ],
+  "answer": 2,
+  "explain": "Aluminium reacts with air to form a thin, tough Al₂O₃ layer that prevents further reaction. Window frames are often anodised to make this layer thicker.",
+  "mistakes": {
+   "0": "Aluminium does react with oxygen to form Al₂O₃. Tip: the oxide itself is the protection.",
+   "1": "Aluminium is above hydrogen in the series. Tip: Al gives H₂ with dilute HCl.",
+   "3": "Frames are not silver-coated. Tip: Al protects itself with its own oxide."
+  }
+ },
+ {
+  "id": "c10-3-P2-39",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "A/B/C identification from reactions with water",
+  "q": "Metal A reacts violently with cold water and the gas formed catches fire. Metal B has no reaction with cold water but reacts with hot water and floats. Metal C reacts only with steam, and its oxide reacts with both HCl and NaOH. A, B and C are:",
+  "options": [
+   "Ca, Mg, Al",
+   "K, Mg, Fe",
+   "Na, Mg, Zn",
+   "Na, Ca, Zn"
+  ],
+  "answer": 2,
+  "explain": "Gas catching fire with cold water → Na or K. Reaction with hot water and floating → Mg. Reaction only with steam and an amphoteric oxide → Zn (or Al). Only 'Na, Mg, Zn' fits all clues.",
+  "mistakes": {
+   "0": "With calcium, the hydrogen does not catch fire. Tip: H₂ catches fire only with Na and K.",
+   "1": "Iron reacts with steam, but its oxide is not amphoteric. Tip: amphoteric oxides are ZnO and Al₂O₃.",
+   "3": "Calcium reacts with cold water, so it cannot be B. Tip: B (hot water only) is Mg."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-40",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "multi-clue Mg → MgO → Mg(OH)₂ chain",
+  "q": "A silvery metal M burns in air with a dazzling white flame to give a white powder X. X dissolves in water to give Y, which turns red litmus blue. M with dilute HCl gives a gas Z. Identify X, Y and Z.",
+  "options": [
+   "X = MgO, Y = Mg(OH)₂, Z = H₂",
+   "X = MgO, Y = MgCl₂, Z = Cl₂",
+   "X = Mg(OH)₂, Y = MgO, Z = O₂",
+   "X = MgO, Y = Mg(OH)₂, Z = O₂"
+  ],
+  "answer": 0,
+  "explain": "M is magnesium: 2Mg + O₂ → 2MgO (X). MgO + H₂O → Mg(OH)₂ (Y), a base. Mg + 2HCl → MgCl₂ + H₂, so Z is hydrogen.",
+  "mistakes": {
+   "1": "MgCl₂ is a salt (neutral), not formed from water; the gas is not Cl₂. Tip: MgO + water → Mg(OH)₂.",
+   "2": "Burning gives the oxide first, then water gives the hydroxide. Tip: order is MgO → Mg(OH)₂.",
+   "3": "Metal + dilute acid gives hydrogen, not oxygen. Tip: Z burns with a pop."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-41",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "multi-clue copper puzzle (CuO, CuCl₂, Ag displacement)",
+  "q": "A reddish-brown metal A turns black when heated in air, forming B. B dissolves in dilute HCl to give a blue-green solution C. A itself shows no reaction with dilute HCl. Which statement about A, B and C is correct?",
+  "options": [
+   "A is iron, B is Fe₃O₄ and C is FeCl₂",
+   "A will displace silver from silver nitrate solution",
+   "B is an acidic oxide because it dissolves in acid",
+   "A shows no reaction with dilute HCl because B coats it"
+  ],
+  "answer": 1,
+  "explain": "A is copper, B is CuO and C is CuCl₂ (CuO + 2HCl → CuCl₂ + H₂O). Copper is above silver in the series, so Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag.",
+  "mistakes": {
+   "0": "Iron is grey and reacts with dilute HCl. Tip: reddish-brown + black oxide = copper.",
+   "2": "An oxide that dissolves in acid is basic. Tip: acids react with basic oxides.",
+   "3": "Clean copper also does not react; it is below hydrogen. Tip: the reason is reactivity, not a coating."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-42",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "identify amphoteric metal (Zn vs Al) from several clues",
+  "q": "Metal M reacts with steam but not with hot water. Its oxide has the formula MO and dissolves both in dilute HCl and in NaOH solution. When M is added to copper sulphate solution, the blue colour fades. M is:",
+  "options": [
+   "Aluminium",
+   "Magnesium",
+   "Copper",
+   "Zinc"
+  ],
+  "answer": 3,
+  "explain": "Steam-only reaction and an amphoteric oxide point to Al or Zn. The formula MO means valency 2, which fits zinc (ZnO), not aluminium (Al₂O₃). Zinc also displaces copper, so the blue colour fades.",
+  "mistakes": {
+   "0": "Aluminium oxide is Al₂O₃, not MO. Tip: use the oxide formula to check valency.",
+   "1": "Magnesium reacts with hot water and MgO is not amphoteric. Tip: amphoteric oxides are ZnO and Al₂O₃.",
+   "2": "Copper does not react with steam and cannot displace itself. Tip: M is above Cu."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-43",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "assertion–reason: HNO₃ and H₂",
+  "q": "Assertion (A): Hydrogen gas is not evolved when zinc reacts with nitric acid.\nReason (R): Nitric acid is a strong oxidising agent and oxidises the hydrogen produced to water.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": 0,
+  "explain": "Both statements are true. Because HNO₃ oxidises the H₂ to water (and is itself reduced to nitrogen oxides), no hydrogen is collected. So R correctly explains A.",
+  "mistakes": {
+   "1": "R is the exact cause of A, so it does explain it. Tip: ask 'Is A true because of R?'.",
+   "2": "R is a true statement about nitric acid. Tip: HNO₃ is a strong oxidising agent.",
+   "3": "A is true; zinc gives no H₂ with HNO₃ (only Mg, Mn with very dilute HNO₃ do). Tip: zinc is not an exception."
+  }
+ },
+ {
+  "id": "c10-3-P2-44",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "assertion–reason: Cu and dilute HCl",
+  "q": "Assertion (A): Copper does not give hydrogen gas with dilute hydrochloric acid.\nReason (R): Copper is placed above hydrogen in the reactivity series.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": 2,
+  "explain": "A is true. R is false: copper is below hydrogen in the reactivity series, which is exactly why it cannot displace hydrogen from dilute acids.",
+  "mistakes": {
+   "0": "R is false, so it cannot explain A. Tip: check the position of Cu: [H] then Cu.",
+   "1": "R is false, not merely unrelated. Tip: Cu comes after H in the series.",
+   "3": "A is true; no bubbles are seen with Cu in dilute HCl. Tip: R is the false statement."
+  }
+ },
+ {
+  "id": "c10-3-P2-45",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "assertion–reason: Fe + steam product",
+  "q": "Assertion (A): Iron reacts with steam to form iron(III) oxide, Fe₂O₃, and hydrogen.\nReason (R): Iron is more reactive than hydrogen.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": 3,
+  "explain": "A is false: iron reacts with steam to form Fe₃O₄, not Fe₂O₃ (3Fe + 4H₂O → Fe₃O₄ + 4H₂). R is true: iron is above hydrogen in the reactivity series.",
+  "mistakes": {
+   "0": "A has the wrong product, so it is false. Tip: steam + iron → Fe₃O₄.",
+   "1": "A is false, so neither 'both true' option fits. Tip: check the oxide formula carefully.",
+   "2": "It is A that is false, not R. Tip: Fe is above H, so R is true."
+  }
+ },
+ {
+  "id": "c10-3-P2-46",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "assertion–reason: kerosene storage vs softness",
+  "q": "Assertion (A): Sodium is stored under kerosene oil.\nReason (R): Sodium is a soft metal that can be cut with a knife.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": 1,
+  "explain": "Both are true. But sodium is kept in kerosene because it reacts vigorously with oxygen and moisture of air and can catch fire, not because it is soft. So R does not explain A.",
+  "mistakes": {
+   "0": "Softness has nothing to do with storage. Tip: storage is about reactivity with air.",
+   "2": "R is true; sodium can be cut with a knife. Tip: a true but unrelated R is the trap here.",
+   "3": "A is true; sodium is kept under kerosene. Tip: both statements are facts."
+  }
+ },
+ {
+  "id": "c10-3-P2-47",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "assertion–reason: anodising",
+  "q": "Assertion (A): An anodised aluminium pressure cooker resists corrosion better than an ordinary aluminium one.\nReason (R): In anodising, the aluminium article is made the cathode and is coated with zinc.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": 2,
+  "explain": "A is true: anodising gives a thicker Al₂O₃ layer that protects better. R is false: the article is made the anode, and oxygen formed there thickens the oxide layer; zinc is not used.",
+  "mistakes": {
+   "0": "R is false, so it cannot explain A. Tip: anodising = article as ANODE, oxide layer thickened.",
+   "1": "R is false, not just unrelated. Tip: zinc coating is galvanising of iron.",
+   "3": "A is true; anodised vessels do resist corrosion better. Tip: the error is in R."
+  }
+ },
+ {
+  "id": "c10-3-P2-48",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "statement analysis: reactions with water",
+  "q": "Which of the following statements are correct?\n(i) Sodium and potassium react violently with cold water.\n(ii) Magnesium reacts vigorously with cold water.\n(iii) Aluminium, iron and zinc react with steam to form metal oxides and hydrogen.\n(iv) Lead and copper react with steam to form their oxides.",
+  "options": [
+   "(i) and (iii) only",
+   "(i), (ii) and (iii)",
+   "(ii) and (iv)",
+   "(iii) and (iv)"
+  ],
+  "answer": 0,
+  "explain": "(i) is true. (ii) is false: Mg does not react with cold water, only with hot water. (iii) is true. (iv) is false: lead and copper do not react with water at all.",
+  "mistakes": {
+   "1": "(ii) is false; Mg reacts with hot water, not vigorously with cold water. Tip: Mg needs hot water.",
+   "2": "Both (ii) and (iv) are false. Tip: Pb and Cu do not react even with steam.",
+   "3": "(iv) is false. Tip: Pb, Cu, Ag, Au show no reaction with water."
+  }
+ },
+ {
+  "id": "c10-3-P2-49",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "statement analysis: HNO₃ and aqua regia",
+  "q": "Which of the following statements are correct?\n(i) Aqua regia is a freshly prepared mixture of concentrated HCl and concentrated HNO₃ in the ratio 3:1.\n(ii) Aqua regia can dissolve gold and platinum.\n(iii) Manganese gives hydrogen with very dilute nitric acid.\n(iv) Nitric acid gives hydrogen with most metals because it is a strong acid.",
+  "options": [
+   "(i) and (iv)",
+   "(ii), (iii) and (iv)",
+   "(i), (ii) and (iii)",
+   "(i) and (ii) only"
+  ],
+  "answer": 2,
+  "explain": "(i), (ii) and (iii) are correct. (iv) is wrong: HNO₃ is a strong oxidising agent and oxidises the H₂ to water, so most metals give no hydrogen with it.",
+  "mistakes": {
+   "0": "(iv) is false. Tip: HNO₃ usually gives oxides of nitrogen, not H₂.",
+   "1": "(iv) is false and (i) is true. Tip: check the ratio 3 HCl : 1 HNO₃ — it is correct.",
+   "3": "(iii) is also true; Mg and Mn are the exceptions. Tip: remember both exceptions."
+  }
+ },
+ {
+  "id": "c10-3-P2-50",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "statement analysis: nature of metal oxides",
+  "q": "Which of the following statements are correct?\n(i) All metal oxides are basic.\n(ii) Zinc oxide reacts with sodium hydroxide to form a salt and water.\n(iii) Sodium oxide dissolves in water to form an alkali.\n(iv) Copper(II) oxide dissolves in water to form an alkali.",
+  "options": [
+   "(i) and (iii)",
+   "(ii) and (iii)",
+   "(ii) and (iv)",
+   "(i), (iii) and (iv)"
+  ],
+  "answer": 1,
+  "explain": "(ii) is true: ZnO + 2NaOH → Na₂ZnO₂ + H₂O. (iii) is true: Na₂O + H₂O → 2NaOH. (i) is false because ZnO and Al₂O₃ are amphoteric. (iv) is false because CuO is insoluble in water.",
+  "mistakes": {
+   "0": "(i) is false; amphoteric oxides exist. Tip: 'all' statements usually hide an exception.",
+   "2": "(iv) is false; CuO is basic but does not dissolve in water. Tip: only Na₂O, K₂O type oxides give alkalis.",
+   "3": "(i) and (iv) are both false. Tip: recall ZnO, Al₂O₃ and insoluble CuO."
+  }
+ },
+ {
+  "id": "c10-3-P2-51",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "statement analysis from electronic configuration (K)",
+  "q": "Element E has electronic configuration 2,8,8,1. Which statements about E are correct?\n(i) Its oxide has the formula E₂O.\n(ii) Its oxide dissolves in water to form an alkali.\n(iii) It reacts with dilute HCl but not with water.\n(iv) It is stored under kerosene oil.",
+  "options": [
+   "(i) and (iii)",
+   "(ii) and (iii)",
+   "(i), (ii) and (iii)",
+   "(i), (ii) and (iv)"
+  ],
+  "answer": 3,
+  "explain": "E is potassium (valency 1), so its oxide is K₂O, which gives KOH (an alkali) in water. Potassium reacts violently with cold water and is stored under kerosene, so (iii) is false.",
+  "mistakes": {
+   "0": "(iii) is false; K reacts violently even with cold water. Tip: one valence electron = very reactive metal.",
+   "1": "(iii) is false and (i) is true. Tip: valency 1 + oxygen valency 2 gives E₂O.",
+   "2": "(iii) is false. Tip: E is potassium, top of the series."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-52",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "ordering metals from displacement chain",
+  "q": "Metal X displaces Y from a solution of Y's salt. Metal Y displaces Z from a solution of Z's salt. Which statement is correct?",
+  "options": [
+   "Z will displace X from a solution of X's salt",
+   "The order of reactivity is Z > Y > X",
+   "X will displace Z from a solution of Z's salt",
+   "Y will displace X from a solution of X's salt"
+  ],
+  "answer": 2,
+  "explain": "A metal displaces only less reactive metals. So X > Y and Y > Z, giving X > Y > Z. Hence X, the most reactive, will displace Z.",
+  "mistakes": {
+   "0": "Z is the least reactive, so it cannot displace X. Tip: the displacing metal must be higher.",
+   "1": "This is the reverse order. Tip: the metal that displaces is more reactive.",
+   "3": "Y is less reactive than X. Tip: X > Y from the first clue."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-53",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "ordering metals from water-reaction observations",
+  "q": "Four metals were tested with water.\nP: reacts with cold water, but the hydrogen does not catch fire.\nQ: reacts only when steam is passed over the hot metal.\nR: shows no reaction even with steam.\nS: reacts violently with cold water and the hydrogen catches fire.\nWhich is the correct order of decreasing reactivity?",
+  "options": [
+   "S > Q > P > R",
+   "P > S > Q > R",
+   "S > P > R > Q",
+   "S > P > Q > R"
+  ],
+  "answer": 3,
+  "explain": "The more easily a metal reacts with water, the more reactive it is. S (fire with cold water, like K) > P (cold water, mild, like Ca) > Q (steam only, like Fe) > R (no reaction, like Cu).",
+  "mistakes": {
+   "0": "Q needs steam, so it is less reactive than P. Tip: cold water reaction beats steam reaction.",
+   "1": "S is more violent than P. Tip: H₂ catching fire = most reactive.",
+   "2": "R does not react at all, so it is the least reactive. Tip: steam reaction is still a reaction."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-54",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "designing an experiment to compare reactivity",
+  "q": "A student wants to prove that lead is more reactive than copper. Which experiment and observation would show this?",
+  "options": [
+   "Put copper in lead nitrate solution; a grey deposit forms on copper",
+   "Put lead in copper sulphate solution; a reddish-brown deposit forms and the blue colour fades",
+   "Put copper in dilute HCl; bubbles of hydrogen form",
+   "Heat both in air; only lead turns black"
+  ],
+  "answer": 1,
+  "explain": "A more reactive metal displaces a less reactive one: Pb + CuSO₄ → PbSO₄ + Cu. Reddish-brown copper forms and the blue colour fades, showing Pb > Cu.",
+  "mistakes": {
+   "0": "Copper is less reactive and cannot displace lead. Tip: put the metal you think is more reactive into the other's salt.",
+   "2": "Copper does not react with dilute HCl. Tip: this test would show nothing.",
+   "3": "Copper is the one that turns black (CuO) on heating. Tip: heating is not a clear comparison here."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P2-55",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "metal displacing metal from its oxide (Mg + CuO)",
+  "q": "A mixture of magnesium powder and copper(II) oxide is heated strongly. What happens?",
+  "options": [
+   "No reaction, because displacement happens only in solutions",
+   "Copper displaces magnesium: Cu + MgO → CuO + Mg",
+   "Magnesium displaces copper: Mg + CuO → MgO + Cu",
+   "Both metals form a mixture of oxides and release oxygen"
+  ],
+  "answer": 2,
+  "explain": "Magnesium is more reactive than copper, so it takes oxygen from copper oxide even in the solid state: Mg + CuO → MgO + Cu. The same idea is used in the thermite reaction.",
+  "mistakes": {
+   "0": "Reactive metals also displace less reactive ones from their oxides on heating. Tip: think of the thermite reaction.",
+   "1": "Copper is less reactive than magnesium. Tip: the more reactive metal ends up as the oxide.",
+   "3": "No oxygen gas is released; oxygen just moves to magnesium. Tip: write the balanced equation."
+  }
+ },
+ {
+  "id": "c10-3-P2-56",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "activity interpretation: temperature rise with dilute HCl",
+  "q": "Four test tubes contain equal volumes of the same dilute HCl. Equal masses of clean Mg, Al, Zn and Fe strips are added, one to each. A thermometer in each tube records the rise in temperature. Which result is expected?",
+  "options": [
+   "Fastest bubbling and the largest temperature rise in the tube with magnesium",
+   "Largest temperature rise with iron, as it reacts slowest",
+   "Same temperature rise in all, as the acid is the same",
+   "No temperature change, as these reactions are endothermic"
+  ],
+  "answer": 0,
+  "explain": "Metal + acid reactions are exothermic. Magnesium is the most reactive of the four, so it bubbles fastest and the temperature rises the most.",
+  "mistakes": {
+   "1": "Slow reaction gives a small, slow rise. Tip: most reactive metal heats up most.",
+   "2": "The metals differ in reactivity, so the results differ. Tip: Mg > Al > Zn > Fe.",
+   "3": "These reactions release heat. Tip: the tube feels warm."
+  }
+ },
+ {
+  "id": "c10-3-P2-57",
+  "level": "hard",
+  "topic": "3.2 Chemical properties of metals",
+  "pattern": "amphoteric oxide: products with acid and base together",
+  "q": "Aluminium oxide is treated separately with dilute HCl and with NaOH solution. The salts formed in the two cases are:",
+  "options": [
+   "AlCl₃ in both cases",
+   "AlCl₃ with HCl and NaAlO₂ with NaOH",
+   "NaAlO₂ with HCl and AlCl₃ with NaOH",
+   "No salt with NaOH, as Al₂O₃ is basic"
+  ],
+  "answer": 1,
+  "explain": "Al₂O₃ is amphoteric. Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O and Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O. So the salts are aluminium chloride and sodium aluminate.",
+  "mistakes": {
+   "0": "NaOH has no chlorine, so AlCl₃ cannot form with it. Tip: the salt takes its other part from the reagent.",
+   "2": "The salts are swapped. Tip: chloride with HCl, sodium salt with NaOH.",
+   "3": "Al₂O₃ is amphoteric, not only basic. Tip: it reacts with bases too."
+  },
+  "time": 60
+ }
+]

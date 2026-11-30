@@ -1,0 +1,42 @@
+{
+ "topic": "3.3 How do metals and non-metals react?",
+ "easy": [
+  "noble gas configuration / octet as reason for reactivity",
+  "metals lose electrons to form cations",
+  "non-metals gain electrons to form anions",
+  "names and charges of common ions (chloride vs chlorine, oxide, sodium cation)",
+  "ionic = electrovalent compound, formed by electron transfer",
+  "physical nature: hard, brittle solids",
+  "high m.p./b.p. due to strong electrostatic attraction",
+  "soluble in water, insoluble in kerosene/petrol",
+  "conduct in molten state and solution, not as solid",
+  "ionic vs covalent (HCl, CCl₄, glucose) basic contrast",
+  "electronic configuration of a simple ion equals a noble gas"
+ ],
+ "medium": [
+  "number of electrons lost/gained from configuration",
+  "electron count in transfers (Mg to two Cl, two Na to one O, K to O)",
+  "formula from valency (Mg₃N₂, Li₂O, AlCl₃, K₂O, CaCl₂, CaF₂, Al₂O₃)",
+  "ions and their configurations; isoelectronic ions",
+  "metal vs non-metal from configuration and the ion it forms",
+  "formula and ions of compound from two configurations",
+  "reason ionic compounds conduct in solution/molten (mobile ions)",
+  "melting point comparison using NCERT data (MgO, CaO vs chlorides)",
+  "choose the correct text depiction of an electron transfer",
+  "real-life context: salt solution/sea water conducts, sugar solution does not",
+  "name/ions present in a given ionic compound"
+ ],
+ "hard": [
+  "assertion–reason: solid ionic compounds do not conduct",
+  "assertion–reason: high melting points of ionic compounds",
+  "assertion–reason: solubility in water vs kerosene",
+  "statement combinations on ionic properties",
+  "multi-clue identification of X/Y and their compound",
+  "spot the incorrect depiction (Na atom vs Na⁺ configuration, wrong electron count)",
+  "activity interpretation: conductivity tests of solid, solution, molten, kerosene mixtures",
+  "total electrons transferred in Al₂O₃ / Mg₃N₂ / Na₂O formation",
+  "proton vs electron count in ions; comparing isoelectronic species",
+  "infer formula of oxide from chloride formula (valency transfer)",
+  "unknown compound from property data (ionic vs covalent)"
+ ]
+}

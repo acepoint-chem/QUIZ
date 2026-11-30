@@ -1,0 +1,522 @@
+[
+ {
+  "id": "c10-3-P5-01",
+  "q": "A silver anklet kept in a drawer for some months turns black. The black coating is mainly:",
+  "options": [
+   "silver oxide",
+   "silver nitrate",
+   "silver sulphide",
+   "silver carbonate"
+  ]
+ },
+ {
+  "id": "c10-3-P5-02",
+  "q": "An old copper statue in a park has a green coating on it. This green substance is:",
+  "options": [
+   "copper(II) oxide",
+   "basic copper carbonate",
+   "copper sulphate",
+   "copper chloride"
+  ]
+ },
+ {
+  "id": "c10-3-P5-03",
+  "q": "For iron to rust, it must be exposed to:",
+  "options": [
+   "air only",
+   "water only",
+   "both air and water",
+   "carbon dioxide only"
+  ]
+ },
+ {
+  "id": "c10-3-P5-04",
+  "q": "Galvanisation is a method of protecting iron and steel from rusting by coating them with a thin layer of:",
+  "options": [
+   "tin",
+   "zinc",
+   "chromium",
+   "copper"
+  ]
+ },
+ {
+  "id": "c10-3-P5-05",
+  "q": "Brass is an alloy. It is best described as:",
+  "options": [
+   "a compound of copper and zinc with a fixed formula",
+   "an element",
+   "a heterogeneous mixture of metals",
+   "a homogeneous mixture of metals"
+  ]
+ },
+ {
+  "id": "c10-3-P5-06",
+  "q": "An alloy is called an amalgam if one of its metals is:",
+  "options": [
+   "mercury",
+   "lead",
+   "tin",
+   "silver"
+  ]
+ },
+ {
+  "id": "c10-3-P5-07",
+  "q": "Brass, used for making door handles and musical instruments, is an alloy of:",
+  "options": [
+   "copper and tin",
+   "lead and tin",
+   "copper and zinc",
+   "iron and zinc"
+  ]
+ },
+ {
+  "id": "c10-3-P5-08",
+  "q": "Bronze is an alloy of copper and:",
+  "options": [
+   "zinc",
+   "tin",
+   "lead",
+   "nickel"
+  ]
+ },
+ {
+  "id": "c10-3-P5-09",
+  "q": "Solder is an alloy of:",
+  "options": [
+   "lead and aluminium",
+   "copper and tin",
+   "lead and tin",
+   "iron and chromium"
+  ]
+ },
+ {
+  "id": "c10-3-P5-10",
+  "q": "Stainless steel is obtained by mixing iron with:",
+  "options": [
+   "nickel and chromium",
+   "copper and zinc",
+   "lead and tin",
+   "mercury"
+  ]
+ },
+ {
+  "id": "c10-3-P5-11",
+  "q": "Pure iron becomes hard and strong when it is mixed with a small amount of:",
+  "options": [
+   "sulphur",
+   "carbon",
+   "zinc",
+   "mercury"
+  ]
+ },
+ {
+  "id": "c10-3-P5-12",
+  "q": "Pure gold is described as:",
+  "options": [
+   "18 carat",
+   "20 carat",
+   "22 carat",
+   "24 carat"
+  ]
+ },
+ {
+  "id": "c10-3-P5-13",
+  "q": "22-carat gold jewellery is made by mixing 22 parts of pure gold with 2 parts of:",
+  "options": [
+   "zinc or tin",
+   "silver or copper",
+   "mercury",
+   "iron or nickel"
+  ]
+ },
+ {
+  "id": "c10-3-P5-14",
+  "q": "Which statement about pure iron is correct?",
+  "options": [
+   "It is very hard and brittle.",
+   "It is soft and stretches easily when hot.",
+   "It never rusts.",
+   "It is a liquid at room temperature."
+  ]
+ },
+ {
+  "id": "c10-3-P5-15",
+  "q": "When the surface of a metal is slowly eaten away by substances around it, such as moisture and acids, the metal is said to:",
+  "options": [
+   "corrode",
+   "sublime",
+   "be galvanised",
+   "be refined"
+  ]
+ },
+ {
+  "id": "c10-3-P5-16",
+  "q": "Which of the following does NOT help to prevent rusting of an iron article?",
+  "options": [
+   "Chrome plating",
+   "Greasing",
+   "Keeping it in a damp place",
+   "Painting"
+  ]
+ },
+ {
+  "id": "c10-3-P5-17",
+  "q": "A student takes three test tubes with clean iron nails:\nTube P: nails in ordinary tap water, tube corked, some air above water.\nTube Q: nails in boiled distilled water with a layer of oil on top, tube corked.\nTube R: nails in dry air with anhydrous calcium chloride, tube corked.\nAfter a few days, rust will be seen in:",
+  "options": [
+   "tube P only",
+   "tubes P and Q",
+   "tubes P and R",
+   "all three tubes"
+  ]
+ },
+ {
+  "id": "c10-3-P5-18",
+  "q": "In the activity on rusting, why is the distilled water boiled before the iron nails are put in?",
+  "options": [
+   "To kill germs in the water",
+   "To remove dissolved air from the water",
+   "To make the water warm so it reacts faster",
+   "To remove dissolved salts"
+  ]
+ },
+ {
+  "id": "c10-3-P5-19",
+  "q": "In the rusting activity, a layer of oil is poured over the boiled water. The oil is used to:",
+  "options": [
+   "absorb moisture from the air",
+   "stop air from dissolving in the water again",
+   "coat the nails like grease",
+   "make the nails rust faster"
+  ]
+ },
+ {
+  "id": "c10-3-P5-20",
+  "q": "Anhydrous calcium chloride is placed in one test tube of the rusting activity because it:",
+  "options": [
+   "removes oxygen from the air",
+   "absorbs moisture and keeps the air dry",
+   "reacts with iron to coat it",
+   "gives off oxygen"
+  ]
+ },
+ {
+  "id": "c10-3-P5-21",
+  "q": "Which method is most suitable to protect the chain of a bicycle from rusting?",
+  "options": [
+   "Painting",
+   "Oiling or greasing",
+   "Galvanising once a year",
+   "Keeping it covered with wet cloth"
+  ]
+ },
+ {
+  "id": "c10-3-P5-22",
+  "q": "Bathroom taps and car door handles made of iron or steel are given a shiny, rust-proof finish by:",
+  "options": [
+   "chrome plating",
+   "oiling",
+   "painting",
+   "alloying with mercury"
+  ]
+ },
+ {
+  "id": "c10-3-P5-23",
+  "q": "A galvanised iron bucket gets a deep scratch through its zinc coating. What happens to the exposed iron?",
+  "options": [
+   "It rusts very quickly, faster than ordinary iron.",
+   "It is still protected from rusting.",
+   "It turns into zinc.",
+   "It becomes an alloy of zinc and iron."
+  ]
+ },
+ {
+  "id": "c10-3-P5-24",
+  "q": "An electrician uses solder to join two electrical wires. Solder is chosen because:",
+  "options": [
+   "it has a low melting point",
+   "it is harder than steel",
+   "it does not conduct electricity",
+   "it is an amalgam"
+  ]
+ },
+ {
+  "id": "c10-3-P5-25",
+  "q": "Electrical wires in a house are made of pure copper and not brass, because:",
+  "options": [
+   "brass is a poorer conductor of electricity than copper",
+   "brass rusts very fast",
+   "brass is a compound",
+   "brass melts at room temperature"
+  ]
+ },
+ {
+  "id": "c10-3-P5-26",
+  "q": "Jewellers usually make ornaments from 22-carat gold rather than 24-carat gold because 24-carat gold is:",
+  "options": [
+   "too hard to shape",
+   "too soft",
+   "a poor conductor",
+   "easily corroded"
+  ]
+ },
+ {
+  "id": "c10-3-P5-27",
+  "q": "An 18-carat gold chain contains what percentage of gold by mass?",
+  "options": [
+   "18%",
+   "75%",
+   "82%",
+   "90%"
+  ]
+ },
+ {
+  "id": "c10-3-P5-28",
+  "q": "Kitchen sinks and spoons are often made of stainless steel mainly because it:",
+  "options": [
+   "does not rust easily",
+   "is a very good conductor of electricity",
+   "is lighter than aluminium",
+   "is pure iron"
+  ]
+ },
+ {
+  "id": "c10-3-P5-29",
+  "q": "Silver articles blacken faster in cities where the air contains more:",
+  "options": [
+   "nitrogen",
+   "oxygen",
+   "hydrogen sulphide (sulphur compounds)",
+   "water vapour only"
+  ]
+ },
+ {
+  "id": "c10-3-P5-30",
+  "q": "A shiny copper vessel loses its brown shine and develops a green coat. This is due to reaction of copper with:",
+  "options": [
+   "moist carbon dioxide in the air",
+   "dry oxygen only",
+   "hydrogen sulphide",
+   "nitrogen"
+  ]
+ },
+ {
+  "id": "c10-3-P5-31",
+  "q": "Painting an iron gate prevents it from rusting because the paint:",
+  "options": [
+   "changes iron into a non-metal",
+   "keeps air and moisture away from the iron surface",
+   "makes iron more reactive",
+   "reacts with rust and dissolves it"
+  ]
+ },
+ {
+  "id": "c10-3-P5-32",
+  "q": "Rusting of iron is an example of:",
+  "options": [
+   "reduction, as iron loses oxygen",
+   "oxidation, as iron combines with oxygen",
+   "neutralisation",
+   "decomposition"
+  ]
+ },
+ {
+  "id": "c10-3-P5-33",
+  "q": "Which of the following statements is INCORRECT?",
+  "options": [
+   "Silver turns black due to formation of silver sulphide.",
+   "Iron develops a reddish-brown coat called rust.",
+   "The green coat on copper is copper(II) oxide.",
+   "Corrosion slowly damages metal articles."
+  ]
+ },
+ {
+  "id": "c10-3-P5-34",
+  "q": "Anodising is a method used mainly to protect:",
+  "options": [
+   "aluminium, by forming a thick oxide layer on it",
+   "iron, by coating it with zinc",
+   "silver, by coating it with oil",
+   "copper, by mixing it with tin"
+  ]
+ },
+ {
+  "id": "c10-3-P5-35",
+  "q": "How is an alloy usually prepared?",
+  "options": [
+   "By heating the metal ores together with carbon",
+   "By first melting the primary metal and then dissolving the other elements in it in definite proportions, then cooling",
+   "By passing electricity through a mixture of metal salts",
+   "By hammering two metal sheets together"
+  ]
+ },
+ {
+  "id": "c10-3-P5-36",
+  "q": "Assertion (A): An iron gate coated with zinc remains protected from rusting even after the zinc layer is scratched.\nReason (R): Zinc is less reactive than iron.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "c10-3-P5-37",
+  "q": "Assertion (A): Brass is a mixture and not a compound.\nReason (R): The proportion of copper and zinc in brass can be varied.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "c10-3-P5-38",
+  "q": "Assertion (A): Copper wires, and not bronze wires, are used in household electric circuits.\nReason (R): The electrical conductivity of an alloy is less than that of its pure metal.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "c10-3-P5-39",
+  "q": "Assertion (A): Iron nails kept in a corked tube with anhydrous calcium chloride do not rust.\nReason (R): Anhydrous calcium chloride absorbs oxygen from the air in the tube.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "c10-3-P5-40",
+  "q": "Assertion (A): Most gold ornaments are made of 24-carat gold.\nReason (R): Pure gold is very soft.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "c10-3-P5-41",
+  "q": "Assertion (A): Silver articles become black after some time when exposed to air.\nReason (R): Silver is one of the best conductors of electricity.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "c10-3-P5-42",
+  "q": "Assertion (A): Solder is used for welding electrical wires together.\nReason (R): Solder has a higher melting point than both lead and tin.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "c10-3-P5-43",
+  "q": "Consider these statements about the three-test-tube activity on rusting:\n(i) Nails in tap water with air above them rust.\n(ii) Nails in boiled water covered with oil rust because water is present.\n(iii) Nails with anhydrous calcium chloride do not rust because the air is dry.\n(iv) The activity shows that both air and water are needed for rusting.\nThe correct statements are:",
+  "options": [
+   "(i), (iii) and (iv)",
+   "(i) and (ii) only",
+   "(ii), (iii) and (iv)",
+   "(i), (ii), (iii) and (iv)"
+  ]
+ },
+ {
+  "id": "c10-3-P5-44",
+  "q": "Which of the following statements are correct?\n(i) Alloys generally have lower melting points than their pure metals.\n(ii) An alloy of mercury with another metal is called an amalgam.\n(iii) Stainless steel contains iron, nickel and chromium.\n(iv) Bronze is an alloy of copper and zinc.",
+  "options": [
+   "(i) and (iv) only",
+   "(i), (ii) and (iii)",
+   "(ii), (iii) and (iv)",
+   "(iii) and (iv) only"
+  ]
+ },
+ {
+  "id": "c10-3-P5-45",
+  "q": "Three metal articles are kept outdoors for a long time:\nArticle A, shiny reddish-brown, develops a green coat.\nArticle B, shiny white, turns black.\nArticle C, grey, gets flaky reddish-brown deposits in rainy weather.\nA, B and C are respectively made of:",
+  "options": [
+   "iron, silver, copper",
+   "copper, silver, iron",
+   "silver, copper, iron",
+   "copper, iron, silver"
+  ]
+ },
+ {
+  "id": "c10-3-P5-46",
+  "q": "A student repeats the rusting activity but forgets to pour oil over the boiled water. The tube is left open for a week. Which observation is expected?",
+  "options": [
+   "No rust forms in this tube, since the water was boiled.",
+   "Rust forms in this tube, as air dissolves again in the water.",
+   "The nails dissolve completely in the water.",
+   "A green coat forms on the nails."
+  ]
+ },
+ {
+  "id": "c10-3-P5-47",
+  "q": "A 22-carat gold ring has a mass of 12 g. What is the mass of pure gold in it?",
+  "options": [
+   "10 g",
+   "11 g",
+   "12 g",
+   "22 g"
+  ]
+ },
+ {
+  "id": "c10-3-P5-48",
+  "q": "Match each alloy with a suitable use:\nAlloy: (P) Solder (Q) Stainless steel (R) Brass (S) 22-carat gold\nUse: (1) cooking utensils (2) joining electric wires (3) ornaments (4) door handles and musical instruments\nThe correct matching is:",
+  "options": [
+   "P–2, Q–1, R–4, S–3",
+   "P–4, Q–1, R–2, S–3",
+   "P–2, Q–4, R–1, S–3",
+   "P–1, Q–2, R–4, S–3"
+  ]
+ },
+ {
+  "id": "c10-3-P5-49",
+  "q": "Match each object with the most suitable method of protection:\nObject: (P) iron window grill (Q) sewing machine moving parts (R) iron water tank and pipes (S) shiny car bumper\nMethod: (1) chrome plating (2) galvanising (3) oiling (4) painting\nThe correct matching is:",
+  "options": [
+   "P–4, Q–2, R–3, S–1",
+   "P–3, Q–4, R–2, S–1",
+   "P–4, Q–3, R–2, S–1",
+   "P–1, Q–3, R–2, S–4"
+  ]
+ },
+ {
+  "id": "c10-3-P5-50",
+  "q": "Rehana says, 'Rust is an oxide of iron, so iron needs only air to rust.' Which observation from the test-tube activity proves her wrong?",
+  "options": [
+   "Nails in tap water with air above them rust.",
+   "Nails in dry air with anhydrous calcium chloride do not rust.",
+   "Nails in boiled water under oil do not rust.",
+   "Nails rust faster in summer."
+  ]
+ },
+ {
+  "id": "c10-3-P5-51",
+  "q": "Arjun claims that iron rusts whenever it is in water. Which set-up best tests and disproves his claim?",
+  "options": [
+   "Iron nails in tap water, tube left open",
+   "Iron nails in dry air with anhydrous calcium chloride",
+   "Iron nails in freshly boiled distilled water with an oil layer, tube corked",
+   "Iron nails painted and kept in rain"
+  ]
+ },
+ {
+  "id": "c10-3-P5-52",
+  "q": "Metal M is reddish brown and is used for electrical wiring. Alloy X contains M and zinc. Alloy Y contains M and tin. Which statement is correct?",
+  "options": [
+   "X is bronze and Y is brass; both conduct better than M.",
+   "X is brass and Y is bronze; both conduct electricity less well than M.",
+   "X is solder and Y is brass; both have higher melting points than M.",
+   "X is brass and Y is an amalgam; both are compounds."
+  ]
+ }
+]

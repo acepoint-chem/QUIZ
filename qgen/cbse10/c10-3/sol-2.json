@@ -1,0 +1,405 @@
+[
+ {
+  "id": "c10-3-P2-01",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-02",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-03",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-04",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-05",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-06",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-07",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-08",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-09",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-10",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-11",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-12",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-13",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-14",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-15",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-16",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-17",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-18",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-19",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-20",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-21",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-22",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-23",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-24",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-25",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-26",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": [
+   "Al vs Zn rate in dilute HCl is unreliable in practice (oxide layer/conditions); answer still unique since only option 1 starts with Mg"
+  ]
+ },
+ {
+  "id": "c10-3-P2-27",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-28",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-29",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-30",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-31",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-32",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-33",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-34",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-35",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-36",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-37",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-38",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-39",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 55,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-40",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 55,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-41",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 55,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-42",
+  "pick": 3,
+  "level_guess": "hard",
+  "secs": 55,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-43",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-44",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-45",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-46",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-47",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-48",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 55,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-49",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 55,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-50",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 55,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-51",
+  "pick": 3,
+  "level_guess": "hard",
+  "secs": 55,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-52",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 55,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-53",
+  "pick": 3,
+  "level_guess": "hard",
+  "secs": 55,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-54",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-55",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P2-56",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": [
+   "'Largest temperature rise with Mg' not strictly guaranteed for equal masses (Al releases comparable heat per gram; depends on limiting acid) - key is defensible at Class 10 level but consider rewording to 'fastest bubbling and quickest/largest rise'"
+  ]
+ },
+ {
+  "id": "c10-3-P2-57",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ }
+]

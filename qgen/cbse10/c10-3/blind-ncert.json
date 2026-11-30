@@ -1,0 +1,214 @@
+[
+ {
+  "id": "c10-3-N01",
+  "q": "Name one metal that fits each description:\n(i) it is a liquid at room temperature\n(ii) it is soft enough to be cut with a knife\n(iii) it conducts heat better than any other metal\n(iv) it conducts heat poorly",
+  "type": "written",
+  "marks": 2
+ },
+ {
+  "id": "c10-3-N02",
+  "q": "Explain what is meant by the terms (a) malleable and (b) ductile.",
+  "type": "written",
+  "marks": 2
+ },
+ {
+  "id": "c10-3-N03",
+  "q": "Why is sodium stored by keeping it immersed in kerosene oil?",
+  "type": "written",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-N04",
+  "q": "Write balanced chemical equations for the reactions of:\n(i) iron with steam\n(ii) calcium with water and potassium with water",
+  "type": "written",
+  "marks": 3
+ },
+ {
+  "id": "c10-3-N05",
+  "q": "Four metals A, B, C and D were added one by one to solutions of four salts. The observations were:\nMetal A: FeSO₄ – no reaction; CuSO₄ – displacement; ZnSO₄ – not given; AgNO₃ – not given\nMetal B: FeSO₄ – displacement; CuSO₄ – not given; ZnSO₄ – no reaction; AgNO₃ – not given\nMetal C: FeSO₄ – no reaction; CuSO₄ – no reaction; ZnSO₄ – no reaction; AgNO₃ – displacement\nMetal D: FeSO₄ – no reaction; CuSO₄ – no reaction; ZnSO₄ – no reaction; AgNO₃ – no reaction\nUsing these results, answer:\n(a) Which of the four metals is the most reactive?\n(b) What would you see if B were added to copper(II) sulphate solution?\n(c) Arrange A, B, C and D in decreasing order of reactivity.",
+  "type": "written",
+  "marks": 3
+ },
+ {
+  "id": "c10-3-N06",
+  "q": "(a) Which gas is given off when dilute hydrochloric acid is added to a reactive metal?\n(b) Write the chemical equation for the reaction of iron with dilute sulphuric acid.",
+  "type": "written",
+  "marks": 2
+ },
+ {
+  "id": "c10-3-N07",
+  "q": "A piece of zinc is placed in iron(II) sulphate solution. What change would you observe? Write the chemical equation for the reaction.",
+  "type": "written",
+  "marks": 2
+ },
+ {
+  "id": "c10-3-N08",
+  "q": "(i) Draw the electron-dot structures of sodium, oxygen and magnesium.\n(ii) Using electron-dot structures, show how Na₂O and MgO are formed by the transfer of electrons.\n(iii) Name the ions present in these two compounds.",
+  "type": "written",
+  "marks": 5
+ },
+ {
+  "id": "c10-3-N09",
+  "q": "Why do ionic compounds have high melting points?",
+  "type": "written",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-N10",
+  "q": "Define the following: (i) mineral (ii) ore (iii) gangue",
+  "type": "written",
+  "marks": 3
+ },
+ {
+  "id": "c10-3-N11",
+  "q": "Give the names of two metals that occur in nature in the free (native) state.",
+  "type": "written",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-N12",
+  "q": "Which chemical process is used to get a metal from its oxide?",
+  "type": "written",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-N13",
+  "q": "Small amounts of zinc, magnesium and copper metals are heated separately with each of the oxides ZnO, MgO and CuO. For each of the nine combinations below, state whether a displacement reaction takes place.\n(1) Zn with ZnO\n(2) Zn with MgO\n(3) Zn with CuO\n(4) Mg with ZnO\n(5) Mg with MgO\n(6) Mg with CuO\n(7) Cu with ZnO\n(8) Cu with MgO\n(9) Cu with CuO",
+  "type": "written",
+  "marks": 3
+ },
+ {
+  "id": "c10-3-N14",
+  "q": "Name metals that do not corrode easily.",
+  "type": "written",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-N15",
+  "q": "What is an alloy?",
+  "type": "written",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-N16",
+  "q": "In which of the following pairs will a displacement reaction take place?",
+  "options": [
+   "Copper metal added to sodium chloride solution",
+   "Aluminium metal added to magnesium chloride solution",
+   "Silver metal added to iron(II) sulphate solution",
+   "Copper metal added to silver nitrate solution"
+  ],
+  "type": "mcq"
+ },
+ {
+  "id": "c10-3-N17",
+  "q": "Which method is the best way to stop an iron frying pan from rusting?",
+  "options": [
+   "Smearing it with grease",
+   "Painting it",
+   "Coating it with a layer of zinc",
+   "All of the above"
+  ],
+  "type": "mcq"
+ },
+ {
+  "id": "c10-3-N18",
+  "q": "An element combines with oxygen to form a compound that has a high melting point and is also soluble in water. The element is most likely:",
+  "options": [
+   "Carbon",
+   "Calcium",
+   "Silicon",
+   "Iron"
+  ],
+  "type": "mcq"
+ },
+ {
+  "id": "c10-3-N19",
+  "q": "Food cans are coated with tin and not with zinc. This is because zinc:",
+  "options": [
+   "costs more than tin",
+   "has a higher melting point than tin",
+   "is more reactive than tin",
+   "is less reactive than tin"
+  ],
+  "type": "mcq"
+ },
+ {
+  "id": "c10-3-N20",
+  "q": "You are given a hammer, a battery, a bulb, some wires and a switch.\n(a) How could you use these to tell samples of metals from samples of non-metals?\n(b) Comment on how useful these tests are for distinguishing metals from non-metals.",
+  "type": "written",
+  "marks": 3
+ },
+ {
+  "id": "c10-3-N21",
+  "q": "What are amphoteric oxides? Give two examples.",
+  "type": "written",
+  "marks": 2
+ },
+ {
+  "id": "c10-3-N22",
+  "q": "Name two metals that can displace hydrogen from dilute acids and two metals that cannot.",
+  "type": "written",
+  "marks": 2
+ },
+ {
+  "id": "c10-3-N23",
+  "q": "A metal M is to be purified by electrolytic refining. What will you use as (a) the anode, (b) the cathode and (c) the electrolyte?",
+  "type": "written",
+  "marks": 3
+ },
+ {
+  "id": "c10-3-N24",
+  "q": "Pratyush heated sulphur powder in a deflagrating spoon and collected the gas formed by holding a test tube inverted over it.\n(a) How will the gas act on (i) dry blue litmus paper and (ii) moist blue litmus paper?\n(b) Write a balanced equation for the reaction that takes place.",
+  "type": "written",
+  "marks": 3
+ },
+ {
+  "id": "c10-3-N25",
+  "q": "State two ways to prevent iron from rusting.",
+  "type": "written",
+  "marks": 2
+ },
+ {
+  "id": "c10-3-N26",
+  "q": "What kind of oxides are formed when non-metals combine with oxygen?",
+  "type": "written",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-N27",
+  "q": "Give reasons:\n(a) Platinum, gold and silver are used for making jewellery.\n(b) Sodium, potassium and lithium are kept under oil.\n(c) Aluminium is a very reactive metal, yet it is used to make cooking utensils.",
+  "type": "written",
+  "marks": 3
+ },
+ {
+  "id": "c10-3-N28",
+  "q": "Give a reason: during the extraction of metals, carbonate and sulphide ores are generally converted into oxides.",
+  "type": "written",
+  "marks": 2
+ },
+ {
+  "id": "c10-3-N29",
+  "q": "Tarnished copper vessels are often cleaned with lemon or tamarind juice. Why are these sour substances effective?",
+  "type": "written",
+  "marks": 2
+ },
+ {
+  "id": "c10-3-N30",
+  "q": "Distinguish between metals and non-metals on the basis of their chemical properties.",
+  "type": "written",
+  "marks": 3
+ },
+ {
+  "id": "c10-3-N31",
+  "q": "A woman gave her dull gold bangles to a man posing as a goldsmith to polish. He dipped them in a certain solution; they shone like new, but when she weighed them at home they had become much lighter. She was very upset, but there was nothing she could do. Which solution did he use, and why did the weight decrease?",
+  "type": "written",
+  "marks": 3
+ },
+ {
+  "id": "c10-3-N32",
+  "q": "Give a reason why copper, and not steel, is used to make hot-water tanks.",
+  "type": "written",
+  "marks": 2
+ }
+]

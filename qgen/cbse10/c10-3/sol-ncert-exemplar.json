@@ -1,0 +1,771 @@
+[
+ {
+  "id": "c10-3-N01",
+  "pick": null,
+  "model": "(i) Mercury (ii) Sodium (or potassium/lithium) (iii) Silver (copper next best) (iv) Lead (or mercury)",
+  "level_guess": "easy",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N02",
+  "pick": null,
+  "model": "(a) Malleable: can be beaten into thin sheets (e.g. Au, Ag, Al). (b) Ductile: can be drawn into thin wires (e.g. Au, Cu).",
+  "level_guess": "easy",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N03",
+  "pick": null,
+  "model": "Sodium is very reactive; it reacts vigorously with oxygen and moisture in air and catches fire, so it is kept under kerosene, which it does not react with, to cut off air and water.",
+  "level_guess": "easy",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N04",
+  "pick": null,
+  "model": "(i) 3Fe + 4H2O(steam) -> Fe3O4 + 4H2. (ii) Ca + 2H2O -> Ca(OH)2 + H2; 2K + 2H2O -> 2KOH + H2 + heat (H2 catches fire).",
+  "level_guess": "medium",
+  "secs": 90,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N05",
+  "pick": null,
+  "model": "(a) B (it displaces Fe from FeSO4). (b) Blue colour of CuSO4 fades and a reddish-brown copper deposit forms on B (B is above Fe, so above Cu). (c) B > A > C > D.",
+  "level_guess": "hard",
+  "secs": 120,
+  "flags": [
+   "minor: 'not given' cells are wordy; a table layout would be clearer"
+  ]
+ },
+ {
+  "id": "c10-3-N06",
+  "pick": null,
+  "model": "(a) Hydrogen. (b) Fe + H2SO4 -> FeSO4 + H2.",
+  "level_guess": "easy",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N07",
+  "pick": null,
+  "model": "The pale green colour of the FeSO4 solution fades (becomes colourless) and a grey/dark deposit of iron forms on the zinc, because Zn is more reactive than Fe. Zn + FeSO4 -> ZnSO4 + Fe.",
+  "level_guess": "medium",
+  "secs": 60,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N08",
+  "pick": null,
+  "model": "(i) Na: 1 dot (2,8,1); O: 6 dots (2,6); Mg: 2 dots (2,8,2). (ii) 2Na· + O(6 dots) -> 2Na+ [O with 8 dots]2- ; Mg(2 dots) + O(6 dots) -> Mg2+ [O with 8 dots]2-. Each Na gives 1 e-, Mg gives 2 e-, O gains 2 e-. (iii) Na2O: Na+ and O2- (oxide); MgO: Mg2+ and O2-.",
+  "level_guess": "medium",
+  "secs": 240,
+  "flags": [
+   "needs drawing; not auto-markable in a text quiz app"
+  ]
+ },
+ {
+  "id": "c10-3-N09",
+  "pick": null,
+  "model": "There are strong electrostatic forces of attraction between the oppositely charged ions, so a lot of energy is needed to break them.",
+  "level_guess": "easy",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N10",
+  "pick": null,
+  "model": "(i) Mineral: naturally occurring element or compound in the earth's crust. (ii) Ore: mineral from which a metal can be extracted profitably. (iii) Gangue: earthy impurities (soil, sand) in the ore.",
+  "level_guess": "easy",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N11",
+  "pick": null,
+  "model": "Gold and platinum (also silver, copper).",
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N12",
+  "pick": null,
+  "model": "Reduction (e.g. heating with carbon, or with a more reactive metal such as Al).",
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N13",
+  "pick": null,
+  "model": "Reaction only when the heated metal is more reactive than the metal in the oxide (Mg > Zn > Cu): (3) Zn+CuO yes; (4) Mg+ZnO yes; (6) Mg+CuO yes. (1),(2),(5),(7),(8),(9) no.",
+  "level_guess": "medium",
+  "secs": 120,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N14",
+  "pick": null,
+  "model": "Gold, platinum (also silver comparatively).",
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": [
+   "minor: 'Name metals' has no count; say 'Name two metals'"
+  ]
+ },
+ {
+  "id": "c10-3-N15",
+  "pick": null,
+  "model": "A homogeneous mixture of two or more metals, or of a metal and a non-metal (e.g. brass, steel).",
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N16",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N17",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": [
+   "ambiguous: grease and paint also prevent rusting, so 'All of the above' is defensible; 'best' is subjective (and grease/paint/zinc on a cooking pan is debatable). Suggest dropping option D or rewording."
+  ]
+ },
+ {
+  "id": "c10-3-N18",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 35,
+  "flags": [
+   "minor: CaO reacts with water (forms Ca(OH)2) rather than simply dissolving"
+  ]
+ },
+ {
+  "id": "c10-3-N19",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N20",
+  "pick": null,
+  "model": "(a) Hammer: beat each sample; metals flatten into sheets (malleable), non-metals break/crumble (brittle). Battery, bulb, wires, switch: make a circuit with the sample in the gap; bulb glows for metals (conduct), not for non-metals. (b) Useful but not absolute: graphite (non-metal) conducts; some metals are soft (Na) or poor conductors relatively (Pb, Hg); so the tests suggest but do not always decide.",
+  "level_guess": "medium",
+  "secs": 120,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N21",
+  "pick": null,
+  "model": "Metal oxides that react with both acids and bases to form salt and water. Examples: Al2O3, ZnO.",
+  "level_guess": "easy",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N22",
+  "pick": null,
+  "model": "Displace H2: Mg, Zn (also Al, Fe). Cannot: Cu, Ag (also Au).",
+  "level_guess": "easy",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N23",
+  "pick": null,
+  "model": "(a) Anode: thick block of impure M. (b) Cathode: thin strip of pure M. (c) Electrolyte: solution of a soluble salt of M (acidified).",
+  "level_guess": "easy",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N24",
+  "pick": null,
+  "model": "Gas is SO2. (a)(i) Dry blue litmus: no change. (ii) Moist blue litmus: turns red (SO2 + H2O -> H2SO3, acidic). (b) S + O2 -> SO2.",
+  "level_guess": "medium",
+  "secs": 75,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N25",
+  "pick": null,
+  "model": "Any two: painting, oiling/greasing, galvanising (zinc coating), chrome plating, alloying (stainless steel).",
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N26",
+  "pick": null,
+  "model": "Acidic oxides (some are neutral, e.g. CO).",
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N27",
+  "pick": null,
+  "model": "(a) They are lustrous, highly malleable/ductile and very unreactive, so they don't tarnish or corrode. (b) They are very reactive and catch fire on contact with air/moisture; oil cuts off air and water. (c) Al forms a thin protective Al2O3 layer that stops further reaction; it is also light and a good conductor of heat.",
+  "level_guess": "medium",
+  "secs": 120,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N28",
+  "pick": null,
+  "model": "It is easier to obtain a metal from its oxide (by reduction with carbon) than from its sulphide or carbonate; so ores are first roasted/calcined to the oxide.",
+  "level_guess": "medium",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N29",
+  "pick": null,
+  "model": "The green tarnish on copper is basic copper carbonate (basic). The acids in lemon/tamarind (citric, tartaric) neutralise and dissolve it, leaving a clean copper surface.",
+  "level_guess": "medium",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N30",
+  "pick": null,
+  "model": "Metals: form basic (or amphoteric) oxides; many displace H2 from dilute acids; lose electrons to form cations (electropositive); form ionic chlorides. Non-metals: form acidic or neutral oxides; do not displace H2 from dilute acids; gain electrons to form anions (electronegative); form covalent chlorides/hydrides.",
+  "level_guess": "medium",
+  "secs": 120,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N31",
+  "pick": null,
+  "model": "Aqua regia (freshly prepared conc. HCl : conc. HNO3 = 3:1). It dissolves gold, so the dull outer layer dissolved off, exposing shiny gold underneath; the dissolved gold was lost, so the bangles weighed less.",
+  "level_guess": "medium",
+  "secs": 60,
+  "flags": []
+ },
+ {
+  "id": "c10-3-N32",
+  "pick": null,
+  "model": "Copper does not react with water, even hot water/steam, so it does not corrode; iron in steel reacts with hot water/steam and rusts. Copper is also a good heat conductor.",
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E01",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E02",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E03",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E04",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E05",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E06",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E07",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E08",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E09",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E10",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E11",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": [
+   "ambiguous: Cu also occurs in the free state (syllabus lists Au, Ag, Pt, Cu as native), so option A '(i) and (ii)' (Cu, Au) is also defensible. Replace (i) Cu with a clearly reactive metal (e.g. Na/Mg)."
+  ]
+ },
+ {
+  "id": "c10-3-E12",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E13",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E14",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E15",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E16",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": [
+   "minor: coating is basic copper carbonate CuCO3·Cu(OH)2; 'CuCO3' is only approximately right ('mainly' helps)"
+  ]
+ },
+ {
+  "id": "c10-3-E17",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 10,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E18",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E19",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E20",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E21",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E22",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E23",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E24",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E25",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 25,
+  "flags": [
+   "minor: white phosphorus is also soft/waxy and catches fire in air; acceptable at NCERT level since 'cut with a knife' is the classic Na clue"
+  ]
+ },
+ {
+  "id": "c10-3-E26",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E27",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E28",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E29",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E30",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E31",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E32",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E33",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E34",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 10,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E35",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E36",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E37",
+  "pick": null,
+  "model": "M = zinc; gas = hydrogen. Test: bring a burning splint/candle near; gas burns with a pop sound. Zn + 2NaOH -> Na2ZnO2 + H2; Zn + 2HCl -> ZnCl2 + H2.",
+  "level_guess": "hard",
+  "secs": 120,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E38",
+  "pick": null,
+  "model": "(a) Anode: impure silver. (b) Cathode: thin strip of pure silver. (c) Electrolyte: (acidified) silver nitrate solution / soluble silver salt. (d) Pure silver deposits on the cathode.",
+  "level_guess": "easy",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E39",
+  "pick": null,
+  "model": "It is easier to reduce a metal oxide (e.g. with carbon) than a sulphide or carbonate; so sulphides are roasted and carbonates calcined to oxides first.",
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E40",
+  "pick": null,
+  "model": "HNO3 is a strong oxidising agent; it oxidises the H2 produced to water and is itself reduced to oxides of nitrogen (N2O, NO, NO2). (Exception: Mg and Mn with very dilute HNO3 give H2.)",
+  "level_guess": "medium",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E41",
+  "pick": null,
+  "model": "(a) X = iron(III) oxide, Fe2O3. (b) Thermite reaction. (c) Fe2O3 + 2Al -> 2Fe + Al2O3 + heat (molten iron joins the tracks).",
+  "level_guess": "medium",
+  "secs": 60,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E42",
+  "pick": null,
+  "model": "X = sodium (Na), Y = sodium hydroxide NaOH (23+16+1 = 40), Z = hydrogen. 2Na + 2H2O -> 2NaOH + H2.",
+  "level_guess": "medium",
+  "secs": 60,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E43",
+  "pick": null,
+  "model": "X = carbon; Y = diamond; Z = graphite.",
+  "level_guess": "easy",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E44",
+  "pick": null,
+  "model": "(a) False: Al gains oxygen, so Al is oxidised (it is the reducing agent). (b) False: MnO2 loses oxygen, so MnO2 is reduced (it is the oxidising agent).",
+  "level_guess": "medium",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E45",
+  "pick": null,
+  "model": "Solder = lead + tin. Its low melting point makes it useful for joining (welding) electrical wires.",
+  "level_guess": "easy",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E46",
+  "pick": null,
+  "model": "A = aluminium, B = Al2O3 (4Al + 3O2 -> 2Al2O3). Al2O3 + 6HCl -> 2AlCl3 + 3H2O; Al2O3 + 2NaOH -> 2NaAlO2 + H2O (sodium aluminate).",
+  "level_guess": "hard",
+  "secs": 120,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E47",
+  "pick": null,
+  "model": "Metal: mercury; ore: cinnabar (HgS). 2HgS + 3O2 -> 2HgO + 2SO2 (heat); 2HgO -> 2Hg + O2 (heat).",
+  "level_guess": "medium",
+  "secs": 90,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E48",
+  "pick": null,
+  "model": "(a) Mg3N2 (b) Li2O (c) AlCl3 (d) K2O",
+  "level_guess": "medium",
+  "secs": 60,
+  "flags": [
+   "minor: burning K in O2 actually gives mainly KO2; 'stable binary compound' K2O is accepted only at Class 10 valency level. Consider 'compounds predicted from valency'."
+  ]
+ },
+ {
+  "id": "c10-3-E49",
+  "pick": null,
+  "model": "(a) Calcination: ZnCO3 -> ZnO + CO2. (b) Copper is formed (self-reduction): 2Cu2O + Cu2S -> 6Cu + SO2.",
+  "level_guess": "medium",
+  "secs": 60,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E50",
+  "pick": null,
+  "model": "(a) A = carbon, B = carbon monoxide (CO), C = carbon dioxide (CO2). (b) Group 14.",
+  "level_guess": "medium",
+  "secs": 45,
+  "flags": [
+   "out of scope: periodic table groups (Periodic Classification chapter removed from rationalised NCERT Class 10); drop part (b) or replace"
+  ]
+ },
+ {
+  "id": "c10-3-E51",
+  "pick": null,
+  "model": "Good conductors: silver, copper (also Al). Poor conductors: lead, mercury.",
+  "level_guess": "easy",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E52",
+  "pick": null,
+  "model": "Metal liquid: mercury; non-metal liquid: bromine. Metals melting below 310 K: gallium, caesium.",
+  "level_guess": "easy",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E53",
+  "pick": null,
+  "model": "A = calcium, B = calcium hydroxide Ca(OH)2 (slaked lime), C = calcium oxide CaO (quicklime). Ca + 2H2O -> Ca(OH)2 + H2; Ca(OH)2 -(heat)-> CaO + H2O; CaO + H2O -> Ca(OH)2.",
+  "level_guess": "hard",
+  "secs": 120,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E54",
+  "pick": null,
+  "model": "A = sodium, B = NaOH (M = 40), C = sodium aluminate NaAlO2. Al2O3 + 2NaOH -> 2NaAlO2 + H2O. (2Na + 2H2O -> 2NaOH + H2.)",
+  "level_guess": "hard",
+  "secs": 100,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E55",
+  "pick": null,
+  "model": "(a) Roasting (zinc blende): 2ZnS + 3O2 -> 2ZnO + 2SO2. (b) Calcination (calamine): ZnCO3 -> ZnO + CO2. ZnO is then reduced by heating with carbon: ZnO + C -> Zn + CO.",
+  "level_guess": "medium",
+  "secs": 90,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E56",
+  "pick": null,
+  "model": "M = copper; black compound = copper(II) oxide, CuO. 2Cu + O2 -> 2CuO.",
+  "level_guess": "medium",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E57",
+  "pick": null,
+  "model": "Non-metal: metal oxides are basic (or amphoteric); an acidic oxide is formed by a non-metal.",
+  "level_guess": "easy",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E58",
+  "pick": null,
+  "model": "Iron is more reactive than copper and displaces it: Fe + CuSO4 -> FeSO4 + Cu. The iron of the pot dissolves as FeSO4, so the pot wall thins and holes appear.",
+  "level_guess": "medium",
+  "secs": 50,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E59",
+  "pick": null,
+  "model": "(a) N2 + 3H2 -> 2NH3 (b) N2 + 2O2 -> 2NO2 (c) 4NO2 + 2H2O + O2 -> 4HNO3. Nitrogen is in group 15.",
+  "level_guess": "medium",
+  "secs": 120,
+  "flags": [
+   "out of scope: periodic table group (chapter removed in rationalised NCERT)",
+   "marks: 5 marks is heavy for three balancings plus a recall; suggest 3"
+  ]
+ },
+ {
+  "id": "c10-3-E60",
+  "pick": null,
+  "model": "(a) Low reactivity (Hg): roast cinnabar in air 2HgS + 3O2 -> 2HgO + 2SO2; heat oxide further 2HgO -> 2Hg + O2. (b) Medium (Zn): roast 2ZnS + 3O2 -> 2ZnO + 2SO2; reduce with carbon ZnO + C -> Zn + CO. (Concentrate ore first; refine metal electrolytically afterwards.)",
+  "level_guess": "hard",
+  "secs": 180,
+  "flags": []
+ },
+ {
+  "id": "c10-3-E61",
+  "pick": null,
+  "model": "(a) Nitric acid (conc.) is an oxidising agent; it forms a thin protective Al2O3 layer on Al that stops further reaction. (b) Na and Mg have a greater affinity for oxygen than carbon, so carbon cannot remove oxygen from their oxides; they are extracted by electrolysis. (c) In solid NaCl the ions are held fixed in the lattice and cannot move; in solution/melt the ions are free to move and carry current. (d) A zinc coating protects iron from air and moisture (and still protects if scratched), preventing rusting. (e) They are highly reactive, so they always occur combined as compounds.",
+  "level_guess": "hard",
+  "secs": 240,
+  "flags": [
+   "(a) should say 'concentrated nitric acid'; passivity is not in NCERT Class 10 text (borderline out of scope)"
+  ]
+ },
+ {
+  "id": "c10-3-E62",
+  "pick": null,
+  "model": "(i)(a) 2Cu2S + 3O2 -> 2Cu2O + 2SO2. (b) 2Cu2O + Cu2S -> 6Cu + SO2. (c) Anode: Cu -> Cu2+ + 2e-; Cathode: Cu2+ + 2e- -> Cu. (ii) Tank of acidified CuSO4 solution; thick impure copper block as anode (to + terminal); thin pure copper strip as cathode (to - terminal); pure Cu deposits on cathode; soluble impurities go into solution; insoluble impurities settle below anode as anode mud.",
+  "level_guess": "hard",
+  "secs": 240,
+  "flags": [
+   "minor: ionic electrode equations for Cu are not written in NCERT text (only Na electrolysis shown); accept word description"
+  ]
+ },
+ {
+  "id": "c10-3-E63",
+  "pick": null,
+  "model": "X = Na (or K), Y = Mg, Z = Fe (or Al/Zn). Increasing reactivity: Z < Y < X. 2Na + 2H2O -> 2NaOH + H2; Mg + 2H2O -> Mg(OH)2 + H2; 3Fe + 4H2O -> Fe3O4 + 4H2 (or 2Al + 3H2O -> Al2O3 + 3H2).",
+  "level_guess": "hard",
+  "secs": 180,
+  "flags": [
+   "open answer: several identifications valid (X = Na/K/Ca; Z = Al/Zn/Fe); mark scheme must accept any consistent set"
+  ]
+ },
+ {
+  "id": "c10-3-E64",
+  "pick": null,
+  "model": "A = sodium (golden-yellow flame), B = chlorine, C = NaCl (2Na + Cl2 -> 2NaCl), D = NaOH. Electrolysis of brine: 2NaCl + 2H2O -> 2NaOH + Cl2 + H2.",
+  "level_guess": "hard",
+  "secs": 150,
+  "flags": [
+   "minor: chlor-alkali process is Ch 2 content; also golden-yellow flame test is not in Ch 3 text (cross-chapter, acceptable)"
+  ]
+ },
+ {
+  "id": "c10-3-E65",
+  "pick": null,
+  "model": "Ore A is a carbonate (calamine ZnCO3), ore B a sulphide (zinc blende ZnS). A: calcination (heat strongly in limited air) ZnCO3 -> ZnO + CO2. B: roasting (heat strongly in excess air) 2ZnS + 3O2 -> 2ZnO + 2SO2. Then reduce ZnO with carbon: ZnO + C -> Zn + CO; refine electrolytically if needed.",
+  "level_guess": "hard",
+  "secs": 180,
+  "flags": [
+   "minor: ore B gives SO2 only when heated in air; say 'on heating in air'"
+  ]
+ }
+]

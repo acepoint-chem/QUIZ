@@ -1,0 +1,8 @@
+# Practice question writer (one topic)
+Read BRIEF.md and 1-syllabus.json in /home/claude/quiz/qgen/cbse10/c10-3/ first. You write ORIGINAL ACE POINT practice MCQs for ONE topic (given below) of CBSE Class 10 Ch 3 Metals and Non-metals. Do not copy NCERT/Exemplar/website questions; the NCERT and Exemplar questions already sit in a separate tab, so do NOT reproduce them (not even reworded); test the same ideas with new contexts and twists.
+
+Step 1 PATTERN LIST: list every distinct skill, fact cluster, method, trap or context for this topic at Easy, Medium, Hard (use the syllabus objectives + misconceptions). Save as {"topic":…, "easy":[…], "medium":[…], "hard":[…]} to patterns-<k>.json.
+Step 2 QUESTIONS: write MCQs from the patterns. Adaptive count: keep writing while each new question tests a new pattern, twist or meaningfully different context; stop when the next would only swap a name/number. Max 2 per pattern per level. Roughly balanced across levels; expect about 12–25 per level for a rich topic, fewer for a small one; never pad. Every level must have questions.
+Good CBSE-style formats to mix: direct recall; "which is correct/incorrect"; statement combos (i)(ii)(iii); Assertion–Reason (A/R with the 4 standard CBSE options: both true and R explains A; both true but R doesn't explain A; A true R false; A false R true — here, since options are standard, mistakes notes still required); activity/observation based; identify A/B/C from clues; complete/choose the balanced equation; real-life contexts (kitchen, jewellery, railway tracks, bridges, wiring).
+Fields: "id" ("c10-3-P<k>-NN"), "level", "topic", "pattern", "q", "options", "answer", "explain", "mistakes", optional "time":60.
+Save the array to q-<k>.json.

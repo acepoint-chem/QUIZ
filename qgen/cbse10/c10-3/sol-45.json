@@ -1,0 +1,710 @@
+[
+ {
+  "id": "c10-3-P4-01",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-02",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-03",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-04",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-05",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-06",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-07",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-08",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-09",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-10",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-11",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-12",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-13",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-14",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-15",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-16",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-17",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-18",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 45,
+  "flags": [
+   "Option D (ZnS + 2O2 -> ZnSO4) is also a correctly balanced equation; answer rests on 'roasting gives ZnO' rather than on balancing. Consider replacing D with an unbalanced distractor or rewording stem to 'correct, balanced equation that gives ZnO'."
+  ]
+ },
+ {
+  "id": "c10-3-P4-19",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-20",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-21",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-22",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-23",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 55,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-24",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-25",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-26",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-27",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-28",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-29",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-30",
+  "pick": 3,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-31",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-32",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-33",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": [
+   "Minor: 'white solid' colour of ZnO is not stated in NCERT; question is still solvable from SO2 (choking, acidic) + steam clue, so OK."
+  ]
+ },
+ {
+  "id": "c10-3-P4-34",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-35",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-36",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-37",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-38",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-39",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 50,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-40",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-41",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-42",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-43",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-44",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-45",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-46",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-47",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P4-48",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-01",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-02",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-03",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-04",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-05",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-06",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-07",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-08",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-09",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-10",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-11",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-12",
+  "pick": 3,
+  "level_guess": "easy",
+  "secs": 10,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-13",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-14",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-15",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-16",
+  "pick": 2,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-17",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-18",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-19",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-20",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-21",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-22",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 15,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-23",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-24",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-25",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-26",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-27",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-28",
+  "pick": 0,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-29",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-30",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-31",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-32",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-33",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-34",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 20,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-35",
+  "pick": 1,
+  "level_guess": "easy",
+  "secs": 25,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-36",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-37",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": [
+   "Minor: R (variable proportion) as the 'correct explanation' of A relies on Class 9 mixture-vs-compound idea; defensible, but some teachers may argue option B. Keep only if Class 9 link is intended."
+  ]
+ },
+ {
+  "id": "c10-3-P5-38",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-39",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-40",
+  "pick": 3,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-41",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-42",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": [
+   "Minor: 'welding' is NCERT wording but technically soldering; acceptable for CBSE."
+  ]
+ },
+ {
+  "id": "c10-3-P5-43",
+  "pick": 0,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-44",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-45",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 30,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-46",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 35,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-47",
+  "pick": 1,
+  "level_guess": "medium",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-48",
+  "pick": 0,
+  "level_guess": "medium",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-49",
+  "pick": 2,
+  "level_guess": "medium",
+  "secs": 45,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-50",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-51",
+  "pick": 2,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ },
+ {
+  "id": "c10-3-P5-52",
+  "pick": 1,
+  "level_guess": "hard",
+  "secs": 40,
+  "flags": []
+ }
+]

@@ -1,0 +1,482 @@
+[
+ {
+  "id": "c10-3-P4-01",
+  "q": "A sample dug out of the earth contains a zinc compound mixed with soil, sand and small stones. What are the soil, sand and stones called?",
+  "options": [
+   "Ore",
+   "Gangue",
+   "Mineral",
+   "Flux"
+  ]
+ },
+ {
+  "id": "c10-3-P4-02",
+  "q": "A mineral is called an ore only when",
+  "options": [
+   "it contains oxygen in its formula",
+   "it is found deep inside the earth",
+   "a metal can be extracted from it profitably",
+   "it is free from all impurities"
+  ]
+ },
+ {
+  "id": "c10-3-P4-03",
+  "q": "A jeweller says, \"Some of the metals I use are dug out from the earth as the metal itself, not as a compound.\" Which pair of metals fits this description?",
+  "options": [
+   "Gold and platinum",
+   "Sodium and gold",
+   "Aluminium and silver",
+   "Zinc and platinum"
+  ]
+ },
+ {
+  "id": "c10-3-P4-04",
+  "q": "Which of these metals is never found in the free state in nature?",
+  "options": [
+   "Copper",
+   "Silver",
+   "Gold",
+   "Magnesium"
+  ]
+ },
+ {
+  "id": "c10-3-P4-05",
+  "q": "Cinnabar is an ore of which metal, and what is its formula?",
+  "options": [
+   "Copper, Cu₂S",
+   "Mercury, HgS",
+   "Mercury, HgO",
+   "Zinc, ZnS"
+  ]
+ },
+ {
+  "id": "c10-3-P4-06",
+  "q": "Roasting is the process of",
+  "options": [
+   "heating a carbonate ore strongly in limited air",
+   "heating a sulphide ore strongly in excess air",
+   "heating an oxide with carbon",
+   "passing electric current through a molten ore"
+  ]
+ },
+ {
+  "id": "c10-3-P4-07",
+  "q": "Which ore would be converted into its oxide by calcination?",
+  "options": [
+   "ZnS",
+   "HgS",
+   "ZnCO₃",
+   "Cu₂S"
+  ]
+ },
+ {
+  "id": "c10-3-P4-08",
+  "q": "Which gas is released when zinc carbonate is calcined?",
+  "options": [
+   "Sulphur dioxide",
+   "Oxygen",
+   "Hydrogen",
+   "Carbon dioxide"
+  ]
+ },
+ {
+  "id": "c10-3-P4-09",
+  "q": "Zinc oxide is heated with carbon to get zinc. Here carbon acts as",
+  "options": [
+   "a reducing agent",
+   "an oxidising agent",
+   "a catalyst",
+   "an electrolyte"
+  ]
+ },
+ {
+  "id": "c10-3-P4-10",
+  "q": "Workers join two broken railway track pieces using a reaction that gives molten iron. Which mixture is used?",
+  "options": [
+   "Iron oxide and carbon",
+   "Iron oxide and aluminium powder",
+   "Iron and sulphur",
+   "Zinc oxide and aluminium powder"
+  ]
+ },
+ {
+  "id": "c10-3-P4-11",
+  "q": "Sodium, magnesium and calcium are obtained by",
+  "options": [
+   "heating their sulphides in air",
+   "reducing their oxides with carbon",
+   "electrolysis of their molten chlorides",
+   "heating their carbonates in limited air"
+  ]
+ },
+ {
+  "id": "c10-3-P4-12",
+  "q": "When molten sodium chloride is electrolysed, what is formed at the cathode and at the anode?",
+  "options": [
+   "Cathode: chlorine; anode: sodium",
+   "Cathode: hydrogen; anode: chlorine",
+   "Cathode: sodium; anode: oxygen",
+   "Cathode: sodium; anode: chlorine"
+  ]
+ },
+ {
+  "id": "c10-3-P4-13",
+  "q": "In the electrolytic refining of copper, the impure copper is made the",
+  "options": [
+   "cathode",
+   "anode",
+   "electrolyte",
+   "anode mud"
+  ]
+ },
+ {
+  "id": "c10-3-P4-14",
+  "q": "During electrolytic refining, anode mud is",
+  "options": [
+   "pure metal deposited at the cathode",
+   "soluble impurities dissolved in the electrolyte",
+   "insoluble impurities settling at the bottom below the anode",
+   "the layer of oxide formed on the anode"
+  ]
+ },
+ {
+  "id": "c10-3-P4-15",
+  "q": "Which group lists only metals that are commonly refined electrolytically?",
+  "options": [
+   "Copper, zinc, nickel",
+   "Sodium, potassium, calcium",
+   "Copper, sodium, gold",
+   "Magnesium, aluminium, sodium"
+  ]
+ },
+ {
+  "id": "c10-3-P4-16",
+  "q": "Which is the correct order of steps for getting a pure metal of middle reactivity from its ore?",
+  "options": [
+   "Reduction → enrichment → refining → conversion to oxide",
+   "Enrichment → conversion to oxide → reduction to metal → refining",
+   "Conversion to oxide → enrichment → refining → reduction to metal",
+   "Enrichment → refining → conversion to oxide → reduction to metal"
+  ]
+ },
+ {
+  "id": "c10-3-P4-17",
+  "q": "A metal lies between aluminium and lead in the reactivity series and occurs mainly as its sulphide. Which route is best for extracting it?",
+  "options": [
+   "Electrolysis of its molten chloride",
+   "Heating the sulphide in air alone",
+   "Roasting the sulphide, then reducing the oxide with carbon",
+   "Calcination of the sulphide, then electrolytic refining"
+  ]
+ },
+ {
+  "id": "c10-3-P4-18",
+  "q": "Choose the correctly balanced equation for the roasting of zinc blende (ZnS).",
+  "options": [
+   "ZnS + O₂ → ZnO + SO₂",
+   "2ZnS + 3O₂ → 2ZnO + 2SO₂",
+   "2ZnS + 2O₂ → 2ZnO + 2SO₂",
+   "ZnS + 2O₂ → ZnSO₄"
+  ]
+ },
+ {
+  "id": "c10-3-P4-19",
+  "q": "Which equation shows calcination?",
+  "options": [
+   "2ZnS + 3O₂ → 2ZnO + 2SO₂",
+   "ZnO + C → Zn + CO",
+   "ZnCO₃ → ZnO + CO₂",
+   "2HgO → 2Hg + O₂"
+  ]
+ },
+ {
+  "id": "c10-3-P4-20",
+  "q": "Mercury is obtained from cinnabar only by heating. Which pair of equations shows the two steps correctly?",
+  "options": [
+   "HgS → Hg + S; then 2Hg + O₂ → 2HgO",
+   "HgS + C → Hg + CS; then HgO + C → Hg + CO",
+   "HgCO₃ → HgO + CO₂; then HgO + C → Hg + CO",
+   "2HgS + 3O₂ → 2HgO + 2SO₂; then 2HgO → 2Hg + O₂"
+  ]
+ },
+ {
+  "id": "c10-3-P4-21",
+  "q": "Copper is obtained from Cu₂S by heating in air. Fill in the blank: 2Cu₂O + Cu₂S → ____ + SO₂",
+  "options": [
+   "6Cu",
+   "4Cu",
+   "3Cu₂O",
+   "2CuO"
+  ]
+ },
+ {
+  "id": "c10-3-P4-22",
+  "q": "In the reaction ZnO + C → Zn + CO, which statement is correct?",
+  "options": [
+   "ZnO is oxidised and C is reduced",
+   "ZnO is reduced and C is oxidised",
+   "Both ZnO and C are reduced",
+   "Neither is oxidised; it is only a decomposition"
+  ]
+ },
+ {
+  "id": "c10-3-P4-23",
+  "q": "Manganese is obtained by heating MnO₂ with aluminium powder. What are the coefficients in the balanced equation ___MnO₂ + ___Al → ___Mn + ___Al₂O₃?",
+  "options": [
+   "1, 2, 1, 1",
+   "2, 3, 2, 1",
+   "3, 4, 3, 2",
+   "3, 2, 3, 1"
+  ]
+ },
+ {
+  "id": "c10-3-P4-24",
+  "q": "Why can aluminium oxide not be reduced to aluminium by heating with carbon?",
+  "options": [
+   "Aluminium oxide is amphoteric",
+   "Aluminium has a greater affinity for oxygen than carbon has",
+   "Carbon reacts with aluminium to form a carbonate",
+   "Aluminium oxide melts before carbon can react"
+  ]
+ },
+ {
+  "id": "c10-3-P4-25",
+  "q": "Solid sodium chloride does not give sodium when current is passed, but molten sodium chloride does. Why?",
+  "options": [
+   "Solid NaCl has no ions",
+   "In the molten state the ions are free to move to the electrodes",
+   "Heat alone breaks NaCl into sodium and chlorine",
+   "Molten NaCl contains free sodium atoms"
+  ]
+ },
+ {
+  "id": "c10-3-P4-26",
+  "q": "Which reaction takes place at the anode during electrolysis of molten sodium chloride?",
+  "options": [
+   "Na⁺ + e⁻ → Na",
+   "Na → Na⁺ + e⁻",
+   "2Cl⁻ → Cl₂ + 2e⁻",
+   "Cl₂ + 2e⁻ → 2Cl⁻"
+  ]
+ },
+ {
+  "id": "c10-3-P4-27",
+  "q": "A copper refining cell is run for a few hours. What happens to the two electrodes?",
+  "options": [
+   "Both anode and cathode become thicker",
+   "The anode becomes thinner and the cathode becomes thicker",
+   "The anode becomes thicker and the cathode becomes thinner",
+   "Both electrodes stay the same; only the solution changes"
+  ]
+ },
+ {
+  "id": "c10-3-P4-28",
+  "q": "During electrolytic refining of a metal, what happens to its impurities?",
+  "options": [
+   "Soluble ones go into the solution; insoluble ones settle as anode mud",
+   "All impurities deposit on the cathode with the metal",
+   "Soluble ones settle as anode mud; insoluble ones go into the solution",
+   "All impurities escape as gases at the anode"
+  ]
+ },
+ {
+  "id": "c10-3-P4-29",
+  "q": "Sulphide and carbonate ores of zinc are first changed into zinc oxide before reduction. Why?",
+  "options": [
+   "Zinc oxide is a gas and is easy to collect",
+   "It is easier to obtain a metal from its oxide than from its sulphide or carbonate",
+   "Carbon cannot react with any metal oxide",
+   "The oxide contains more zinc than the metal itself"
+  ]
+ },
+ {
+  "id": "c10-3-P4-30",
+  "q": "Match the equation to the process: 2Cu₂S + 3O₂ → 2Cu₂O + 2SO₂",
+  "options": [
+   "Calcination",
+   "Electrolytic refining",
+   "Thermite reaction",
+   "Heating a sulphide ore in air (roasting)"
+  ]
+ },
+ {
+  "id": "c10-3-P4-31",
+  "q": "Why is mercury obtained by just heating its ore, while zinc needs carbon?",
+  "options": [
+   "Mercury is very low in the reactivity series, so its oxide breaks down to the metal on heating",
+   "Mercury is a liquid, so it cannot react with carbon",
+   "Mercury ores contain no oxygen at any stage",
+   "Zinc ores are always sulphides while mercury ores are always oxides"
+  ]
+ },
+ {
+  "id": "c10-3-P4-32",
+  "q": "Why is the thermite reaction useful for joining cracked machine parts made of iron?",
+  "options": [
+   "It needs no heat to start",
+   "It gives so much heat that the iron formed is molten",
+   "It makes iron rust-proof",
+   "Aluminium oxide formed is a strong glue"
+  ]
+ },
+ {
+  "id": "c10-3-P4-33",
+  "q": "Ore A of a metal is heated strongly in plenty of air and gives a white solid B and a gas C with a choking smell that turns moist blue litmus red. B is then heated with coke to give the metal, which reacts with steam but not with cold water. Identify A, B and C.",
+  "options": [
+   "A = ZnCO₃, B = ZnO, C = CO₂",
+   "A = ZnS, B = ZnO, C = SO₂",
+   "A = HgS, B = HgO, C = SO₂",
+   "A = Cu₂S, B = Cu₂O, C = SO₂"
+  ]
+ },
+ {
+  "id": "c10-3-P4-34",
+  "q": "Two students extract zinc. Riya starts with zinc blende (ZnS); Arjun starts with calamine (ZnCO₃). Which statement about their routes is correct?",
+  "options": [
+   "Both roast their ores in excess air and get SO₂",
+   "Riya calcines and Arjun roasts; both then use carbon",
+   "Riya roasts and gets SO₂; Arjun calcines and gets CO₂; both then reduce ZnO with carbon",
+   "Riya needs electrolysis but Arjun needs only carbon"
+  ]
+ },
+ {
+  "id": "c10-3-P4-35",
+  "q": "Assertion (A): Sodium is obtained by electrolysis of molten sodium chloride and not by heating sodium oxide with carbon.\nReason (R): Sodium has a greater affinity for oxygen than carbon has.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "c10-3-P4-36",
+  "q": "Assertion (A): Zinc carbonate is converted into zinc oxide by calcination.\nReason (R): Calcination is done by heating the ore strongly in excess air.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "c10-3-P4-37",
+  "q": "Assertion (A): In electrolytic refining of copper, the cathode gets heavier as the process goes on.\nReason (R): The impure copper is made the cathode so that impurities can fall off it.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ]
+ },
+ {
+  "id": "c10-3-P4-38",
+  "q": "Which of the following statements about electrolytic refining of copper are correct?\n(i) A thick block of impure copper is the anode.\n(ii) The electrolyte is acidified copper sulphate solution.\n(iii) Pure copper from the solution deposits on the anode.\n(iv) Insoluble impurities collect below the anode.",
+  "options": [
+   "(i) and (iii) only",
+   "(ii) and (iii) only",
+   "(i), (ii) and (iv)",
+   "(i), (iii) and (iv)"
+  ]
+ },
+ {
+  "id": "c10-3-P4-39",
+  "q": "Consider the reaction Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat.\n(i) Aluminium is oxidised.\n(ii) It is a displacement reaction.\n(iii) Iron oxide acts as the reducing agent.\n(iv) The iron formed is in the molten state.\nWhich statements are correct?",
+  "options": [
+   "(i), (ii) and (iv)",
+   "(i) and (iii) only",
+   "(ii), (iii) and (iv)",
+   "(iii) and (iv) only"
+  ]
+ },
+ {
+  "id": "c10-3-P4-40",
+  "q": "Match each metal with the method usually used to extract it.\nMetals: P – calcium, Q – lead, R – mercury\nMethods: 1 – reduction of oxide with carbon, 2 – heating the ore in air alone, 3 – electrolysis of molten chloride",
+  "options": [
+   "P–1, Q–3, R–2",
+   "P–3, Q–1, R–2",
+   "P–3, Q–2, R–1",
+   "P–2, Q–1, R–3"
+  ]
+ },
+ {
+  "id": "c10-3-P4-41",
+  "q": "In the electrolysis of molten magnesium chloride, which pair of electrode reactions is correct?",
+  "options": [
+   "Cathode: Mg²⁺ + 2e⁻ → Mg; Anode: 2Cl⁻ → Cl₂ + 2e⁻",
+   "Cathode: Mg²⁺ + e⁻ → Mg; Anode: Cl⁻ → Cl₂ + e⁻",
+   "Cathode: 2Cl⁻ → Cl₂ + 2e⁻; Anode: Mg²⁺ + 2e⁻ → Mg",
+   "Cathode: Mg → Mg²⁺ + 2e⁻; Anode: Cl₂ + 2e⁻ → 2Cl⁻"
+  ]
+ },
+ {
+  "id": "c10-3-P4-42",
+  "q": "Element X has electronic configuration 2,8,2. Which method is suitable for obtaining X from its ore?",
+  "options": [
+   "Heating its sulphide in air alone",
+   "Reducing its oxide with carbon",
+   "Electrolysis of its molten chloride",
+   "Electrolytic refining in its salt solution"
+  ]
+ },
+ {
+  "id": "c10-3-P4-43",
+  "q": "Metal M does not react with cold or hot water but reacts with steam. It does not occur free in nature, and its sulphide ore is the main source. Which steps would give M from its ore?",
+  "options": [
+   "Electrolysis of molten chloride of M",
+   "Roasting the sulphide, then heating the oxide with carbon",
+   "Heating the sulphide in air; the oxide then breaks up on heating alone",
+   "Calcining the sulphide, then electrolytic refining"
+  ]
+ },
+ {
+  "id": "c10-3-P4-44",
+  "q": "In the reaction 2Cu₂O + Cu₂S → 6Cu + SO₂, which statement is correct?",
+  "options": [
+   "Cu₂S acts as a reducing agent and its sulphur is oxidised to SO₂",
+   "Cu₂O acts as a reducing agent because it loses copper",
+   "Copper is oxidised in this step",
+   "Both reactants are oxidised and nothing is reduced"
+  ]
+ },
+ {
+  "id": "c10-3-P4-45",
+  "q": "Aluminium powder can reduce some metal oxides on heating, like Fe₂O₃ and MnO₂. Which oxide could aluminium NOT reduce?",
+  "options": [
+   "Copper(II) oxide",
+   "Zinc oxide",
+   "Magnesium oxide",
+   "Lead oxide"
+  ]
+ },
+ {
+  "id": "c10-3-P4-46",
+  "q": "A worker wants to purify a bar of impure zinc by electrolysis. Which arrangement is correct?",
+  "options": [
+   "Anode: thin strip of pure zinc; Cathode: impure zinc bar; Electrolyte: zinc sulphate solution",
+   "Anode: impure zinc bar; Cathode: thin strip of pure zinc; Electrolyte: acidified copper sulphate solution",
+   "Anode: impure zinc bar; Cathode: thin strip of pure zinc; Electrolyte: zinc sulphate solution",
+   "Anode: impure zinc bar; Cathode: thin strip of pure zinc; Electrolyte: molten zinc chloride"
+  ]
+ },
+ {
+  "id": "c10-3-P4-47",
+  "q": "Which statement is INCORRECT?",
+  "options": [
+   "All ores are minerals, but all minerals are not ores.",
+   "Metals at the bottom of the reactivity series are often found free in nature.",
+   "Aluminium is obtained by reducing aluminium oxide with carbon.",
+   "Calcination of a carbonate ore gives carbon dioxide."
+  ]
+ },
+ {
+  "id": "c10-3-P4-48",
+  "q": "Which of the following statements is correct?\n(i) Copper and silver are found both in the free state and as sulphide or oxide ores.\n(ii) Copper can be obtained from Cu₂S by heating in air, without carbon.\n(iii) Metals obtained by reduction are always pure and need no refining.\n(iv) Gold is often found free because it is very low in the reactivity series.",
+  "options": [
+   "(i), (ii) and (iv)",
+   "(ii) and (iii) only",
+   "(i) and (iii) only",
+   "(iii) and (iv) only"
+  ]
+ }
+]

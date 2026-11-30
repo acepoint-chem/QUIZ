@@ -1,0 +1,1313 @@
+[
+ {
+  "id": "c10-3-E01",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 1",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "q": "Which one of these properties is NOT usually shown by metals?",
+  "options": [
+   "They conduct electricity",
+   "They are dull in appearance",
+   "They make a ringing sound when struck",
+   "They can be drawn into wires"
+  ],
+  "answer": 1,
+  "explain": "Metals in their pure state have a shining surface, called metallic lustre. So dullness is a property of non-metals, not metals. Conduction of electricity, sonority and ductility are all typical metallic properties.",
+  "mistakes": {
+   "0": "Electrical conduction is a typical metallic property (Cu, Al wires). Tip: dullness is the non-metal property.",
+   "2": "Sonority is shown by metals; that is why bells are made of metal. Tip: think of a school bell.",
+   "3": "Ductility is shown by metals; gold and silver are the most ductile. Tip: ductile = drawn into wire."
+  }
+ },
+ {
+  "id": "c10-3-E02",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 2",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "q": "The property of a metal that allows it to be pulled into thin wires is called:",
+  "options": [
+   "Malleability",
+   "Sonority",
+   "Ductility",
+   "Conductivity"
+  ],
+  "answer": 2,
+  "explain": "The ability of a metal to be drawn into thin wires is called ductility. Gold is the most ductile metal: a wire about 2 km long can be drawn from just 1 g of gold.",
+  "mistakes": {
+   "0": "Malleability means beating into thin sheets, not drawing into wires. Tip: malleable = sheets, ductile = wires.",
+   "1": "Sonority is the ringing sound on striking. Tip: sonorous relates to sound.",
+   "3": "Conductivity is about passing heat or electricity. Tip: it says nothing about shape change."
+  }
+ },
+ {
+  "id": "c10-3-E03",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 3",
+  "topic": "3.1 Physical properties",
+  "level": "medium",
+  "q": "Aluminium is used to make cooking vessels. Which of its properties given below are responsible for this use?\n(i) It is a good conductor of heat\n(ii) It is a good conductor of electricity\n(iii) It is ductile\n(iv) It has a high melting point",
+  "options": [
+   "(i) and (ii)",
+   "(ii) and (iii)",
+   "(iii) and (iv)",
+   "(i) and (iv)"
+  ],
+  "answer": 3,
+  "explain": "A cooking vessel must pass heat quickly to the food, so it must be a good conductor of heat. It must also not melt on the flame, so it needs a high melting point. Electrical conductivity and ductility have nothing to do with cooking.",
+  "mistakes": {
+   "0": "Electrical conductivity is not needed for a pot on a flame. Tip: match the property to the actual use.",
+   "1": "Neither electrical conductivity nor ductility helps in cooking. Tip: think heat in, no melting.",
+   "2": "Ductility (wire drawing) is not used in cooking. Tip: heat conduction is the main need."
+  }
+ },
+ {
+  "id": "c10-3-E04",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 4",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "q": "Which of these metals does not react with either cold water or hot water?",
+  "options": [
+   "Na",
+   "Ca",
+   "Fe",
+   "Mg"
+  ],
+  "answer": 2,
+  "explain": "Iron does not react with cold or hot water; it reacts only with steam: 3Fe + 4H₂O → Fe₃O₄ + 4H₂. Sodium reacts violently and calcium less violently with cold water, while magnesium reacts with hot water.",
+  "mistakes": {
+   "0": "Sodium reacts violently with cold water. Tip: Na and K are kept under kerosene for this reason.",
+   "1": "Calcium reacts with cold water, though less violently than sodium. Tip: Ca floats as H₂ bubbles stick to it.",
+   "3": "Magnesium reacts with hot water to give Mg(OH)₂ and H₂. Tip: Mg needs hot water, Fe needs steam."
+  }
+ },
+ {
+  "id": "c10-3-E05",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 5",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "time": 60,
+  "q": "When steam is passed over red-hot iron for a long time, which iron compound is formed?",
+  "options": [
+   "FeO",
+   "Fe₂O₃",
+   "Fe₂O₃ and Fe₃O₄",
+   "Fe₃O₄"
+  ],
+  "answer": 3,
+  "explain": "Iron reacts with steam to form iron(II,III) oxide and hydrogen: 3Fe + 4H₂O → Fe₃O₄ + 4H₂. Fe₂O₃ is the main part of rust, which forms slowly with air and moisture, not with steam.",
+  "mistakes": {
+   "0": "FeO is not the product given by NCERT for iron and steam. Tip: remember 3Fe + 4H₂O → Fe₃O₄ + 4H₂.",
+   "1": "Fe₂O₃ is linked with rusting, not with the steam reaction. Tip: steam gives Fe₃O₄.",
+   "2": "Only one oxide, Fe₃O₄, is formed. Tip: do not mix rust (Fe₂O₃) into the steam reaction."
+  }
+ },
+ {
+  "id": "c10-3-E06",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 6",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "q": "Calcium is added to water. Which of these observations are correct?\n(i) It does not react with water\n(ii) It reacts very violently\n(iii) It reacts less violently\n(iv) Bubbles of hydrogen gas formed stick to the surface of calcium",
+  "options": [
+   "(i) and (iv)",
+   "(iii) and (iv)",
+   "(ii) and (iii)",
+   "(i) and (ii)"
+  ],
+  "answer": 1,
+  "explain": "Calcium reacts with cold water less violently than sodium: Ca + 2H₂O → Ca(OH)₂ + H₂. The heat released is not enough to set hydrogen on fire, and the bubbles of hydrogen stick to the metal so calcium starts floating.",
+  "mistakes": {
+   "0": "Calcium does react with cold water. Tip: only Pb, Cu, Ag, Au do not react with water at all.",
+   "2": "Calcium's reaction is not very violent; that describes Na and K. Tip: Ca is less violent than Na.",
+   "3": "Statements (i) and (ii) contradict each other and both are wrong for Ca. Tip: Ca reacts, but gently."
+  }
+ },
+ {
+  "id": "c10-3-E07",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 7",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "q": "Metals generally do not give hydrogen gas with one particular acid; only magnesium and manganese do, and only with its very dilute form. The acid is:",
+  "options": [
+   "H₂SO₄",
+   "HNO₃",
+   "HCl",
+   "All of these"
+  ],
+  "answer": 1,
+  "explain": "Nitric acid is a strong oxidising agent. It oxidises the hydrogen produced to water and is itself reduced to oxides of nitrogen. Only Mg and Mn give H₂ with very dilute HNO₃.",
+  "mistakes": {
+   "0": "Dilute H₂SO₄ gives H₂ with active metals like Zn. Tip: HNO₃ is the oxidising acid.",
+   "2": "Dilute HCl gives H₂ with Mg, Al, Zn, Fe. Tip: HCl is the usual acid for making H₂.",
+   "3": "HCl and H₂SO₄ do give H₂ with many metals. Tip: only one acid behaves this way."
+  }
+ },
+ {
+  "id": "c10-3-E08",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 8",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "q": "Aqua regia is a freshly prepared mixture of:",
+  "options": [
+   "dilute HCl and concentrated HNO₃ in the ratio 3 : 1",
+   "concentrated HCl and dilute HNO₃ in the ratio 3 : 1",
+   "concentrated HCl and concentrated HNO₃ in the ratio 3 : 1",
+   "dilute HCl and dilute HNO₃ in the ratio 3 : 1"
+  ],
+  "answer": 2,
+  "explain": "Aqua regia (royal water) is a freshly mixed solution of concentrated hydrochloric acid and concentrated nitric acid in the ratio 3 : 1. It is highly corrosive and can dissolve gold and platinum.",
+  "mistakes": {
+   "0": "Both acids must be concentrated. Tip: aqua regia = conc. HCl : conc. HNO₃ = 3 : 1.",
+   "1": "Dilute nitric acid cannot make aqua regia. Tip: both acids concentrated.",
+   "3": "Dilute acids cannot dissolve gold. Tip: remember 'royal water' needs strong, concentrated acids."
+  }
+ },
+ {
+  "id": "c10-3-E09",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 9",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "q": "Which of the following are NOT ionic compounds?\n(i) KCl\n(ii) HCl\n(iii) CCl₄\n(iv) NaCl",
+  "options": [
+   "(ii) and (iii)",
+   "(i) and (ii)",
+   "(iii) and (iv)",
+   "(i) and (iv)"
+  ],
+  "answer": 0,
+  "explain": "Ionic compounds form when a metal transfers electrons to a non-metal. KCl and NaCl are made of a metal and a non-metal, so they are ionic. HCl and CCl₄ contain only non-metals, so they are covalent, not ionic.",
+  "mistakes": {
+   "1": "KCl is ionic (K⁺ and Cl⁻). Tip: a metal plus a non-metal usually gives an ionic compound.",
+   "2": "NaCl is ionic. Tip: CCl₄ and HCl have no metal atom.",
+   "3": "Both KCl and NaCl are ionic, so this picks the wrong pair completely. Tip: look for compounds without a metal."
+  }
+ },
+ {
+  "id": "c10-3-E10",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 10",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "easy",
+  "q": "Which property is NOT shown by ionic compounds?",
+  "options": [
+   "They dissolve in water",
+   "They conduct electricity in the solid state",
+   "They have high melting and boiling points",
+   "They conduct electricity in the molten state"
+  ],
+  "answer": 1,
+  "explain": "In the solid state, the ions in an ionic compound are held in fixed positions by strong forces and cannot move. So solid ionic compounds do not conduct electricity. They conduct only when molten or dissolved in water, where ions are free to move.",
+  "mistakes": {
+   "0": "Ionic compounds are generally soluble in water. Tip: they are insoluble in kerosene and petrol.",
+   "2": "High melting and boiling points come from strong attraction between ions. Tip: NaCl melts at 1074 K.",
+   "3": "In the molten state the ions can move, so they do conduct. Tip: conduction needs moving ions."
+  }
+ },
+ {
+  "id": "c10-3-E11",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 11",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "q": "Which of the following metals are found in the free (native) state in nature?\n(i) Cu\n(ii) Au\n(iii) Zn\n(iv) Ag",
+  "options": [
+   "(i) and (ii)",
+   "(ii) and (iii)",
+   "(ii) and (iv)",
+   "(iii) and (iv)"
+  ],
+  "answer": 2,
+  "explain": "Metals at the bottom of the reactivity series, such as gold and silver, are least reactive and are often found free in nature. Zinc is a middle-reactivity metal found as oxides, sulphides and carbonates. Copper is mostly found as its sulphide or oxide ores, so the best pair is gold and silver.",
+  "mistakes": {
+   "0": "Copper is mainly found combined (Cu₂S), though small amounts occur free. Tip: Au and Ag are the clearest native metals.",
+   "1": "Zinc is a middle-reactivity metal and is never found free. Tip: zinc occurs as ZnS or ZnCO₃.",
+   "3": "Zinc is never found native. Tip: native metals are the least reactive ones."
+  }
+ },
+ {
+  "id": "c10-3-E12",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 12",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "q": "Which of the following metals are refined by electrolytic refining?\n(i) Au\n(ii) Cu\n(iii) Na\n(iv) K",
+  "options": [
+   "(i) and (ii)",
+   "(i) and (iv)",
+   "(ii) and (iii)",
+   "(iii) and (iv)"
+  ],
+  "answer": 0,
+  "explain": "Electrolytic refining is used to purify metals such as copper, zinc, tin, nickel, silver and gold. Sodium and potassium are highly reactive; they are obtained by electrolysis of their molten chlorides, which is extraction, not refining.",
+  "mistakes": {
+   "1": "Potassium is not refined this way; it is extracted by electrolysis of the molten compound. Tip: refining needs an impure metal anode in a salt solution.",
+   "2": "Sodium would react with the water of the salt solution. Tip: refining list is Cu, Zn, Sn, Ni, Ag, Au.",
+   "3": "Na and K are extracted by electrolysis of molten chlorides, not refined. Tip: do not mix up extraction and refining."
+  }
+ },
+ {
+  "id": "c10-3-E13",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 13",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "q": "Silver articles turn black after some time in air. The black coating is of:",
+  "options": [
+   "Ag₃N",
+   "Ag₂O",
+   "Ag₂S",
+   "Ag₂S and Ag₃N"
+  ],
+  "answer": 2,
+  "explain": "Silver reacts with sulphur compounds (such as hydrogen sulphide) present in air to form a black coating of silver sulphide, Ag₂S. This is the corrosion (tarnishing) of silver.",
+  "mistakes": {
+   "0": "Silver does not form a nitride with air. Tip: silver blackens due to sulphur.",
+   "1": "Silver does not react with oxygen of air. Tip: the culprit is H₂S/sulphur in air.",
+   "3": "No silver nitride is formed. Tip: only Ag₂S."
+  }
+ },
+ {
+  "id": "c10-3-E14",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 14",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "q": "Galvanisation is a method of protecting iron from rusting by coating it with a thin layer of:",
+  "options": [
+   "Gallium",
+   "Aluminium",
+   "Silver",
+   "Zinc"
+  ],
+  "answer": 3,
+  "explain": "Galvanisation means coating iron or steel with a thin layer of zinc. The zinc protects the iron even if the coating is broken, because zinc is more reactive than iron.",
+  "mistakes": {
+   "0": "Gallium is confused because the name 'galvanisation' sounds similar. Tip: galvanising = zinc coating.",
+   "1": "Aluminium protects itself by an oxide layer (anodising), but it is not used in galvanising. Tip: galvanising uses zinc.",
+   "2": "Silver is costly and not used to coat iron. Tip: zinc is cheap and more reactive than iron."
+  }
+ },
+ {
+  "id": "c10-3-E15",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 15",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "q": "Stainless steel is an alloy of iron with:",
+  "options": [
+   "Cu and Cr",
+   "Ni and Cr",
+   "Ni and Cu",
+   "Cu and Au"
+  ],
+  "answer": 1,
+  "explain": "Stainless steel is made by mixing iron with nickel and chromium. It is hard and does not rust.",
+  "mistakes": {
+   "0": "Copper is not a component of stainless steel. Tip: stainless steel = Fe + Ni + Cr.",
+   "2": "Copper is not present, and chromium is missing. Tip: chromium gives the rust resistance.",
+   "3": "Copper and gold are not used in stainless steel. Tip: think Ni and Cr."
+  }
+ },
+ {
+  "id": "c10-3-E16",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 16",
+  "topic": "3.5 Corrosion",
+  "level": "medium",
+  "q": "A copper vessel left in moist air for a long time gets a green coating. This coating is mainly of:",
+  "options": [
+   "CuSO₄",
+   "Cu(NO₃)₂",
+   "CuCO₃",
+   "CuO"
+  ],
+  "answer": 2,
+  "explain": "Copper reacts with moist carbon dioxide in air and slowly loses its shine, getting a green coat. This green material is basic copper carbonate, CuCO₃·Cu(OH)₂, so among the options the carbonate is correct.",
+  "mistakes": {
+   "0": "Copper sulphate is blue and is not formed from air. Tip: air has CO₂ and moisture, which give a carbonate.",
+   "1": "Copper nitrate is not formed from air. Tip: the green coat comes from moist CO₂.",
+   "3": "CuO is black and forms when copper is heated in air. Tip: black CuO on heating, green carbonate on long exposure."
+  }
+ },
+ {
+  "id": "c10-3-E17",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 17",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "q": "Which metal is a liquid at room temperature?",
+  "options": [
+   "Hg",
+   "Na",
+   "Fe",
+   "Cr"
+  ],
+  "answer": 0,
+  "explain": "Mercury (Hg) is the only metal that is a liquid at room temperature. All other metals are solids.",
+  "mistakes": {
+   "1": "Sodium is a soft solid that can be cut with a knife. Tip: soft does not mean liquid.",
+   "2": "Iron is a hard solid. Tip: Hg is the only liquid metal.",
+   "3": "Chromium is a hard solid. Tip: Hg is the only liquid metal."
+  }
+ },
+ {
+  "id": "c10-3-E18",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 18",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "q": "Which of these metals are obtained by electrolysis of their molten chlorides?\n(i) Na\n(ii) Ca\n(iii) Fe\n(iv) Cu",
+  "options": [
+   "(i) and (iv)",
+   "(iii) and (iv)",
+   "(i) and (ii)",
+   "(i) and (iii)"
+  ],
+  "answer": 2,
+  "explain": "Metals high in the reactivity series, such as Na, Ca and Mg, have more affinity for oxygen than carbon, so they are obtained by electrolysis of their molten chlorides. Iron is obtained by reducing its oxide with carbon, and copper from its sulphide ore by heating.",
+  "mistakes": {
+   "0": "Copper is low in reactivity and is got by heating its sulphide ore. Tip: electrolysis of molten chlorides is for very reactive metals.",
+   "1": "Fe and Cu are both extracted by chemical reduction. Tip: only highly reactive metals need electrolysis.",
+   "3": "Iron is extracted by carbon reduction. Tip: Na and Ca are at the top of the series."
+  }
+ },
+ {
+  "id": "c10-3-E19",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 19",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "q": "Which of the following non-metals is lustrous?",
+  "options": [
+   "Sulphur",
+   "Oxygen",
+   "Iodine",
+   "Nitrogen"
+  ],
+  "answer": 2,
+  "explain": "Iodine is a non-metal but it has a shiny (lustrous) appearance. This is an exception, since most non-metals are dull.",
+  "mistakes": {
+   "0": "Sulphur is a dull yellow solid. Tip: iodine is the lustrous non-metal.",
+   "1": "Oxygen is a gas and has no lustre. Tip: lustre is seen in solids like iodine.",
+   "3": "Nitrogen is a gas. Tip: remember iodine as the shiny non-metal."
+  }
+ },
+ {
+  "id": "c10-3-E20",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 20",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "q": "Which metal can be displaced from its salt solution by each of the other three metals?",
+  "options": [
+   "Mg",
+   "Zn",
+   "Cu",
+   "Ag"
+  ],
+  "answer": 3,
+  "explain": "A more reactive metal displaces a less reactive metal from its salt solution. Of Mg, Zn, Cu and Ag, silver is the least reactive (Mg > Zn > Cu > Ag), so all three others can displace it.",
+  "mistakes": {
+   "0": "Magnesium is the most reactive of the four, so no other can displace it. Tip: find the least reactive metal.",
+   "1": "Zinc is more reactive than Cu and Ag, so they cannot displace it. Tip: use Mg > Zn > Cu > Ag.",
+   "2": "Copper is more reactive than silver, so silver cannot displace copper. Tip: Ag is below Cu."
+  }
+ },
+ {
+  "id": "c10-3-E21",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 21",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "hard",
+  "time": 60,
+  "q": "Three test tubes A, B and C contain 2 mL each of concentrated HCl, concentrated HNO₃, and a 3 : 1 mixture of concentrated HCl and concentrated HNO₃ respectively. A small piece of the same metal is dropped into each. Nothing happens in A and B, but the metal dissolves in C. The metal could be:",
+  "options": [
+   "Al",
+   "Cu",
+   "Au",
+   "Ag"
+  ],
+  "answer": 2,
+  "explain": "Tube C contains aqua regia. Gold does not dissolve in either concentrated HCl or concentrated HNO₃ alone, but it dissolves in aqua regia. Aluminium reacts with HCl, while copper and silver dissolve in nitric acid.",
+  "mistakes": {
+   "0": "Aluminium reacts with hydrochloric acid, so tube A would show a change. Tip: only Au and Pt need aqua regia.",
+   "1": "Copper dissolves in nitric acid, so tube B would show a change. Tip: look for a metal that resists both acids.",
+   "3": "Silver dissolves in nitric acid. Tip: gold resists both acids alone."
+  }
+ },
+ {
+  "id": "c10-3-E22",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 22",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "q": "An alloy is:",
+  "options": [
+   "an element",
+   "a compound",
+   "a heterogeneous mixture",
+   "a homogeneous mixture"
+  ],
+  "answer": 3,
+  "explain": "An alloy is a homogeneous mixture of two or more metals, or a metal and a non-metal. It is made by melting the main metal and dissolving the others in it, so the composition is uniform but not fixed.",
+  "mistakes": {
+   "0": "An alloy has two or more components, so it is not an element. Tip: brass has Cu and Zn.",
+   "1": "The components of an alloy are not in a fixed ratio and keep their properties, so it is not a compound. Tip: alloy = mixture.",
+   "2": "An alloy is uniform throughout, so it is not heterogeneous. Tip: alloys are solid solutions."
+  }
+ },
+ {
+  "id": "c10-3-E23",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 23",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "q": "Which statements are correct for an electrolytic cell?\n(i) The cathode is positively charged\n(ii) The anode is negatively charged\n(iii) The anode is positively charged\n(iv) The cathode is negatively charged",
+  "options": [
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "(iii) and (iv)",
+   "(ii) and (iv)"
+  ],
+  "answer": 2,
+  "explain": "In an electrolytic cell the anode is joined to the positive terminal and the cathode to the negative terminal of the battery. That is why metal cations (positive) move to the cathode and get deposited there.",
+  "mistakes": {
+   "0": "This reverses both charges. Tip: in electrolysis, anode +, cathode −.",
+   "1": "Both electrodes cannot be positive. Tip: cations go to the negative cathode.",
+   "3": "Both electrodes cannot be negative. Tip: anode is connected to the + terminal."
+  }
+ },
+ {
+  "id": "c10-3-E24",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 24",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "q": "In the electrolytic refining of zinc, the pure zinc:",
+  "options": [
+   "gets deposited on the cathode",
+   "gets deposited on the anode",
+   "gets deposited on both electrodes",
+   "stays in the solution"
+  ],
+  "answer": 0,
+  "explain": "The impure zinc is the anode and dissolves as Zn²⁺. An equal amount of pure zinc is deposited from the solution on the cathode: Zn²⁺ + 2e⁻ → Zn.",
+  "mistakes": {
+   "1": "The anode is the impure metal that dissolves. Tip: pure metal always collects on the cathode.",
+   "2": "Metal cannot deposit on both electrodes; the anode keeps losing metal. Tip: cations go to cathode only.",
+   "3": "Zinc ions from the solution are reduced and deposited. Tip: only soluble impurities stay in solution."
+  }
+ },
+ {
+  "id": "c10-3-E25",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 25",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "q": "An element is soft, can be cut with a knife, and reacts so strongly with air that it cannot be kept open. The element is:",
+  "options": [
+   "Mg",
+   "Ca",
+   "P",
+   "Na"
+  ],
+  "answer": 3,
+  "explain": "Sodium is soft enough to be cut with a knife and reacts vigorously with air, catching fire if kept open. So it is stored under kerosene.",
+  "mistakes": {
+   "0": "Magnesium is not soft enough to be cut by a knife and is safe in air. Tip: Na and K are the soft metals.",
+   "1": "Calcium is harder and does not need to be kept under kerosene. Tip: Na and K are stored under kerosene.",
+   "2": "White phosphorus is kept under water, but it is a non-metal and is not cut like Na. Tip: soft metal cut with knife = Na."
+  }
+ },
+ {
+  "id": "c10-3-E26",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 26",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "q": "Which alloy contains a non-metal as one of its components?",
+  "options": [
+   "Brass",
+   "Bronze",
+   "Steel",
+   "Amalgam"
+  ],
+  "answer": 2,
+  "explain": "Steel is iron mixed with a small amount of carbon, which is a non-metal. Brass (Cu + Zn), bronze (Cu + Sn) and amalgams (mercury + another metal) contain only metals.",
+  "mistakes": {
+   "0": "Brass is copper and zinc, both metals. Tip: look for carbon.",
+   "1": "Bronze is copper and tin, both metals. Tip: steel contains carbon.",
+   "3": "An amalgam is mercury with another metal. Tip: mercury is a metal, though a liquid."
+  }
+ },
+ {
+  "id": "c10-3-E27",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 27",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "q": "Which one of these statements about magnesium is INCORRECT?",
+  "options": [
+   "It reacts with hot water to form magnesium hydroxide and hydrogen",
+   "It reacts with cold water to form magnesium oxide and hydrogen",
+   "It starts floating on hot water because bubbles of hydrogen stick to its surface",
+   "It reacts with steam to form magnesium oxide and hydrogen"
+  ],
+  "answer": 1,
+  "explain": "Magnesium does not react with cold water. It reacts with hot water: Mg + 2H₂O → Mg(OH)₂ + H₂, and it floats as hydrogen bubbles stick to it. With steam, metals give the oxide and hydrogen: Mg + H₂O → MgO + H₂.",
+  "mistakes": {
+   "0": "This is correct: hot water gives Mg(OH)₂ and H₂. Tip: Mg needs hot water, not cold.",
+   "2": "This is correct, as in NCERT. Tip: Ca and Mg both float due to hydrogen bubbles.",
+   "3": "This is correct: with steam, metals form oxides and hydrogen. Tip: the incorrect claim is the cold water one."
+  }
+ },
+ {
+  "id": "c10-3-E28",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 28",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "q": "Which of the following alloys contains mercury?",
+  "options": [
+   "Stainless steel",
+   "Zinc amalgam",
+   "Alnico",
+   "Solder"
+  ],
+  "answer": 1,
+  "explain": "An alloy in which one of the metals is mercury is called an amalgam. So zinc amalgam contains mercury and zinc.",
+  "mistakes": {
+   "0": "Stainless steel is Fe + Ni + Cr. Tip: amalgam = alloy with mercury.",
+   "2": "Alnico is an alloy of aluminium, nickel and cobalt (with iron). Tip: the word amalgam signals mercury.",
+   "3": "Solder is lead and tin. Tip: amalgam = Hg alloy."
+  }
+ },
+ {
+  "id": "c10-3-E29",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 29",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "q": "An atom of element X gives one electron to an atom of element Y to form compound Z. Which property is NOT shown by Z?",
+  "options": [
+   "It has a high melting point",
+   "It conducts electricity in the molten state",
+   "It has a low melting point",
+   "It is a solid at room temperature"
+  ],
+  "answer": 2,
+  "explain": "Transfer of an electron from X to Y forms X⁺ and Y⁻ ions, so Z is an ionic compound. Ionic compounds have strong attraction between ions, so they are solids with high melting points and conduct when molten. They do not have low melting points.",
+  "mistakes": {
+   "0": "A high melting point is typical of ionic compounds. Tip: Z is ionic, so look for the property ionic compounds lack.",
+   "1": "Molten ionic compounds conduct because ions move freely. Tip: they fail to conduct only in the solid state.",
+   "3": "Ionic compounds are hard solids at room temperature. Tip: low melting point fits covalent compounds."
+  }
+ },
+ {
+  "id": "c10-3-E30",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 30",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "hard",
+  "time": 60,
+  "q": "Electronic configurations of three elements are: X 2,8; Y 2,8,7; Z 2,8,2. Which statement is correct?",
+  "options": [
+   "X is a metal",
+   "Y is a metal",
+   "Z is a non-metal",
+   "Y is a non-metal and Z is a metal"
+  ],
+  "answer": 3,
+  "explain": "Y (2,8,7) has 7 valence electrons and gains one electron to complete its octet, so it is a non-metal (chlorine). Z (2,8,2) loses 2 electrons easily, so it is a metal (magnesium). X (2,8) has a complete octet; it is a noble gas (neon), not a metal.",
+  "mistakes": {
+   "0": "X has a complete outer shell and is a noble gas. Tip: 2,8 is neon.",
+   "1": "Y needs only one electron to complete its octet, so it gains electrons. Tip: 7 valence electrons = non-metal.",
+   "2": "Z can lose 2 electrons easily, typical of a metal. Tip: 1 to 3 valence electrons usually means metal."
+  }
+ },
+ {
+  "id": "c10-3-E31",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 31",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "q": "Which metal forms an amphoteric oxide?",
+  "options": [
+   "Na",
+   "Al",
+   "Ca",
+   "Cu"
+  ],
+  "answer": 1,
+  "explain": "Aluminium oxide reacts with both acids and bases, so it is amphoteric: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O and Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O. Zinc oxide is also amphoteric.",
+  "mistakes": {
+   "0": "Sodium oxide is basic and dissolves in water to form NaOH. Tip: amphoteric examples are Al₂O₃ and ZnO.",
+   "2": "Calcium oxide is basic. Tip: think of Al and Zn for amphoteric oxides.",
+   "3": "Copper oxide is basic. Tip: metal oxides are mostly basic; Al₂O₃ and ZnO are exceptions."
+  }
+ },
+ {
+  "id": "c10-3-E32",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 32",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "q": "Which of the following non-metals is a good conductor of electricity?",
+  "options": [
+   "Diamond",
+   "Sulphur",
+   "Fullerene",
+   "Graphite"
+  ],
+  "answer": 3,
+  "explain": "Graphite, an allotrope of carbon, is a good conductor of electricity. This is an exception, since most non-metals are poor conductors.",
+  "mistakes": {
+   "0": "Diamond is also carbon but is a non-conductor. Tip: diamond is hard, graphite conducts.",
+   "1": "Sulphur is a poor conductor. Tip: graphite is the conducting non-metal.",
+   "2": "Fullerene is a carbon allotrope but not the one NCERT gives as a conductor. Tip: graphite is used in electrodes."
+  }
+ },
+ {
+  "id": "c10-3-E33",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 33",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "q": "Electrical wires are given an insulating coating. Which material is generally used for this?",
+  "options": [
+   "Sulphur",
+   "Graphite",
+   "PVC",
+   "All of these can be used"
+  ],
+  "answer": 2,
+  "explain": "Wires are coated with an insulator such as PVC or rubber so that current does not leak. Graphite conducts electricity, so it cannot be used as insulation, and sulphur is brittle.",
+  "mistakes": {
+   "0": "Sulphur is a brittle solid and cannot coat flexible wires. Tip: insulation must be flexible and non-conducting.",
+   "1": "Graphite conducts electricity, so it would defeat the purpose. Tip: PVC and rubber are insulators.",
+   "3": "Graphite is a conductor, so not all can be used. Tip: only PVC works here."
+  }
+ },
+ {
+  "id": "c10-3-E34",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 34",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "q": "Which non-metal is a liquid at room temperature?",
+  "options": [
+   "Carbon",
+   "Bromine",
+   "Phosphorus",
+   "Sulphur"
+  ],
+  "answer": 1,
+  "explain": "Bromine is the only non-metal that is a liquid at room temperature. Carbon, phosphorus and sulphur are solids.",
+  "mistakes": {
+   "0": "Carbon is a solid (diamond, graphite). Tip: bromine is the liquid non-metal.",
+   "2": "Phosphorus is a solid. Tip: Br is liquid; Hg is the liquid metal.",
+   "3": "Sulphur is a yellow solid. Tip: bromine is liquid."
+  }
+ },
+ {
+  "id": "c10-3-E35",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 35",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "time": 60,
+  "q": "Which of the following reactions is possible?",
+  "options": [
+   "MgSO₄ + Fe → FeSO₄ + Mg",
+   "ZnSO₄ + Fe → FeSO₄ + Zn",
+   "CuSO₄ + Fe → FeSO₄ + Cu",
+   "MgSO₄ + Pb → PbSO₄ + Mg"
+  ],
+  "answer": 2,
+  "explain": "A metal displaces another metal from its salt solution only if it is more reactive. Iron is more reactive than copper, so Fe + CuSO₄ → FeSO₄ + Cu happens (blue solution turns green). Iron is less reactive than Mg and Zn, and lead is less reactive than Mg.",
+  "mistakes": {
+   "0": "Iron is less reactive than magnesium. Tip: use K Na Ca Mg Al Zn Fe Pb Cu.",
+   "1": "Iron is less reactive than zinc. Tip: Zn is above Fe in the series.",
+   "3": "Lead is far less reactive than magnesium. Tip: only a metal higher in the series can displace."
+  }
+ },
+ {
+  "id": "c10-3-E36",
+  "group": "Exemplar MCQ",
+  "qno": "Exemplar Q 36",
+  "topic": "3.4 Occurrence of metals",
+  "level": "hard",
+  "time": 60,
+  "q": "Four students set up cells for the electrolytic refining of copper. Which set-up is correct?",
+  "options": [
+   "Impure copper block joined to the negative terminal; thin pure copper strip joined to the positive terminal; both dipped in acidified copper sulphate solution",
+   "Impure copper block joined to the positive terminal; thin pure copper strip joined to the negative terminal; both dipped in acidified copper sulphate solution",
+   "Impure copper block joined to the positive terminal; thin pure copper strip joined to the negative terminal; both dipped in acidified sodium chloride solution",
+   "Thin pure copper strip joined to the positive terminal; another pure copper strip joined to the negative terminal; both dipped in acidified copper sulphate solution"
+  ],
+  "answer": 1,
+  "explain": "In electrolytic refining the impure metal is the anode (positive terminal) and a thin strip of pure metal is the cathode (negative terminal). The electrolyte must be a solution of a salt of the same metal, here acidified copper sulphate. Copper dissolves from the anode and pure copper deposits on the cathode.",
+  "mistakes": {
+   "0": "The electrodes are swapped; impure copper must be the anode. Tip: impure at anode (+), pure at cathode (−).",
+   "2": "The electrolyte must contain Cu²⁺ ions, so it must be a copper salt. Tip: use acidified CuSO₄ solution.",
+   "3": "There is no impure copper to refine here. Tip: the anode must be the impure metal."
+  }
+ },
+ {
+  "id": "c10-3-E37",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 37",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "hard",
+  "time": 60,
+  "type": "written",
+  "q": "A lustrous divalent metal M reacts with sodium hydroxide and also with dilute hydrochloric acid, giving the same gas in both cases. Identify the gas. How would you test for it? Write the equations for both reactions.",
+  "answer": "M is zinc (Zn); the gas is hydrogen (H₂).\nTest: bring a burning splinter near the mouth of the test tube; the gas burns with a pop sound, showing it is hydrogen.\nZn + 2NaOH → Na₂ZnO₂ + H₂ (sodium zincate)\nZn + 2HCl → ZnCl₂ + H₂",
+  "marks": 3,
+  "keywords": [
+   "hydrogen / H₂",
+   "pop sound / burning splinter",
+   "Zn + 2NaOH → Na₂ZnO₂ + H₂",
+   "Zn + 2HCl → ZnCl₂ + H₂",
+   "zinc / sodium zincate"
+  ],
+  "explain": "Zinc reacts with both acids and bases, giving hydrogen in each case."
+ },
+ {
+  "id": "c10-3-E38",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 38",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "type": "written",
+  "q": "In the electrolytic refining of silver, name (a) the anode (b) the cathode (c) the electrolyte. (d) Where is pure silver collected?",
+  "answer": "(a) Anode: a block of impure silver.\n(b) Cathode: a thin strip of pure silver.\n(c) Electrolyte: a solution of a silver salt, such as silver nitrate solution (acidified).\n(d) Pure silver is deposited on the cathode: Ag⁺ + e⁻ → Ag.",
+  "marks": 2,
+  "keywords": [
+   "anode impure silver",
+   "cathode pure silver strip",
+   "silver nitrate / silver salt solution",
+   "deposited on cathode"
+  ],
+  "explain": "Impure metal at anode, pure strip at cathode, salt of the same metal as electrolyte."
+ },
+ {
+  "id": "c10-3-E39",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 39",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "Why are sulphide and carbonate ores changed into oxides before the metal is extracted?",
+  "answer": "It is easier to obtain a metal from its oxide than from its sulphide or carbonate. The oxide can then be reduced to the metal by a reducing agent such as carbon. So sulphide ores are roasted (2ZnS + 3O₂ → 2ZnO + 2SO₂) and carbonate ores are calcined (ZnCO₃ → ZnO + CO₂) to convert them into oxides.",
+  "marks": 2,
+  "keywords": [
+   "easier to reduce oxide",
+   "reducing agent / carbon",
+   "roasting sulphide",
+   "calcination carbonate"
+  ],
+  "explain": "Oxides are easily reduced, so ores are first converted to oxides."
+ },
+ {
+  "id": "c10-3-E40",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 40",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "Why does nitric acid usually not give hydrogen gas when it reacts with metals?",
+  "answer": "Nitric acid is a strong oxidising agent. The hydrogen produced in the reaction is oxidised by nitric acid to water, and the acid itself is reduced to oxides of nitrogen (such as N₂O, NO, NO₂). Only Mg and Mn give hydrogen with very dilute HNO₃.",
+  "marks": 2,
+  "keywords": [
+   "strong oxidising agent",
+   "oxidises H₂ to water",
+   "reduced to nitrogen oxides",
+   "Mg and Mn exception"
+  ],
+  "explain": "HNO₃ oxidises H₂ to H₂O, so no hydrogen escapes."
+ },
+ {
+  "id": "c10-3-E41",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 41",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "time": 60,
+  "type": "written",
+  "q": "A compound X reacts with aluminium and is used to join railway tracks. (a) Identify X. (b) Name the reaction. (c) Write the balanced chemical equation.",
+  "answer": "(a) X is iron(III) oxide, Fe₂O₃.\n(b) The reaction is the thermite reaction.\n(c) Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat\nThe reaction is so exothermic that iron is produced in the molten state, which is used to join railway tracks or cracked machine parts.",
+  "marks": 3,
+  "keywords": [
+   "Fe₂O₃ / iron(III) oxide",
+   "thermite reaction",
+   "Fe₂O₃ + 2Al → 2Fe + Al₂O₃",
+   "molten iron / highly exothermic"
+  ],
+  "explain": "Aluminium, being more reactive, displaces iron from its oxide with a lot of heat."
+ },
+ {
+  "id": "c10-3-E42",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 42",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "time": 60,
+  "type": "written",
+  "q": "A metal X reacts with cold water to give a compound Y of molar mass 40 g/mol and a gas Z that easily catches fire. Identify X, Y and Z and write the balanced chemical equation.",
+  "answer": "X is sodium (Na), Y is sodium hydroxide (NaOH, molar mass 23 + 16 + 1 = 40 g/mol) and Z is hydrogen gas (H₂).\n2Na + 2H₂O → 2NaOH + H₂ + heat\nThe reaction is so exothermic that the hydrogen evolved catches fire.",
+  "marks": 3,
+  "keywords": [
+   "X sodium / Na",
+   "Y NaOH / sodium hydroxide",
+   "Z hydrogen / H₂",
+   "2Na + 2H₂O → 2NaOH + H₂",
+   "exothermic / catches fire"
+  ],
+  "explain": "Molar mass 40 fits NaOH; Na reacts violently with cold water."
+ },
+ {
+  "id": "c10-3-E43",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 43",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "type": "written",
+  "q": "A non-metal X exists in two forms Y and Z. Y is the hardest natural substance, while Z is a good conductor of electricity. Identify X, Y and Z.",
+  "answer": "X is carbon. Y is diamond, the hardest natural substance. Z is graphite, which is a good conductor of electricity. Diamond and graphite are allotropes of carbon.",
+  "marks": 2,
+  "keywords": [
+   "X carbon",
+   "Y diamond",
+   "Z graphite",
+   "allotropes"
+  ],
+  "explain": "Diamond and graphite are allotropes of carbon with very different properties."
+ },
+ {
+  "id": "c10-3-E44",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 44",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "type": "written",
+  "q": "Look at the reaction: 3MnO₂ + 4Al → 3Mn + 2Al₂O₃\nState whether each statement is true or false, and correct it if false.\n(a) Aluminium is reduced.\n(b) MnO₂ is oxidised.",
+  "answer": "(a) False. Aluminium gains oxygen to form Al₂O₃, so aluminium is oxidised, not reduced.\n(b) False. MnO₂ loses oxygen to form Mn, so MnO₂ is reduced, not oxidised.\nAluminium acts as the reducing agent, and MnO₂ acts as the oxidising agent.",
+  "marks": 2,
+  "keywords": [
+   "(a) false / Al is oxidised",
+   "Al gains oxygen",
+   "(b) false / MnO₂ is reduced",
+   "MnO₂ loses oxygen"
+  ],
+  "explain": "Gain of oxygen is oxidation; loss of oxygen is reduction."
+ },
+ {
+  "id": "c10-3-E45",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 45",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "type": "written",
+  "q": "What are the constituents of solder? Which property of solder makes it useful for welding electrical wires?",
+  "answer": "Solder is an alloy of lead (Pb) and tin (Sn). It has a low melting point, so it melts easily and is used for welding (joining) electrical wires together.",
+  "marks": 2,
+  "keywords": [
+   "lead / Pb",
+   "tin / Sn",
+   "low melting point",
+   "welding electrical wires"
+  ],
+  "explain": "Alloys usually have lower melting points than the pure metals."
+ },
+ {
+  "id": "c10-3-E46",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 46",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "time": 60,
+  "type": "written",
+  "q": "A metal A is used in the thermite process. When A is heated with oxygen it forms an oxide B that is amphoteric. Identify A and B, and write the equations for the reactions of B with HCl and with NaOH.",
+  "answer": "A is aluminium (Al) and B is aluminium oxide (Al₂O₃).\n4Al + 3O₂ → 2Al₂O₃\nB with acid: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O\nB with base: Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O (sodium aluminate)",
+  "marks": 3,
+  "keywords": [
+   "A aluminium",
+   "B Al₂O₃",
+   "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O",
+   "Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O",
+   "amphoteric"
+  ],
+  "explain": "An amphoteric oxide reacts with both acids and bases to give salt and water."
+ },
+ {
+  "id": "c10-3-E47",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 47",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "time": 60,
+  "type": "written",
+  "q": "A metal that is a liquid at room temperature is obtained by heating its sulphide ore in air. Name the metal and its ore, and write the equations for the reactions involved.",
+  "answer": "The metal is mercury (Hg); its ore is cinnabar (HgS).\nThe ore is heated in air and changes to mercuric oxide: 2HgS + 3O₂ → 2HgO + 2SO₂\nOn further heating, the oxide is reduced to mercury: 2HgO → 2Hg + O₂",
+  "marks": 3,
+  "keywords": [
+   "mercury / Hg",
+   "cinnabar / HgS",
+   "2HgS + 3O₂ → 2HgO + 2SO₂",
+   "2HgO → 2Hg + O₂"
+  ],
+  "explain": "Low-reactivity metals are obtained from their ores by heating alone."
+ },
+ {
+  "id": "c10-3-E48",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 48",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "time": 60,
+  "type": "written",
+  "q": "Write the formulae of the stable binary compounds formed by these pairs of elements:\n(a) Mg and N₂\n(b) Li and O₂\n(c) Al and Cl₂\n(d) K and O₂",
+  "answer": "(a) Mg²⁺ and N³⁻: Mg₃N₂ (magnesium nitride)\n(b) Li⁺ and O²⁻: Li₂O (lithium oxide)\n(c) Al³⁺ and Cl⁻: AlCl₃ (aluminium chloride)\n(d) K⁺ and O²⁻: K₂O (potassium oxide)",
+  "marks": 2,
+  "keywords": [
+   "Mg₃N₂",
+   "Li₂O",
+   "AlCl₃",
+   "K₂O"
+  ],
+  "explain": "Cross the valencies of the two ions to get the formula."
+ },
+ {
+  "id": "c10-3-E49",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 49",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "time": 60,
+  "type": "written",
+  "q": "What happens when\n(a) ZnCO₃ is heated strongly in the absence of oxygen?\n(b) a mixture of Cu₂O and Cu₂S is heated?",
+  "answer": "(a) Zinc carbonate decomposes to zinc oxide and carbon dioxide (calcination): ZnCO₃ → ZnO + CO₂\n(b) Cu₂O and Cu₂S react to give copper metal and sulphur dioxide: 2Cu₂O + Cu₂S → 6Cu + SO₂",
+  "marks": 2,
+  "keywords": [
+   "ZnCO₃ → ZnO + CO₂",
+   "calcination",
+   "2Cu₂O + Cu₂S → 6Cu + SO₂",
+   "copper metal formed"
+  ],
+  "explain": "Calcination converts a carbonate to its oxide; Cu₂O and Cu₂S reduce each other to copper."
+ },
+ {
+  "id": "c10-3-E50",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 50",
+  "topic": "3.1 Physical properties",
+  "level": "medium",
+  "type": "written",
+  "q": "A non-metal A is an important part of all our food. It forms two oxides B and C. B is poisonous and C causes global warming. (a) Identify A, B and C. (b) To which group of the periodic table does A belong?",
+  "answer": "(a) A is carbon (C). B is carbon monoxide (CO), which is poisonous. C is carbon dioxide (CO₂), which causes global warming.\n(b) Carbon belongs to group 14 of the periodic table.",
+  "marks": 2,
+  "keywords": [
+   "A carbon",
+   "B carbon monoxide / CO",
+   "C carbon dioxide / CO₂",
+   "group 14"
+  ],
+  "explain": "Carbon is present in all food; its oxides are CO and CO₂."
+ },
+ {
+  "id": "c10-3-E51",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 51",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "type": "written",
+  "q": "Name two metals that are good conductors of heat and two metals that are poor conductors of heat.",
+  "answer": "Good conductors of heat: silver and copper (silver and copper are the best conductors of heat).\nPoor conductors of heat: lead and mercury.",
+  "marks": 2,
+  "keywords": [
+   "silver",
+   "copper",
+   "lead",
+   "mercury"
+  ],
+  "explain": "Ag and Cu are the best conductors; Pb and Hg are comparatively poor conductors of heat."
+ },
+ {
+  "id": "c10-3-E52",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 52",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "type": "written",
+  "q": "Name one metal and one non-metal that are liquids at room temperature. Also name two metals whose melting points are below 310 K.",
+  "answer": "Liquid metal: mercury (Hg). Liquid non-metal: bromine (Br₂).\nMetals melting below 310 K: gallium (Ga) and caesium (Cs). They melt if kept on the palm.",
+  "marks": 2,
+  "keywords": [
+   "mercury",
+   "bromine",
+   "gallium",
+   "caesium"
+  ],
+  "explain": "Hg and Br are liquids; Ga and Cs melt near body temperature."
+ },
+ {
+  "id": "c10-3-E53",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 53",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "hard",
+  "time": 60,
+  "type": "written",
+  "q": "An element A reacts with water to form a compound B, which is used for whitewashing. On heating, B forms an oxide C, which gives back B when treated with water. Identify A, B and C and write the equations for the reactions involved.",
+  "answer": "A is calcium (Ca), B is calcium hydroxide, Ca(OH)₂ (slaked lime, used for whitewashing), and C is calcium oxide, CaO (quicklime).\nCa + 2H₂O → Ca(OH)₂ + H₂\nCa(OH)₂ → CaO + H₂O (on heating)\nCaO + H₂O → Ca(OH)₂",
+  "marks": 3,
+  "keywords": [
+   "A calcium",
+   "B Ca(OH)₂ / slaked lime",
+   "C CaO / quicklime",
+   "Ca + 2H₂O → Ca(OH)₂ + H₂",
+   "CaO + H₂O → Ca(OH)₂"
+  ],
+  "explain": "Whitewashing uses slaked lime; heating gives quicklime, which forms slaked lime again with water."
+ },
+ {
+  "id": "c10-3-E54",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 54",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "hard",
+  "time": 60,
+  "type": "written",
+  "q": "An alkali metal A reacts with water to form a compound B of molar mass 40 g/mol. B dissolves Al₂O₃ to form a soluble compound C. Identify A, B and C and write the equation for the reaction of B with Al₂O₃.",
+  "answer": "A is sodium (Na). B is sodium hydroxide, NaOH (molar mass 23 + 16 + 1 = 40 g/mol): 2Na + 2H₂O → 2NaOH + H₂\nC is sodium aluminate, NaAlO₂: Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O\nThis shows that Al₂O₃ is amphoteric.",
+  "marks": 3,
+  "keywords": [
+   "A sodium",
+   "B NaOH",
+   "C sodium aluminate / NaAlO₂",
+   "Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O"
+  ],
+  "explain": "Molar mass 40 points to NaOH; Al₂O₃ dissolves in it as it is amphoteric."
+ },
+ {
+  "id": "c10-3-E55",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 55",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "time": 60,
+  "type": "written",
+  "q": "Write the balanced equations involved in the extraction of zinc from its ores by (a) roasting (b) calcination. How is the oxide then converted to zinc?",
+  "answer": "(a) Roasting (zinc blende, ZnS, heated strongly in excess air): 2ZnS + 3O₂ → 2ZnO + 2SO₂\n(b) Calcination (calamine, ZnCO₃, heated strongly in limited air): ZnCO₃ → ZnO + CO₂\nThe zinc oxide is then reduced with carbon: ZnO + C → Zn + CO",
+  "marks": 3,
+  "keywords": [
+   "2ZnS + 3O₂ → 2ZnO + 2SO₂",
+   "ZnCO₃ → ZnO + CO₂",
+   "excess air / limited air",
+   "ZnO + C → Zn + CO"
+  ],
+  "explain": "Roasting is for sulphides, calcination for carbonates; both give ZnO."
+ },
+ {
+  "id": "c10-3-E56",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 56",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "type": "written",
+  "q": "A metal M does not give hydrogen with acids but reacts with oxygen on heating to form a black compound. Identify M and the black compound, and write the equation.",
+  "answer": "M is copper (Cu); it is below hydrogen in the reactivity series, so it does not give hydrogen with dilute acids.\nOn heating in air, copper forms black copper(II) oxide: 2Cu + O₂ → 2CuO",
+  "marks": 2,
+  "keywords": [
+   "copper / Cu",
+   "copper oxide / CuO",
+   "black",
+   "2Cu + O₂ → 2CuO"
+  ],
+  "explain": "Copper is less reactive than hydrogen; on heating it forms black CuO."
+ },
+ {
+  "id": "c10-3-E57",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 57",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "An element A forms an oxide A₂O₃ that is acidic in nature. Is A a metal or a non-metal? Give a reason.",
+  "answer": "A is a non-metal, because non-metals form acidic oxides, while metal oxides are generally basic (or amphoteric).",
+  "marks": 1,
+  "keywords": [
+   "non-metal",
+   "acidic oxide",
+   "metal oxides basic"
+  ],
+  "explain": "Acidic oxides come from non-metals."
+ },
+ {
+  "id": "c10-3-E58",
+  "group": "Exemplar Short answer",
+  "qno": "Exemplar Q 58",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "time": 60,
+  "type": "written",
+  "q": "A solution of copper sulphate was kept in an iron pot. After a few days, holes appeared in the pot. Explain why, with an equation.",
+  "answer": "Iron is more reactive than copper, so iron displaces copper from the copper sulphate solution: Fe + CuSO₄ → FeSO₄ + Cu\nThe iron of the pot goes into the solution as iron sulphate. As iron is used up, holes appear in the pot. The blue solution also slowly turns green.",
+  "marks": 2,
+  "keywords": [
+   "iron more reactive than copper",
+   "displacement",
+   "Fe + CuSO₄ → FeSO₄ + Cu",
+   "iron dissolves as FeSO₄"
+  ],
+  "explain": "A more reactive metal displaces a less reactive metal from its salt solution."
+ },
+ {
+  "id": "c10-3-E59",
+  "group": "Exemplar Long answer",
+  "qno": "Exemplar Q 59",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "hard",
+  "time": 60,
+  "type": "written",
+  "q": "Nitrogen is a non-metal. Balance the following equations involving nitrogen and its compounds, and state the group of the periodic table to which nitrogen belongs.\n(a) N₂ + H₂ → NH₃\n(b) N₂ + O₂ → NO₂\n(c) NO₂ + H₂O + O₂ → HNO₃",
+  "answer": "(a) N₂ + 3H₂ → 2NH₃ (ammonia)\n(b) N₂ + 2O₂ → 2NO₂ (nitrogen dioxide)\n(c) 4NO₂ + 2H₂O + O₂ → 4HNO₃ (nitric acid)\nNitrogen has 5 valence electrons (configuration 2,5), so it belongs to group 15.",
+  "marks": 5,
+  "keywords": [
+   "N₂ + 3H₂ → 2NH₃",
+   "N₂ + 2O₂ → 2NO₂",
+   "4NO₂ + 2H₂O + O₂ → 4HNO₃",
+   "group 15"
+  ],
+  "explain": "Balance atom by atom; nitrogen (2,5) is in group 15."
+ },
+ {
+  "id": "c10-3-E60",
+  "group": "Exemplar Long answer",
+  "qno": "Exemplar Q 60",
+  "topic": "3.4 Occurrence of metals",
+  "level": "hard",
+  "time": 60,
+  "type": "written",
+  "q": "Give the steps involved in extracting metals of (a) low reactivity and (b) medium reactivity from their sulphide ores. Take HgS and ZnS as examples and write the equations.",
+  "answer": "First, the ore is concentrated (enriched) to remove gangue.\n(a) Low reactivity metal, mercury from cinnabar (HgS):\n1. The ore is heated in air (roasted): 2HgS + 3O₂ → 2HgO + 2SO₂\n2. On further heating, the oxide is reduced to the metal: 2HgO → 2Hg + O₂\n(b) Medium reactivity metal, zinc from zinc blende (ZnS):\n1. Roasting: the ore is heated strongly in excess air to form the oxide: 2ZnS + 3O₂ → 2ZnO + 2SO₂\n2. Reduction: the oxide is reduced with carbon: ZnO + C → Zn + CO\n3. The metal may then be refined, e.g. by electrolytic refining.",
+  "marks": 5,
+  "keywords": [
+   "concentration / enrichment",
+   "2HgS + 3O₂ → 2HgO + 2SO₂",
+   "2HgO → 2Hg + O₂",
+   "roasting 2ZnS + 3O₂ → 2ZnO + 2SO₂",
+   "ZnO + C → Zn + CO"
+  ],
+  "explain": "Low-reactivity oxides decompose on heating; medium-reactivity oxides need carbon."
+ },
+ {
+  "id": "c10-3-E61",
+  "group": "Exemplar Long answer",
+  "qno": "Exemplar Q 61",
+  "topic": "3.4 Occurrence of metals",
+  "level": "hard",
+  "type": "written",
+  "q": "Explain the following:\n(a) Aluminium loses its reactivity when placed in nitric acid.\n(b) Carbon cannot reduce the oxides of sodium or magnesium.\n(c) NaCl does not conduct electricity in the solid state, but conducts in aqueous solution and in the molten state.\n(d) Iron articles are galvanised.\n(e) Metals like Na, K, Ca and Mg are never found free in nature.",
+  "answer": "(a) Nitric acid is a strong oxidising agent. It forms a thin protective layer of aluminium oxide on the surface, which stops further reaction.\n(b) Sodium and magnesium have more affinity for oxygen than carbon has, so carbon cannot remove oxygen from their oxides. These metals are obtained by electrolysis of their molten chlorides.\n(c) In solid NaCl, the Na⁺ and Cl⁻ ions are held in fixed positions by strong forces and cannot move. In solution or in the molten state, the ions are free to move and carry current.\n(d) Iron rusts in moist air. Galvanising coats it with zinc, which protects it from rusting; even if the zinc coating is broken, the iron is still protected because zinc is more reactive.\n(e) These metals are very reactive (top of the reactivity series), so they are always found combined as compounds.",
+  "marks": 5,
+  "keywords": [
+   "protective oxide layer",
+   "more affinity for oxygen than carbon",
+   "ions not free in solid / free in solution",
+   "zinc coating prevents rusting",
+   "highly reactive / found combined"
+  ],
+  "explain": "Each part links a property to reactivity or to the movement of ions."
+ },
+ {
+  "id": "c10-3-E62",
+  "group": "Exemplar Long answer",
+  "qno": "Exemplar Q 62",
+  "topic": "3.4 Occurrence of metals",
+  "level": "hard",
+  "time": 60,
+  "type": "written",
+  "q": "(i) Write the equations for the following steps in the extraction of copper:\n(a) roasting of copper(I) sulphide\n(b) reduction of copper(I) oxide by copper(I) sulphide\n(c) electrolytic refining\n(ii) Describe in words a labelled set-up for the electrolytic refining of copper.",
+  "answer": "(i)(a) 2Cu₂S + 3O₂ → 2Cu₂O + 2SO₂\n(b) 2Cu₂O + Cu₂S → 6Cu + SO₂\n(c) At anode: Cu → Cu²⁺ + 2e⁻; at cathode: Cu²⁺ + 2e⁻ → Cu\n(ii) Set-up: a tank (electrolytic cell) contains acidified copper sulphate solution as the electrolyte. A thick block of impure copper is the anode, joined to the positive terminal of a battery. A thin strip of pure copper is the cathode, joined to the negative terminal. A switch is placed in the circuit. On passing current, copper dissolves from the anode and pure copper is deposited on the cathode. Insoluble impurities settle below the anode as anode mud, and soluble impurities go into the solution.\nLabels: battery, switch, anode (impure copper, +), cathode (pure copper strip, −), acidified CuSO₄ solution, anode mud.",
+  "marks": 5,
+  "keywords": [
+   "2Cu₂S + 3O₂ → 2Cu₂O + 2SO₂",
+   "2Cu₂O + Cu₂S → 6Cu + SO₂",
+   "impure copper anode (+)",
+   "pure copper cathode (−)",
+   "acidified CuSO₄",
+   "anode mud"
+  ],
+  "explain": "Copper is obtained by self-reduction and purified by electrolytic refining."
+ },
+ {
+  "id": "c10-3-E63",
+  "group": "Exemplar Long answer",
+  "qno": "Exemplar Q 63",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "hard",
+  "time": 60,
+  "type": "written",
+  "q": "Of three metals X, Y and Z, X reacts with cold water, Y with hot water and Z only with steam. Identify X, Y and Z, arrange them in increasing order of reactivity, and write the equations for their reactions with water.",
+  "answer": "X is sodium (Na), Y is magnesium (Mg) and Z is iron (Fe).\nIncreasing order of reactivity: Fe < Mg < Na (Z < Y < X)\nX: 2Na + 2H₂O → 2NaOH + H₂ (cold water)\nY: Mg + 2H₂O → Mg(OH)₂ + H₂ (hot water)\nZ: 3Fe + 4H₂O → Fe₃O₄ + 4H₂ (steam)",
+  "marks": 5,
+  "keywords": [
+   "X sodium, Y magnesium, Z iron",
+   "Fe < Mg < Na",
+   "2Na + 2H₂O → 2NaOH + H₂",
+   "Mg + 2H₂O → Mg(OH)₂ + H₂",
+   "3Fe + 4H₂O → Fe₃O₄ + 4H₂"
+  ],
+  "explain": "The more reactive the metal, the milder the conditions it needs to react with water."
+ },
+ {
+  "id": "c10-3-E64",
+  "group": "Exemplar Long answer",
+  "qno": "Exemplar Q 64",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "hard",
+  "time": 60,
+  "type": "written",
+  "q": "An element A burns with a golden-yellow flame in air. It reacts with another element B (atomic number 17) to give a product C. An aqueous solution of C, on passing electric current, gives a compound D and liberates hydrogen. Identify A, B, C and D, and write the equation for the formation of D.",
+  "answer": "A is sodium (Na), which burns with a golden-yellow flame.\nB is chlorine (Cl, atomic number 17, configuration 2,8,7).\nC is sodium chloride (NaCl): 2Na + Cl₂ → 2NaCl\nD is sodium hydroxide (NaOH), formed by electrolysis of aqueous NaCl (chlor-alkali process):\n2NaCl + 2H₂O → 2NaOH + Cl₂ + H₂",
+  "marks": 5,
+  "keywords": [
+   "A sodium",
+   "B chlorine",
+   "C NaCl",
+   "D NaOH",
+   "2NaCl + 2H₂O → 2NaOH + Cl₂ + H₂"
+  ],
+  "explain": "Golden-yellow flame means sodium; electrolysis of brine gives NaOH, Cl₂ and H₂."
+ },
+ {
+  "id": "c10-3-E65",
+  "group": "Exemplar Long answer",
+  "qno": "Exemplar Q 65",
+  "topic": "3.4 Occurrence of metals",
+  "level": "hard",
+  "time": 60,
+  "type": "written",
+  "q": "Two ores A and B were taken. On heating, ore A gives CO₂ while ore B gives SO₂. What steps will you take to convert them into metals? Explain with suitable equations (take zinc ores as an example).",
+  "answer": "Ore A gives CO₂, so it is a carbonate ore (e.g. calamine, ZnCO₃). Ore B gives SO₂, so it is a sulphide ore (e.g. zinc blende, ZnS).\n1. Concentration: both ores are first enriched to remove gangue.\n2. Ore A is calcined (heated strongly in limited air): ZnCO₃ → ZnO + CO₂\n3. Ore B is roasted (heated strongly in excess air): 2ZnS + 3O₂ → 2ZnO + 2SO₂\n4. Reduction: the oxide is reduced with carbon: ZnO + C → Zn + CO\n5. Refining: the impure metal is purified by electrolytic refining.",
+  "marks": 5,
+  "keywords": [
+   "A carbonate / calcination",
+   "B sulphide / roasting",
+   "ZnCO₃ → ZnO + CO₂",
+   "2ZnS + 3O₂ → 2ZnO + 2SO₂",
+   "ZnO + C → Zn + CO",
+   "electrolytic refining"
+  ],
+  "explain": "Carbonates are calcined and sulphides roasted to oxides, which carbon then reduces."
+ }
+]

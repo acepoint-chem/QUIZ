@@ -1,0 +1,969 @@
+[
+ {
+  "id": "c10-3-P4-01",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "define mineral, ore, gangue",
+  "q": "A sample dug out of the earth contains a zinc compound mixed with soil, sand and small stones. What are the soil, sand and stones called?",
+  "options": [
+   "Ore",
+   "Gangue",
+   "Mineral",
+   "Flux"
+  ],
+  "answer": 1,
+  "explain": "The unwanted impurities such as soil and sand that come along with an ore are called gangue. They are removed first, during enrichment of the ore.",
+  "mistakes": {
+   "0": "The ore is the whole useful zinc-bearing material, not the impurities. Tip: ore = useful part plus gangue as mined.",
+   "2": "A mineral is a naturally occurring element or compound, not the waste mixed with it. Tip: gangue is the waste.",
+   "3": "Flux is not part of the Class 10 extraction steps and is not the impurity itself. Tip: impurities in an ore = gangue."
+  }
+ },
+ {
+  "id": "c10-3-P4-02",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "every ore is a mineral but not every mineral is an ore",
+  "q": "A mineral is called an ore only when",
+  "options": [
+   "it contains oxygen in its formula",
+   "it is found deep inside the earth",
+   "a metal can be extracted from it profitably",
+   "it is free from all impurities"
+  ],
+  "answer": 2,
+  "explain": "Minerals are elements or compounds found naturally in the earth's crust. Only those minerals from which a metal can be extracted profitably are called ores.",
+  "mistakes": {
+   "0": "Many ores are sulphides or carbonates too, and an oxide mineral may still not be worth mining. Tip: the test is profitable extraction.",
+   "1": "Depth has nothing to do with the definition. Tip: ore = mineral + profitable extraction.",
+   "3": "Ores always come with gangue, so they are never free from impurities. Tip: ores need enrichment because they are impure."
+  }
+ },
+ {
+  "id": "c10-3-P4-03",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "native metals found free: Au, Ag, Pt, Cu",
+  "q": "A jeweller says, \"Some of the metals I use are dug out from the earth as the metal itself, not as a compound.\" Which pair of metals fits this description?",
+  "options": [
+   "Gold and platinum",
+   "Sodium and gold",
+   "Aluminium and silver",
+   "Zinc and platinum"
+  ],
+  "answer": 0,
+  "explain": "Metals at the bottom of the reactivity series, such as gold, silver, platinum and copper, are least reactive. They are often found in the free (native) state.",
+  "mistakes": {
+   "1": "Sodium is so reactive that it is never found free. Tip: only low-reactivity metals occur free.",
+   "2": "Aluminium is highly reactive and occurs only as compounds, even though silver can be found free. Tip: both metals must be low in the series.",
+   "3": "Zinc is a middle-reactivity metal found as oxide, sulphide or carbonate. Tip: free metals are Au, Ag, Pt, Cu."
+  }
+ },
+ {
+  "id": "c10-3-P4-04",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "metals never found free: K, Na, Ca, Mg, Al",
+  "q": "Which of these metals is never found in the free state in nature?",
+  "options": [
+   "Copper",
+   "Silver",
+   "Gold",
+   "Magnesium"
+  ],
+  "answer": 3,
+  "explain": "Metals at the top of the reactivity series (K, Na, Ca, Mg, Al) are so reactive that they are never found free. They always occur as compounds.",
+  "mistakes": {
+   "0": "Copper is low in the reactivity series and is sometimes found free. Tip: K to Al are never free.",
+   "1": "Silver is found free as well as in combined state. Tip: high reactivity means never free.",
+   "2": "Gold is the classic native metal. Tip: magnesium lies above zinc and is far more reactive."
+  }
+ },
+ {
+  "id": "c10-3-P4-05",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "cinnabar = HgS, ore of mercury",
+  "q": "Cinnabar is an ore of which metal, and what is its formula?",
+  "options": [
+   "Copper, Cu₂S",
+   "Mercury, HgS",
+   "Mercury, HgO",
+   "Zinc, ZnS"
+  ],
+  "answer": 1,
+  "explain": "Cinnabar is mercury sulphide, HgS. On heating in air it first changes to HgO, which then gives mercury on further heating.",
+  "mistakes": {
+   "0": "Cu₂S is an ore of copper, which is also obtained by heating in air, so the two are often mixed up. Tip: cinnabar → Hg.",
+   "2": "HgO is the intermediate formed on heating cinnabar, not the ore itself. Tip: cinnabar is a sulphide.",
+   "3": "ZnS is a zinc ore that is roasted, not cinnabar. Tip: cinnabar = HgS."
+  }
+ },
+ {
+  "id": "c10-3-P4-06",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "roasting = strong heating of sulphide ore in excess air",
+  "q": "Roasting is the process of",
+  "options": [
+   "heating a carbonate ore strongly in limited air",
+   "heating a sulphide ore strongly in excess air",
+   "heating an oxide with carbon",
+   "passing electric current through a molten ore"
+  ],
+  "answer": 1,
+  "explain": "Roasting means heating a sulphide ore strongly in the presence of excess air, which converts it into the oxide. Example: 2ZnS + 3O₂ → 2ZnO + 2SO₂.",
+  "mistakes": {
+   "0": "This describes calcination, the most common mix-up. Tip: Roasting – sulphide – plenty of air.",
+   "2": "Heating an oxide with carbon is reduction, which comes after roasting. Tip: roasting only makes the oxide.",
+   "3": "That is electrolysis, used for highly reactive metals. Tip: roasting is only heating in air."
+  }
+ },
+ {
+  "id": "c10-3-P4-07",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "calcination = strong heating of carbonate ore in limited air",
+  "q": "Which ore would be converted into its oxide by calcination?",
+  "options": [
+   "ZnS",
+   "HgS",
+   "ZnCO₃",
+   "Cu₂S"
+  ],
+  "answer": 2,
+  "explain": "Calcination is strong heating of a carbonate ore in limited air. ZnCO₃ → ZnO + CO₂.",
+  "mistakes": {
+   "0": "ZnS is a sulphide, so it is roasted, not calcined. Tip: carbonate → calcination.",
+   "1": "HgS is a sulphide; it is heated in air (roasting-type step). Tip: look for CO₃ in the formula.",
+   "3": "Cu₂S is a sulphide; copper is got from it by heating in air. Tip: calcination is for carbonates."
+  }
+ },
+ {
+  "id": "c10-3-P4-08",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "gas given off: SO₂ in roasting, CO₂ in calcination",
+  "q": "Which gas is released when zinc carbonate is calcined?",
+  "options": [
+   "Sulphur dioxide",
+   "Oxygen",
+   "Hydrogen",
+   "Carbon dioxide"
+  ],
+  "answer": 3,
+  "explain": "Zinc carbonate breaks down on strong heating: ZnCO₃ → ZnO + CO₂. So carbon dioxide is given off.",
+  "mistakes": {
+   "0": "Sulphur dioxide comes from roasting a sulphide, not from a carbonate. Tip: CO₃ gives CO₂.",
+   "1": "No oxygen is released; the carbonate simply decomposes. Tip: write the equation ZnCO₃ → ZnO + CO₂.",
+   "2": "Hydrogen is not present in ZnCO₃. Tip: count the elements in the formula."
+  }
+ },
+ {
+  "id": "c10-3-P4-09",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "carbon (coke) as reducing agent for oxides of middle metals",
+  "q": "Zinc oxide is heated with carbon to get zinc. Here carbon acts as",
+  "options": [
+   "a reducing agent",
+   "an oxidising agent",
+   "a catalyst",
+   "an electrolyte"
+  ],
+  "answer": 0,
+  "explain": "ZnO + C → Zn + CO. Carbon removes oxygen from zinc oxide, so it reduces ZnO and is itself oxidised to CO; that makes carbon the reducing agent.",
+  "mistakes": {
+   "1": "Carbon takes oxygen, it does not give it. Tip: the substance that removes oxygen is the reducing agent.",
+   "2": "Carbon is used up (turns into CO), so it is not a catalyst. Tip: a catalyst is unchanged at the end.",
+   "3": "There is no solution or current here. Tip: electrolytes belong to electrolysis."
+  }
+ },
+ {
+  "id": "c10-3-P4-10",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "thermite reaction: reactants, products and use (railway tracks, cracked machine parts)",
+  "q": "Workers join two broken railway track pieces using a reaction that gives molten iron. Which mixture is used?",
+  "options": [
+   "Iron oxide and carbon",
+   "Iron oxide and aluminium powder",
+   "Iron and sulphur",
+   "Zinc oxide and aluminium powder"
+  ],
+  "answer": 1,
+  "explain": "The thermite reaction is Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat. So much heat is given out that the iron formed is molten and fills the gap between the rails.",
+  "mistakes": {
+   "0": "Carbon reduction does not give enough heat on the spot to weld rails. Tip: thermite uses aluminium powder.",
+   "2": "Iron and sulphur form iron sulphide, not molten iron. Tip: we need iron oxide reduced by Al.",
+   "3": "This would give zinc, not iron, for joining iron rails. Tip: thermite = Fe₂O₃ + Al."
+  }
+ },
+ {
+  "id": "c10-3-P4-11",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "highly reactive metals obtained by electrolysis of molten chlorides",
+  "q": "Sodium, magnesium and calcium are obtained by",
+  "options": [
+   "heating their sulphides in air",
+   "reducing their oxides with carbon",
+   "electrolysis of their molten chlorides",
+   "heating their carbonates in limited air"
+  ],
+  "answer": 2,
+  "explain": "Metals high in the reactivity series are very reactive and cannot be obtained by carbon reduction. They are obtained by electrolytic reduction of their molten chlorides.",
+  "mistakes": {
+   "0": "Heating in air alone works only for low-reactivity metals like Hg and Cu. Tip: top metals need electrolysis.",
+   "1": "These metals hold oxygen more strongly than carbon does. Tip: carbon works only for middle metals.",
+   "3": "That is calcination, which only gives an oxide, not the metal. Tip: think of the final metal-forming step."
+  }
+ },
+ {
+  "id": "c10-3-P4-12",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "products at electrodes in electrolysis of molten NaCl",
+  "q": "When molten sodium chloride is electrolysed, what is formed at the cathode and at the anode?",
+  "options": [
+   "Cathode: chlorine; anode: sodium",
+   "Cathode: hydrogen; anode: chlorine",
+   "Cathode: sodium; anode: oxygen",
+   "Cathode: sodium; anode: chlorine"
+  ],
+  "answer": 3,
+  "explain": "Positive Na⁺ ions move to the negative cathode and gain electrons to form sodium. Negative Cl⁻ ions go to the positive anode and give chlorine gas.",
+  "mistakes": {
+   "0": "This swaps the electrodes. Tip: metal ions are positive, so they go to the negative cathode.",
+   "1": "Hydrogen needs water; the melt has none. Tip: molten NaCl has only Na⁺ and Cl⁻.",
+   "2": "There is no oxygen in NaCl. Tip: the anode gives the non-metal of the salt, chlorine."
+  }
+ },
+ {
+  "id": "c10-3-P4-13",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "electrolytic refining set-up: impure anode, pure strip cathode, salt solution electrolyte",
+  "q": "In the electrolytic refining of copper, the impure copper is made the",
+  "options": [
+   "cathode",
+   "anode",
+   "electrolyte",
+   "anode mud"
+  ],
+  "answer": 1,
+  "explain": "The impure metal is made the anode and a thin strip of pure copper is the cathode. Copper from the anode goes into solution and pure copper deposits on the cathode.",
+  "mistakes": {
+   "0": "The cathode is a thin strip of pure copper on which pure copper builds up. Tip: impure goes to anode.",
+   "2": "The electrolyte is acidified copper sulphate solution, not the impure metal. Tip: electrolyte = salt solution.",
+   "3": "Anode mud is the insoluble impurity that settles, not the block of copper. Tip: the block itself is the anode."
+  }
+ },
+ {
+  "id": "c10-3-P4-14",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "anode mud definition",
+  "q": "During electrolytic refining, anode mud is",
+  "options": [
+   "pure metal deposited at the cathode",
+   "soluble impurities dissolved in the electrolyte",
+   "insoluble impurities settling at the bottom below the anode",
+   "the layer of oxide formed on the anode"
+  ],
+  "answer": 2,
+  "explain": "As the impure anode dissolves, the impurities that cannot dissolve fall and settle at the bottom below the anode. This deposit is called anode mud.",
+  "mistakes": {
+   "0": "Pure metal on the cathode is the product, not mud. Tip: mud is waste that settles under the anode.",
+   "1": "Soluble impurities stay in the solution, not in the mud. Tip: anode mud = insoluble impurities.",
+   "3": "No oxide layer is formed here. Tip: the word 'mud' refers to a settled solid."
+  }
+ },
+ {
+  "id": "c10-3-P4-15",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "metals refined electrolytically (Cu, Zn, Sn, Ni, Ag, Au)",
+  "q": "Which group lists only metals that are commonly refined electrolytically?",
+  "options": [
+   "Copper, zinc, nickel",
+   "Sodium, potassium, calcium",
+   "Copper, sodium, gold",
+   "Magnesium, aluminium, sodium"
+  ],
+  "answer": 0,
+  "explain": "Copper, zinc, tin, nickel, silver and gold are refined electrolytically. Na, K, Ca, Mg are obtained by electrolysis of molten chlorides, which is extraction, not refining.",
+  "mistakes": {
+   "1": "These are extracted by electrolysis of molten chlorides, not refined with a salt solution. Tip: extraction ≠ refining.",
+   "2": "Sodium does not belong to the refining list. Tip: refining list = Cu, Zn, Sn, Ni, Ag, Au.",
+   "3": "These are extracted by electrolytic reduction, a different process. Tip: do not mix up extraction and refining."
+  }
+ },
+ {
+  "id": "c10-3-P4-16",
+  "level": "easy",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "order of steps: enrichment → conversion to oxide → reduction → refining",
+  "q": "Which is the correct order of steps for getting a pure metal of middle reactivity from its ore?",
+  "options": [
+   "Reduction → enrichment → refining → conversion to oxide",
+   "Enrichment → conversion to oxide → reduction to metal → refining",
+   "Conversion to oxide → enrichment → refining → reduction to metal",
+   "Enrichment → refining → conversion to oxide → reduction to metal"
+  ],
+  "answer": 1,
+  "explain": "The gangue is first removed (enrichment). The ore is then changed to oxide by roasting or calcination, reduced to the metal, and finally the impure metal is refined.",
+  "mistakes": {
+   "0": "Reduction cannot come first; the ore must be cleaned and converted to oxide. Tip: refining is always last.",
+   "2": "Gangue is removed first, before any chemical change. Tip: enrichment is step one.",
+   "3": "Refining is done on the metal, so it cannot come before the metal is made. Tip: refine at the end."
+  }
+ },
+ {
+  "id": "c10-3-P4-17",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "choose extraction method from position in reactivity series",
+  "q": "A metal lies between aluminium and lead in the reactivity series and occurs mainly as its sulphide. Which route is best for extracting it?",
+  "options": [
+   "Electrolysis of its molten chloride",
+   "Heating the sulphide in air alone",
+   "Roasting the sulphide, then reducing the oxide with carbon",
+   "Calcination of the sulphide, then electrolytic refining"
+  ],
+  "answer": 2,
+  "explain": "Metals in the middle (Zn, Fe, Pb) are moderately reactive. Their sulphides are roasted to oxides, and the oxides are reduced with carbon.",
+  "mistakes": {
+   "0": "Electrolysis of molten chloride is for metals above aluminium-level reactivity (Na, Mg, Ca). Tip: middle metals use carbon.",
+   "1": "Heating alone works for low-reactivity metals like Hg and Cu. Tip: middle metals need a reducing agent.",
+   "3": "Calcination is for carbonates, and refining comes only after the metal is made. Tip: sulphide → roasting."
+  }
+ },
+ {
+  "id": "c10-3-P4-18",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "complete/balance roasting equation 2ZnS + 3O₂ → 2ZnO + 2SO₂",
+  "q": "Choose the correctly balanced equation for the roasting of zinc blende (ZnS).",
+  "options": [
+   "ZnS + O₂ → ZnO + SO₂",
+   "2ZnS + 3O₂ → 2ZnO + 2SO₂",
+   "2ZnS + 2O₂ → 2ZnO + 2SO₂",
+   "ZnS + 2O₂ → ZnSO₄"
+  ],
+  "answer": 1,
+  "explain": "Left: 2 Zn, 2 S, 6 O. Right: 2 Zn, 2 S, 2 + 4 = 6 O. So 2ZnS + 3O₂ → 2ZnO + 2SO₂ is balanced.",
+  "mistakes": {
+   "0": "Oxygen is not balanced: 2 O on the left, 3 O on the right. Tip: count O atoms on both sides.",
+   "2": "Left has 4 O but right has 6 O. Tip: you need 3O₂ to give 6 O atoms.",
+   "3": "Roasting gives the oxide and SO₂ gas, not a sulphate. Tip: roasting product = metal oxide + SO₂."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P4-19",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "calcination equation ZnCO₃ → ZnO + CO₂",
+  "q": "Which equation shows calcination?",
+  "options": [
+   "2ZnS + 3O₂ → 2ZnO + 2SO₂",
+   "ZnO + C → Zn + CO",
+   "ZnCO₃ → ZnO + CO₂",
+   "2HgO → 2Hg + O₂"
+  ],
+  "answer": 2,
+  "explain": "Calcination is strong heating of a carbonate in limited air, giving the oxide and CO₂. ZnCO₃ → ZnO + CO₂ fits this.",
+  "mistakes": {
+   "0": "This is roasting of a sulphide in excess air. Tip: calcination starts with a carbonate.",
+   "1": "This is reduction of an oxide with carbon. Tip: calcination only makes the oxide.",
+   "3": "This is the decomposition of mercury oxide to get mercury, not calcination. Tip: look for CO₃ on the left."
+  }
+ },
+ {
+  "id": "c10-3-P4-20",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "mercury from cinnabar: two-step heating equations",
+  "q": "Mercury is obtained from cinnabar only by heating. Which pair of equations shows the two steps correctly?",
+  "options": [
+   "HgS → Hg + S; then 2Hg + O₂ → 2HgO",
+   "HgS + C → Hg + CS; then HgO + C → Hg + CO",
+   "HgCO₃ → HgO + CO₂; then HgO + C → Hg + CO",
+   "2HgS + 3O₂ → 2HgO + 2SO₂; then 2HgO → 2Hg + O₂"
+  ],
+  "answer": 3,
+  "explain": "Cinnabar is first heated in air to form HgO and SO₂. On further heating, HgO breaks down to mercury and oxygen, so no reducing agent is needed.",
+  "mistakes": {
+   "0": "The second step makes HgO from Hg, which is the reverse of extraction. Tip: the final step must give Hg.",
+   "1": "Mercury is low in reactivity and needs no carbon. Tip: heat alone is enough for Hg.",
+   "2": "Cinnabar is HgS, not a carbonate. Tip: cinnabar = sulphide."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P4-21",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "copper from Cu₂S: 2Cu₂S + 3O₂ → 2Cu₂O + 2SO₂; 2Cu₂O + Cu₂S → 6Cu + SO₂",
+  "q": "Copper is obtained from Cu₂S by heating in air. Fill in the blank: 2Cu₂O + Cu₂S → ____ + SO₂",
+  "options": [
+   "6Cu",
+   "4Cu",
+   "3Cu₂O",
+   "2CuO"
+  ],
+  "answer": 0,
+  "explain": "Left side has 4 + 2 = 6 Cu atoms, 1 S and 2 O. The right side must give 6Cu + SO₂, which balances S and O as well.",
+  "mistakes": {
+   "1": "4 Cu leaves two copper atoms unaccounted for. Tip: count Cu in both Cu₂O and Cu₂S.",
+   "2": "Cu₂O is a reactant here; the step is meant to give the metal. Tip: final product is copper.",
+   "3": "CuO is not formed in this step, and it would not balance. Tip: this step gives free copper."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P4-22",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "ZnO + C → Zn + CO: identify substance oxidised/reduced",
+  "q": "In the reaction ZnO + C → Zn + CO, which statement is correct?",
+  "options": [
+   "ZnO is oxidised and C is reduced",
+   "ZnO is reduced and C is oxidised",
+   "Both ZnO and C are reduced",
+   "Neither is oxidised; it is only a decomposition"
+  ],
+  "answer": 1,
+  "explain": "ZnO loses oxygen to become Zn, so it is reduced. Carbon gains oxygen to become CO, so it is oxidised.",
+  "mistakes": {
+   "0": "This reverses the roles. Tip: loss of oxygen = reduction.",
+   "2": "In a redox reaction one substance is oxidised while the other is reduced. Tip: carbon gains oxygen.",
+   "3": "Two reactants combine and exchange oxygen; this is a redox reaction. Tip: decomposition has one reactant."
+  }
+ },
+ {
+  "id": "c10-3-P4-23",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "thermite/MnO₂ + Al as displacement and redox; balancing 3MnO₂ + 4Al",
+  "q": "Manganese is obtained by heating MnO₂ with aluminium powder. What are the coefficients in the balanced equation ___MnO₂ + ___Al → ___Mn + ___Al₂O₃?",
+  "options": [
+   "1, 2, 1, 1",
+   "2, 3, 2, 1",
+   "3, 4, 3, 2",
+   "3, 2, 3, 1"
+  ],
+  "answer": 2,
+  "explain": "3MnO₂ has 6 O, which need 2Al₂O₃ (6 O), which needs 4 Al. So 3MnO₂ + 4Al → 3Mn + 2Al₂O₃.",
+  "mistakes": {
+   "0": "This gives 2 O on the left but 3 O on the right. Tip: balance O first using Al₂O₃.",
+   "1": "Left has 4 O, right has 3 O. Tip: O must be a multiple of both 2 and 3, i.e. 6.",
+   "3": "O is 6 on the left but only 3 on the right. Tip: 6 O needs two Al₂O₃."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P4-24",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "why carbon cannot reduce oxides of Na, Mg, Ca, Al",
+  "q": "Why can aluminium oxide not be reduced to aluminium by heating with carbon?",
+  "options": [
+   "Aluminium oxide is amphoteric",
+   "Aluminium has a greater affinity for oxygen than carbon has",
+   "Carbon reacts with aluminium to form a carbonate",
+   "Aluminium oxide melts before carbon can react"
+  ],
+  "answer": 1,
+  "explain": "Highly reactive metals hold oxygen more strongly than carbon does. So carbon cannot take oxygen away from Al₂O₃, and electrolytic reduction is used.",
+  "mistakes": {
+   "0": "Being amphoteric is true but is not the reason carbon fails. Tip: think about who holds oxygen more strongly.",
+   "2": "A metal and carbon do not form a carbonate. Tip: carbonates contain CO₃²⁻ ions.",
+   "3": "Melting is not the issue; the metal's grip on oxygen is. Tip: affinity for oxygen decides reduction."
+  }
+ },
+ {
+  "id": "c10-3-P4-25",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "why melting is needed before electrolysis (ions must be free to move)",
+  "q": "Solid sodium chloride does not give sodium when current is passed, but molten sodium chloride does. Why?",
+  "options": [
+   "Solid NaCl has no ions",
+   "In the molten state the ions are free to move to the electrodes",
+   "Heat alone breaks NaCl into sodium and chlorine",
+   "Molten NaCl contains free sodium atoms"
+  ],
+  "answer": 1,
+  "explain": "NaCl is ionic, but in the solid its ions are held firmly in place. On melting, Na⁺ and Cl⁻ can move to the cathode and anode, so current flows and sodium forms.",
+  "mistakes": {
+   "0": "Solid NaCl is made of ions; they just cannot move. Tip: ionic solids have fixed ions.",
+   "2": "Heating NaCl does not split it into its elements; electricity does. Tip: it is electrolysis, not decomposition by heat.",
+   "3": "The melt contains Na⁺ ions, not Na atoms. Tip: atoms form only at the cathode."
+  }
+ },
+ {
+  "id": "c10-3-P4-26",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "electrode half-reactions Na⁺ + e⁻ → Na, 2Cl⁻ → Cl₂ + 2e⁻",
+  "q": "Which reaction takes place at the anode during electrolysis of molten sodium chloride?",
+  "options": [
+   "Na⁺ + e⁻ → Na",
+   "Na → Na⁺ + e⁻",
+   "2Cl⁻ → Cl₂ + 2e⁻",
+   "Cl₂ + 2e⁻ → 2Cl⁻"
+  ],
+  "answer": 2,
+  "explain": "Cl⁻ ions move to the positive anode and lose electrons to form chlorine gas: 2Cl⁻ → Cl₂ + 2e⁻.",
+  "mistakes": {
+   "0": "This happens at the cathode, where sodium is formed. Tip: anode gives the non-metal gas.",
+   "1": "Sodium atoms are not present to begin with in the melt. Tip: start from the ions in NaCl.",
+   "3": "This is the reverse; chlorine is produced, not used up. Tip: Cl⁻ loses electrons at the anode."
+  }
+ },
+ {
+  "id": "c10-3-P4-27",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "changes at anode and cathode during refining (masses)",
+  "q": "A copper refining cell is run for a few hours. What happens to the two electrodes?",
+  "options": [
+   "Both anode and cathode become thicker",
+   "The anode becomes thinner and the cathode becomes thicker",
+   "The anode becomes thicker and the cathode becomes thinner",
+   "Both electrodes stay the same; only the solution changes"
+  ],
+  "answer": 1,
+  "explain": "Copper from the impure anode dissolves into the solution, so the anode gets thinner. An equal amount of pure copper is deposited on the cathode, so it gets thicker.",
+  "mistakes": {
+   "0": "The anode loses copper; it cannot grow. Tip: anode dissolves, cathode grows.",
+   "2": "This swaps the electrodes. Tip: pure metal builds up on the cathode.",
+   "3": "Copper is moved from anode to cathode, so both change. Tip: follow where the copper goes."
+  }
+ },
+ {
+  "id": "c10-3-P4-28",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "fate of soluble vs insoluble impurities in refining",
+  "q": "During electrolytic refining of a metal, what happens to its impurities?",
+  "options": [
+   "Soluble ones go into the solution; insoluble ones settle as anode mud",
+   "All impurities deposit on the cathode with the metal",
+   "Soluble ones settle as anode mud; insoluble ones go into the solution",
+   "All impurities escape as gases at the anode"
+  ],
+  "answer": 0,
+  "explain": "Soluble impurities pass into the electrolyte, while insoluble ones fall below the anode as anode mud. Only pure metal deposits on the cathode.",
+  "mistakes": {
+   "1": "Then the cathode metal would not be pure, defeating the purpose. Tip: only pure metal reaches the cathode.",
+   "2": "This swaps the two. Tip: what cannot dissolve must settle.",
+   "3": "Impurities are not released as gases in refining. Tip: they either dissolve or settle."
+  }
+ },
+ {
+  "id": "c10-3-P4-29",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "why ore is converted to oxide before reduction",
+  "q": "Sulphide and carbonate ores of zinc are first changed into zinc oxide before reduction. Why?",
+  "options": [
+   "Zinc oxide is a gas and is easy to collect",
+   "It is easier to obtain a metal from its oxide than from its sulphide or carbonate",
+   "Carbon cannot react with any metal oxide",
+   "The oxide contains more zinc than the metal itself"
+  ],
+  "answer": 1,
+  "explain": "It is easier to obtain a metal from its oxide than from its sulphide or carbonate. So the ore is first roasted or calcined to the oxide, which is then reduced with carbon.",
+  "mistakes": {
+   "0": "ZnO is a solid. Tip: the reason is ease of reduction.",
+   "2": "Carbon does reduce oxides of middle metals such as ZnO. Tip: ZnO + C → Zn + CO.",
+   "3": "A compound cannot contain more metal than the pure metal. Tip: the oxide is a step towards the metal."
+  }
+ },
+ {
+  "id": "c10-3-P4-30",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "identify process from a given equation",
+  "q": "Match the equation to the process: 2Cu₂S + 3O₂ → 2Cu₂O + 2SO₂",
+  "options": [
+   "Calcination",
+   "Electrolytic refining",
+   "Thermite reaction",
+   "Heating a sulphide ore in air (roasting)"
+  ],
+  "answer": 3,
+  "explain": "A sulphide ore is heated in air and changes to the oxide, giving SO₂. This is the roasting type step used in getting copper from Cu₂S.",
+  "mistakes": {
+   "0": "Calcination is for carbonates and gives CO₂. Tip: SO₂ in the products means a sulphide was heated in air.",
+   "1": "Refining uses electricity and a salt solution, not oxygen. Tip: refining comes after the metal is made.",
+   "2": "Thermite needs aluminium powder and a metal oxide. Tip: no Al here."
+  }
+ },
+ {
+  "id": "c10-3-P4-31",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "why low-reactivity metals are obtained by heating alone",
+  "q": "Why is mercury obtained by just heating its ore, while zinc needs carbon?",
+  "options": [
+   "Mercury is very low in the reactivity series, so its oxide breaks down to the metal on heating",
+   "Mercury is a liquid, so it cannot react with carbon",
+   "Mercury ores contain no oxygen at any stage",
+   "Zinc ores are always sulphides while mercury ores are always oxides"
+  ],
+  "answer": 0,
+  "explain": "Mercury is low in the reactivity series, so its oxide is unstable and decomposes on heating: 2HgO → 2Hg + O₂. Zinc is more reactive, and its oxide needs a reducing agent like carbon.",
+  "mistakes": {
+   "1": "Being a liquid is not why heating works; HgO is a solid. Tip: the reason is low reactivity.",
+   "2": "HgO is formed in the process, so oxygen is involved. Tip: HgS → HgO → Hg.",
+   "3": "Cinnabar, the mercury ore, is a sulphide, and zinc occurs as carbonate too. Tip: check the formula HgS."
+  }
+ },
+ {
+  "id": "c10-3-P4-32",
+  "level": "medium",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "why thermite gives molten iron and suits welding",
+  "q": "Why is the thermite reaction useful for joining cracked machine parts made of iron?",
+  "options": [
+   "It needs no heat to start",
+   "It gives so much heat that the iron formed is molten",
+   "It makes iron rust-proof",
+   "Aluminium oxide formed is a strong glue"
+  ],
+  "answer": 1,
+  "explain": "Fe₂O₃ + 2Al → 2Fe + Al₂O₃ is highly exothermic. The iron produced is in the molten state and fills the crack, joining the parts.",
+  "mistakes": {
+   "0": "The mixture must be ignited first; it is the heat given out that matters. Tip: focus on the heat released.",
+   "2": "Thermite has nothing to do with preventing rust. Tip: the use comes from molten iron.",
+   "3": "Al₂O₃ is a by-product, not the joining material. Tip: molten iron does the joining."
+  }
+ },
+ {
+  "id": "c10-3-P4-33",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "A/B/C puzzle from ore heating gases and products",
+  "q": "Ore A of a metal is heated strongly in plenty of air and gives a white solid B and a gas C with a choking smell that turns moist blue litmus red. B is then heated with coke to give the metal, which reacts with steam but not with cold water. Identify A, B and C.",
+  "options": [
+   "A = ZnCO₃, B = ZnO, C = CO₂",
+   "A = ZnS, B = ZnO, C = SO₂",
+   "A = HgS, B = HgO, C = SO₂",
+   "A = Cu₂S, B = Cu₂O, C = SO₂"
+  ],
+  "answer": 1,
+  "explain": "A choking, acidic gas from heating in excess air is SO₂, so A is a sulphide being roasted. Reduction with coke and reaction with steam only point to zinc: 2ZnS + 3O₂ → 2ZnO + 2SO₂, then ZnO + C → Zn + CO.",
+  "mistakes": {
+   "0": "CO₂ is odourless and comes from calcination, not from heating in plenty of air. Tip: choking smell = SO₂.",
+   "2": "Mercury needs no coke and does not react with steam. Tip: HgO gives Hg by heating alone.",
+   "3": "Copper does not react with steam, and Cu₂O is reduced by Cu₂S, not coke. Tip: match every clue."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P4-34",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "full flow chart for zinc from ZnS vs ZnCO₃",
+  "q": "Two students extract zinc. Riya starts with zinc blende (ZnS); Arjun starts with calamine (ZnCO₃). Which statement about their routes is correct?",
+  "options": [
+   "Both roast their ores in excess air and get SO₂",
+   "Riya calcines and Arjun roasts; both then use carbon",
+   "Riya roasts and gets SO₂; Arjun calcines and gets CO₂; both then reduce ZnO with carbon",
+   "Riya needs electrolysis but Arjun needs only carbon"
+  ],
+  "answer": 2,
+  "explain": "A sulphide is roasted (2ZnS + 3O₂ → 2ZnO + 2SO₂) and a carbonate is calcined (ZnCO₃ → ZnO + CO₂). Both give ZnO, which is reduced by carbon: ZnO + C → Zn + CO.",
+  "mistakes": {
+   "0": "Calamine has no sulphur, so it cannot give SO₂. Tip: carbonate → calcination → CO₂.",
+   "1": "This swaps roasting and calcination. Tip: Roasting – sulphide; calcination – carbonate.",
+   "3": "Zinc is a middle metal whatever the ore is. Tip: the metal decides the reduction method, not the ore type."
+  }
+ },
+ {
+  "id": "c10-3-P4-35",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "assertion–reason on electrolysis of Al/Na compounds",
+  "q": "Assertion (A): Sodium is obtained by electrolysis of molten sodium chloride and not by heating sodium oxide with carbon.\nReason (R): Sodium has a greater affinity for oxygen than carbon has.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": 0,
+  "explain": "Sodium holds oxygen more strongly than carbon, so carbon cannot reduce Na₂O. That is exactly why sodium is extracted by electrolysis of molten NaCl, so R explains A.",
+  "mistakes": {
+   "1": "R is the actual reason carbon reduction fails. Tip: ask 'why not carbon?' – R answers it.",
+   "2": "R is a correct fact from NCERT about highly reactive metals. Tip: Na is above carbon in affinity for oxygen.",
+   "3": "A is true; sodium is made by electrolysis of molten NaCl. Tip: top metals → electrolysis."
+  }
+ },
+ {
+  "id": "c10-3-P4-36",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "assertion–reason on calcination/roasting conditions",
+  "q": "Assertion (A): Zinc carbonate is converted into zinc oxide by calcination.\nReason (R): Calcination is done by heating the ore strongly in excess air.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": 2,
+  "explain": "ZnCO₃ → ZnO + CO₂ is calcination, so A is true. But calcination is done in limited air; heating in excess air is roasting, so R is false.",
+  "mistakes": {
+   "0": "R describes roasting, not calcination. Tip: calcination – limited air.",
+   "1": "R is false, so it cannot be 'both true'. Tip: check each statement separately first.",
+   "3": "A is correct: carbonates are calcined. Tip: R is the one with the swapped condition."
+  }
+ },
+ {
+  "id": "c10-3-P4-37",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "assertion–reason on refining electrodes",
+  "q": "Assertion (A): In electrolytic refining of copper, the cathode gets heavier as the process goes on.\nReason (R): The impure copper is made the cathode so that impurities can fall off it.",
+  "options": [
+   "Both A and R are true, and R is the correct explanation of A.",
+   "Both A and R are true, but R is not the correct explanation of A.",
+   "A is true, but R is false.",
+   "A is false, but R is true."
+  ],
+  "answer": 2,
+  "explain": "Pure copper deposits on the cathode, so it gets heavier; A is true. The impure copper is the anode, not the cathode, and impurities settle below the anode, so R is false.",
+  "mistakes": {
+   "0": "R wrongly puts the impure metal at the cathode. Tip: impure = anode.",
+   "1": "R is false, so 'both true' cannot be right. Tip: anode mud forms under the anode.",
+   "3": "A is true: pure metal builds up on the cathode. Tip: cathode grows, anode thins."
+  }
+ },
+ {
+  "id": "c10-3-P4-38",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "statement combinations on electrolytic refining",
+  "q": "Which of the following statements about electrolytic refining of copper are correct?\n(i) A thick block of impure copper is the anode.\n(ii) The electrolyte is acidified copper sulphate solution.\n(iii) Pure copper from the solution deposits on the anode.\n(iv) Insoluble impurities collect below the anode.",
+  "options": [
+   "(i) and (iii) only",
+   "(ii) and (iii) only",
+   "(i), (ii) and (iv)",
+   "(i), (iii) and (iv)"
+  ],
+  "answer": 2,
+  "explain": "Impure copper is the anode, the electrolyte is acidified CuSO₄, and insoluble impurities settle as anode mud. Pure copper deposits on the cathode, so (iii) is wrong.",
+  "mistakes": {
+   "0": "Statement (iii) is false, as pure copper goes to the cathode. Tip: anode dissolves, cathode receives.",
+   "1": "(iii) is false and (i) is true. Tip: check where pure metal collects.",
+   "3": "It includes the false (iii) and leaves out the true (ii). Tip: electrolyte is a salt of the same metal."
+  }
+ },
+ {
+  "id": "c10-3-P4-39",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "statement combinations on thermite reaction",
+  "q": "Consider the reaction Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat.\n(i) Aluminium is oxidised.\n(ii) It is a displacement reaction.\n(iii) Iron oxide acts as the reducing agent.\n(iv) The iron formed is in the molten state.\nWhich statements are correct?",
+  "options": [
+   "(i), (ii) and (iv)",
+   "(i) and (iii) only",
+   "(ii), (iii) and (iv)",
+   "(iii) and (iv) only"
+  ],
+  "answer": 0,
+  "explain": "Al gains oxygen (oxidised) and displaces iron from its oxide, and so much heat is released that iron is molten. Fe₂O₃ loses oxygen, so it is reduced; it is the oxidising agent, and Al is the reducing agent.",
+  "mistakes": {
+   "1": "(iii) is wrong and (ii), (iv) are missed. Tip: the substance that is reduced is the oxidising agent.",
+   "2": "(iii) is false: aluminium, not Fe₂O₃, is the reducing agent. Tip: reducing agent takes oxygen.",
+   "3": "(iii) is false and it misses (i) and (ii). Tip: Al is more reactive, so it pulls oxygen from Fe₂O₃."
+  }
+ },
+ {
+  "id": "c10-3-P4-40",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "match metals with extraction method",
+  "q": "Match each metal with the method usually used to extract it.\nMetals: P – calcium, Q – lead, R – mercury\nMethods: 1 – reduction of oxide with carbon, 2 – heating the ore in air alone, 3 – electrolysis of molten chloride",
+  "options": [
+   "P–1, Q–3, R–2",
+   "P–3, Q–1, R–2",
+   "P–3, Q–2, R–1",
+   "P–2, Q–1, R–3"
+  ],
+  "answer": 1,
+  "explain": "Calcium is highly reactive, so it is got by electrolysis of molten CaCl₂. Lead is a middle metal, reduced from its oxide by carbon. Mercury is low in reactivity and is got from HgS by heating alone.",
+  "mistakes": {
+   "0": "Calcium cannot be obtained by carbon reduction. Tip: K to Al need electrolysis.",
+   "2": "This swaps lead and mercury. Tip: Hg needs no carbon; Pb does.",
+   "3": "Calcium is never obtained by just heating in air. Tip: place each metal in the reactivity series first."
+  }
+ },
+ {
+  "id": "c10-3-P4-41",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "electron bookkeeping in electrolysis of molten MgCl₂/CaCl₂",
+  "q": "In the electrolysis of molten magnesium chloride, which pair of electrode reactions is correct?",
+  "options": [
+   "Cathode: Mg²⁺ + 2e⁻ → Mg; Anode: 2Cl⁻ → Cl₂ + 2e⁻",
+   "Cathode: Mg²⁺ + e⁻ → Mg; Anode: Cl⁻ → Cl₂ + e⁻",
+   "Cathode: 2Cl⁻ → Cl₂ + 2e⁻; Anode: Mg²⁺ + 2e⁻ → Mg",
+   "Cathode: Mg → Mg²⁺ + 2e⁻; Anode: Cl₂ + 2e⁻ → 2Cl⁻"
+  ],
+  "answer": 0,
+  "explain": "Mg²⁺ needs two electrons to become an Mg atom, and this happens at the cathode. At the anode two Cl⁻ ions lose one electron each to form one Cl₂ molecule.",
+  "mistakes": {
+   "1": "Mg²⁺ carries two positive charges, so one electron is not enough, and one Cl⁻ cannot form Cl₂. Tip: balance atoms and charge.",
+   "2": "Electrodes are swapped. Tip: metal forms at the cathode.",
+   "3": "These are reverse reactions; metal is produced, not used. Tip: the melt contains ions, not atoms."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P4-42",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "electronic configuration → reactivity → extraction method",
+  "q": "Element X has electronic configuration 2,8,2. Which method is suitable for obtaining X from its ore?",
+  "options": [
+   "Heating its sulphide in air alone",
+   "Reducing its oxide with carbon",
+   "Electrolysis of its molten chloride",
+   "Electrolytic refining in its salt solution"
+  ],
+  "answer": 2,
+  "explain": "2,8,2 is magnesium, a highly reactive metal near the top of the reactivity series. Such metals are obtained by electrolytic reduction of their molten chlorides.",
+  "mistakes": {
+   "0": "Heating alone works only for low-reactivity metals like Hg and Cu. Tip: identify X first – it is Mg.",
+   "1": "Mg has more affinity for oxygen than carbon. Tip: carbon works only for middle metals.",
+   "3": "Refining purifies an already extracted metal. Tip: the question asks how to obtain X."
+  },
+  "time": 60
+ },
+ {
+  "id": "c10-3-P4-43",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "identify metal from reactivity clues and its extraction route",
+  "q": "Metal M does not react with cold or hot water but reacts with steam. It does not occur free in nature, and its sulphide ore is the main source. Which steps would give M from its ore?",
+  "options": [
+   "Electrolysis of molten chloride of M",
+   "Roasting the sulphide, then heating the oxide with carbon",
+   "Heating the sulphide in air; the oxide then breaks up on heating alone",
+   "Calcining the sulphide, then electrolytic refining"
+  ],
+  "answer": 1,
+  "explain": "Reacting only with steam fits zinc or iron, which are middle metals. Their sulphide ores are roasted to oxides, which are reduced with carbon.",
+  "mistakes": {
+   "0": "Electrolysis is for metals that react with cold water like Na and Ca. Tip: steam-only metals are middle metals.",
+   "2": "Heating alone works only for Hg and Cu, which do not react with steam at all. Tip: oxides of middle metals need carbon.",
+   "3": "Sulphides are roasted, not calcined, and refining comes after reduction. Tip: check both process names."
+  }
+ },
+ {
+  "id": "c10-3-P4-44",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "oxidising/reducing roles in Cu₂O + Cu₂S reaction",
+  "q": "In the reaction 2Cu₂O + Cu₂S → 6Cu + SO₂, which statement is correct?",
+  "options": [
+   "Cu₂S acts as a reducing agent and its sulphur is oxidised to SO₂",
+   "Cu₂O acts as a reducing agent because it loses copper",
+   "Copper is oxidised in this step",
+   "Both reactants are oxidised and nothing is reduced"
+  ],
+  "answer": 0,
+  "explain": "Cu₂O loses oxygen and gives copper, so it is reduced. The sulphur of Cu₂S gains oxygen and becomes SO₂, so Cu₂S acts as the reducing agent.",
+  "mistakes": {
+   "1": "Cu₂O loses oxygen, so it is reduced; it is the oxidising agent. Tip: the substance that gets reduced is not the reducing agent.",
+   "2": "Copper compounds give free copper metal, which is reduction. Tip: follow the oxygen.",
+   "3": "Oxidation and reduction always happen together. Tip: something must lose oxygen if something gains it."
+  }
+ },
+ {
+  "id": "c10-3-P4-45",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "which oxide aluminium cannot reduce (MgO) using reactivity series",
+  "q": "Aluminium powder can reduce some metal oxides on heating, like Fe₂O₃ and MnO₂. Which oxide could aluminium NOT reduce?",
+  "options": [
+   "Copper(II) oxide",
+   "Zinc oxide",
+   "Magnesium oxide",
+   "Lead oxide"
+  ],
+  "answer": 2,
+  "explain": "A metal can remove oxygen only from the oxide of a less reactive metal. Magnesium is above aluminium in the reactivity series, so aluminium cannot displace it from MgO.",
+  "mistakes": {
+   "0": "Copper is much less reactive than Al, so Al can reduce CuO. Tip: look for a metal above Al.",
+   "1": "Zinc is below aluminium in the series. Tip: K Na Ca Mg Al Zn…",
+   "3": "Lead is well below aluminium, so its oxide can be reduced. Tip: only metals above Al resist."
+  }
+ },
+ {
+  "id": "c10-3-P4-46",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "refining of silver/zinc: choose correct anode, cathode, electrolyte",
+  "q": "A worker wants to purify a bar of impure zinc by electrolysis. Which arrangement is correct?",
+  "options": [
+   "Anode: thin strip of pure zinc; Cathode: impure zinc bar; Electrolyte: zinc sulphate solution",
+   "Anode: impure zinc bar; Cathode: thin strip of pure zinc; Electrolyte: acidified copper sulphate solution",
+   "Anode: impure zinc bar; Cathode: thin strip of pure zinc; Electrolyte: zinc sulphate solution",
+   "Anode: impure zinc bar; Cathode: thin strip of pure zinc; Electrolyte: molten zinc chloride"
+  ],
+  "answer": 2,
+  "explain": "For refining, the impure metal is the anode, a thin strip of pure metal is the cathode, and a solution of a salt of the same metal is the electrolyte. Zinc goes from the anode into the solution and pure zinc deposits on the cathode.",
+  "mistakes": {
+   "0": "Electrodes are swapped. Tip: impure metal is always the anode.",
+   "1": "Copper sulphate would deposit copper, not zinc. Tip: the electrolyte must contain ions of the metal being refined.",
+   "3": "Molten chloride is used to extract very reactive metals, not to refine. Tip: refining uses a salt solution."
+  }
+ },
+ {
+  "id": "c10-3-P4-47",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "pick the incorrect statement among mixed extraction facts",
+  "q": "Which statement is INCORRECT?",
+  "options": [
+   "All ores are minerals, but all minerals are not ores.",
+   "Metals at the bottom of the reactivity series are often found free in nature.",
+   "Aluminium is obtained by reducing aluminium oxide with carbon.",
+   "Calcination of a carbonate ore gives carbon dioxide."
+  ],
+  "answer": 2,
+  "explain": "Aluminium is highly reactive and has more affinity for oxygen than carbon, so it is obtained by electrolytic reduction of aluminium oxide. The other three statements are correct.",
+  "mistakes": {
+   "0": "This is true: only some minerals are worth extracting metal from. Tip: you need the false one.",
+   "1": "This is true: Au, Ag, Pt, Cu occur free. Tip: read the question – INCORRECT.",
+   "3": "This is true: ZnCO₃ → ZnO + CO₂. Tip: look for the method mismatch."
+  }
+ },
+ {
+  "id": "c10-3-P4-48",
+  "level": "hard",
+  "topic": "3.4 Occurrence of metals",
+  "pattern": "why native metals still need refining / Cu occurs both free and combined",
+  "q": "Which of the following statements is correct?\n(i) Copper and silver are found both in the free state and as sulphide or oxide ores.\n(ii) Copper can be obtained from Cu₂S by heating in air, without carbon.\n(iii) Metals obtained by reduction are always pure and need no refining.\n(iv) Gold is often found free because it is very low in the reactivity series.",
+  "options": [
+   "(i), (ii) and (iv)",
+   "(ii) and (iii) only",
+   "(i) and (iii) only",
+   "(iii) and (iv) only"
+  ],
+  "answer": 0,
+  "explain": "Cu and Ag occur free as well as combined; copper is got from Cu₂S by heating alone; and gold occurs free because it is very unreactive. Metals got by reduction are impure, so they are refined, making (iii) false.",
+  "mistakes": {
+   "1": "(iii) is false, and (i), (iv) are true. Tip: refining is the last step because the metal is impure.",
+   "2": "(iii) is false. Tip: reduction gives impure metal.",
+   "3": "(iii) is false, and (i), (ii) are left out. Tip: check every statement one by one."
+  }
+ }
+]

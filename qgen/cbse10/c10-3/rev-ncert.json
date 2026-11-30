@@ -1,0 +1,592 @@
+[
+ {
+  "id": "c10-3-N01",
+  "group": "Intext",
+  "qno": "Intext set 1 Q1",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "type": "written",
+  "q": "Name one metal that fits each description:\n(i) it is a liquid at room temperature\n(ii) it is soft enough to be cut with a knife\n(iii) it conducts heat better than any other metal\n(iv) it conducts heat poorly",
+  "answer": "(i) Mercury.\n(ii) Sodium (or potassium).\n(iii) Silver (copper comes next).\n(iv) Lead (mercury is also a poor conductor of heat).",
+  "marks": 2,
+  "keywords": [
+   "mercury",
+   "sodium / potassium",
+   "silver",
+   "lead / mercury"
+  ],
+  "explain": "Metals usually are hard solids and good conductors, but Hg, Na/K and Pb are NCERT's standard exceptions."
+ },
+ {
+  "id": "c10-3-N02",
+  "group": "Intext",
+  "qno": "Intext set 1 Q2",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "type": "written",
+  "q": "Explain what is meant by the terms (a) malleable and (b) ductile.",
+  "answer": "(a) Malleable: a metal is malleable if it can be beaten (hammered) into thin sheets without breaking. Gold and silver are the most malleable metals.\n(b) Ductile: a metal is ductile if it can be drawn (pulled) into thin wires. Gold is the most ductile metal; 1 g of gold can be drawn into a wire about 2 km long.",
+  "marks": 2,
+  "keywords": [
+   "beaten into thin sheets",
+   "drawn into thin wires",
+   "gold / silver"
+  ],
+  "explain": "Malleability is about sheets, ductility is about wires."
+ },
+ {
+  "id": "c10-3-N03",
+  "group": "Intext",
+  "qno": "Intext set 2 Q1",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "Why is sodium stored by keeping it immersed in kerosene oil?",
+  "answer": "Sodium is a very reactive metal. If kept in the open, it reacts vigorously with oxygen and moisture of the air and can catch fire. To prevent this accidental fire and to stop it from reacting with air and water, sodium is kept immersed in kerosene, with which it does not react.",
+  "marks": 1,
+  "keywords": [
+   "highly reactive",
+   "reacts with oxygen / moisture of air",
+   "catches fire",
+   "does not react with kerosene"
+  ],
+  "explain": "Kerosene cuts off air and moisture from highly reactive metals like Na and K."
+ },
+ {
+  "id": "c10-3-N04",
+  "group": "Intext",
+  "qno": "Intext set 2 Q2",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "type": "written",
+  "q": "Write balanced chemical equations for the reactions of:\n(i) iron with steam\n(ii) calcium with water and potassium with water",
+  "answer": "(i) 3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)\n(ii) Ca(s) + 2H₂O(l) → Ca(OH)₂(aq) + H₂(g)\n2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g) + heat energy",
+  "marks": 3,
+  "keywords": [
+   "Fe₃O₄",
+   "4H₂",
+   "Ca(OH)₂ + H₂",
+   "2KOH + H₂",
+   "heat / exothermic"
+  ],
+  "explain": "Iron reacts only with steam and gives Fe₃O₄; Ca and K react with cold water to give hydroxides and hydrogen."
+ },
+ {
+  "id": "c10-3-N05",
+  "group": "Intext",
+  "qno": "Intext set 2 Q3",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "hard",
+  "type": "written",
+  "q": "Four metals A, B, C and D were added one by one to solutions of four salts. The results were (– means not tested):\nMetal A: FeSO₄ no reaction; CuSO₄ displacement; ZnSO₄ –; AgNO₃ –\nMetal B: FeSO₄ displacement; CuSO₄ –; ZnSO₄ no reaction; AgNO₃ –\nMetal C: FeSO₄ no reaction; CuSO₄ no reaction; ZnSO₄ no reaction; AgNO₃ displacement\nMetal D: FeSO₄ no reaction; CuSO₄ no reaction; ZnSO₄ no reaction; AgNO₃ no reaction\nUsing these results, answer:\n(a) Which of the four metals is the most reactive?\n(b) What would you see if B were added to copper(II) sulphate solution?\n(c) Arrange A, B, C and D in decreasing order of reactivity.",
+  "answer": "(a) B is the most reactive. It displaces iron from FeSO₄, so it is more reactive than iron (it lies between Zn and Fe). A cannot displace iron, C and D are even less reactive.\n(b) B is more reactive than iron, so it is also more reactive than copper. It will displace copper: the blue colour of the CuSO₄ solution will fade and a reddish-brown deposit of copper will form on B.\n(c) B > A > C > D.\nReason: A displaces Cu but not Fe (between Fe and Cu); C displaces only Ag (between Cu and Ag); D displaces none (below Ag).",
+  "marks": 3,
+  "keywords": [
+   "B most reactive",
+   "displaces iron",
+   "blue colour fades",
+   "reddish-brown copper deposited",
+   "B > A > C > D"
+  ],
+  "explain": "A metal displaces another metal from its salt solution only if it is more reactive; place each metal in the series using its yes/no results."
+ },
+ {
+  "id": "c10-3-N06",
+  "group": "Intext",
+  "qno": "Intext set 2 Q4",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "(a) Which gas is given off when dilute hydrochloric acid is added to a reactive metal?\n(b) Write the chemical equation for the reaction of iron with dilute sulphuric acid.",
+  "answer": "(a) Hydrogen gas (H₂) is evolved. It burns with a pop sound when a burning splinter is brought near.\n(b) Fe(s) + H₂SO₄(aq) → FeSO₄(aq) + H₂(g)",
+  "marks": 2,
+  "keywords": [
+   "hydrogen",
+   "pop sound",
+   "FeSO₄ + H₂"
+  ],
+  "explain": "Metals above hydrogen in the reactivity series displace hydrogen from dilute acids: metal + dilute acid → salt + H₂."
+ },
+ {
+  "id": "c10-3-N07",
+  "group": "Intext",
+  "qno": "Intext set 2 Q5",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "type": "written",
+  "q": "A piece of zinc is placed in iron(II) sulphate solution. What change would you observe? Write the chemical equation for the reaction.",
+  "answer": "Zinc is more reactive than iron, so it displaces iron from iron(II) sulphate. The pale green colour of the FeSO₄ solution fades (becomes colourless) and a greyish deposit of iron forms on the zinc.\nZn(s) + FeSO₄(aq) → ZnSO₄(aq) + Fe(s)",
+  "marks": 2,
+  "keywords": [
+   "zinc more reactive than iron",
+   "displacement",
+   "pale green colour fades / colourless",
+   "iron deposited",
+   "ZnSO₄ + Fe"
+  ],
+  "explain": "Zn lies above Fe in the reactivity series, so it pushes iron out of its salt solution."
+ },
+ {
+  "id": "c10-3-N08",
+  "group": "Intext",
+  "qno": "Intext set 3 Q1",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "hard",
+  "type": "written",
+  "q": "(i) Draw the electron-dot structures of sodium, oxygen and magnesium.\n(ii) Using electron-dot structures, show how Na₂O and MgO are formed by the transfer of electrons.\n(iii) Name the ions present in these two compounds.",
+  "answer": "Crosses (×) show the metal's electrons and dots (·) show oxygen's electrons.\n(i) Sodium (2,8,1): Na× (1 valence electron).\nOxygen (2,6): ·Ö· (6 valence electrons as dots).\nMagnesium (2,8,2): ×Mg× (2 valence electrons).\n(ii) Formation of Na₂O: Na× + ·Ö· + ×Na → 2Na⁺ + [×Ö×]²⁻ (O now has 8 outer electrons: 6 dots + 2 crosses), i.e. Na₂O. Each Na atom gives 1 electron to the O atom.\nFormation of MgO: ×Mg× + ·Ö· → Mg²⁺ + [×Ö×]²⁻, i.e. MgO. The Mg atom gives both its valence electrons to the O atom.\nIn both cases every ion gets an octet (noble gas configuration): Na⁺ and Mg²⁺ become 2,8 like neon; O²⁻ becomes 2,8.\n(iii) Na₂O contains sodium ions (Na⁺) and oxide ions (O²⁻). MgO contains magnesium ions (Mg²⁺) and oxide ions (O²⁻).",
+  "marks": 5,
+  "keywords": [
+   "Na 1 dot / O 6 dots / Mg 2 dots",
+   "electron transfer from metal to oxygen",
+   "2Na⁺ + O²⁻",
+   "Mg²⁺ + O²⁻",
+   "octet / noble gas configuration"
+  ],
+  "explain": "Metals lose valence electrons to form cations; oxygen gains two electrons to form O²⁻, and both reach an octet."
+ },
+ {
+  "id": "c10-3-N09",
+  "group": "Intext",
+  "qno": "Intext set 3 Q2",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "easy",
+  "type": "written",
+  "q": "Why do ionic compounds have high melting points?",
+  "answer": "In an ionic compound, oppositely charged ions are held together by strong electrostatic forces of attraction. A large amount of energy is needed to overcome these strong forces, so ionic compounds have high melting points (and boiling points).",
+  "marks": 1,
+  "keywords": [
+   "strong electrostatic forces",
+   "oppositely charged ions",
+   "large amount of energy"
+  ],
+  "explain": "Strong attraction between positive and negative ions needs much energy to break."
+ },
+ {
+  "id": "c10-3-N10",
+  "group": "Intext",
+  "qno": "Intext set 4 Q1",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "Define the following: (i) mineral (ii) ore (iii) gangue",
+  "answer": "(i) Mineral: a naturally occurring element or compound found in the earth's crust.\n(ii) Ore: a mineral from which a metal can be extracted profitably (conveniently and economically). All ores are minerals, but not all minerals are ores.\n(iii) Gangue: the impurities such as soil and sand present in an ore mined from the earth.",
+  "marks": 3,
+  "keywords": [
+   "naturally occurring in earth's crust",
+   "metal extracted profitably",
+   "impurities soil / sand"
+  ],
+  "explain": "An ore is a mineral worth extracting a metal from; gangue is the unwanted earthy impurity in it."
+ },
+ {
+  "id": "c10-3-N11",
+  "group": "Intext",
+  "qno": "Intext set 4 Q2",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "Give the names of two metals that occur in nature in the free (native) state.",
+  "answer": "Gold and silver (platinum and copper are also found in the free state). They are low in the reactivity series and so are not easily attacked by other substances.",
+  "marks": 1,
+  "keywords": [
+   "gold",
+   "silver / platinum / copper",
+   "low reactivity"
+  ],
+  "explain": "Metals at the bottom of the reactivity series occur free in nature."
+ },
+ {
+  "id": "c10-3-N12",
+  "group": "Intext",
+  "qno": "Intext set 4 Q3",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "Which chemical process is used to get a metal from its oxide?",
+  "answer": "Reduction. The metal oxide is reduced to the metal using a suitable reducing agent such as carbon (e.g. ZnO + C → Zn + CO) or a more reactive metal like aluminium (e.g. Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat).",
+  "marks": 1,
+  "keywords": [
+   "reduction",
+   "carbon / reducing agent",
+   "ZnO + C → Zn + CO"
+  ],
+  "explain": "Removing oxygen from a metal oxide is reduction."
+ },
+ {
+  "id": "c10-3-N13",
+  "group": "Intext",
+  "qno": "Intext set 5 Q1",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "type": "written",
+  "q": "Small amounts of zinc, magnesium and copper metals are heated separately with each of the oxides ZnO, MgO and CuO. For each of the nine combinations below, state whether a displacement reaction takes place.\n(1) Zn with ZnO\n(2) Zn with MgO\n(3) Zn with CuO\n(4) Mg with ZnO\n(5) Mg with MgO\n(6) Mg with CuO\n(7) Cu with ZnO\n(8) Cu with MgO\n(9) Cu with CuO",
+  "answer": "Reactivity order: Mg > Zn > Cu. A metal displaces another metal from its oxide only if it is more reactive.\n(1) Zn + ZnO: no reaction.\n(2) Zn + MgO: no reaction (Zn is less reactive than Mg).\n(3) Zn + CuO: reaction. Zn + CuO → ZnO + Cu\n(4) Mg + ZnO: reaction. Mg + ZnO → MgO + Zn\n(5) Mg + MgO: no reaction.\n(6) Mg + CuO: reaction. Mg + CuO → MgO + Cu\n(7) Cu + ZnO: no reaction.\n(8) Cu + MgO: no reaction.\n(9) Cu + CuO: no reaction.\nSo only three combinations react: Zn with CuO, Mg with ZnO and Mg with CuO.",
+  "marks": 3,
+  "keywords": [
+   "Mg > Zn > Cu",
+   "Zn + CuO reacts",
+   "Mg + ZnO reacts",
+   "Mg + CuO reacts",
+   "others no reaction"
+  ],
+  "explain": "A more reactive metal reduces the oxide of a less reactive metal; a metal never displaces itself."
+ },
+ {
+  "id": "c10-3-N14",
+  "group": "Intext",
+  "qno": "Intext set 5 Q2",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "type": "written",
+  "q": "Name two metals that do not corrode easily.",
+  "answer": "Gold and platinum. They are very low in the reactivity series, so they are not attacked by air, moisture or acids in the air and keep their shine.",
+  "marks": 1,
+  "keywords": [
+   "gold",
+   "platinum",
+   "least reactive / low in reactivity series"
+  ],
+  "explain": "The least reactive metals do not corrode easily."
+ },
+ {
+  "id": "c10-3-N15",
+  "group": "Intext",
+  "qno": "Intext set 5 Q3",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "type": "written",
+  "q": "Define an alloy and give one example.",
+  "answer": "An alloy is a homogeneous mixture of two or more metals, or of a metal and a non-metal. It is made by melting the main metal and dissolving the other elements in it in definite proportions, then cooling. Examples: brass (copper + zinc), steel (iron + small amount of carbon).",
+  "marks": 1,
+  "keywords": [
+   "homogeneous mixture",
+   "two or more metals / metal and non-metal",
+   "brass / steel / bronze / solder"
+  ],
+  "explain": "An alloy is a mixture, not a compound, prepared by melting and mixing."
+ },
+ {
+  "id": "c10-3-N16",
+  "group": "Exercise",
+  "qno": "Exercise Q1",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "type": "mcq",
+  "q": "In which of the following pairs will a displacement reaction take place?",
+  "options": [
+   "Copper metal added to sodium chloride solution",
+   "Aluminium metal added to magnesium chloride solution",
+   "Silver metal added to iron(II) sulphate solution",
+   "Copper metal added to silver nitrate solution"
+  ],
+  "answer": 3,
+  "explain": "Copper is more reactive than silver, so it displaces silver: Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag. In every other pair the metal added is less reactive than the metal in the salt, so nothing happens.",
+  "mistakes": {
+   "0": "Student thinks any metal reacts with a salt solution. Cu is far below Na, so it cannot displace sodium. Tip: the added metal must be higher in the series.",
+   "1": "Al and Mg are close in the series and students guess Al is more reactive. Mg is above Al, so Al cannot displace Mg. Tip: remember K Na Ca Mg Al Zn Fe.",
+   "2": "Silver is a 'valuable' metal, so students assume it is strong. Ag is below Fe, so no displacement. Tip: Ag and Au are at the bottom of the series."
+  }
+ },
+ {
+  "id": "c10-3-N17",
+  "group": "Exercise",
+  "qno": "Exercise Q2",
+  "topic": "3.5 Corrosion",
+  "level": "medium",
+  "type": "mcq",
+  "q": "An iron frying pan is heated on the stove every day and washed after use. Which method is the most suitable to stop it from rusting?",
+  "options": [
+   "Smearing it with grease",
+   "Painting it",
+   "Coating it with a layer of zinc",
+   "All of the above"
+  ],
+  "answer": 2,
+  "explain": "Coating with zinc (galvanising) gives lasting protection, and the zinc protects the iron even if the coating gets scratched. A frying pan is heated and washed daily, so grease would burn off or wash away and paint would peel off and burn; they are not suitable here.",
+  "mistakes": {
+   "0": "Greasing does prevent rusting in general, but on a frying pan it burns off on heating and contaminates food. Tip: think of the use of the object.",
+   "1": "Painting works for gates and grills, but paint peels and burns on a hot pan. Tip: the method must survive heating.",
+   "3": "Grease and paint do prevent rusting in general, so 'all of the above' looks safe. But on a pan that is heated and washed daily they fail. Tip: choose the method that suits how the object is used."
+  },
+  "fixed": true
+ },
+ {
+  "id": "c10-3-N18",
+  "group": "Exercise",
+  "qno": "Exercise Q3",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "type": "mcq",
+  "q": "An element combines with oxygen to form a compound that has a high melting point and also dissolves in (reacts with) water. The element is most likely:",
+  "options": [
+   "Carbon",
+   "Calcium",
+   "Silicon",
+   "Iron"
+  ],
+  "answer": 1,
+  "explain": "Calcium is a metal; it forms calcium oxide (2Ca + O₂ → 2CaO), an ionic compound with a high melting point because of strong forces between Ca²⁺ and O²⁻ ions. CaO also reacts with water to form calcium hydroxide, which dissolves: CaO + H₂O → Ca(OH)₂.",
+  "mistakes": {
+   "0": "Carbon is a common element that burns in oxygen, but CO₂ is a gas, not a high-melting solid. Tip: non-metal oxides are usually covalent with low melting points.",
+   "2": "SiO₂ (sand) has a very high melting point, so it fits half the clue. But sand does not dissolve in water. Tip: check both clues.",
+   "3": "Iron is a metal and forms oxides, so students pick it. Iron oxides do not dissolve in water. Tip: only oxides of very reactive metals like Na, K, Ca dissolve in water."
+  }
+ },
+ {
+  "id": "c10-3-N19",
+  "group": "Exercise",
+  "qno": "Exercise Q4",
+  "topic": "3.5 Corrosion",
+  "level": "medium",
+  "type": "mcq",
+  "q": "Food cans are coated with tin and not with zinc. This is because zinc:",
+  "options": [
+   "costs more than tin",
+   "has a higher melting point than tin",
+   "is more reactive than tin",
+   "is less reactive than tin"
+  ],
+  "answer": 2,
+  "explain": "Zinc is more reactive than tin, so it can react with the acids and other substances in food and form harmful compounds. Tin is less reactive, so it does not react with food and keeps the food safe.",
+  "mistakes": {
+   "0": "Cost sounds like a practical reason. But the real issue is safety of food, not price. Tip: think of chemistry, not economics.",
+   "1": "Melting point seems relevant to coating. It has no link to food safety. Tip: the coating must not react with food.",
+   "3": "Students mix up the order of Zn and Sn. Zn is above Sn (and above Fe) in the series, so it is more reactive. Tip: remember zinc is used for galvanising because it is reactive."
+  }
+ },
+ {
+  "id": "c10-3-N20",
+  "group": "Exercise",
+  "qno": "Exercise Q5",
+  "topic": "3.1 Physical properties",
+  "level": "medium",
+  "type": "written",
+  "q": "You are given a hammer, a battery, a bulb, some wires and a switch.\n(a) How could you use these to tell samples of metals from samples of non-metals?\n(b) Comment on how useful these tests are for distinguishing metals from non-metals.",
+  "answer": "(a) 1. Hammer test (malleability): beat each sample with the hammer. Metals flatten into thin sheets; most non-metals (like sulphur, carbon) break into pieces as they are brittle.\n2. Conductivity test: connect the battery, bulb, switch and wires in series leaving a gap. Place the sample in the gap and close the switch. If the bulb glows, the sample conducts electricity and is a metal; if not, it is a non-metal.\n(b) These tests are simple and work for most elements, but they are not absolute. Graphite (a non-metal) conducts electricity, and sodium and potassium are soft metals. So the physical tests should be supported by chemical tests, such as the nature of the oxide (basic for metals, acidic for non-metals).",
+  "marks": 3,
+  "keywords": [
+   "hammer: sheets vs breaks / brittle",
+   "circuit: bulb glows for metal",
+   "graphite conducts / exceptions",
+   "not absolute / use oxide test"
+  ],
+  "explain": "Malleability and electrical conductivity distinguish most metals from non-metals, but exceptions exist."
+ },
+ {
+  "id": "c10-3-N21",
+  "group": "Exercise",
+  "qno": "Exercise Q6",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "What are amphoteric oxides? Give two examples.",
+  "answer": "Amphoteric oxides are metal oxides that react with both acids and bases to form salt and water, i.e. they show both acidic and basic behaviour.\nExamples: aluminium oxide (Al₂O₃) and zinc oxide (ZnO).\nAl₂O₃ + 6HCl → 2AlCl₃ + 3H₂O\nAl₂O₃ + 2NaOH → 2NaAlO₂ + H₂O",
+  "marks": 2,
+  "keywords": [
+   "react with both acids and bases",
+   "salt and water",
+   "Al₂O₃",
+   "ZnO"
+  ],
+  "explain": "Al₂O₃ and ZnO behave as bases with acids and as acids with alkalis."
+ },
+ {
+  "id": "c10-3-N22",
+  "group": "Exercise",
+  "qno": "Exercise Q7",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "Name two metals that can displace hydrogen from dilute acids and two metals that cannot.",
+  "answer": "Metals that displace hydrogen: zinc and magnesium (also iron, aluminium). They lie above hydrogen in the reactivity series.\nMetals that cannot: copper and silver (also gold). They lie below hydrogen in the reactivity series.",
+  "marks": 2,
+  "keywords": [
+   "zinc / magnesium / iron / aluminium",
+   "copper / silver / gold",
+   "above hydrogen vs below hydrogen"
+  ],
+  "explain": "Only metals above hydrogen in the reactivity series displace H₂ from dilute acids."
+ },
+ {
+  "id": "c10-3-N23",
+  "group": "Exercise",
+  "qno": "Exercise Q8",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "A metal M is to be purified by electrolytic refining. What will you use as (a) the anode, (b) the cathode and (c) the electrolyte?",
+  "answer": "(a) Anode: a thick block of impure metal M.\n(b) Cathode: a thin strip of pure metal M.\n(c) Electrolyte: a solution of a soluble salt of metal M (e.g. acidified copper sulphate solution when M is copper).\nOn passing current, pure M dissolves from the anode into the solution and an equal amount of pure M deposits on the cathode; insoluble impurities settle below the anode as anode mud.",
+  "marks": 3,
+  "keywords": [
+   "anode impure metal",
+   "cathode thin strip of pure metal",
+   "electrolyte salt solution of the metal",
+   "anode mud"
+  ],
+  "explain": "Impure metal is the anode, pure metal collects at the cathode."
+ },
+ {
+  "id": "c10-3-N24",
+  "group": "Exercise",
+  "qno": "Exercise Q9",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "type": "written",
+  "q": "Pratyush heated sulphur powder in a deflagrating spoon and collected the gas formed by holding a test tube inverted over it.\n(a) How will the gas act on (i) dry blue litmus paper and (ii) moist blue litmus paper?\n(b) Write a balanced equation for the reaction that takes place.",
+  "answer": "(a) (i) Dry blue litmus: no change, because the dry gas does not form an acid without water.\n(ii) Moist blue litmus: turns red, because sulphur dioxide dissolves in water to form sulphurous acid, which is acidic.\n(b) S(s) + O₂(g) → SO₂(g)\nWith moisture: SO₂(g) + H₂O(l) → H₂SO₃(aq)",
+  "marks": 3,
+  "keywords": [
+   "dry litmus no change",
+   "moist blue litmus turns red",
+   "S + O₂ → SO₂",
+   "SO₂ + H₂O → H₂SO₃",
+   "acidic oxide"
+  ],
+  "explain": "Non-metal oxides like SO₂ are acidic; they show acidity only in the presence of water."
+ },
+ {
+  "id": "c10-3-N25",
+  "group": "Exercise",
+  "qno": "Exercise Q10",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "type": "written",
+  "q": "State two ways to prevent iron from rusting.",
+  "answer": "1. Painting, oiling or greasing the iron surface, which keeps air and moisture away from it.\n2. Galvanising, i.e. coating iron with a thin layer of zinc; zinc protects the iron even if the coating is broken.\n(Other ways: chrome plating, alloying, e.g. making stainless steel.)",
+  "marks": 2,
+  "keywords": [
+   "painting / oiling / greasing",
+   "galvanising / zinc coating",
+   "keeps air and moisture away",
+   "chrome plating / alloying"
+  ],
+  "explain": "Rusting needs both air and moisture; cutting off either, or coating with zinc, prevents it."
+ },
+ {
+  "id": "c10-3-N26",
+  "group": "Exercise",
+  "qno": "Exercise Q11",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "type": "written",
+  "q": "When a non-metal combines with oxygen, what type of oxide is usually formed?",
+  "answer": "Non-metals combine with oxygen to form acidic oxides (e.g. SO₂, CO₂), which dissolve in water to give acids and turn blue litmus red. Some non-metal oxides, such as carbon monoxide (CO), are neutral.",
+  "marks": 1,
+  "keywords": [
+   "acidic oxides",
+   "SO₂ / CO₂",
+   "neutral oxides CO"
+  ],
+  "explain": "Metal oxides are basic, non-metal oxides are generally acidic."
+ },
+ {
+  "id": "c10-3-N27",
+  "group": "Exercise",
+  "qno": "Exercise Q12 (a)–(c)",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "type": "written",
+  "q": "Give reasons:\n(a) Platinum, gold and silver are used for making jewellery.\n(b) Sodium, potassium and lithium are kept under oil.\n(c) Aluminium is a very reactive metal, yet it is used to make cooking utensils.",
+  "answer": "(a) These metals are very lustrous (shiny), highly malleable and ductile, and are very low in the reactivity series, so they do not easily react with air, water or acids and do not corrode. Hence the jewellery keeps its shine for a long time.\n(b) These metals are highly reactive. They react vigorously with oxygen and moisture of the air and can catch fire if kept in the open. Keeping them under oil (kerosene) cuts off air and moisture.\n(c) Aluminium reacts with oxygen of the air to form a thin, tough layer of aluminium oxide (Al₂O₃) on its surface. This layer protects the metal from further reaction. Aluminium is also light, a good conductor of heat and can be shaped easily, so it is suitable for utensils.",
+  "marks": 3,
+  "keywords": [
+   "lustrous / malleable",
+   "unreactive / do not corrode",
+   "highly reactive with air and moisture / catch fire",
+   "protective oxide layer Al₂O₃",
+   "good conductor of heat"
+  ],
+  "explain": "Reactivity explains all three: low reactivity suits jewellery, very high reactivity needs storage under oil, and Al is protected by its oxide layer."
+ },
+ {
+  "id": "c10-3-N28",
+  "group": "Exercise",
+  "qno": "Exercise Q12 (d)",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "type": "written",
+  "q": "Give a reason: during the extraction of metals, carbonate and sulphide ores are generally converted into oxides.",
+  "answer": "It is easier to obtain a metal from its oxide than from its carbonate or sulphide, because the oxide can be reduced directly by carbon. So sulphide ores are roasted (heated strongly in excess air) and carbonate ores are calcined (heated strongly in limited air) to change them into oxides.\n2ZnS + 3O₂ → 2ZnO + 2SO₂ (roasting)\nZnCO₃ → ZnO + CO₂ (calcination)\nThe oxide is then reduced: ZnO + C → Zn + CO",
+  "marks": 2,
+  "keywords": [
+   "oxide easier to reduce",
+   "roasting of sulphide",
+   "calcination of carbonate",
+   "reduced by carbon"
+  ],
+  "explain": "Metal oxides are easily reduced by carbon, so ores are first changed to oxides."
+ },
+ {
+  "id": "c10-3-N29",
+  "group": "Exercise",
+  "qno": "Exercise Q13",
+  "topic": "3.5 Corrosion",
+  "level": "medium",
+  "type": "written",
+  "q": "Tarnished copper vessels are often cleaned with lemon or tamarind juice. Why are these sour substances effective?",
+  "answer": "Copper vessels, on standing in moist air, get a dull green coating of basic copper carbonate (formed by reaction with moisture and carbon dioxide of the air). This coating is basic in nature. Lemon and tamarind juice contain acids, which react with (neutralise) and dissolve the basic copper carbonate. So the coating is removed and the vessel shines again.",
+  "marks": 2,
+  "keywords": [
+   "green coating basic copper carbonate",
+   "basic in nature",
+   "sour substances contain acids",
+   "neutralise / dissolve the coating"
+  ],
+  "explain": "The acid in sour juices neutralises the basic green layer on copper."
+ },
+ {
+  "id": "c10-3-N30",
+  "group": "Exercise",
+  "qno": "Exercise Q14",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "type": "written",
+  "q": "Distinguish between metals and non-metals on the basis of their chemical properties.",
+  "answer": "1. Oxides: metals form basic oxides (some, like Al₂O₃ and ZnO, are amphoteric); non-metals form acidic or neutral oxides.\n2. Dilute acids: metals above hydrogen displace hydrogen from dilute acids; non-metals do not react with dilute acids to give hydrogen.\n3. Water: many metals react with water or steam to give hydroxide/oxide and hydrogen; non-metals generally do not react with water.\n4. Ion formation: metals lose electrons to form positive ions (they are electropositive); non-metals gain electrons to form negative ions (electronegative).\n5. Salt solutions: a more reactive metal displaces a less reactive metal from its salt solution.",
+  "marks": 3,
+  "keywords": [
+   "basic oxides vs acidic / neutral oxides",
+   "displace hydrogen from dilute acids vs no",
+   "react with water vs generally do not",
+   "lose electrons / positive ions vs gain electrons / negative ions"
+  ],
+  "explain": "Metals are electron donors with basic oxides; non-metals are electron acceptors with acidic oxides."
+ },
+ {
+  "id": "c10-3-N31",
+  "group": "Exercise",
+  "qno": "Exercise Q15",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "hard",
+  "type": "written",
+  "q": "A woman gave her dull gold bangles to a man posing as a goldsmith to polish. He dipped them in a certain solution; they shone like new, but when she weighed them at home they had become much lighter. She was very upset, but there was nothing she could do. Which solution did he use, and why did the weight decrease?",
+  "answer": "He used aqua regia, a freshly prepared mixture of concentrated hydrochloric acid and concentrated nitric acid in the ratio 3:1. Aqua regia can dissolve gold. When the bangles were dipped in it, the outer dull layer of gold dissolved, exposing fresh shiny gold underneath. Since some gold had dissolved into the solution, the bangles lost weight.",
+  "marks": 3,
+  "keywords": [
+   "aqua regia",
+   "conc. HCl : conc. HNO₃ = 3:1",
+   "dissolves gold",
+   "outer layer dissolved",
+   "weight decreased"
+  ],
+  "explain": "Aqua regia is one of the few reagents that dissolves gold."
+ },
+ {
+  "id": "c10-3-N32",
+  "group": "Exercise",
+  "qno": "Exercise Q16",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "type": "written",
+  "q": "Give a reason why copper, and not steel, is used to make hot-water tanks.",
+  "answer": "Copper does not react with cold water, hot water or steam, so the tank does not corrode. Steel is mainly iron, which reacts with steam and rusts in the presence of hot water and air, so a steel tank would get damaged. Copper is also a good conductor of heat.",
+  "marks": 2,
+  "keywords": [
+   "copper does not react with hot water / steam",
+   "iron in steel reacts with steam / rusts",
+   "good conductor of heat"
+  ],
+  "explain": "Copper is below hydrogen and does not react with water at any temperature, unlike iron."
+ }
+]
