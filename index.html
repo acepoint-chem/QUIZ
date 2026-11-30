@@ -3208,7 +3208,8 @@ const Store = {
     FB = {auth: U.getAuth(app), db, U, F};
     U.onAuthStateChanged(FB.auth, async user => {
       AUTH_USER = user; ME = null; if (SESS_UNSUB){ SESS_UNSUB(); SESS_UNSUB = null; }
-      if (user){ try { await Store.loadMe(); if (me() && !isTeacher() && !(await Store.startSession())) return; } catch(e){ console.error(e); toast("Couldn't load your account. Please refresh."); } }
+      if (user){ if (isTeacher()) { try { localStorage.setItem("ap_sess_" + user.uid, "teacher"); } catch(e) {} }
+        try { await Store.loadMe(); if (me() && !isTeacher() && !(await Store.startSession())) return; } catch(e){ console.error(e); toast("Couldn't load your account. Please refresh."); } }
       onChange();
     });
   },
@@ -3643,7 +3644,11 @@ async function doSignIn(btn){
   const old = btn.innerHTML; btn.innerHTML = "Opening Google sign-in…";
   const reset = () => { btn.innerHTML = old; };
   const t = setTimeout(reset, 8000); // never leave the button stuck
-  try { await Store.signIn(); }
+  let ok = false;
+  try { await Store.signIn(); ok = true; clearTimeout(t);
+    btn.innerHTML = "Signing you in…"; btn.disabled = true; // account still loading: stop a second tap
+    setTimeout(() => { if (document.body.contains(btn)) { btn.disabled = false; reset(); } }, 25000);
+    return; }
   catch(e){ FRESH_LOGIN = false;
     console.error(e); const c = (e && e.code) || "unknown";
     if (c === "auth/popup-closed-by-user" || c === "auth/cancelled-popup-request") {}
@@ -3652,7 +3657,7 @@ async function doSignIn(btn){
     else if (c === "auth/network-request-failed") toast("No internet connection. Please try again.");
     else toast("Sign-in didn't work (" + c + "). Please try again.");
   }
-  finally { clearTimeout(t); reset(); }
+  finally { clearTimeout(t); if (!ok) reset(); }
 }
 const CHEM_DECOR = `<svg class="chemdeco" viewBox="0 0 300 260" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
   <g class="hexa"><path d="M232 20l26 15v30l-26 15-26-15V35z"/><circle cx="232" cy="50" r="17"/></g>
