@@ -4108,6 +4108,7 @@ Views.chapter.after = () => {
   if ($("bLad")) $("bLad").onclick = () => go("ladder", {cid, chid});
   if ($("bSmart")) $("bSmart").onclick = () => startQuiz({cid, chid, topic:[], mode:"adaptive"});
   if ($("bTop")) $("bTop").onclick = topicsList;
+  if (VIEW.openTopics && $("bTop")) { VIEW.openTopics = false; topicsList(); }
   if ($("bPyq")) $("bPyq").onclick = srcList;
   if ($("bTest")) $("bTest").onclick = testInfo;
   if ($("bMis")) $("bMis").onclick = misList;
@@ -4703,11 +4704,12 @@ function reportHTML(att, forTeacher){
 Views.report = () => { const a = VIEW.att, u = me(); const pct = a.mode === "exam" ? (a.maxScore ? a.score/a.maxScore : 0) : a.total ? a.right/a.total : 0;
   return `<div class="card"><h1>${pct>=.8?"🏆":pct>=.5?"👍":"📚"} ${a.mode === "exam" ? "Exam submitted" : "Well done"}, ${esc(u?u.name.split(" ")[0]:"")}!</h1>
     <p class="muted small">${esc(attTitle(a))} · Saved to your account.</p>${a.lad ? ladBanner(a) : ""}${a.total?reportHTML(a,false):'<p class="muted">No questions were answered.</p>'}
-    <div class="row" style="justify-content:flex-start"><button class="btn" id="again">${a.lad ? "Back to the ladder" : a.mode === "exam" ? "Back to exam mode" : "Practise again"}</button><button class="btn ghost" id="share">Copy result for teacher</button><button class="btn ghost" id="toCourse">Back to course</button></div></div>`; };
+    <div class="row" style="justify-content:flex-start"><button class="btn" id="again">${a.lad ? "Back to the ladder" : a.mode === "exam" ? "Back to exam mode" : "Practise again"}</button>${(() => { const c = a.chapter && a.mode !== "exam" && a.mode !== "custom" && !a.lad ? chapterOf(a.course, a.chapter) : null; return c && c.qs && c.qs.length ? '<button class="btn" id="toTopics">← Back to topics</button>' : ""; })()}<button class="btn ghost" id="share">Copy result for teacher</button><button class="btn ghost" id="toCourse">Back to course</button></div></div>`; };
 Views.report.after = () => { const a = VIEW.att;
   if (a.ladRes === "pass" || a.ladRes === "cleared") setTimeout(() => celebrate(a.ladRes === "cleared" ? ["🏆","Concept cleared!","The next concept is open."] : ["🪜","Step done!","The next step is open."], true), 300);
   $("again").onclick = () => a.lad ? go("ladder",{cid:a.course, chid:a.chapter}) : a.mode === "exam" ? go("course",{cid:a.course, tab:"exam"}) : a.chapter && a.mode !== "custom" ? go("chapter",{cid:a.course, chid:a.chapter, src: SRCNAME[a.mode] ? a.mode : undefined}) : go("course",{cid:a.course, tab: a.mode === "custom" ? "create" : a.mode === "mistakes" ? "mistakes" : "practice"});
   $("toCourse").onclick = () => go("course",{cid:a.course, tab:"practice"});
+  if ($("toTopics")) $("toTopics").onclick = () => go("chapter",{cid:a.course, chid:a.chapter, openTopics:true});
   $("share").onclick = async () => { const u = me();
     const txt = `ACE POINT result\n${u.name} (${u.email})\n${COURSE[a.course].name} · ${attTitle(a)}\n${a.mode === "exam" ? `Exam: ${a.examName||""}\nScore: ${a.score}/${a.maxScore} marks (${a.right} correct, ${a.answers.filter(x => x.chosen >= 0 && !x.ok).length} wrong, ${a.answers.filter(x => x.chosen < 0).length} unattempted)` : `Score: ${a.right}/${a.total} · Highest level: ${LN[a.maxLevel]||""}`}\nWarnings: ${a.incidents.length}${a.auto?" (auto-submitted)":""}\n${fmtDate(a.ts)}`;
     try { await navigator.clipboard.writeText(txt); toast("Copied! Paste it on WhatsApp to your teacher."); } catch(e) { toast("Couldn't copy on this device."); } };
