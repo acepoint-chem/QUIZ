@@ -3836,7 +3836,18 @@ Views.errors = () => { const u = me(); const cid = VIEW.cid || "";
   <div class="card"><h1>🔍 My Error Analysis</h1><p class="muted">Every question you got wrong, and why. See which kind of mistake you make most and work on it.</p>
     <label for="eCourse">Course</label><select id="eCourse"><option value="">All my courses</option>${u.courses.filter(c => COURSE[c]).map(c => `<option value="${c}" ${c===cid?"selected":""}>${esc(COURSE[c].name)}</option>`).join("")}</select></div>
   <div class="card">${errorSummaryHTML(rows)}</div>
-  ${rows.length ? `<h2>All analysed questions (${rows.length})</h2>` + rows.slice().reverse().map(r => reviewCard(r.a, r.i, {ctx:true, readonly:true})).join("") : ""}`; };
+  ${rows.length ? `<h2>All analysed questions (${rows.length})</h2>` + errGroupsHTML(rows, !cid && u.courses.filter(c => COURSE[c]).length > 1) : ""}`; };
+// Analysed questions folded as chapter → topic → questions (newest first; several can stay open)
+function errGroupsHTML(rows, showCourse){
+  const chs = new Map();
+  rows.slice().reverse().forEach(r => { const cid = r.a.course, q = qOf(cid, r.x.id) || {};
+    const key = cid + "|" + (q.ch || "?"); if (!chs.has(key)) chs.set(key, {cid, ch: chapterOf(cid, q.ch), list: []});
+    chs.get(key).list.push({r, t: q.topic || r.x.topic || (q.topics||[])[0] || "Other"}); });
+  return [...chs.values()].map(g => { const byT = new Map(); g.list.forEach(o => { if (!byT.has(o.t)) byT.set(o.t, []); byT.get(o.t).push(o.r); });
+    const nm = (g.ch ? g.ch.name : "Other questions") + (showCourse ? " · " + (COURSE[g.cid]?.name || "") : "");
+    return `<details class="card msCh"><summary><span>${esc(nm)}</span><span class="msN">${g.list.length}</span></summary>
+      ${[...byT].map(([t, rs]) => `<details class="msT"><summary><span>${esc(t)}</span><span class="msN">${rs.length}</span></summary>${rs.map(r => reviewCard(r.a, r.i, {ctx:true, readonly:true})).join("")}</details>`).join("")}</details>`; }).join("");
+}
 Views.errors.after = () => { $("bk").onclick = () => go("home"); $("eCourse").onchange = e => go("errors", {cid:e.target.value}); };
 
 /* ---------- Course home ---------- */
