@@ -123,6 +123,15 @@ th{font-size:12px;color:var(--muted);font-weight:600}
 .tag.ok{background:var(--greenbg);color:var(--green)} .tag.weak{background:var(--redbg);color:var(--red)} .tag.mid{background:var(--amberbg);color:var(--amber)} .tag.na{background:#eceff4;color:var(--muted)}
 .review{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;font-size:15px}
 .review .q{font-weight:600;margin-bottom:6px}
+.msCh>summary,.msT>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.msCh>summary::-webkit-details-marker,.msT>summary::-webkit-details-marker{display:none}
+.msCh>summary{font-weight:700;font-size:17px;color:var(--navy)}
+.msCh>summary>span:first-child::before,.msT>summary>span:first-child::before{content:"▶";display:inline-block;margin-right:8px;font-size:.75em;transition:transform .15s;vertical-align:1px}
+.msCh[open]>summary>span:first-child::before,.msT[open]>summary>span:first-child::before{transform:rotate(90deg)}
+.msT{border-top:1px solid var(--line);padding:10px 0 2px;margin-top:6px}
+.msT>summary{font-weight:600;font-size:15px;color:var(--navy);padding-left:10px}
+.msT>.review{margin-left:10px}
+.msN{background:var(--redbg,#fdecec);color:var(--red,#c62828);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;white-space:nowrap}
 .price{font-size:30px;font-weight:800;color:var(--navy)}
 .price s{font-size:18px;color:var(--muted);font-weight:500;margin-left:6px}
 .otp{letter-spacing:10px;text-align:center;font-size:22px;font-weight:700}
@@ -3862,10 +3871,11 @@ Views.course = () => { const u = me(); if (!u) return Views.welcome(); const c =
       body = `<div class="card"><h3>${ms.length} question${ms.length>1?"s":""} to fix</h3><p class="muted small">A question leaves this list once you answer it right, and comes back if you get it wrong again.</p>
         <button class="btn block" id="msAll">Practise all my mistakes (${ms.length})</button></div>
         ${chs.filter(ch => byCh[ch.id]).map(ch => { const rs = byCh[ch.id]; const byT = {}; rs.forEach(r => (byT[r.x.topic] = byT[r.x.topic] || []).push(r));
-          return `<div class="card"><div class="bar" style="margin:0"><h3 style="margin:0">${esc(ch.name)} (${rs.length})</h3><button class="btn ghost" data-msch="${ch.id}" style="padding:8px 14px;font-size:14px">Practise these</button></div>
-            ${Object.entries(byT).map(([t, list]) => `<h3 style="margin-top:12px;font-size:15px;color:var(--navy)">${esc(t)}</h3>${list.map(r => { const q = qOf(VIEW.cid, r.x.id);
+          return `<details class="card msCh"><summary><span>${esc(ch.name)}</span><span class="msN">${rs.length} wrong</span></summary>
+            <button class="btn ghost" data-msch="${ch.id}" style="padding:8px 14px;font-size:14px;margin:10px 0 4px">Practise these ${rs.length}</button>
+            ${Object.entries(byT).map(([t, list]) => `<details class="msT"><summary><span>${esc(t)}</span><span class="msN">${list.length}</span></summary>${list.map(r => { const q = qOf(VIEW.cid, r.x.id);
               return `<div class="review"><div class="q">${qHTML(q)}</div><div class="small">${isW(q) ? "Self-check: Didn't get it" : "Your answer: " + (r.x.chosen === -1 ? `<i>${r.a.style==="test"?"Not answered":"Time ran out"}</i>` : fx(givenText(q, r.x)))}</div>
-                <div class="small muted">${fmtDay(r.a.ts)} · <span class="pill ${q.level}" style="font-size:11px;padding:2px 8px">${LN[q.level]}</span> · ${r.x.err && ET[r.x.err] ? ET[r.x.err].e + " " + ET[r.x.err].n : "Not analysed"}</div></div>`; }).join("")}`).join("")}</div>`; }).join("")}`;
+                <div class="small muted">${fmtDay(r.a.ts)} · <span class="pill ${q.level}" style="font-size:11px;padding:2px 8px">${LN[q.level]}</span> · ${r.x.err && ET[r.x.err] ? ET[r.x.err].e + " " + ET[r.x.err].n : "Not analysed"}</div></div>`; }).join("")}</details>`).join("")}</details>`; }).join("")}`;
     }
   } else if (tab === "strengths"){
     const ts = topicStats(at); const topics = [...new Set(chs.flatMap(ch => allTopics(ch)))];
