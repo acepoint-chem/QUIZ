@@ -158,6 +158,8 @@ footer button{background:none;color:var(--muted);text-decoration:underline;font-
 .tlist{padding:6px}.tline{display:flex;align-items:center;gap:10px;width:100%;background:#fff;border:0;border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;color:var(--ink);font-size:15px}.tline:last-of-type{border-bottom:0}.tline b{min-width:34px;text-align:center;border-radius:8px;padding:4px 6px}.tline b.tbad{background:var(--redbg);color:var(--red)}.tline b.tok{background:#e8f6ee;color:#1d7a46}.tline span{flex:1}.tline i{font-style:normal;color:var(--muted);font-size:20px}
 .ttable{width:100%}.ttable .trow{cursor:pointer}.ttable .trow:hover td{background:var(--sky)}.ttable tr.tsel td{background:#e6eef7}
 #tFind{margin-top:4px}
+.stat.four{grid-template-columns:repeat(2,1fr)}@media(min-width:560px){.stat.four{grid-template-columns:repeat(4,1fr)}}
+.tchap summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.tchap table{margin-top:8px}
 .stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
 .stat div{background:var(--sky);border-radius:10px;padding:10px;text-align:center}
 .stat b{display:block;font-size:20px;color:var(--navy)}
@@ -5473,43 +5475,86 @@ Views.teacher.after = () => { if (!$("tRefresh")) return Views.teacherLock.after
     document.querySelectorAll("tr[data-find]").forEach(r => { const ok = !s || r.dataset.find.includes(s); r.hidden = !ok; n += ok; }); $("tNone").hidden = n > 0; };
 };
 
-/* ---------- One student ---------- */
+/* ---------- One student (organised into tabs, 3 Dec 2026) ---------- */
+function tPct(r, n){ return n ? Math.round(r/n*100) : null; }
+function tPctTag(p){ return p === null ? '<span class="muted">–</span>' : `<span class="tag ${p>=75?"ok":p>=50?"mid":"weak"}">${p}%</span>`; }
+function tStuChapters(u, cid){ const at = attemptsFor(u, cid);
+  return (CHAPTERS[cid]||[]).map(ch => { const ts = topicStats(at, ch.id), tops = allTopics(ch);
+    const rows = tops.map(t => ({t, s:ts[t]})); const r = rows.reduce((s,x)=>s+(x.s?x.s.r:0),0), n = rows.reduce((s,x)=>s+(x.s?x.s.n:0),0);
+    return {ch, rows, r, n, done: rows.filter(x => x.s).length}; }).filter(c => c.rows.length); }
 Views.tStudent = () => { if (tOnly()) return Views.teacherLock(); const u = Store.getUser(VIEW.uid); const a = u.attempts||[];
-  const byCourse = (u.courses||[]).filter(c => COURSE[c]).map(cid => { const ts = topicStats(attemptsFor(u, cid)); const topics = [...new Set((CHAPTERS[cid]||[]).flatMap(c=>allTopics(c)))];
-    return `<h2>${esc(COURSE[cid].name)}</h2><table><tr><th>Topic</th><th>Answered</th><th>Correct</th><th></th></tr>${topics.map(t => { const s = ts[t];
-      return `<tr><td>${esc(t)}</td><td>${s?s.n:0}</td><td>${s?Math.round(s.r/s.n*100)+"%":"–"}</td><td>${s?quickTag(s.r,s.n):'<span class="tag na">Not started</span>'}</td></tr>`; }).join("")}</table>`; }).join("");
-  const hws = THW.filter(h => (h.students||[]).includes(u.uid)).sort((p,q) => dueTs(q.due) - dueTs(p.due));
-  const rows = errRows([u]);
-  const top = `<button class="back" id="bk">← Dashboard</button>
-  <div class="card"><h1>${esc(u.name)}</h1><p class="muted">${esc(u.cls||"")} · ${esc(u.email)} · ${esc(u.phone)}</p>
-    <div class="switchrow"><div><b>ACE POINT student</b><div class="muted small">ACE POINT students get homework, and you see their results. Students can't change this.</div></div>
-      <button class="toggle ${u.acepoint?"on":""}" id="apTog" aria-pressed="${!!u.acepoint}"><span></span></button></div>
-    ${u.acepoint ? byCourse : `<h2>Courses bought</h2><p>${(u.courses||[]).map(c=>esc(COURSE[c]?.name||c)).join("<br>")||"No course yet"}</p><p class="muted small">Joined ${fmtDay(u.created||Date.now())}. Results are shown only for ACE POINT students.</p>`}</div>`;
   const del = `<div class="card" style="border-color:#f3c1bb"><h3 style="color:var(--red)">Delete student</h3><p class="muted small">Removes ${esc(u.name)}'s details, courses and all quiz results for good. This can't be undone.</p>
     <button class="btn" id="delStu" style="background:var(--red)">Delete ${esc(u.name.split(" ")[0])} and all their data</button></div>`;
-  if (!u.acepoint) return top + del;
-  const rushed = a.reduce((n,x) => n + x.answers.filter(y => y.rushed).length, 0);
-  return top + `
-  <div class="card"><b>Rushed answers: ${rushed}</b><div class="muted small">Answers given in under 10 seconds (20 for calculations). They don't count towards unlocking chapter tests.</div></div>
-  ${hws.length ? `<h2>Homework</h2><div class="card"><table><tr><th>Homework</th><th>Due</th><th>Status</th></tr>${hws.map(h => `<tr><td>${esc(hwTitle(h))}<div class="muted small">${h.n} questions</div></td><td>${fmtDay(dueTs(h.due))}</td><td>${hwStatusHTML(h, u)}</td></tr>`).join("")}</table></div>` : ""}
-  <h2>Error analysis</h2><div class="card">${errorSummaryHTML(rows)}</div>
-  <h2>Quizzes</h2>${a.length ? a.slice().reverse().map((x,i) => `<button class="tile" data-i="${a.length-1-i}" style="margin-bottom:8px">
-    <div class="t">${x.mode === "exam" ? `${x.score}/${x.maxScore} marks` : `${x.right}/${x.total}`} · ${esc(attTitle(x))}${(x.incidents||[]).length?` <span class="badge" style="background:var(--redbg);color:var(--red)">${x.incidents.length} warning(s)</span>`:""}${x.rushed?` <span class="badge" style="background:var(--amberbg);color:var(--amber)">${x.rushed} rushed</span>`:""}</div>
-    <div class="d">${fmtDate(x.ts)} · ${MODE_NAME[x.mode]||"Smart practice"}${x.topic?" · "+esc(x.topic):""} · Highest level ${LN[x.maxLevel]||""}${x.auto?" · Auto-submitted":""}</div></button>`).join("") : '<p class="muted">No quizzes yet.</p>'}` + del; };
+  const tog = `<div class="switchrow"><div><b>ACE POINT student</b><div class="muted small">ACE POINT students get homework, and you see their results. Students can't change this.</div></div>
+      <button class="toggle ${u.acepoint?"on":""}" id="apTog" aria-pressed="${!!u.acepoint}"><span></span></button></div>`;
+  const head = `<button class="back" id="bk">← Students</button>
+  <div class="card"><h1 style="margin-bottom:4px">${esc(u.name)}${u.acepoint?' <span class="badge live">ACE POINT</span>':""}</h1><p class="muted" style="margin:0">${esc(u.cls||"")} · ${esc(u.email)} · ${esc(u.phone)}</p>
+    <p class="muted small" style="margin:4px 0 0">${tCourses(u)} · joined ${fmtDay(u.created||Date.now())}</p></div>`;
+  if (!u.acepoint) return head + `<div class="card">${tog}<p class="muted small">Results are shown only for ACE POINT students.</p></div>` + del;
+  const cids = (u.courses||[]).filter(c => COURSE[c]);
+  const hws = THW.filter(h => (h.students||[]).includes(u.uid)).sort((p,q) => dueTs(q.due) - dueTs(p.due));
+  const hwOpen = hws.filter(h => !hwDone(h, u)).length;
+  const ST = [["sum","📋 Summary"],["topics","📈 Topics"],["quiz",`📝 Quizzes (${a.length})`],["hw",`📚 Homework${hwOpen?" ("+hwOpen+" open)":""}`],["err","🔍 Mistakes"]];
+  const st = ST.some(t => t[0] === VIEW.st) ? VIEW.st : "sum";
+  const tabs = `<div class="tabs sub2">${ST.map(([k,l]) => `<button data-st="${k}" class="${k===st?"on":""}">${l}</button>`).join("")}</div>`;
+  const cid = cids.includes(VIEW.sc) ? VIEW.sc : cids.find(c => attemptsFor(u, c).length) || cids[0];
+  const cpick = cids.length > 1 ? `<div class="tabs sub2">${cids.map(c => `<button data-sc="${c}" class="${c===cid?"on":""}">${esc(COURSE[c].name)}</button>`).join("")}</div>` : "";
+  const quizRows = list => `<div style="overflow-x:auto"><table class="ttable"><tr><th>When</th><th>Quiz</th><th>Score</th></tr>${list.map(({x, i}) => `<tr class="trow" data-i="${i}">
+    <td class="muted small">${fmtDate(x.ts)}</td><td><b>${esc(attTitle(x))}</b><div class="muted small">${esc(COURSE[x.course]?.name||"")} · ${MODE_NAME[x.mode]||"Smart practice"}${x.topic?" · "+esc(Array.isArray(x.topic)?x.topic.join(", "):x.topic):""}${x.auto?" · Auto-submitted":""}</div>
+    ${(x.incidents||[]).length?`<span class="badge" style="background:var(--redbg);color:var(--red)">⚠ ${x.incidents.length} warning(s)</span> `:""}${x.rushed?`<span class="badge" style="background:var(--amberbg);color:var(--amber)">${x.rushed} rushed</span>`:""}</td>
+    <td>${x.mode === "exam" ? `<b>${x.score}/${x.maxScore}</b><div class="muted small">marks</div>` : `<b>${x.right}/${x.total}</b><div>${tPctTag(tPct(x.right, x.total))}</div>`}</td></tr>`).join("")}</table></div>`;
+  const all = a.map((x, i) => ({x, i})).sort((p,q) => (q.x.ts||0) - (p.x.ts||0));
+  let body = "";
+  if (st === "sum") {
+    const r = a.reduce((s,x)=>s+(x.right||0),0), n = a.reduce((s,x)=>s+(x.total||0),0), last = tLast(u), now = Date.now();
+    const rushed = a.reduce((k,x) => k + (x.answers||[]).filter(y => y.rushed).length, 0), week = a.filter(x => now - (x.ts||0) < 7*DAY).length;
+    const weak = cids.flatMap(c => tStuChapters(u, c).flatMap(o => o.rows.filter(x => x.s && x.s.n >= 3).map(x => ({c, ch:o.ch, ...x})))).sort((p,q) => p.s.r/p.s.n - q.s.r/q.s.n);
+    const bad = weak.filter(x => x.s.r/x.s.n < .5).slice(0, 5), good = weak.filter(x => x.s.r/x.s.n >= .75).reverse().slice(0, 5);
+    const tl = list => list.map(x => `<tr><td>${esc(x.t)}<div class="muted small">${esc(x.ch.name)}${cids.length>1?" · "+esc(COURSE[x.c].name):""}</div></td><td>${x.s.r}/${x.s.n}</td><td>${tPctTag(tPct(x.s.r, x.s.n))}</td></tr>`).join("");
+    body = `<div class="card"><div class="stat four"><div><b>${a.length}</b><span>Quizzes (${week} this week)</span></div><div><b>${tPct(r,n) ?? "–"}${n?"%":""}</b><span>Accuracy</span></div><div><b>${last ? fmtDay(last) : "Never"}</b><span>Last active</span></div><div><b>${rushed}</b><span>Rushed answers</span></div></div>
+      <p class="muted small" style="margin:0">Rushed = answered in under 10 seconds (20 for calculations); these don't count towards unlocking chapter tests.</p></div>
+    <h2>By course</h2><div class="card"><table class="ttable"><tr><th>Course</th><th>Quizzes</th><th>Accuracy</th><th>Last quiz</th></tr>${cids.map(c => { const at = attemptsFor(u, c); const rr = at.reduce((s,x)=>s+(x.right||0),0), nn = at.reduce((s,x)=>s+(x.total||0),0), l = at.length ? Math.max(...at.map(x=>x.ts||0)) : 0;
+      return `<tr class="trow" data-sc="${c}" data-go="topics"><td><b>${esc(COURSE[c].name)}</b></td><td>${at.length}</td><td>${tPctTag(tPct(rr,nn))}</td><td class="muted small">${l?fmtDay(l):"–"}</td></tr>`; }).join("")}</table>
+      <p class="muted small">Tap a course to see its topics.</p></div>
+    ${hwOpen ? `<div class="note">📚 ${hwOpen} homework not done yet — see the Homework tab.</div>` : ""}
+    <div class="grid two"><div><h2>⚠ Needs work</h2><div class="card">${bad.length ? `<table class="ttable">${tl(bad)}</table>` : '<p class="muted small">Nothing below 50% yet (topics with 3+ answers).</p>'}</div></div>
+      <div><h2>💪 Strong</h2><div class="card">${good.length ? `<table class="ttable">${tl(good)}</table>` : '<p class="muted small">No topic at 75%+ yet (topics with 3+ answers).</p>'}</div></div></div>
+    <h2>Latest quizzes</h2><div class="card">${all.length ? quizRows(all.slice(0, 5)) + (all.length > 5 ? `<button class="link" data-st="quiz">See all ${all.length} quizzes ›</button>` : "") : '<p class="muted">No quizzes yet.</p>'}</div>
+    <h2>Settings</h2><div class="card">${tog}</div>${del}`;
+  } else if (st === "topics") {
+    const chs = cid ? tStuChapters(u, cid) : [], showAll = !!VIEW.sa;
+    body = cpick + `<div class="card"><label class="chk"><input type="checkbox" id="saTog" ${showAll?"checked":""}> Also show chapters and topics not started</label></div>` +
+      (chs.filter(o => showAll || o.done).map(o => `<details class="card tchap" ${o.done?"open":""}><summary><b>${esc(o.ch.name)}</b> <span class="muted small">${o.done}/${o.rows.length} topics tried</span> ${tPctTag(tPct(o.r, o.n))}</summary>
+        <table class="ttable"><tr><th>Topic</th><th>Answered</th><th>Correct</th><th></th></tr>${o.rows.filter(x => showAll || x.s).map(({t, s}) => `<tr><td>${esc(t)}</td><td>${s?s.n:0}</td><td>${s?tPct(s.r,s.n)+"%":"–"}</td><td>${s?quickTag(s.r,s.n):'<span class="tag na">Not started</span>'}</td></tr>`).join("")}</table></details>`).join("")
+        || `<div class="card"><p class="muted">No answers in ${cid ? esc(COURSE[cid].name) : "this course"} yet.</p></div>`);
+  } else if (st === "quiz") {
+    const list = VIEW.sc && cids.includes(VIEW.sc) ? all.filter(o => o.x.course === VIEW.sc) : all;
+    body = (cids.length > 1 ? `<div class="tabs sub2"><button data-sc="" class="${!VIEW.sc?"on":""}">All courses</button>${cids.map(c => `<button data-sc="${c}" class="${c===VIEW.sc?"on":""}">${esc(COURSE[c].name)}</button>`).join("")}</div>` : "") +
+      `<div class="card">${list.length ? quizRows(list) + '<p class="muted small">Tap a quiz to see every answer.</p>' : '<p class="muted">No quizzes yet.</p>'}</div>`;
+  } else if (st === "hw") {
+    body = `<div class="card">${hws.length ? `<table class="ttable"><tr><th>Homework</th><th>Due</th><th>Status</th></tr>${hws.map(h => `<tr><td>${esc(hwTitle(h))}<div class="muted small">${esc(COURSE[h.course]?.name||"")} · ${h.n} questions</div></td><td>${fmtDay(dueTs(h.due))}</td><td>${hwStatusHTML(h, u)}</td></tr>`).join("")}</table>` : '<p class="muted">No homework set for this student.</p>'}</div>`;
+  } else {
+    body = `<div class="card">${errorSummaryHTML(errRows([u]))}</div>`;
+  }
+  return head + tabs + body; };
 Views.tStudent.after = () => { $("bk").onclick = () => go("teacher", {tt:"students"});
-  $("delStu").onclick = () => { const u = Store.getUser(VIEW.uid);
+  const keep = p => go("tStudent", {uid:VIEW.uid, st:VIEW.st, sc:VIEW.sc, sa:VIEW.sa, ...p});
+  document.querySelectorAll("[data-st]").forEach(b => b.onclick = () => keep({st:b.dataset.st}));
+  document.querySelectorAll("[data-sc]").forEach(b => b.onclick = () => keep({sc:b.dataset.sc, ...(b.dataset.go ? {st:b.dataset.go} : {})}));
+  if ($("saTog")) $("saTog").onchange = e => keep({sa:e.target.checked});
+  if ($("delStu")) $("delStu").onclick = () => { const u = Store.getUser(VIEW.uid);
     confirmBox(`Delete ${u.name}?`, "All their details, courses, quiz results and error analysis will be removed for good. This can't be undone.", "Delete", async () => {
       try { await Store.deleteStudent(u.uid); TUSERS = TUSERS.filter(x => x.uid !== u.uid); THW.forEach(h => h.students = (h.students||[]).filter(x => x !== u.uid));
-            toast(`${u.name} has been deleted.`); go("teacher"); }
+            toast(`${u.name} has been deleted.`); go("teacher", {tt:"students"}); }
       catch(e){ console.error(e); toast("Couldn't delete. Please check your internet and try again."); } }, "Cancel"); };
-  $("apTog").onclick = async () => { const u = Store.getUser(VIEW.uid); const on = !u.acepoint; $("apTog").disabled = true;
+  if ($("apTog")) $("apTog").onclick = async () => { const u = Store.getUser(VIEW.uid); const on = !u.acepoint; $("apTog").disabled = true;
     try { await Store.setAcepoint(u.uid, on); u.acepoint = on; u.attempts = on ? await Store.loadAttempts(u.uid) : []; toast(on ? `${u.name} is now an ACE POINT student.` : `${u.name} is no longer marked as an ACE POINT student.`); }
     catch(e){ console.error(e); toast("Couldn't change it. Please publish the new database rules, then try again."); }
     go("tStudent", {uid:VIEW.uid}); };
-  document.querySelectorAll(".tile[data-i]").forEach(t => t.onclick = () => go("tAttempt",{uid:VIEW.uid, i:+t.dataset.i})); };
+  document.querySelectorAll("tr[data-i]").forEach(t => t.onclick = () => go("tAttempt",{uid:VIEW.uid, i:+t.dataset.i, st:VIEW.st, sc:VIEW.sc})); };
 Views.tAttempt = () => { if (tOnly()) return Views.teacherLock(); const u = Store.getUser(VIEW.uid); const at = u.attempts[VIEW.i];
   return `<button class="back" id="bk">← ${esc(u.name)}</button><div class="card"><h1>${esc(u.name)}'s ${at.mode === "exam" ? "exam" : "quiz"}</h1><p class="muted">${esc(attTitle(at))} · ${MODE_NAME[at.mode]||"Smart practice"}</p>${reportHTML(at,true)}</div>`; };
-Views.tAttempt.after = () => { $("bk").onclick = () => VIEW.from === "teacher" ? go("teacher") : go("tStudent",{uid:VIEW.uid}); };
+Views.tAttempt.after = () => { $("bk").onclick = () => VIEW.from === "teacher" ? go("teacher") : go("tStudent",{uid:VIEW.uid, st:VIEW.st, sc:VIEW.sc}); };
 
 /* ---------- Homework ---------- */
 function hwStatusHTML(h, u){
