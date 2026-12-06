@@ -115,9 +115,9 @@
     .chemart{width:190px;color:rgba(255,255,255,.17)}
     section{padding:44px 0}
     .sub{margin-bottom:24px}
-    #features .card{display:grid;grid-template-columns:44px 1fr;column-gap:12px;padding:16px}
-    #features .card .ic{grid-row:span 2;margin:0;width:44px;height:44px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:22px}
-    #features .card h3{margin-bottom:2px}
+    #features .card,#notes .card{display:grid;grid-template-columns:44px 1fr;column-gap:12px;padding:16px}
+    #features .card .ic,#notes .card .ic{grid-row:span 2;margin:0;width:44px;height:44px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:22px}
+    #features .card h3,#notes .card h3{margin-bottom:2px}
     .courses{grid-template-columns:1fr 1fr;gap:10px}
     .course{padding:14px 12px}
     .course h3{font-size:15px}
@@ -141,6 +141,8 @@
   .price.ask{font-size:13px;font-weight:600;color:var(--muted)}
   .note .btn{white-space:nowrap}
   .price.ask{line-height:1.25}
+  .sample{font-size:13.5px;font-weight:700;color:#17703f;margin-top:2px}
+  .sample:hover{text-decoration:underline}
   .btn-wa{background:#1f9d55;color:#fff;padding:10px 16px;font-size:14px}
   .btn-line{border:2px solid var(--line);color:var(--blue);padding:8px 14px;font-size:13.5px}
   .grp{margin-bottom:46px}
@@ -200,9 +202,9 @@
     <h2>Three simple steps</h2>
     <p class="sub">No account needed to buy notes.</p>
     <div class="grid g3 steps">
-      <div class="step"><h3>Tap “Buy on WhatsApp”</h3><p>WhatsApp opens with the name of the notes already typed.</p></div>
-      <div class="step"><h3>Pay by UPI</h3><p>We send you the payment details on WhatsApp.</p></div>
-      <div class="step"><h3>Get your notes</h3><p>Your PDF notes come to you on WhatsApp.</p></div>
+      <div class="step"><h3>Tap “Buy now”</h3><p>Pay securely on Instamojo by UPI or card. For notes with a WhatsApp button, we send payment details on WhatsApp.</p></div>
+      <div class="step"><h3>Get your PDF</h3><p>Instamojo gives you the download straight after payment.</p></div>
+      <div class="step"><h3>Try before you buy</h3><p>Where you see 🎁, download the first 5 pages free.</p></div>
     </div>
   </div>
 </section>
@@ -228,7 +230,8 @@
 <script>
 /* ===== EDIT HERE: WhatsApp number, notes and prices =====
    price: put a number like 99 to show ₹99; leave "" to show "Price on WhatsApp".
-   status: "ready" shows the Buy button; "soon" shows Coming soon + Notify me. */
+   status: "ready" shows the Buy button; "soon" shows Coming soon + Notify me.
+   buy: Instamojo link (Buy now goes there instead of WhatsApp); sample: free-sample link. */
 const WA = "918168901598";
 const GROUPS = [
   { id:"neet", eyebrow:"NEET", title:"NEET chapter notes", sub:"One book per family, cut to what NEET asks: every NCERT point and every NEET past-paper idea, once.",
@@ -239,7 +242,9 @@ const GROUPS = [
     ]},
   { id:"pblock", eyebrow:"p-Block", title:"p-Block notes · Groups 13–18", sub:"Group-by-group NCERT notes for NEET, JEE and Class 11–12 boards.",
     notes:[
-      { tag:"p-BLOCK", name:"Group 13 (Boron family)", desc:"Trends, anomalous boron, borax, diborane, boric acid and aluminium compounds.", price:"", status:"ready" },
+      { tag:"p-BLOCK · NEET", name:"Group 13 (Boron family)", desc:"Full 30-page NEET notes: trends, anomalous boron, borax, diborane, boric acid and aluminium compounds.", price:"49", status:"ready",
+        buy:"https://acepoint.myinstamojo.com/product/group-13-neet-notes-chemistry",
+        sample:"https://acepoint.myinstamojo.com/product/group-13-neet-notes-chemistry-free-sample" },
       { tag:"p-BLOCK", name:"Group 14 (Carbon family)", desc:"Trends, allotropes of carbon, oxides, silicones, silicates and zeolites.", price:"", status:"ready" },
       { tag:"p-BLOCK", name:"Group 15 (Nitrogen family)", desc:"Trends, ammonia, nitric acid, oxides of nitrogen, phosphorus and its compounds.", price:"", status:"ready" },
       { tag:"p-BLOCK", name:"Group 16 (Oxygen family)", desc:"Trends, ozone, oxides, sulphur dioxide, sulphuric acid and oxoacids of sulphur.", price:"", status:"ready" },
@@ -276,10 +281,11 @@ document.getElementById('groups').innerHTML = GROUPS.map(g=>`
       const full = n.tag+" – "+n.name;
       const price = ready ? (n.price!=="" ? `<span class="price">₹${esc(n.price)}</span>` : `<span class="price ask">Price on WhatsApp</span>`)
                           : `<span class="pill soon">COMING SOON</span>`;
-      const btn = ready ? `<a class="btn btn-wa" target="_blank" rel="noopener" href="${wa("Hi, I want to buy ACE POINT notes: "+full+".")}">Buy on WhatsApp</a>`
+      const btn = ready && n.buy ? `<a class="btn btn-blue" target="_blank" rel="noopener" href="${esc(n.buy)}">Buy now</a>`
+                : ready ? `<a class="btn btn-wa" target="_blank" rel="noopener" href="${wa("Hi, I want to buy ACE POINT notes: "+full+".")}">Buy on WhatsApp</a>`
                         : `<a class="btn btn-line" target="_blank" rel="noopener" href="${wa("Hi, please tell me when these ACE POINT notes are ready: "+full+".")}">Notify me</a>`;
       return `<div class="note"><div class="cov"><small>${esc(n.tag)}</small><b>${esc(n.name)}</b></div>
-        <p>${esc(n.desc)}</p><div class="row">${price}${btn}</div></div>`;
+        <p>${esc(n.desc)}</p><div class="row">${price}${btn}</div>${n.sample?`<a class="sample" target="_blank" rel="noopener" href="${esc(n.sample)}">🎁 Free sample: first 5 pages →</a>`:''}</div>`;
     }).join('')}</div>
   </div>`).join('');
 </script>
