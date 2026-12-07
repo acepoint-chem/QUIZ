@@ -4424,7 +4424,7 @@ Views.chapter = () => { const u = me(); const ch = chapterOf(VIEW.cid, VIEW.chid
   } else if (!ch.qs.length && !chSrcs(ch, VIEW.cid).length){
     body = `<div class="card"><p class="muted">ACE POINT practice questions for this chapter are coming soon.${hasSrc ? " Try the other tabs above." : ""}</p></div>`;
   } else {
-    const tops = liveTopics(ch), tn = testSize(ch, VIEW.cid), hp = hardProgress(u, VIEW.cid, ch), testOpen = tn && hp.done >= hp.total;
+    const tops = liveTopics(ch), tn = testSize(ch, VIEW.cid), hp = hardProgress(u, VIEW.cid, ch), testOpen = !!tn;
     const lst = ch.ladder ? ladState(u, VIEW.cid, ch.id) : null, cleared = ch.ladder ? ch.ladder.filter(x => ladCleared(ch, lst, x.c)).length : 0;
     const CT = chCont(u, VIEW.cid, ch), SR = chSrcs(ch, VIEW.cid), MS = mistakesOf(u, VIEW.cid, ch.id);
     const cnt = k => tops.filter(t => topicChip(ts[t])[0] === k).length, started = tops.filter(t => ts[t] && ts[t].n).length;
@@ -4455,7 +4455,7 @@ Views.chapter = () => { const u = me(); const ch = chapterOf(VIEW.cid, VIEW.chid
       <li><b>Topics:</b> each topic shows its strength (green strong, amber okay, red needs work) after 10 answers. Tap a topic, then pick Smart practice or one level. “Mix several topics” combines topics.</li>
       <li><b>My mistakes:</b> questions you got wrong, for the whole chapter or one topic. A question leaves the list once you answer it right.</li>
       ${chSrcs(ch, VIEW.cid).length ? "<li><b>Past-year questions:</b> practise the whole chapter's PYQs in order. “Continue” picks up at the next one you haven't done.</li>" : ""}
-      <li><b>Chapter test:</b> opens when every Hard question is answered. Answers given in under 10 seconds (20 for calculations) don't count.</li>
+      <li><b>Chapter test:</b> open any time. New questions you haven't seen in practice, exam style, one timer.</li>
       <li><b>Timing:</b> 45 seconds per question, 1 minute for calculations. After a wrong answer, pick why it happened before going on.</li>
       <li><b>Fair play:</b> the quiz goes fullscreen; leaving it, switching tabs or apps, or split screen gives a warning. 3 warnings submits the quiz.</li>
     </ul></details>`; }
@@ -4540,7 +4540,7 @@ Views.chapter.after = () => {
     $("msAll2").onclick = () => go4(ms);
     sh.querySelectorAll("[data-mt]").forEach(b => b.onclick = () => go4(by[b.dataset.mt], b.dataset.mt)); };
   const testInfo = () => { const tn = testSize(ch, cid), hp = hardProgress(U, cid, ch);
-    if (hp.done >= hp.total) return startChapterTest(cid, chid);
+    return startChapterTest(cid, chid);
     show(`${head("Chapter", "🔒 Chapter test", "")}
       <p class="small" style="margin-top:8px">${tn} new questions you haven't seen in practice, exam style, one timer. It opens when you have answered <b>every Hard question</b> in this chapter, right or wrong.</p>
       <div class="progress"><div style="width:${Math.round(hp.done/hp.total*100)}%"></div></div><p class="small"><b>Hard questions: ${hp.done} of ${hp.total}</b></p>
@@ -4561,7 +4561,7 @@ Views.chapter.after = () => {
 /* ---------- Quiz starters ---------- */
 function startChapterTest(cid, chid){
   const ch = chapterOf(cid, chid); const hp = hardProgress(me(), cid, ch);
-  if (!ch.tq.length || hp.done < hp.total) return toast("The chapter test is locked. Answer every Hard question in this chapter first.");
+  if (!ch.tq.length) return toast("The chapter test for this chapter is coming soon.");
   // Written questions (30 Nov 2026): MCQs first, then Section B written answers (2 min per mark); students mark themselves after submitting
   const mcq = shuffle(pickBalanced(ch.tq.filter(q => !isW(q)), testN(cid), "mixed")), wr = ch.tq.filter(isW).sort((a,b) => (a.marks||0) - (b.marks||0));
   const list = mcq.concat(wr);
@@ -4777,7 +4777,7 @@ function answerQ(i){
        ${anaBox("live", Q.asked.length-1, entry)}`;
   $("nextBtn").textContent = (Q.fixed && Q.asked.length >= Q.total) ? "See my report" : "Next question"; $("nextBtn").style.display = "";
   $("nextBtn").disabled = !ok;
-  if (Q.fastRun >= 3){ Q.fastRun = 0; celebrate(["🐢","Slow down!","Read each question fully. Very quick answers don't count towards unlocking the chapter test."], false); }
+  if (Q.fastRun >= 3){ Q.fastRun = 0; celebrate(["🐢","Slow down!","Read each question fully. Very quick answers are marked as rushed."], false); }
   else if (ok) celebrate(up ? LEVELUP : CHEERS[Math.floor(Math.random()*CHEERS.length)], up);
   else if (i !== -1) celebrate(OOPS[Math.floor(Math.random()*OOPS.length)], false);
 }
@@ -4811,7 +4811,7 @@ function answerSel(timeout){
        <p>${fx(q.explain)}</p>${traps}${msg?`<p><b>${msg}</b></p>`:""}</div>${anaBox("live", Q.asked.length-1, entry)}`;
   $("nextBtn").textContent = (Q.fixed && Q.asked.length >= Q.total) ? "See my report" : "Next question"; $("nextBtn").style.display = "";
   $("nextBtn").disabled = !ok;
-  if (Q.fastRun >= 3){ Q.fastRun = 0; celebrate(["🐢","Slow down!","Read each question fully. Very quick answers don't count towards unlocking the chapter test."], false); }
+  if (Q.fastRun >= 3){ Q.fastRun = 0; celebrate(["🐢","Slow down!","Read each question fully. Very quick answers are marked as rushed."], false); }
   else if (ok) celebrate(up ? LEVELUP : CHEERS[Math.floor(Math.random()*CHEERS.length)], up);
   else if (!timeout) celebrate(OOPS[Math.floor(Math.random()*OOPS.length)], false);
 }
@@ -5512,7 +5512,7 @@ Views.tStudent = () => { if (tOnly()) return Views.teacherLock(); const u = Stor
     const bad = weak.filter(x => x.s.r/x.s.n < .5).slice(0, 5), good = weak.filter(x => x.s.r/x.s.n >= .75).reverse().slice(0, 5);
     const tl = list => list.map(x => `<tr><td>${esc(x.t)}<div class="muted small">${esc(x.ch.name)}${cids.length>1?" · "+esc(COURSE[x.c].name):""}</div></td><td>${x.s.r}/${x.s.n}</td><td>${tPctTag(tPct(x.s.r, x.s.n))}</td></tr>`).join("");
     body = `<div class="card"><div class="stat four"><div><b>${a.length}</b><span>Quizzes (${week} this week)</span></div><div><b>${tPct(r,n) ?? "–"}${n?"%":""}</b><span>Accuracy</span></div><div><b>${last ? fmtDay(last) : "Never"}</b><span>Last active</span></div><div><b>${rushed}</b><span>Rushed answers</span></div></div>
-      <p class="muted small" style="margin:0">Rushed = answered in under 10 seconds (20 for calculations); these don't count towards unlocking chapter tests.</p></div>
+      <p class="muted small" style="margin:0">Rushed = answered in under 10 seconds (20 for calculations); try to slow down on these.</p></div>
     <h2>By course</h2><div class="card"><table class="ttable"><tr><th>Course</th><th>Quizzes</th><th>Accuracy</th><th>Last quiz</th></tr>${cids.map(c => { const at = attemptsFor(u, c); const rr = at.reduce((s,x)=>s+(x.right||0),0), nn = at.reduce((s,x)=>s+(x.total||0),0), l = at.length ? Math.max(...at.map(x=>x.ts||0)) : 0;
       return `<tr class="trow" data-sc="${c}" data-go="topics"><td><b>${esc(COURSE[c].name)}</b></td><td>${at.length}</td><td>${tPctTag(tPct(rr,nn))}</td><td class="muted small">${l?fmtDay(l):"–"}</td></tr>`; }).join("")}</table>
       <p class="muted small">Tap a course to see its topics.</p></div>
