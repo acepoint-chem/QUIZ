@@ -368,82 +368,30 @@ body.examon main{max-width:1120px}
 .btn.endb:hover{background:#fdf1ef;border-color:#b3261e}
 </style>
 <style>
-/* ===== ACE POINT home banner (carousel) ===== */
-.apb{position:relative;margin:0 0 14px}
-.apb-car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:20px;box-shadow:0 12px 30px -16px rgba(0,66,122,.55);-webkit-overflow-scrolling:touch}
-.apb-car::-webkit-scrollbar{display:none}
-.apb-s{flex:0 0 100%;min-width:0;scroll-snap-align:start;position:relative;min-height:270px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;font-family:Montserrat,system-ui,sans-serif}
-.apb-txt{padding:clamp(14px,3.5vw,28px);position:relative;z-index:2;min-width:0}
-.apb-tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-bottom:8px}
-.apb .apb-h{font-size:clamp(21px,3.6vw,31px);font-weight:800;line-height:1.1;margin:0;color:inherit}
-.apb-p{margin:.45em 0 0;font-size:14px;font-weight:500}
-.apb-cta{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font:700 14px Montserrat,sans-serif;padding:10px 15px;border-radius:12px;border:0;cursor:pointer;min-height:44px}
-.apb-dots{display:flex;justify-content:center;margin-top:2px}
-.apb-dot{width:40px;height:34px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
-.apb-dot span{display:block;width:8px;height:8px;border-radius:9px;background:#cfd9e4;transition:width .3s,background .3s}
-.apb-dot[aria-current=true] span{width:24px;background:#ff6b57}
-.apb-nav{position:absolute;top:calc(50% - 17px);translate:0 -50%;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#00427a;font-size:22px;line-height:1;cursor:pointer;z-index:3;box-shadow:0 3px 12px rgba(0,0,0,.18)}
-.apb-prev{left:-10px}.apb-next{right:-10px}
-@media(max-width:600px){.apb-nav{display:none}.apb-s{grid-template-columns:minmax(0,1fr);align-content:start}.apb-txt{padding-bottom:2px}.apb-p{display:none}}
-/* slide 1 */
-.apb-s1{background:linear-gradient(160deg,#ffd95e,#ffc21a);color:#10202f}
-.apb-s1 .apb-tag,.apb-s1 .apb-cta{background:#00427a;color:#fff}
-.apb-sw{position:relative;display:block}
-.apb-sw b{display:block;font-weight:inherit;animation:apbA 10s infinite}
-.apb-sw b+b{position:absolute;inset:0;animation-name:apbB}
-.apb-sw em{font-style:normal;color:#00427a;background:#fff;padding:0 .18em;border-radius:6px}
-@keyframes apbA{0%,44%{opacity:1;transform:none}50%,94%{opacity:0;transform:translateY(-8px)}100%{opacity:1}}
-@keyframes apbB{0%,44%{opacity:0;transform:translateY(8px)}50%,94%{opacity:1;transform:none}100%{opacity:0}}
-.apb-pic{height:100%;width:100%;display:block;max-height:290px}
-.apb-fu{animation:apbA 10s infinite}.apb-hp{animation:apbB 10s infinite}
-.apb-bod{animation:apbBod 10s infinite;transform-origin:170px 250px}
-@keyframes apbBod{0%,44%{transform:rotate(6deg) translate(4px,10px)}52%,94%{transform:none}100%{transform:rotate(6deg) translate(4px,10px)}}
-.apb-chip{animation:apbFl 3s ease-in-out infinite alternate}
-@keyframes apbFl{from{transform:translateY(0)}to{transform:translateY(-7px)}}
-.apb-glow{animation:apbPu 1.2s ease-in-out infinite alternate;transform-origin:250px 62px}
-@keyframes apbPu{from{transform:scale(.85)}to{transform:scale(1.12)}}
-.apb-blink{animation:apbBl 4s infinite;transform-origin:center 112px}
-@keyframes apbBl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
-.apb-ct{font:700 13px Montserrat,sans-serif;fill:#10202f}
-@media(max-width:600px){.apb-pic{max-height:210px}}
-/* slide 2 */
-.apb-s2{background:linear-gradient(160deg,#00427a,#012b52);color:#fff}
-.apb-s2 .apb-tag{background:#ff6b57;color:#fff}
-.apb-s2 .apb-cta{background:#ffcf3f;color:#10202f}
-.apb-s2 .apb-p{color:#c7d8ea}
-.apb-stage{display:grid;place-items:center;padding:12px 14px 16px}
-.apb-qc{width:min(100%,290px);background:#fff;color:#10202f;border-radius:14px;padding:12px;box-shadow:0 16px 28px -12px rgba(0,0,0,.5);transition:opacity .35s,transform .35s}
-.apb-qc.out{opacity:0;transform:translateX(-30px) rotate(-3deg)}.apb-qc.in{opacity:0;transform:translateX(30px) rotate(3deg)}
-.apb-qh{display:flex;justify-content:space-between;font-size:12px;color:#566274;font-weight:600}
-.apb-qt{font-weight:700;font-size:14px;line-height:1.35;margin:5px 0 8px}
-.apb-op{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:500;padding:6px 9px;border:2px solid #dfe6ee;border-radius:10px;margin-top:5px;opacity:0;transform:translateY(6px);transition:all .3s}
-.apb-op.show{opacity:1;transform:none}.apb-op i{font-style:normal;font-weight:800;color:#00427a;width:14px}
-.apb-op.right{border-color:#1fa971;background:#e6f7ef}.apb-op.right::after{content:"✓";margin-left:auto;color:#1fa971;font-weight:800}
-.apb-bar{height:4px;background:#dfe6ee;border-radius:4px;margin-top:9px;overflow:hidden}.apb-bar span{display:block;height:100%;width:0;background:#ff6b57}
-/* slide 3 */
-.apb-s3{background:#fff8e6;color:#10202f;align-items:stretch}
-.apb-s3 .apb-tag{background:#10202f;color:#fff}
-.apb-s3 .apb-tag::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff6b57;margin-right:6px;animation:apbTw .9s infinite alternate}
-@keyframes apbTw{from{opacity:.25}to{opacity:1}}
-.apb-s3 .apb-txt{display:flex;flex-direction:column;justify-content:center}
-.apb-big{font-size:clamp(32px,6vw,46px);font-weight:800;line-height:1;color:#00427a}
-.apb-you{margin-top:10px;background:#00427a;color:#fff;border-radius:12px;padding:9px 12px;font-weight:600;font-size:14px}
-.apb-you strong{font-size:20px;color:#ffcf3f}
-.apb-hrs{display:flex;align-items:flex-end;gap:3px;height:50px;margin-top:10px;border-bottom:2px solid #f0dfa8}
-.apb-hrs div{flex:1;background:#ffcf3f;border-radius:3px 3px 0 0;min-height:0}
-.apb-hrs div.now{background:#ff6b57}
-.apb-hl{display:flex;justify-content:space-between;font-size:12px;color:#566274;margin-top:3px}
-.apb-lb{padding:clamp(12px,3vw,22px);display:flex;flex-direction:column;justify-content:center;gap:6px;min-width:0}
-.apb-row{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:8px;align-items:center;background:#fff;border-radius:11px;padding:7px 10px;font-size:14px;box-shadow:0 2px 8px rgba(0,66,122,.08)}
-.apb-row b{font-weight:800;color:#00427a;text-align:center}
-.apb-row .n{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.apb-row .m{font-size:12px;color:#566274;white-space:nowrap;text-align:right}
-.apb-row.me{outline:2px solid #ff6b57}
-.apb-empty{background:#fff;border:2px dashed #e7c869;border-radius:14px;padding:16px;text-align:center;font-weight:600;font-size:14px}
-.apb-empty span{display:block;font-size:32px;line-height:1.1;color:#ff6b57;font-weight:800}
-.apb-s3 .apb-cta{background:#00427a;color:#fff;justify-content:center}
-@media(max-width:600px){.apb-lb{padding-top:6px}}
-@media (prefers-reduced-motion:reduce){.apb *,.apb *::before,.apb *::after{animation:none!important;transition:none!important}.apb-sw b+b,.apb-hp{display:none}}
+/* ===== Dashboard banner: two kids studying together (10 Dec 2026) ===== */
+.apd{position:relative;overflow:hidden;border-radius:20px;margin:0 0 14px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;background:linear-gradient(160deg,#e9f3ff 0%,#d4e8ff 100%);box-shadow:0 12px 30px -18px rgba(0,66,122,.5);font-family:Montserrat,system-ui,sans-serif;color:#0f2740}
+.apd-txt{padding:clamp(16px,3.5vw,28px);position:relative;z-index:2;min-width:0}
+.apd-tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:#00427a;color:#fff;margin-bottom:8px}
+.apd .apd-h{font-size:clamp(21px,3.6vw,30px);font-weight:800;line-height:1.1;margin:0;color:#00427a}
+.apd-p{margin:.45em 0 0;font-size:14px;font-weight:500;color:#33506b}
+.apd-cta{display:inline-flex;align-items:center;margin-top:12px;font:700 14px Montserrat,sans-serif;padding:10px 15px;border-radius:12px;border:0;cursor:pointer;min-height:44px;background:#ffcf3f;color:#0f2740}
+.apd-pic{display:block;width:100%;height:auto;max-height:260px}
+.apd-chip{animation:apdFl 3.2s ease-in-out infinite alternate}
+.apd-chip:nth-of-type(2n){animation-delay:-1.1s}.apd-chip:nth-of-type(3n){animation-delay:-2.2s}
+@keyframes apdFl{from{transform:translateY(0)}to{transform:translateY(-6px)}}
+.apd-pen{animation:apdPen .7s ease-in-out infinite alternate;transform-origin:150px 214px}
+@keyframes apdPen{from{transform:translateX(-4px) rotate(-4deg)}to{transform:translateX(5px) rotate(3deg)}}
+.apd-pony{animation:apdPony 2.4s ease-in-out infinite alternate;transform-origin:100px 108px}
+@keyframes apdPony{from{transform:rotate(-5deg)}to{transform:rotate(6deg)}}
+.apd-nod{animation:apdNod 3s ease-in-out infinite;transform-origin:244px 156px}
+@keyframes apdNod{0%,60%,100%{transform:none}70%{transform:rotate(4deg)}80%{transform:rotate(-1deg)}}
+.apd-page{animation:apdPg 6s ease-in-out infinite;transform-origin:182px 214px}
+@keyframes apdPg{0%,70%{transform:scaleX(1)}80%{transform:scaleX(-1)}100%{transform:scaleX(-1)}}
+.apd-blink{animation:apdBl 4.5s infinite}
+@keyframes apdBl{0%,95%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.apd-ct{font:700 12px Montserrat,sans-serif;fill:#0f2740}
+@media(max-width:600px){.apd{grid-template-columns:minmax(0,1fr)}.apd-txt{padding-bottom:0}.apd-p{display:none}}
+@media (prefers-reduced-motion:reduce){.apd *{animation:none!important}}
 </style>
 </head>
 <body>
@@ -3739,13 +3687,6 @@ const Store = {
   saveLadder(u){ const {F, db} = FB; return F.setDoc(F.doc(db, "users", u.uid), {ladder: u.ladder || {}}, {merge:true}); },
   saveAttempt(att){ const {F, db} = FB; return F.setDoc(F.doc(db, "users", ME.uid, "attempts", att.id), att); },
   report(r){ const {F, db} = FB; return F.addDoc(F.collection(db, "reports"), r); },
-  // Live leaderboard (10 Dec 2026): daily/{YYYY-MM-DD}_{course}/board/{uid} = {n short name, c correct, t answered, h IST hour of first quiz, up}
-  async board(key){ const {F, db} = FB; const snap = await F.getDocs(F.collection(db, "daily", key, "board")); return snap.docs.map(d => ({uid:d.id, ...d.data()})); },
-  async boardBump(att){ const u = me(); if (!u || isTeacher() || !att || !att.total || !att.course) return;
-    const {F, db} = FB; const ref = F.doc(db, "daily", apbDay() + "_" + att.course, "board", u.uid);
-    const snap = await F.getDoc(ref); const o = snap.exists() ? snap.data() : {};
-    const c = (o.c|0) + Math.max(0, att.right|0), t = (o.t|0) + Math.max(0, att.total|0);
-    await F.setDoc(ref, {n:apbShort(u.name), c:Math.min(c, t), t, h: Number.isInteger(o.h) ? o.h : apbHour(), up:Date.now()}); APB_BOARD = null; },
   async loadAllUsers(){
     const {F, db} = FB;
     const us = await F.getDocs(F.collection(db, "users"));
@@ -4298,115 +4239,88 @@ function annWire(){ document.querySelectorAll("[data-ann]").forEach(b => b.oncli
 
 /* ---------- Home: my courses ---------- */
 
-/* ---------- Home banner (carousel + live leaderboard), 10 Dec 2026 ---------- */
-const APB_SVG = `<svg class="apb-pic" viewBox="0 0 340 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"> <defs> <radialGradient id="apb-skin" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#f2c29a"/><stop offset=".7" stop-color="#dda077"/><stop offset="1" stop-color="#c4845c"/></radialGradient> <linearGradient id="apb-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6fb2"/><stop offset="1" stop-color="#00427a"/></linearGradient> <linearGradient id="apb-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a22"/><stop offset="1" stop-color="#17110e"/></linearGradient> <linearGradient id="apb-desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c58a55"/><stop offset="1" stop-color="#8f5c30"/></linearGradient> <filter id="apb-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity=".18"/></filter> </defs> <ellipse cx="180" cy="292" rx="150" ry="8" fill="#000" opacity=".12"/> <rect x="128" y="150" width="84" height="100" rx="14" fill="#7a4d27" opacity=".55"/> <g class="apb-bod"> <path d="M112 252 c0-60 22-92 58-94 c36 2 58 34 58 94z" fill="url(#apb-shirt)"/> <path d="M156 160 l14 22 l14-22" fill="#fff" opacity=".9"/> <path d="M170 182 v60" stroke="#003561" stroke-width="2"/> <path d="M160 140 h20 v22 q-10 8-20 0z" fill="#c98a5e"/> <g> <ellipse cx="170" cy="108" rx="36" ry="40" fill="url(#apb-skin)"/> <ellipse cx="134" cy="112" rx="7" ry="10" fill="#d4936a"/><ellipse cx="206" cy="112" rx="7" ry="10" fill="#d4936a"/> <path d="M133 104 c-4-38 22-54 46-50 c22 2 36 20 30 50 c-4-14-12-22-22-24 c-6 8-22 14-36 12 c-8 2-14 6-18 12z" fill="url(#apb-hair)"/> <path d="M150 64 c8-6 22-8 32-4" stroke="#5a4236" stroke-width="2" fill="none" opacity=".6"/> <path d="M168 118 q2 8 -3 10" stroke="#b5764f" stroke-width="2" fill="none" stroke-linecap="round"/> <g class="apb-fu"> <g class="apb-blink"><ellipse cx="156" cy="111" rx="4" ry="3" fill="#1d1612"/><ellipse cx="184" cy="111" rx="4" ry="3" fill="#1d1612"/></g> <path d="M146 98 l14 5 M194 98 l-14 5" stroke="#2a1f19" stroke-width="3" stroke-linecap="round"/> <path d="M159 136 q11-6 22 0" stroke="#7a3a28" stroke-width="3" fill="none" stroke-linecap="round"/> <path d="M204 88 q6 9 0 14 q-6-5 0-14z" fill="#7fd3ff"/> </g> <g class="apb-hp"> <g class="apb-blink"><ellipse cx="156" cy="110" rx="4.5" ry="5" fill="#1d1612"/><ellipse cx="184" cy="110" rx="4.5" ry="5" fill="#1d1612"/><circle cx="157.5" cy="108" r="1.4" fill="#fff"/><circle cx="185.5" cy="108" r="1.4" fill="#fff"/></g> <path d="M147 96 q8-6 16 0 M177 96 q8-6 16 0" stroke="#2a1f19" stroke-width="3" fill="none" stroke-linecap="round"/> <path d="M156 128 q14 16 28 0z" fill="#8a2f22"/><path d="M159 129 q11 5 22 0" fill="#fff"/> <ellipse cx="148" cy="124" rx="6" ry="4" fill="#ff6b57" opacity=".3"/><ellipse cx="192" cy="124" rx="6" ry="4" fill="#ff6b57" opacity=".3"/> </g> </g> <g class="apb-fu" fill="none" stroke="url(#apb-shirt)" stroke-width="18" stroke-linecap="round"> <path d="M124 200 q-20-40 8-82"/><path d="M216 200 q20-40-8-82"/> </g> <g class="apb-fu"><circle cx="133" cy="114" r="10" fill="url(#apb-skin)"/><circle cx="207" cy="114" r="10" fill="url(#apb-skin)"/></g> <g class="apb-hp"> <path d="M128 200 q-8 30 20 46" fill="none" stroke="url(#apb-shirt)" stroke-width="18" stroke-linecap="round"/> <path d="M214 196 q30-20 30-58" fill="none" stroke="url(#apb-shirt)" stroke-width="18" stroke-linecap="round"/> <circle cx="244" cy="132" r="10" fill="url(#apb-skin)"/> <path d="M244 124 l8-26" stroke="#ffb703" stroke-width="5" stroke-linecap="round"/><path d="M252 98 l2-6" stroke="#333" stroke-width="3" stroke-linecap="round"/> </g> </g> <rect x="40" y="246" width="290" height="16" rx="5" fill="url(#apb-desk)" filter="url(#apb-sh)"/> <rect x="40" y="246" width="290" height="4" rx="2" fill="#dba06a"/> <path d="M118 246 l30-14 h52 l30 14z" fill="#fff" stroke="#c9d3de"/><path d="M174 232 v14" stroke="#c9d3de"/> <path d="M128 243 l20-8 h20 M182 235 h20 l18 8" stroke="#9fb0c2" stroke-width="1.5"/> <rect x="252" y="214" width="66" height="14" rx="2" fill="#ff6b57"/><rect x="256" y="200" width="58" height="14" rx="2" fill="#00427a"/><rect x="250" y="228" width="72" height="18" rx="2" fill="#2f8fd8"/> <text x="286" y="241" font-size="9" fill="#fff" text-anchor="middle" font-family="Montserrat" font-weight="700">NCERT</text> <path d="M58 246 l12-30 v-16 h12 v16 l12 30z" fill="#dff6ff" stroke="#00427a" stroke-width="2"/><path d="M62 242 l8-18 h16 l8 18z" fill="#1fa971" opacity=".85"/> <circle cx="74" cy="232" r="2" fill="#fff" opacity=".8"/><circle cx="80" cy="226" r="1.5" fill="#fff" opacity=".8"/> <g class="apb-fu"> <g class="apb-chip" filter="url(#apb-sh)"><rect x="34" y="40" width="84" height="30" rx="15" fill="#fff"/><text class="apb-ct" x="76" y="60" text-anchor="middle">S<tspan font-size="9" dy="4">N</tspan><tspan dy="-4">1 ?</tspan></text></g> <g class="apb-chip" filter="url(#apb-sh)"><rect x="226" y="28" width="84" height="30" rx="15" fill="#fff"/><text class="apb-ct" x="268" y="48" text-anchor="middle">S<tspan font-size="9" dy="4">N</tspan><tspan dy="-4">2 ?</tspan></text></g> <g class="apb-chip" filter="url(#apb-sh)"><rect x="236" y="80" width="92" height="30" rx="15" fill="#fff"/><text class="apb-ct" x="282" y="100" text-anchor="middle">K<tspan font-size="9" dy="4">sp</tspan><tspan dy="-4"> ??</tspan></text></g> <g class="apb-chip" filter="url(#apb-sh)"><rect x="20" y="92" width="92" height="30" rx="15" fill="#fff"/><text class="apb-ct" x="66" y="112" text-anchor="middle">sp<tspan font-size="9" dy="-6">3</tspan><tspan dy="6">d</tspan><tspan font-size="9" dy="-6">2</tspan><tspan dy="6"> ?</tspan></text></g> </g> <g class="apb-hp"> <circle class="apb-glow" cx="250" cy="62" r="26" fill="#fff" opacity=".6"/> <circle cx="250" cy="62" r="14" fill="#ff6b57" stroke="#fff" stroke-width="4"/> <g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M250 24 v9 M280 36 l-7 7 M288 62 h-9 M220 36 l7 7 M212 62 h9"/></g> <g filter="url(#apb-sh)"><rect x="34" y="44" width="122" height="34" rx="17" fill="#00427a"/><text x="95" y="66" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="14" fill="#fff">3° → S<tspan font-size="10" dy="4">N</tspan><tspan dy="-4">1 ✓</tspan></text></g> </g> </svg>`;
-const APB_QS = [ // fallback for chemistry courses with no short questions yet
-  {t:'Which is the strongest acid?', o:['CH₃COOH','ClCH₂COOH','Cl₂CHCOOH','Cl₃CCOOH'], a:3, tag:'Acids & bases'},
-  {t:'Hybridisation of carbon in CO₂ is', o:['sp','sp²','sp³','dsp²'], a:0, tag:'Chemical bonding'},
-  {t:'Which reacts fastest by S_N1?', o:['CH₃Br','(CH₃)₂CHBr','(CH₃)₃CBr','CH₃CH₂Br'], a:2, tag:'Haloalkanes'}
-];
-// The banner follows the student's own course: their latest quiz's course, else their first course
-function apbCourse(u){ const ok = (u.courses||[]).filter(c => COURSE[c]); if (!ok.length) return null;
+
+/* ---------- Dashboard banner: same picture for everyone, bubbles follow the course ---------- */
+function apdCourse(u){ const ok = (u.courses||[]).filter(c => COURSE[c]); if (!ok.length) return null;
   const last = (u.attempts||[]).filter(a => ok.includes(a.course)).sort((a, b) => (b.ts||0) - (a.ts||0))[0];
   return last ? last.course : ok[0]; }
-function apbSubject(cid){ const n = (COURSE[cid] && COURSE[cid].name) || ""; return /math/i.test(n) ? "Maths" : /science/i.test(n) ? "Science" : "Chemistry"; }
-function apbPool(cid){ const out = [];
-  (CHAPTERS[cid]||[]).forEach(ch => ["qs","jpyq","npyq"].forEach(k => (ch[k]||[]).forEach(q => {
-    if (!q || q.type || q.lettered || (q.img && q.img.length) || !Array.isArray(q.options) || q.options.length !== 4 || !Number.isInteger(q.answer)) return;
-    if (String(q.q||"").length > 110 || q.options.some(o => String(o).length > 30) || /\n/.test(q.q)) return;
-    out.push({t:q.q, o:q.options, a:q.answer, tag:q.topic || ch.name}); })));
-  for (let i = out.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [out[i], out[j]] = [out[j], out[i]]; }
-  return out.slice(0, 3); }
-let APB_T = [], APB_BOARD = null;
-function apbDay(){ return new Intl.DateTimeFormat("en-CA", {timeZone:"Asia/Kolkata"}).format(new Date()); }
-function apbHour(){ return +new Intl.DateTimeFormat("en-GB", {timeZone:"Asia/Kolkata", hour:"2-digit", hour12:false}).format(new Date()) % 24; }
-function apbShort(name){ const p = String(name||"").trim().split(/\s+/).filter(Boolean); if (!p.length) return "Student";
-  const f = p[0].charAt(0).toUpperCase() + p[0].slice(1); return (p.length > 1 ? f + " " + p[p.length-1].charAt(0).toUpperCase() + "." : f).slice(0, 30); }
-function bannerHTML(u){
-  const cid = apbCourse(u); if (!cid) return ""; const subj = apbSubject(cid), cname = esc(COURSE[cid].name);
-  return `<div class="apb" id="apb" data-cid="${esc(cid)}">
-  <button class="apb-nav apb-prev" id="apbPrev" aria-label="Previous">‹</button><button class="apb-nav apb-next" id="apbNext" aria-label="Next">›</button>
-  <div class="apb-car" id="apbCar" tabindex="0" aria-label="ACE POINT banner">
-    <section class="apb-s apb-s1" aria-label="Slide 1 of 3"><div class="apb-txt"><span class="apb-tag">${cname}</span>
-      <h2 class="apb-h apb-sw"><b>Stuck on ${subj}?</b><b>Find your <em>POINT</em>.</b></h2>
-      <p class="apb-p">Short quizzes, one concept at a time, until it clicks.</p><button class="apb-cta" data-apb="go">Start a quiz →</button></div>${APB_SVG}</section>
-    <section class="apb-s apb-s2" aria-label="Slide 2 of 3"><div class="apb-txt"><span class="apb-tag">Every answer explained</span>
-      <h2 class="apb-h">Can you get these 3?</h2><p class="apb-p">Practise chapter by chapter, with a full solution after each question.</p><button class="apb-cta" data-apb="go">Play now →</button></div>
-      <div class="apb-stage"><div class="apb-qc" id="apbQc"></div></div></section>
-    <section class="apb-s apb-s3" aria-label="Slide 3 of 3"><div class="apb-txt"><span class="apb-tag">Live · Today in ${cname}</span>
-      <div class="apb-big" id="apbCnt">–</div><div style="font-weight:600;font-size:14px">students practised this course today</div><div id="apbYou"></div>
-      <div class="apb-hrs" id="apbHrs" aria-label="Students by hour they started today"></div><div class="apb-hl"><span>6 am</span><span>12 pm</span><span>6 pm</span><span>11 pm</span></div></div>
-      <div class="apb-lb" id="apbLb"><div class="apb-empty">Loading today's board…</div></div></section>
-  </div><div class="apb-dots" id="apbDots"></div></div>`;
+function apdSubject(cid){ const n = (COURSE[cid] && COURSE[cid].name) || ""; return /math/i.test(n) ? "maths" : /science/i.test(n) ? "science" : "chem"; }
+const APD_CHIPS = {
+  chem: ['H<tspan font-size="8" dy="3">2</tspan><tspan dy="-3">O</tspan>', 'S<tspan font-size="8" dy="3">N</tspan><tspan dy="-3">2 ✓</tspan>', 'pH = 7', 'sp<tspan font-size="8" dy="-5">3</tspan>'],
+  maths: ['√2 irrational', '¾ rational', 'π irrational', '0.5 = ½ ✓'],
+  science: ['23.4° N', 'Latitude ✓', '1° ≈ 111 km', 'N ↑ S']
+};
+function apdHTML(u){
+  const cid = apdCourse(u), subj = cid ? apdSubject(cid) : "chem", ch = APD_CHIPS[subj];
+  const pos = [[4,16,98],[250,8,104],[266,44,90],[4,54,84]];
+  const chips = ch.map((t, i) => { const [x, y, w] = pos[i]; return `<g class="apd-chip"><rect x="${x}" y="${y}" width="${w}" height="28" rx="14" fill="#fff" stroke="#c9ddf2"/><text class="apd-ct" x="${x + w/2}" y="${y + 18.5}" text-anchor="middle">${t}</text></g>`; }).join("");
+  return `<div class="apd" id="apd">
+  <div class="apd-txt"><span class="apd-tag">Study buddies</span>
+    <h2 class="apd-h">Little steps, every day.</h2>
+    <p class="apd-p">One quiz at a time, you're getting better.</p>
+    ${cid ? `<button class="apd-cta" id="apdGo">Continue practising →</button>` : ""}</div>
+  <svg class="apd-pic" viewBox="0 0 360 260" aria-hidden="true">
+    <defs>
+      <radialGradient id="apd-sk" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#f6cba6"/><stop offset=".75" stop-color="#e2a87f"/><stop offset="1" stop-color="#cc8f66"/></radialGradient>
+      <radialGradient id="apd-sk2" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#e9b38a"/><stop offset=".75" stop-color="#cf9167"/><stop offset="1" stop-color="#b77a52"/></radialGradient>
+      <linearGradient id="apd-tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a78"/><stop offset="1" stop-color="#e8513f"/></linearGradient>
+      <linearGradient id="apd-tb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f86c8"/><stop offset="1" stop-color="#00427a"/></linearGradient>
+      <linearGradient id="apd-dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c99060"/><stop offset="1" stop-color="#8f5c30"/></linearGradient>
+      <filter id="apd-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-opacity=".15"/></filter>
+    </defs>
+    <circle cx="300" cy="200" r="90" fill="#fff" opacity=".35"/>
+    <g filter="url(#apd-sh)">${chips}</g>
+    <!-- girl -->
+    <g>
+      <path d="M72 236 c0-44 18-70 48-72 c30 2 46 26 48 72z" fill="url(#apd-tg)"/>
+      <path d="M110 166 q10 12 20 0" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/>
+      <rect x="113" y="148" width="14" height="18" rx="6" fill="#c98a5e"/>
+      <g class="apd-pony"><path d="M92 104 c-22 6-26 40-12 58 c4-18 6-34 18-48z" fill="#2a1d17"/><circle cx="96" cy="104" r="5" fill="#ffcf3f"/></g>
+      <circle cx="120" cy="122" r="31" fill="url(#apd-sk)"/>
+      <path d="M88 122 c-4-34 16-48 34-47 c20 0 36 14 32 44 c-6-12-14-20-24-22 c-6 8-20 12-34 10 c-4 4-6 9-8 15z" fill="#2a1d17"/>
+      <g class="apd-blink" style="transform-origin:120px 128px"><path d="M107 128 q5 4 10 0 M125 128 q5 4 10 0" stroke="#1d1612" stroke-width="2.6" fill="none" stroke-linecap="round"/></g>
+      <ellipse cx="104" cy="138" rx="5.5" ry="3.5" fill="#ff6b57" opacity=".35"/><ellipse cx="138" cy="138" rx="5.5" ry="3.5" fill="#ff6b57" opacity=".35"/>
+      <path d="M115 141 q6 5 12 0" stroke="#8a2f22" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <path d="M84 196 q-4 24 24 22" fill="none" stroke="url(#apd-tg)" stroke-width="15" stroke-linecap="round"/>
+      <path d="M158 194 q4 18-8 22" fill="none" stroke="url(#apd-tg)" stroke-width="15" stroke-linecap="round"/>
+    </g>
+    <!-- boy -->
+    <g class="apd-nod">
+      <path d="M200 236 c0-44 18-70 46-72 c30 2 46 26 48 72z" fill="url(#apd-tb)"/>
+      <path d="M234 166 l12 14 l12-14" fill="#fff" opacity=".9"/>
+      <rect x="239" y="148" width="14" height="18" rx="6" fill="#b77a52"/>
+      <circle cx="246" cy="122" r="31" fill="url(#apd-sk2)"/>
+      <path d="M214 118 c-4-30 14-46 34-45 c20 0 34 14 30 42 c-2-8-6-14-10-16 l-4 8 l-6-10 l-6 9 l-6-9 l-6 9 l-6-8 c-6 4-12 10-20 20z" fill="#1d1612"/>
+      <g class="apd-blink" style="transform-origin:246px 128px"><ellipse cx="236" cy="128" rx="3.6" ry="4.2" fill="#1d1612"/><ellipse cx="256" cy="128" rx="3.6" ry="4.2" fill="#1d1612"/><circle cx="237.3" cy="126.4" r="1.2" fill="#fff"/><circle cx="257.3" cy="126.4" r="1.2" fill="#fff"/></g>
+      <path d="M237 141 q9 8 18 0" stroke="#7a2a1c" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      <path d="M210 196 q-14 16-6 22" fill="none" stroke="url(#apd-tb)" stroke-width="15" stroke-linecap="round"/>
+      <circle cx="204" cy="217" r="7" fill="url(#apd-sk2)"/>
+      <path d="M282 196 q8 20-10 22" fill="none" stroke="url(#apd-tb)" stroke-width="15" stroke-linecap="round"/>
+    </g>
+    <!-- desk -->
+    <rect x="30" y="226" width="310" height="14" rx="5" fill="url(#apd-dk)" filter="url(#apd-sh)"/>
+    <rect x="30" y="226" width="310" height="3.5" rx="2" fill="#dba06a"/>
+    <!-- notebook + pen (girl) -->
+    <path d="M96 226 l8-12 h58 l-4 12z" fill="#fff" stroke="#c9d3de"/>
+    <path d="M110 218 h30 M108 222 h36" stroke="#8fb3d6" stroke-width="1.4"/>
+    <g class="apd-pen"><path d="M146 216 l14-22" stroke="#ffb703" stroke-width="5" stroke-linecap="round"/><path d="M146 216 l-2 3" stroke="#333" stroke-width="3" stroke-linecap="round"/><circle cx="150" cy="214" r="6" fill="url(#apd-sk)"/></g>
+    <!-- shared open book -->
+    <path d="M166 226 l14-12 h22 v12z" fill="#fff" stroke="#c9d3de"/>
+    <path d="M202 226 v-12 h22 l14 12z" fill="#fff" stroke="#c9d3de"/>
+    <g class="apd-page"><path d="M182 214 h20 v12 h-34z" fill="#f4f8fc" stroke="#c9d3de"/></g>
+    <path d="M208 218 h20 M206 222 h24" stroke="#c9d3de" stroke-width="1.3"/>
+    <!-- books + mug -->
+    <rect x="300" y="208" width="36" height="9" rx="2" fill="#ff6b57"/><rect x="304" y="199" width="30" height="9" rx="2" fill="#ffcf3f"/><rect x="298" y="217" width="40" height="9" rx="2" fill="#00427a"/>
+    <rect x="46" y="206" width="20" height="20" rx="4" fill="#fff" stroke="#c9d3de"/><path d="M66 211 q8 0 8 6 q0 6-8 6" fill="none" stroke="#c9d3de" stroke-width="3"/>
+    <path d="M52 200 q3-5 0-9 M60 200 q3-5 0-9" stroke="#9fb6cc" stroke-width="2" fill="none" stroke-linecap="round" opacity=".8"/>
+  </svg></div>`;
 }
-function apbStart(){ const u = me(); if (!u) return; const cid = apbCourse(u); if (cid) go("course", {cid, tab:"practice"}); else go("catalogue"); }
-function bannerWire(){
-  APB_T.forEach(t => { clearTimeout(t); clearInterval(t); }); APB_T = [];
-  const car = $("apbCar"); if (!car) return;
-  const alive = () => document.body.contains(car);
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const cid = $("apb").dataset.cid, pool = apbPool(cid);
-  const QS = pool.length ? pool : apbSubject(cid) === "Chemistry" && /neet|jee/.test(cid) ? APB_QS : [];
-  if (!QS.length) car.querySelector(".apb-s2").remove();
-  car.querySelectorAll(".apb-s").forEach((s, i, all) => s.setAttribute("aria-label", `Slide ${i+1} of ${all.length}`));
-  const slides = [...car.children], dotsEl = $("apbDots");
-  let cur = 0, timer = null, paused = false;
-  dotsEl.innerHTML = slides.map((_, i) => `<button class="apb-dot" aria-label="Slide ${i+1}"><span></span></button>`).join("");
-  const dots = [...dotsEl.children];
-  const mark = () => dots.forEach((d, i) => d.setAttribute("aria-current", i === cur));
-  const restart = () => { clearInterval(timer); if (!reduce && !paused) { timer = setInterval(() => { if (!alive() || (Q && Q.active)) return clearInterval(timer); show(cur + 1); }, 10000); APB_T.push(timer); } };
-  const show = i => { cur = (i + slides.length) % slides.length; car.scrollTo({left: slides[cur].offsetLeft, behavior: "smooth"}); mark(); restart(); };
-  dots.forEach((d, i) => d.onclick = () => show(i));
-  $("apbPrev").onclick = () => show(cur - 1); $("apbNext").onclick = () => show(cur + 1);
-  car.addEventListener("keydown", e => { if (e.key === "ArrowRight"){ e.preventDefault(); show(cur + 1); } if (e.key === "ArrowLeft"){ e.preventDefault(); show(cur - 1); } });
-  let st; car.addEventListener("scroll", () => { clearTimeout(st); st = setTimeout(() => { const i = Math.round(car.scrollLeft / car.clientWidth); if (i !== cur){ cur = i; mark(); restart(); } }, 120); });
-  const pause = v => { paused = v; restart(); };
-  car.addEventListener("mouseenter", () => pause(true)); car.addEventListener("mouseleave", () => pause(false));
-  car.addEventListener("touchstart", () => pause(true), {passive:true}); car.addEventListener("touchend", () => APB_T.push(setTimeout(() => pause(false), 4000)));
-  car.querySelectorAll("[data-apb=go]").forEach(b => b.onclick = apbStart);
-  mark(); restart();
-  // question loop
-  const qc = $("apbQc"); let qi = 0;
-  const later = (f, ms) => APB_T.push(setTimeout(() => { if (alive()) f(); }, ms));
-  const loop = () => { const q = QS[qi];
-    qc.innerHTML = `<div class="apb-qh"><span>Q${qi+1} of ${QS.length}</span><span>${esc(q.tag)}</span></div><div class="apb-qt">${fx(q.t)}</div>` +
-      q.o.map((o, j) => `<div class="apb-op"><i>${"ABCD"[j]}</i>${fx(o)}</div>`).join("") + `<div class="apb-bar"><span></span></div>`;
-    const ops = [...qc.querySelectorAll(".apb-op")], bar = qc.querySelector(".apb-bar span");
-    if (reduce){ ops.forEach(o => o.classList.add("show")); ops[q.a].classList.add("right"); return; }
-    qc.className = "apb-qc in"; later(() => qc.className = "apb-qc", 40);
-    ops.forEach((o, j) => later(() => o.classList.add("show"), 300 + j * 220));
-    later(() => { bar.style.transition = "width 1.6s linear"; bar.style.width = "100%"; }, 1300);
-    later(() => ops[q.a].classList.add("right"), 3000);
-    later(() => qc.className = "apb-qc out", 4300);
-    later(() => { qi = (qi + 1) % QS.length; loop(); }, 4700); };
-  if (QS.length) loop();
-  apbLoadBoard(cid);
-}
-async function apbLoadBoard(cid){
-  const key = apbDay() + "_" + cid;
-  try { if (!APB_BOARD || APB_BOARD.key !== key || Date.now() - APB_BOARD.at > 60000) APB_BOARD = {key, at: Date.now(), rows: await Store.board(key)}; }
-  catch(e){ console.warn("board", e); APB_BOARD = null; }
-  apbRenderBoard(APB_BOARD ? APB_BOARD.rows : null);
-}
-function apbRenderBoard(rows){
-  const lb = $("apbLb"); if (!lb) return; const u = me();
-  if (!rows){ $("apbCnt").textContent = "–"; $("apbHrs").innerHTML = ""; lb.innerHTML = `<div class="apb-empty">Today's leaderboard isn't available right now. Try again later.</div>`; return; }
-  rows = rows.filter(r => r && r.t > 0).sort((a, b) => b.c - a.c || (b.c / b.t) - (a.c / a.t) || (a.up || 0) - (b.up || 0));
-  $("apbCnt").textContent = rows.length;
-  const mi = u ? rows.findIndex(r => r.uid === u.uid) : -1;
-  $("apbYou").innerHTML = mi >= 0 ? `<div class="apb-you">You're <strong>#${mi+1}</strong> of ${rows.length} today</div>` : "";
-  const hrs = Array.from({length:18}, (_, i) => rows.filter(r => r.h === i + 6).length), mx = Math.max(1, ...hrs), now = apbHour();
-  $("apbHrs").innerHTML = hrs.map((h, i) => `<div class="${i + 6 === now ? "now" : ""}" style="height:${h / mx * 100}%" title="${h} student${h === 1 ? "" : "s"} started at ${((i + 5) % 12) + 1} ${i + 6 < 12 ? "am" : "pm"}"></div>`).join("");
-  if (!rows.length){ lb.innerHTML = `<div class="apb-empty"><span>#1</span>No one in this course has practised yet today.<br>Be the first!</div><button class="apb-cta" data-apb="go">Start a quiz →</button>`; }
-  else { const show = rows.slice(0, 5).map((r, i) => [r, i]); if (mi >= 5) show.push([rows[mi], mi]);
-    lb.innerHTML = show.map(([r, i]) => `<div class="apb-row${i === mi ? " me" : ""}"><b>${["🥇","🥈","🥉"][i] || "#" + (i + 1)}</b><span class="n">${i === mi ? "You · " : ""}${esc(r.n)}</span><span class="m">${+r.c} correct · ${Math.round(r.c / r.t * 100)}%</span></div>`).join(""); }
-  lb.querySelectorAll("[data-apb=go]").forEach(b => b.onclick = apbStart);
-}
+function apdWire(){ const b = $("apdGo"); if (!b) return; b.onclick = () => { const u = me(); const cid = u && apdCourse(u); if (cid) go("course", {cid, tab:"practice"}); }; }
 
 Views.home = () => { const u = me(); if (!u) return Views.welcome();
   const all = (u.attempts||[]).filter(a => COURSE[a.course]), right = all.reduce((s,a)=>s+a.right,0), tot = all.reduce((s,a)=>s+a.total,0);
   const pend = pendingOf(u).length, hw = homeworkFor(u), rev = revisionDue(u);
-  return `${bannerHTML(u)}
+  return `${apdHTML(u)}
   <div class="card">
     <h1>Welcome back, ${esc(u.name.split(" ")[0])} 👋</h1>
     <div class="stat"><div><b>${all.length}</b><span>Quizzes</span></div><div><b>${tot}</b><span>Questions</span></div><div><b>${tot?Math.round(right/tot*100):0}%</b><span>Accuracy</span></div></div>
@@ -4424,7 +4338,7 @@ Views.home = () => { const u = me(); if (!u) return Views.welcome();
      return `<button class="tile" data-c="${cid}"><div class="t">${esc(c.name)}</div><div class="d">${(CHAPTERS[cid]||[]).length} chapter(s) · ${at.length} quiz(zes) taken${m?` · ${m} mistake(s) to fix`:""}</div></button>`; }).join("") || '<p class="muted">No courses yet.</p>'}</div>
   <button class="btn ghost block" id="myErr">🔍 My Error Analysis</button>
   <button class="btn ghost block" id="addCourse">+ Add another course</button>`; };
-Views.home.after = () => { annWire(); $("howBtn").onclick = showHowVideo; try { bannerWire(); } catch(e){ console.warn("banner", e); }
+Views.home.after = () => { annWire(); $("howBtn").onclick = showHowVideo; try { apdWire(); } catch(e){ console.warn("banner", e); }
   document.querySelectorAll(".tile[data-c]").forEach(t => t.onclick = () => go("course",{cid:t.dataset.c, tab:"practice"}));
   document.querySelectorAll(".tile[data-hw]").forEach(t => t.onclick = () => startHomework(t.dataset.hw));
   document.querySelectorAll(".tile[data-rev]").forEach(t => t.onclick = () => { const [cid, ch] = t.dataset.rev.split("|"); startRevision(cid, ch); });
@@ -5414,7 +5328,7 @@ function finishQuiz(auto, quit){
   Q.active = false; clearInterval(Q.timerId); clearInterval(WATCH); $("cheer").classList.remove("show"); $("app").classList.remove("quizmode"); wmOff(); $("rep").classList.remove("show"); document.body.classList.remove("examon");
   try { if (document.fullscreenElement) document.exitFullscreen(); } catch(e) {}
   const att = makeAtt(auto, quit, false); delete att.open;
-  const u = me(); if (u && att.lad) ladResult(u, att, quit); if (u && att.total){ u.attempts.push(att); Store.saveAttempt(att).catch(e => { console.error(e); toast("Couldn't save this result online. Check your internet."); }); if (!quit) Store.boardBump(att).catch(e => console.warn("board", e)); }
+  const u = me(); if (u && att.lad) ladResult(u, att, quit); if (u && att.total){ u.attempts.push(att); Store.saveAttempt(att).catch(e => { console.error(e); toast("Couldn't save this result online. Check your internet."); }); }
   VIEW = {name:"report", att}; render(); window.scrollTo(0,0);
 }
 function reportHTML(att, forTeacher){

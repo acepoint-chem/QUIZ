@@ -126,6 +126,89 @@
   .sndbtn{position:absolute;right:14px;top:14px;z-index:2;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 12px;font:600 12.5px/1 inherit;font-family:inherit;cursor:pointer}
   .sndbtn:hover{background:rgba(255,255,255,.24)}
 </style>
+<style>
+.apbsec{padding:28px 0 8px;background:#f3f7fb}
+.apbsec .apb{max-width:860px;margin:0 auto}
+.apb a.apb-cta{text-decoration:none}
+.apbsec .apb-s{padding:0}
+.apb .apb-h{color:inherit;letter-spacing:0}
+/* ===== ACE POINT home banner (carousel) ===== */
+.apb{position:relative;margin:0 0 14px}
+.apb-car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:20px;box-shadow:0 12px 30px -16px rgba(0,66,122,.55);-webkit-overflow-scrolling:touch}
+.apb-car::-webkit-scrollbar{display:none}
+.apb-s{flex:0 0 100%;min-width:0;scroll-snap-align:start;position:relative;min-height:270px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;font-family:Montserrat,system-ui,sans-serif}
+.apb-txt{padding:clamp(14px,3.5vw,28px);position:relative;z-index:2;min-width:0}
+.apb-tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-bottom:8px}
+.apb-h{font-size:clamp(21px,3.6vw,31px);font-weight:800;line-height:1.1;margin:0}
+.apb-p{margin:.45em 0 0;font-size:14px;font-weight:500}
+.apb-cta{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font:700 14px Montserrat,sans-serif;padding:10px 15px;border-radius:12px;border:0;cursor:pointer;min-height:44px}
+.apb-dots{display:flex;justify-content:center;margin-top:2px}
+.apb-dot{width:40px;height:34px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.apb-dot span{display:block;width:8px;height:8px;border-radius:9px;background:#cfd9e4;transition:width .3s,background .3s}
+.apb-dot[aria-current=true] span{width:24px;background:#ff6b57}
+.apb-nav{position:absolute;top:calc(50% - 17px);translate:0 -50%;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#00427a;font-size:22px;line-height:1;cursor:pointer;z-index:3;box-shadow:0 3px 12px rgba(0,0,0,.18)}
+.apb-prev{left:-10px}.apb-next{right:-10px}
+@media(max-width:600px){.apb-nav{display:none}.apb-s{grid-template-columns:minmax(0,1fr);align-content:start}.apb-txt{padding-bottom:2px}.apb-p{display:none}}
+/* slide 1 */
+.apb-s1{background:linear-gradient(160deg,#ffd95e,#ffc21a);color:#10202f}
+.apb-s1 .apb-tag,.apb-s1 .apb-cta{background:#00427a;color:#fff}
+.apb-sw{position:relative;display:block}
+.apb-sw b{display:block;font-weight:inherit;animation:apbA 10s infinite}
+.apb-sw b+b{position:absolute;inset:0;animation-name:apbB}
+.apb-sw em{font-style:normal;color:#00427a;background:#fff;padding:0 .18em;border-radius:6px}
+@keyframes apbA{0%,44%{opacity:1;transform:none}50%,94%{opacity:0;transform:translateY(-8px)}100%{opacity:1}}
+@keyframes apbB{0%,44%{opacity:0;transform:translateY(8px)}50%,94%{opacity:1;transform:none}100%{opacity:0}}
+.apb-pic{height:100%;width:100%;display:block;max-height:290px}
+.apb-fu{animation:apbA 10s infinite}.apb-hp{animation:apbB 10s infinite}
+.apb-bod{animation:apbBod 10s infinite;transform-origin:170px 250px}
+@keyframes apbBod{0%,44%{transform:rotate(6deg) translate(4px,10px)}52%,94%{transform:none}100%{transform:rotate(6deg) translate(4px,10px)}}
+.apb-chip{animation:apbFl 3s ease-in-out infinite alternate}
+@keyframes apbFl{from{transform:translateY(0)}to{transform:translateY(-7px)}}
+.apb-glow{animation:apbPu 1.2s ease-in-out infinite alternate;transform-origin:250px 62px}
+@keyframes apbPu{from{transform:scale(.85)}to{transform:scale(1.12)}}
+.apb-blink{animation:apbBl 4s infinite;transform-origin:center 112px}
+@keyframes apbBl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.apb-ct{font:700 13px Montserrat,sans-serif;fill:#10202f}
+@media(max-width:600px){.apb-pic{max-height:210px}}
+/* slide 2 */
+.apb-s2{background:linear-gradient(160deg,#00427a,#012b52);color:#fff}
+.apb-s2 .apb-tag{background:#ff6b57;color:#fff}
+.apb-s2 .apb-cta{background:#ffcf3f;color:#10202f}
+.apb-s2 .apb-p{color:#c7d8ea}
+.apb-stage{display:grid;place-items:center;padding:12px 14px 16px}
+.apb-qc{width:min(100%,290px);background:#fff;color:#10202f;border-radius:14px;padding:12px;box-shadow:0 16px 28px -12px rgba(0,0,0,.5);transition:opacity .35s,transform .35s}
+.apb-qc.out{opacity:0;transform:translateX(-30px) rotate(-3deg)}.apb-qc.in{opacity:0;transform:translateX(30px) rotate(3deg)}
+.apb-qh{display:flex;justify-content:space-between;font-size:12px;color:#566274;font-weight:600}
+.apb-qt{font-weight:700;font-size:14px;line-height:1.35;margin:5px 0 8px}
+.apb-op{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:500;padding:6px 9px;border:2px solid #dfe6ee;border-radius:10px;margin-top:5px;opacity:0;transform:translateY(6px);transition:all .3s}
+.apb-op.show{opacity:1;transform:none}.apb-op i{font-style:normal;font-weight:800;color:#00427a;width:14px}
+.apb-op.right{border-color:#1fa971;background:#e6f7ef}.apb-op.right::after{content:"✓";margin-left:auto;color:#1fa971;font-weight:800}
+.apb-bar{height:4px;background:#dfe6ee;border-radius:4px;margin-top:9px;overflow:hidden}.apb-bar span{display:block;height:100%;width:0;background:#ff6b57}
+/* slide 3 */
+.apb-s3{background:#fff8e6;color:#10202f;align-items:stretch}
+.apb-s3 .apb-tag{background:#10202f;color:#fff}
+.apb-s3 .apb-tag::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff6b57;margin-right:6px;animation:apbTw .9s infinite alternate}
+@keyframes apbTw{from{opacity:.25}to{opacity:1}}
+.apb-s3 .apb-txt{display:flex;flex-direction:column;justify-content:center}
+.apb-big{font-size:clamp(32px,6vw,46px);font-weight:800;line-height:1;color:#00427a}
+.apb-you{margin-top:10px;background:#00427a;color:#fff;border-radius:12px;padding:9px 12px;font-weight:600;font-size:14px}
+.apb-you strong{font-size:20px;color:#ffcf3f}
+.apb-hrs{display:flex;align-items:flex-end;gap:3px;height:50px;margin-top:10px;border-bottom:2px solid #f0dfa8}
+.apb-hrs div{flex:1;background:#ffcf3f;border-radius:3px 3px 0 0;min-height:0}
+.apb-hrs div.now{background:#ff6b57}
+.apb-hl{display:flex;justify-content:space-between;font-size:12px;color:#566274;margin-top:3px}
+.apb-lb{padding:clamp(12px,3vw,22px);display:flex;flex-direction:column;justify-content:center;gap:6px;min-width:0}
+.apb-row{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:8px;align-items:center;background:#fff;border-radius:11px;padding:7px 10px;font-size:14px;box-shadow:0 2px 8px rgba(0,66,122,.08)}
+.apb-row b{font-weight:800;color:#00427a;text-align:center}
+.apb-row .n{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.apb-row .m{font-size:12px;color:#566274;white-space:nowrap;text-align:right}
+.apb-row.me{outline:2px solid #ff6b57}
+.apb-empty{background:#fff;border:2px dashed #e7c869;border-radius:14px;padding:16px;text-align:center;font-weight:600;font-size:14px}
+.apb-empty span{display:block;font-size:32px;line-height:1.1;color:#ff6b57;font-weight:800}
+.apb-s3 .apb-cta{background:#00427a;color:#fff;justify-content:center}
+@media(max-width:600px){.apb-lb{padding-top:6px}}
+@media (prefers-reduced-motion:reduce){.apb *,.apb *::before,.apb *::after{animation:none!important;transition:none!important}.apb-sw b+b,.apb-hp{display:none}}
+</style>
 </head>
 <body>
 
@@ -169,6 +252,51 @@
     <p class="by">By Gunjan · IIT Madras alumna</p>
   </div>
 </header>
+
+<section class="apbsec" aria-label="ACE POINT highlights"><div class="wrap"><div class="apb" id="apb">
+  <button class="apb-nav apb-prev" id="apbPrev" aria-label="Previous">‹</button><button class="apb-nav apb-next" id="apbNext" aria-label="Next">›</button>
+  <div class="apb-car" id="apbCar" tabindex="0">
+    <section class="apb-s apb-s1" aria-label="Slide 1 of 2"><div class="apb-txt"><span class="apb-tag">ACE POINT Chemistry</span>
+      <h2 class="apb-h apb-sw"><b>Stuck on Chemistry?</b><b>Find your <em>POINT</em>.</b></h2>
+      <p class="apb-p">Short quizzes, one concept at a time, until it clicks.</p><a class="apb-cta" href="./?app=1">Start a quiz →</a></div><svg class="apb-pic" viewBox="0 0 340 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true"> <defs> <radialGradient id="apb-skin" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#f2c29a"/><stop offset=".7" stop-color="#dda077"/><stop offset="1" stop-color="#c4845c"/></radialGradient> <linearGradient id="apb-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6fb2"/><stop offset="1" stop-color="#00427a"/></linearGradient> <linearGradient id="apb-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a22"/><stop offset="1" stop-color="#17110e"/></linearGradient> <linearGradient id="apb-desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c58a55"/><stop offset="1" stop-color="#8f5c30"/></linearGradient> <filter id="apb-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity=".18"/></filter> </defs> <ellipse cx="180" cy="292" rx="150" ry="8" fill="#000" opacity=".12"/> <rect x="128" y="150" width="84" height="100" rx="14" fill="#7a4d27" opacity=".55"/> <g class="apb-bod"> <path d="M112 252 c0-60 22-92 58-94 c36 2 58 34 58 94z" fill="url(#apb-shirt)"/> <path d="M156 160 l14 22 l14-22" fill="#fff" opacity=".9"/> <path d="M170 182 v60" stroke="#003561" stroke-width="2"/> <path d="M160 140 h20 v22 q-10 8-20 0z" fill="#c98a5e"/> <g> <ellipse cx="170" cy="108" rx="36" ry="40" fill="url(#apb-skin)"/> <ellipse cx="134" cy="112" rx="7" ry="10" fill="#d4936a"/><ellipse cx="206" cy="112" rx="7" ry="10" fill="#d4936a"/> <path d="M133 104 c-4-38 22-54 46-50 c22 2 36 20 30 50 c-4-14-12-22-22-24 c-6 8-22 14-36 12 c-8 2-14 6-18 12z" fill="url(#apb-hair)"/> <path d="M150 64 c8-6 22-8 32-4" stroke="#5a4236" stroke-width="2" fill="none" opacity=".6"/> <path d="M168 118 q2 8 -3 10" stroke="#b5764f" stroke-width="2" fill="none" stroke-linecap="round"/> <g class="apb-fu"> <g class="apb-blink"><ellipse cx="156" cy="111" rx="4" ry="3" fill="#1d1612"/><ellipse cx="184" cy="111" rx="4" ry="3" fill="#1d1612"/></g> <path d="M146 98 l14 5 M194 98 l-14 5" stroke="#2a1f19" stroke-width="3" stroke-linecap="round"/> <path d="M159 136 q11-6 22 0" stroke="#7a3a28" stroke-width="3" fill="none" stroke-linecap="round"/> <path d="M204 88 q6 9 0 14 q-6-5 0-14z" fill="#7fd3ff"/> </g> <g class="apb-hp"> <g class="apb-blink"><ellipse cx="156" cy="110" rx="4.5" ry="5" fill="#1d1612"/><ellipse cx="184" cy="110" rx="4.5" ry="5" fill="#1d1612"/><circle cx="157.5" cy="108" r="1.4" fill="#fff"/><circle cx="185.5" cy="108" r="1.4" fill="#fff"/></g> <path d="M147 96 q8-6 16 0 M177 96 q8-6 16 0" stroke="#2a1f19" stroke-width="3" fill="none" stroke-linecap="round"/> <path d="M156 128 q14 16 28 0z" fill="#8a2f22"/><path d="M159 129 q11 5 22 0" fill="#fff"/> <ellipse cx="148" cy="124" rx="6" ry="4" fill="#ff6b57" opacity=".3"/><ellipse cx="192" cy="124" rx="6" ry="4" fill="#ff6b57" opacity=".3"/> </g> </g> <g class="apb-fu" fill="none" stroke="url(#apb-shirt)" stroke-width="18" stroke-linecap="round"> <path d="M124 200 q-20-40 8-82"/><path d="M216 200 q20-40-8-82"/> </g> <g class="apb-fu"><circle cx="133" cy="114" r="10" fill="url(#apb-skin)"/><circle cx="207" cy="114" r="10" fill="url(#apb-skin)"/></g> <g class="apb-hp"> <path d="M128 200 q-8 30 20 46" fill="none" stroke="url(#apb-shirt)" stroke-width="18" stroke-linecap="round"/> <path d="M214 196 q30-20 30-58" fill="none" stroke="url(#apb-shirt)" stroke-width="18" stroke-linecap="round"/> <circle cx="244" cy="132" r="10" fill="url(#apb-skin)"/> <path d="M244 124 l8-26" stroke="#ffb703" stroke-width="5" stroke-linecap="round"/><path d="M252 98 l2-6" stroke="#333" stroke-width="3" stroke-linecap="round"/> </g> </g> <rect x="40" y="246" width="290" height="16" rx="5" fill="url(#apb-desk)" filter="url(#apb-sh)"/> <rect x="40" y="246" width="290" height="4" rx="2" fill="#dba06a"/> <path d="M118 246 l30-14 h52 l30 14z" fill="#fff" stroke="#c9d3de"/><path d="M174 232 v14" stroke="#c9d3de"/> <path d="M128 243 l20-8 h20 M182 235 h20 l18 8" stroke="#9fb0c2" stroke-width="1.5"/> <rect x="252" y="214" width="66" height="14" rx="2" fill="#ff6b57"/><rect x="256" y="200" width="58" height="14" rx="2" fill="#00427a"/><rect x="250" y="228" width="72" height="18" rx="2" fill="#2f8fd8"/> <text x="286" y="241" font-size="9" fill="#fff" text-anchor="middle" font-family="Montserrat" font-weight="700">NCERT</text> <path d="M58 246 l12-30 v-16 h12 v16 l12 30z" fill="#dff6ff" stroke="#00427a" stroke-width="2"/><path d="M62 242 l8-18 h16 l8 18z" fill="#1fa971" opacity=".85"/> <circle cx="74" cy="232" r="2" fill="#fff" opacity=".8"/><circle cx="80" cy="226" r="1.5" fill="#fff" opacity=".8"/> <g class="apb-fu"> <g class="apb-chip" filter="url(#apb-sh)"><rect x="34" y="40" width="84" height="30" rx="15" fill="#fff"/><text class="apb-ct" x="76" y="60" text-anchor="middle">S<tspan font-size="9" dy="4">N</tspan><tspan dy="-4">1 ?</tspan></text></g> <g class="apb-chip" filter="url(#apb-sh)"><rect x="226" y="28" width="84" height="30" rx="15" fill="#fff"/><text class="apb-ct" x="268" y="48" text-anchor="middle">S<tspan font-size="9" dy="4">N</tspan><tspan dy="-4">2 ?</tspan></text></g> <g class="apb-chip" filter="url(#apb-sh)"><rect x="236" y="80" width="92" height="30" rx="15" fill="#fff"/><text class="apb-ct" x="282" y="100" text-anchor="middle">K<tspan font-size="9" dy="4">sp</tspan><tspan dy="-4"> ??</tspan></text></g> <g class="apb-chip" filter="url(#apb-sh)"><rect x="20" y="92" width="92" height="30" rx="15" fill="#fff"/><text class="apb-ct" x="66" y="112" text-anchor="middle">sp<tspan font-size="9" dy="-6">3</tspan><tspan dy="6">d</tspan><tspan font-size="9" dy="-6">2</tspan><tspan dy="6"> ?</tspan></text></g> </g> <g class="apb-hp"> <circle class="apb-glow" cx="250" cy="62" r="26" fill="#fff" opacity=".6"/> <circle cx="250" cy="62" r="14" fill="#ff6b57" stroke="#fff" stroke-width="4"/> <g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M250 24 v9 M280 36 l-7 7 M288 62 h-9 M220 36 l7 7 M212 62 h9"/></g> <g filter="url(#apb-sh)"><rect x="34" y="44" width="122" height="34" rx="17" fill="#00427a"/><text x="95" y="66" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="14" fill="#fff">3° → S<tspan font-size="10" dy="4">N</tspan><tspan dy="-4">1 ✓</tspan></text></g> </g> </svg></section>
+    <section class="apb-s apb-s2" aria-label="Slide 2 of 2"><div class="apb-txt"><span class="apb-tag">Every answer explained</span>
+      <h2 class="apb-h">Can you get these 3?</h2><p class="apb-p">Real past-paper questions, with a full solution after each one.</p><a class="apb-cta" href="./?app=1">Play now →</a></div>
+      <div class="apb-stage"><div class="apb-qc" id="apbQc"></div></div></section>
+  </div><div class="apb-dots" id="apbDots"></div></div></div></section>
+<script>
+{
+const $=id=>document.getElementById(id), car=$("apbCar"), reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const slides=[...car.children], dotsEl=$("apbDots"); let cur=0, timer=null, paused=false;
+dotsEl.innerHTML=slides.map((_,i)=>`<button class="apb-dot" aria-label="Slide ${i+1}"><span></span></button>`).join("");
+const dots=[...dotsEl.children];
+const mark=()=>dots.forEach((d,i)=>d.setAttribute("aria-current",i===cur));
+const restart=()=>{clearInterval(timer); if(!reduce&&!paused) timer=setInterval(()=>show(cur+1),10000);};
+const show=i=>{cur=(i+slides.length)%slides.length; car.scrollTo({left:slides[cur].offsetLeft,behavior:"smooth"}); mark(); restart();};
+dots.forEach((d,i)=>d.onclick=()=>show(i)); $("apbPrev").onclick=()=>show(cur-1); $("apbNext").onclick=()=>show(cur+1);
+car.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();show(cur+1)}if(e.key==="ArrowLeft"){e.preventDefault();show(cur-1)}});
+let st; car.addEventListener("scroll",()=>{clearTimeout(st); st=setTimeout(()=>{const i=Math.round(car.scrollLeft/car.clientWidth); if(i!==cur){cur=i;mark();restart();}},120);});
+const pause=v=>{paused=v;restart();};
+car.addEventListener("mouseenter",()=>pause(true)); car.addEventListener("mouseleave",()=>pause(false));
+car.addEventListener("touchstart",()=>pause(true),{passive:true}); car.addEventListener("touchend",()=>setTimeout(()=>pause(false),4000));
+mark(); restart();
+const QS=[
+ {t:"Which is the strongest acid?",o:["CH₃COOH","ClCH₂COOH","Cl₂CHCOOH","Cl₃CCOOH"],a:3,tag:"Acids &amp; bases"},
+ {t:"Hybridisation of carbon in CO₂ is",o:["sp","sp²","sp³","dsp²"],a:0,tag:"Chemical bonding"},
+ {t:"Which reacts fastest by S<sub>N</sub>1?",o:["CH₃Br","(CH₃)₂CHBr","(CH₃)₃CBr","CH₃CH₂Br"],a:2,tag:"Haloalkanes"}];
+const qc=$("apbQc"); let qi=0;
+const loop=()=>{const q=QS[qi];
+  qc.innerHTML=`<div class="apb-qh"><span>Q${qi+1} of 3</span><span>${q.tag}</span></div><div class="apb-qt">${q.t}</div>`+q.o.map((o,j)=>`<div class="apb-op"><i>${"ABCD"[j]}</i>${o}</div>`).join("")+`<div class="apb-bar"><span></span></div>`;
+  const ops=[...qc.querySelectorAll(".apb-op")], bar=qc.querySelector(".apb-bar span");
+  if(reduce){ops.forEach(o=>o.classList.add("show"));ops[q.a].classList.add("right");return;}
+  qc.className="apb-qc in"; setTimeout(()=>qc.className="apb-qc",40);
+  ops.forEach((o,j)=>setTimeout(()=>o.classList.add("show"),300+j*220));
+  setTimeout(()=>{bar.style.transition="width 1.6s linear";bar.style.width="100%";},1300);
+  setTimeout(()=>ops[q.a].classList.add("right"),3000);
+  setTimeout(()=>qc.className="apb-qc out",4300);
+  setTimeout(()=>{qi=(qi+1)%3;loop();},4700);};
+loop();
+}
+</script>
 
 <section id="features">
   <div class="wrap">
