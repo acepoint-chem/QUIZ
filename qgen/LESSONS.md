@@ -14,3 +14,4 @@
 
 ## Log
 - 2026-11-30 cbse10 c10-3 Metals and Non-metals: patterns per level (E/M/H): 3.1 16/16/14, 3.2 17/21/19, 3.3 11/11/11, 3.4 16/16/16, 3.5 ~16/19/17. Live: practice 40/46/36/34/39 = 195; test 25 MCQ + 6 written; NCERT 32; Exemplar 65. Solvers agreed with every MCQ key. Thin: 3.4 easy (Exemplar covers basics).
+- 2026-12-14 math8 pyth (Pythagorean Theorem, new chapter, 6 topics from Gunjan's teacher notes): 15 per topic = 5 easy, 5 medium, 5 hard, 90 in all (ids pyth-P1..P90). Every numeric answer checked with Python before going live. No chapter test yet (offered). Level: rubric, no PYQ benchmark. Wrong options built from: adding legs, forgetting the square root, subtracting sides without squaring, hypotenuse mix-ups.
