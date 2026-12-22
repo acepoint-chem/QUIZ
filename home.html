@@ -302,6 +302,42 @@ loop();
 }
 </script>
 
+<section id="climb" class="soft">
+  <style>
+  .climb{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,6vw,72px);align-items:center;max-width:880px;margin:0 auto}
+  .climbv{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:9/16;background:#79dcf2;box-shadow:0 20px 44px -22px rgba(0,66,122,.6)}
+  .climbv video{display:block;width:100%;height:100%;object-fit:cover}
+  .climbv div{position:absolute;right:10px;bottom:10px;display:flex;gap:8px}
+  .climbv button{width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,42,80,.72);color:#fff;font-size:18px;line-height:1;cursor:pointer}
+  .climbv button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  @media(max-width:700px){.climb{grid-template-columns:1fr;gap:24px}.climbv{width:min(270px,78vw);margin:0 auto}.climb .sub{margin-bottom:20px}}
+  </style>
+  <div class="wrap climb">
+    <div class="climbv">
+      <video id="climbVid" muted loop playsinline preload="none" poster="vid/climb-the-ladder.webp" src="vid/climb-the-ladder.mp4" aria-label="Animation: a student climbs a ladder by answering one chemistry question at each step, from Step 1 to Step 5, and reaches the goal at the top."></video>
+      <div><button type="button" id="climbPlay" aria-label="Play">▶</button><button type="button" id="climbSnd" aria-label="Turn sound on">🔇</button></div>
+    </div>
+    <div>
+      <div class="eyebrow">How the ladder works</div>
+      <h2>One question, one step up</h2>
+      <p class="sub">Start with an easy question on a concept. Each step gets a little harder, until you can solve a JEE Advanced level question on it.</p>
+      <a class="btn btn-blue" href="#free">Start climbing ↓</a>
+    </div>
+  </div>
+  <script>
+  {
+    const v=document.getElementById("climbVid"),p=document.getElementById("climbPlay"),s=document.getElementById("climbSnd");
+    let stopped=matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const face=()=>{p.textContent=v.paused?"▶":"⏸";p.setAttribute("aria-label",v.paused?"Play":"Pause")};
+    const go=()=>{const r=v.play();if(r)r.catch(()=>{})};
+    v.onplay=v.onpause=face;
+    p.onclick=()=>{if(v.paused){stopped=false;go()}else{stopped=true;v.pause()}};
+    s.onclick=()=>{v.muted=!v.muted;s.textContent=v.muted?"🔇":"🔊";s.setAttribute("aria-label",v.muted?"Turn sound on":"Turn sound off");if(!v.muted){v.currentTime=0;stopped=false;go()}};
+    if("IntersectionObserver" in window)new IntersectionObserver(e=>{if(e[0].isIntersecting){if(!stopped)go()}else v.pause()},{threshold:.35}).observe(v);
+  }
+  </script>
+</section>
+
 <section id="free" style="scroll-margin-top:64px">
   <div class="wrap">
     <div class="eyebrow">Free practice, no login</div>
