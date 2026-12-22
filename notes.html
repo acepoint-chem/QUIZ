@@ -202,8 +202,8 @@
     <h2>Three simple steps</h2>
     <p class="sub">No account needed to buy notes.</p>
     <div class="grid g3 steps">
-      <div class="step"><h3>Tap “Buy now”</h3><p>Pay securely on Instamojo by UPI or card. For notes with a WhatsApp button, we send payment details on WhatsApp.</p></div>
-      <div class="step"><h3>Get your PDF</h3><p>Instamojo gives you the download straight after payment.</p></div>
+      <div class="step"><h3>Tap “Buy on WhatsApp”</h3><p>WhatsApp opens with the name and price of the notes already typed. Just press send.</p></div>
+      <div class="step"><h3>Pay and get your PDF</h3><p>We send you the payment details on WhatsApp, and your PDF once you have paid.</p></div>
       <div class="step"><h3>Try before you buy</h3><p>Where you see 🎁, download the first 5 pages free.</p></div>
     </div>
   </div>
@@ -242,15 +242,17 @@ const GROUPS = [
     ]},
   { id:"pblock", eyebrow:"p-Block", title:"p-Block notes · Groups 13–18", sub:"Group-by-group NCERT notes for NEET, JEE and Class 11–12 boards.",
     notes:[
-      { tag:"p-BLOCK · NEET", name:"Group 13 (Boron family)", desc:"Full 30-page NEET notes: trends, anomalous boron, borax, diborane, boric acid and aluminium compounds.", price:"49", status:"ready",
-        buy:"https://acepoint.myinstamojo.com/product/group-13-neet-notes-chemistry",
+      { tag:"p-BLOCK · NEET", name:"Group 13 (Boron family)", desc:"Full 30-page NEET notes: trends, anomalous boron, borax, diborane, boric acid and aluminium compounds.", price:"39", status:"ready",
         sample:"https://acepoint.myinstamojo.com/product/group-13-neet-notes-chemistry-free-sample" },
-      { tag:"p-BLOCK", name:"Group 14 (Carbon family)", desc:"Trends, allotropes of carbon, oxides, silicones, silicates and zeolites.", price:"", status:"ready" },
-      { tag:"p-BLOCK", name:"Group 15 (Nitrogen family)", desc:"Trends, ammonia, nitric acid, oxides of nitrogen, phosphorus and its compounds.", price:"", status:"ready" },
-      { tag:"p-BLOCK", name:"Group 16 (Oxygen family)", desc:"Trends, ozone, oxides, sulphur dioxide, sulphuric acid and oxoacids of sulphur.", price:"", status:"ready" },
-      { tag:"p-BLOCK", name:"Group 17 (Halogens)", desc:"Trends, chlorine, hydrogen halides, oxoacids and interhalogen compounds.", price:"", status:"ready" },
-      { tag:"p-BLOCK", name:"Group 18 (Noble gases)", desc:"Trends, uses, and the xenon fluorides and oxides with their structures.", price:"", status:"ready" },
-      { tag:"p-BLOCK · BUNDLE", name:"All six groups (13–18)", desc:"The complete p-Block set in one order.", price:"", status:"ready" }
+      { tag:"p-BLOCK · NEET", name:"Group 14 (Carbon family)", desc:"Trends, allotropes of carbon, oxides, silicones, silicates and zeolites.", price:"39", status:"ready",
+        sample:"https://drive.google.com/file/d/1yylT5F_fdJB6KmOPH6uyAGYcBj0CGuKs/view" },
+      { tag:"p-BLOCK · NEET", name:"Group 15 (Nitrogen family)", desc:"Trends, ammonia, nitric acid, oxides of nitrogen, phosphorus and its compounds.", price:"39", status:"ready",
+        sample:"https://drive.google.com/file/d/1645Z6k3p4UPOdNXm9Eua6msEv4WfiZvN/view" },
+      { tag:"p-BLOCK · NEET", name:"Group 16 (Oxygen family)", desc:"Trends, ozone, oxides, sulphur dioxide, sulphuric acid and oxoacids of sulphur.", price:"39", status:"ready",
+        sample:"https://drive.google.com/file/d/1o_ol-EK1QfyF7UZFAo5rOrE6EPzUWxbh/view" },
+      { tag:"p-BLOCK · NEET", name:"Group 17 (Halogens)", desc:"Trends, chlorine, hydrogen halides, oxoacids and interhalogen compounds.", price:"39", status:"ready" },
+      { tag:"p-BLOCK · NEET", name:"Group 18 (Noble gases)", desc:"Trends, uses, and the xenon fluorides and oxides with their structures.", price:"39", status:"ready" },
+      { tag:"p-BLOCK · NEET · COMPLETE SET", name:"All six groups (13–18)", desc:"The complete p-Block set in one order.", price:"99", status:"ready" }
     ]},
   { id:"revision", eyebrow:"Revision", title:"Revision booklets", sub:"Short booklets for the last weeks before the exam.",
     notes:[
@@ -282,7 +284,7 @@ document.getElementById('groups').innerHTML = GROUPS.map(g=>`
       const price = ready ? (n.price!=="" ? `<span class="price">₹${esc(n.price)}</span>` : `<span class="price ask">Price on WhatsApp</span>`)
                           : `<span class="pill soon">COMING SOON</span>`;
       const btn = ready && n.buy ? `<a class="btn btn-blue" target="_blank" rel="noopener" href="${esc(n.buy)}">Buy now</a>`
-                : ready ? `<a class="btn btn-wa" target="_blank" rel="noopener" href="${wa("Hi, I want to buy ACE POINT notes: "+full+".")}">Buy on WhatsApp</a>`
+                : ready ? `<a class="btn btn-wa" target="_blank" rel="noopener" href="${wa("Hi, I want to buy ACE POINT notes: "+full+(n.price!==""?" (₹"+n.price+")":"")+".")}">Buy on WhatsApp</a>`
                         : `<a class="btn btn-line" target="_blank" rel="noopener" href="${wa("Hi, please tell me when these ACE POINT notes are ready: "+full+".")}">Notify me</a>`;
       return `<div class="note"><div class="cov"><small>${esc(n.tag)}</small><b>${esc(n.name)}</b></div>
         <p>${esc(n.desc)}</p><div class="row">${price}${btn}</div>${n.sample?`<a class="sample" target="_blank" rel="noopener" href="${esc(n.sample)}">🎁 Free sample: first 5 pages →</a>`:''}</div>`;
