@@ -23,13 +23,15 @@ jee:{dir:'jee-advanced',ex:'JEE Advanced',long:'JEE Advanced',key:'jpyq',pages:[
 const load=(p,id)=>{const h=C[p].find(h=>h.id===id);let q=(h[P[p].key]||[]).slice();if(p==='jeem'){const x=w.window.JEEM_PYQ_EXTRA[id]||[],k=new Set(q.map(z=>z.id));q=q.concat(x.filter(z=>!k.has(z.id)))}return{h,q:q.filter(z=>z.type!=='written')}};
 const label=(p,q)=>P[p].ex+' '+q.year+(q.paper?' · '+q.paper.replace(/^(Main|Adv)\s+/,'').replace(/ · Chemistry$/,''):'');
 const L='ABCD',para=s=>s.split(/\n+/).map(x=>x.trim()).filter(Boolean).map(x=>`<p>${fx(x)}</p>`).join('');
-function solution(q){
-  let t=String(q.explain),key='',slip='',m;
+/* NEET solutions number the options 1-4; the pages letter them A-D */
+const lett=(p,s)=>p!=='neet'?String(s):String(s).replace(/\b(Opts?|Options?|options?|opts?)\.? ?\(?([1-4])\)?(?![\d.]*\d)((?:(?:,| and|, and| or|\/| &) ?\(?[1-4]\)?(?![\d.]))*)/g,(_,w,d,rest)=>(/^[Oo]pts?$/.test(w)?(w[0]==='O'?'Option':'option')+(rest?'s':''):w)+' '+L[d-1]+rest.replace(/[1-4]/g,x=>L[x-1]));
+function solution(p,q){
+  let t=lett(p,q.explain),key='',slip='',m;
   if((m=t.match(/([\s\S]*)Key idea:\s*([\s\S]*)$/))){t=m[1].trim();key=m[2].trim()}
   let opts=[];
-  if(/(^|\| )Opt \d/.test(t)){opts=t.split(/\s*\|\s*/).map(x=>x.replace(/^Opt (\d)/,(_,d)=>'Option '+L[d-1]).replace(/\bOpts? (\d)\b/g,(_,d)=>'option '+L[d-1]));t=''}
+  if(p==='neet'&&/ \| /.test(t)){opts=t.split(/\s*\|\s*/);t=''}
   else if((m=t.match(/^([\s\S]*?)\n?Working:\s*([\s\S]*)$/))){slip=m[1].trim();t=m[2].trim()}
-  const traps=(q.traps||[]).filter(Boolean);
+  const traps=(q.traps||[]).filter(Boolean).map(x=>lett(p,x));
   const ans=q.type==='num'?fx(q.answer):Array.isArray(q.answer)?q.answer.map(i=>L[i]).join(', ')+(q.alts?' (also accepted: '+q.alts.filter(x=>x.join()!==q.answer.join()).map(x=>x.map(i=>L[i]).join(', ')).join(' or ')+')':''):L[q.answer];
   return `<p><b>Answer: ${ans}</b></p>`+(t?para(t):'')+(opts.length?`<ul>${opts.map(x=>`<li>${fx(x)}</li>`).join('')}</ul>`:'')+(key?`<p class="key"><b>Key idea:</b> ${fx(key)}</p>`:'')+
    (slip||traps.length?`<div class="why"><b>Where students slip</b>${slip?para(slip):''}${traps.length?`<ul>${traps.map(x=>`<li>${fx(x)}</li>`).join('')}</ul>`:''}</div>`:'');
@@ -41,7 +43,7 @@ function question(p,q,n,name,root){
   const txt=q.q?(matchHTML(q.q)||`<div class="pre">${fx(q.q)}</div>`):'';
   const op=num?`<div class="fl-num"><input type="text" autocomplete="off" aria-label="Your answer (a number)" placeholder="Number"><button type="button" class="fl-btn">Check</button></div>`
    :`${multi?'<p class="fl-meta">One or more options may be correct. Tap all of them, then Check.</p>':''}<div class="fl-ops${let_?' let':''}">${[0,1,2,3].map(i=>`<button type="button" class="fl-op"><b>${L[i]}</b>${let_?'':`<span>${fx(q.options[i])}</span>`}</button>`).join('')}</div>${multi?'<button type="button" class="fl-btn chk">Check</button>':''}`;
-  return `<article class="fl-card pq" id="${esc(q.id)}" ${d}><p class="fl-meta"><b>Q${n}</b> · ${esc(label(p,q))}</p><div class="fl-q">${txt}</div>${im}${op}<details class="fl-sol"><summary>Show the solution</summary><div class="v" aria-live="polite"></div>${solution(q)}</details></article>`;
+  return `<article class="fl-card pq" id="${esc(q.id)}" ${d}><p class="fl-meta"><b>Q${n}</b> · ${esc(label(p,q))}</p><div class="fl-q">${txt}</div>${im}${op}<details class="fl-sol"><summary>Show the solution</summary><div class="v" aria-live="polite"></div>${solution(p,q)}</details></article>`;
 }
 const sl=s=>'t-'+s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const head=(title,desc,url,root)=>`<!DOCTYPE html>
