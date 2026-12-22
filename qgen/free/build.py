@@ -89,10 +89,12 @@ summary{{cursor:pointer;min-height:28px}}.end{{background:#00427a;color:#fff;bor
 {body}
 <div class="end"><h2>Want the full ladder?</h2><p>The full {e(chap)} ladder has {nc} concepts, plus past papers, and your mistakes are saved so you can fix them. It’s free for early students.</p><a class="fl-btn" href="../?app=1">Start free →</a></div>
 <div class="more"><h2>More free questions</h2><ul>{others}</ul></div></main>
-<footer><div class="w">© 2026 ACE POINT Chemistry · <a href="../home.html">Home</a> · <a href="../notes.html">Notes</a></div></footer>
+<footer><div class="w">© 2026 ACE POINT Chemistry · <a href="../home.html">Home</a> · <a href="../pyq/index.html">Past-year questions</a> · <a href="../notes.html">Notes</a></div></footer>
 <script src="questions.js"></script><script src="ladder.js"></script><script>FreeLadder.page("{slug}","../");</script></body></html>
 ''')
 urls=['home.html','notes.html']+[f'free/{t[1]}.html' for t in T]
+import glob
+urls+=sorted(glob.glob('pyq/**/*.html',recursive=True))
 open('sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{SITE}{u}</loc></url>\n' for u in urls)+'</urlset>\n')
 open('robots.txt','w').write(f'User-agent: *\nAllow: /\nDisallow: /qgen/\n\nSitemap: {SITE}sitemap.xml\n')
 print('ok',[(d['slug'],len(d['qs'])) for d in data])
