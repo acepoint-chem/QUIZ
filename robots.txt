@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /qgen/
+
+Sitemap: https://acepoint-chemistry.com/sitemap.xml

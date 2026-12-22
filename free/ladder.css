@@ -1,0 +1,37 @@
+/* Free ladder: shared by home.html and the topic pages in /free */
+.fl{--fb:#00427a;--fb2:#0a5aa0;--fi:#0f2740;--fm:#566b80;--fl:#dbe5ef;--fs:#f2f6fa;--fg:#f2b632;font-family:Montserrat,system-ui,sans-serif;color:var(--fi)}
+.fl *{box-sizing:border-box}
+.fl sub{font-size:.72em;line-height:0}
+.fl-tabs{display:flex;gap:8px;flex-wrap:wrap;padding:2px 2px 14px}
+.fl-tab{flex:none;min-height:44px;border:1.5px solid var(--fl);background:#fff;color:var(--fb);border-radius:999px;padding:9px 16px;font:700 14px Montserrat,sans-serif;cursor:pointer}
+.fl-tab[aria-pressed=true]{background:var(--fb);border-color:var(--fb);color:#fff}
+.fl-card{background:#fff;border:1px solid var(--fl);border-radius:18px;padding:clamp(16px,3.5vw,28px);box-shadow:0 14px 34px -24px rgba(0,66,122,.6)}
+.fl-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-bottom:16px}
+.fl-st{border-top:5px solid var(--fl);padding-top:6px;font-size:12.5px;font-weight:700;color:var(--fm);line-height:1.25}
+.fl-st small{display:block;font-weight:500;font-size:12px}
+.fl-st.on{border-color:var(--fg);color:var(--fb)}.fl-st.done{border-color:var(--fb);color:var(--fb)}
+.fl-meta{font-size:13px;font-weight:600;color:var(--fm);margin:0 0 8px}
+.fl-q{font-size:16.5px;font-weight:600;line-height:1.55;margin:0 0 14px;overflow-wrap:anywhere}
+.fl-pic{overflow-x:auto;border:1px solid var(--fl);border-radius:12px;background:#fff;margin:0 0 6px}
+.fl-pic img{display:block;width:100%;height:auto;max-width:820px}
+@media(max-width:699px){.fl-pic.big img{width:720px;max-width:none}}
+.fl-zoom{border:0;background:none;color:var(--fb2);font:700 13.5px Montserrat,sans-serif;padding:8px 0 12px;min-height:40px;cursor:pointer}
+@media(min-width:700px){.fl-zoom{display:none}.fl-pic{margin-bottom:14px}}
+.fl-op{display:flex;gap:12px;width:100%;text-align:left;align-items:flex-start;min-height:48px;background:#fff;color:var(--fi);border:1.5px solid var(--fl);border-radius:12px;padding:12px 14px;margin:0 0 9px;font:500 15.5px/1.5 Montserrat,sans-serif;cursor:pointer;overflow-wrap:anywhere}
+.fl-op b{color:var(--fb);flex:none;width:16px}.fl-op span{min-width:0}
+button.fl-op:not(:disabled):hover{border-color:var(--fb2);background:var(--fs)}
+.fl-op:disabled{cursor:default;color:var(--fi)}
+.fl-op.ok{border-color:#1fa971;background:#e6f7ef}.fl-op.no{border-color:#d9534f;background:#fdeeed}
+.fl-ops.let{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.fl-ops.let .fl-op{justify-content:center}
+.fl-num{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.fl-num input{width:130px;min-height:48px;border:1.5px solid var(--fl);border-radius:12px;padding:10px 14px;font:600 17px Montserrat,sans-serif;color:var(--fi);background:#fff}
+.fl-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;border:0;border-radius:999px;background:var(--fb);color:#fff;padding:12px 24px;font:700 15px Montserrat,sans-serif;cursor:pointer;text-decoration:none}
+.fl-btn.alt{background:#fff;color:var(--fb);border:1.5px solid var(--fb)}
+.fl-show{border:0;background:none;color:var(--fb2);font:700 14px Montserrat,sans-serif;padding:10px 0;min-height:44px;cursor:pointer}
+.fl-sol{border-radius:14px;background:var(--fs);padding:16px;margin:12px 0 16px;font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+.fl-sol h4{margin:0 0 6px;font-size:16px;color:var(--fb)}.fl-sol p{margin:0 0 10px}.fl-sol p:last-child{margin:0}
+.fl-sol .why{border-left:4px solid var(--fg);padding-left:12px}
+.fl-end{text-align:center;padding:10px 0}.fl-end h3{font-size:24px;color:var(--fb);margin:0 0 8px}.fl-end p{color:var(--fm);max-width:520px;margin:0 auto 16px}
+.fl-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.fl :focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+@media(max-width:420px){.fl-st{font-size:12px}.fl-st small{font-size:11px}}
