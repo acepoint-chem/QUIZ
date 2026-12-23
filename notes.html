@@ -236,10 +236,10 @@ const WA = "918168901598";
 const GROUPS = [
   { id:"neet", eyebrow:"NEET", title:"NEET chapter notes", sub:"One book per family, cut to what NEET asks: every NCERT point and every NEET past-paper idea, once.",
     notes:[
-      { tag:"NEET · HYDROCARBONS", name:"Alkanes", desc:"Preparation, properties and reactions, with NEET traps and past-paper questions.", price:"", status:"ready" },
-      { tag:"NEET · HYDROCARBONS", name:"Alkenes", desc:"Preparation, addition reactions and Markovnikov rules, with NEET traps and past-paper questions.", price:"", status:"soon" },
-      { tag:"NEET · HYDROCARBONS", name:"Alkynes", desc:"Preparation, acidity and reactions, with NEET traps and past-paper questions.", price:"", status:"soon" },
-      { tag:"NEET · HYDROCARBONS · COMPLETE SET", name:"Complete Hydrocarbons", desc:"Alkanes, alkenes, alkynes and benzene (aromatic hydrocarbons) together in one set.", price:"", status:"soon" }
+      { tag:"NEET · HYDROCARBONS", name:"Alkanes", desc:"Full 16-page NEET notes: preparation, properties and reactions, with NEET traps and past-paper questions.", price:"39", status:"ready" },
+      { tag:"NEET · HYDROCARBONS", name:"Alkenes", desc:"Full 24-page NEET notes: preparation, addition reactions, Markovnikov rule and ozonolysis, with NEET traps and past-paper questions.", price:"39", status:"ready" },
+      { tag:"NEET · HYDROCARBONS", name:"Alkynes", desc:"Full 11-page NEET notes: preparation, acidity and reactions, with NEET traps and past-paper questions.", price:"39", status:"ready" },
+      { tag:"NEET · HYDROCARBONS · COMPLETE SET", name:"Complete Hydrocarbons", desc:"Alkanes, alkenes, alkynes and benzene (aromatic hydrocarbons) together in one set.", price:"99", status:"soon" }
     ]},
   { id:"pblock", eyebrow:"p-Block", title:"p-Block notes · Groups 13–18", sub:"Group-by-group NCERT notes for NEET, JEE and Class 11–12 boards.",
     notes:[
@@ -285,7 +285,7 @@ document.getElementById('groups').innerHTML = GROUPS.map(g=>`
       const ready = n.status==="ready";
       const full = n.tag+" – "+n.name;
       const price = ready ? (n.price!=="" ? `<span class="price">₹${esc(n.price)}</span>` : `<span class="price ask">Price on WhatsApp</span>`)
-                          : `<span class="pill soon">COMING SOON</span>`;
+                          : (n.price!=="" ? `<span class="price">₹${esc(n.price)}</span>` : "")+`<span class="pill soon" style="align-self:center">COMING SOON</span>`;
       const btn = ready && n.buy ? `<a class="btn btn-blue" target="_blank" rel="noopener" href="${esc(n.buy)}">Buy now</a>`
                 : ready ? `<a class="btn btn-wa" target="_blank" rel="noopener" href="${wa("Hi, I want to buy ACE POINT notes: "+full+(n.price!==""?" (₹"+n.price+")":"")+".")}">Buy on WhatsApp</a>`
                         : `<a class="btn btn-line" target="_blank" rel="noopener" href="${wa("Hi, please tell me when these ACE POINT notes are ready: "+full+".")}">Notify me</a>`;
