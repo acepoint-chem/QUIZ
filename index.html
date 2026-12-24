@@ -55,6 +55,12 @@ button{font:inherit;cursor:pointer;border:none;border-radius:10px}
 .note{background:var(--amberbg);color:#6b4a07;border-radius:10px;padding:10px 12px;font-size:13px;margin:10px 0}
 .grid{display:grid;grid-template-columns:1fr;gap:10px}
 @media(min-width:560px){.grid.two{grid-template-columns:1fr 1fr}}
+.hwnum{display:flex;gap:8px}.hwnum input{flex:1;min-width:0}.hwnum .btn{padding:10px 18px}
+.hwbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 6px}.hwbar .link{padding:8px 0 8px 16px}
+.hwlist{border:1px solid var(--line);border-radius:12px;max-height:420px;overflow-y:auto}
+.hwq{display:flex;flex-wrap:wrap;align-items:flex-start;gap:0 10px;padding:12px;border-bottom:1px solid var(--line)}.hwq[hidden]{display:none}.hwq:last-child{border-bottom:0}
+.hwq label{flex:1;min-width:0;display:flex;gap:10px;margin:0;font-weight:400;cursor:pointer}.hwq label>span{min-width:0;flex:1}.hwq input{width:22px;height:22px;flex:none;margin:0}
+.hwt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;overflow-wrap:anywhere}.hwq.open .hwt{display:none}.hwq>.link{padding:4px 0 8px 6px}.hwfull{flex-basis:100%;min-width:0;padding-top:8px;overflow-wrap:anywhere}
 .tile{background:#fff;border:2px solid var(--line);border-radius:12px;padding:14px;text-align:left;width:100%;color:var(--ink);display:block}
 .tile:hover:not(:disabled){border-color:var(--blue)}
 .tile:disabled{opacity:.6;cursor:not-allowed}
@@ -4964,7 +4970,8 @@ function startRevision(cid, chid){
 function startHomework(id){
   const u = me(); const h = (u.homework||[]).find(x => x.id === id); if (!h) return;
   const ch = chapterOf(h.course, h.chapter); const pool = ch.qs.filter(q => hasT(q, h.topic));
-  startQuiz({cid:h.course, chid:h.chapter, topic:h.topic||null, mode:"homework", list: pickBalanced(pool, h.n, "mixed"), hw:h.id, title:"Homework · " + hwTitle(h)});
+  const list = h.qids ? h.qids.map(i => qOf(h.course, i)).filter(Boolean) : pickBalanced(pool, h.n, "mixed"); // qids = question numbers picked by the teacher
+  startQuiz({cid:h.course, chid:h.chapter, topic:h.topic||null, mode:"homework", list, hw:h.id, title:"Homework · " + hwTitle(h)});
 }
 
 /* =====================================================================
@@ -5949,40 +5956,83 @@ function hwStatusHTML(h, u){
   const started = (u.attempts||[]).some(a => a.hw === h.id);
   return Date.now() > dueTs(h.due) ? '<span class="tag weak">Not done</span>' : `<span class="tag na">${started ? "Started" : "Not yet"}</span>`;
 }
+// Homework from NCERT, Exemplar or past papers: the teacher ticks the exact question numbers (24 Dec 2026)
+let HWPICK = new Set();
+const hwNo = q => PYQ_PFX[q.src] ? [q.year, q.paper, "Q" + q.qno].filter(Boolean).join(" · ") : q.src === "ncert" && q.paper && q.paper !== "Exercise" ? q.paper + " Q" + q.qno : String(q.qno);
+const hwNums = h => (h.qids||[]).map(i => qOf(h.course, i)).filter(Boolean).map(hwNo);
+function hwLabel(src, qs){ if (PYQ_PFX[src]) return SRCNAME[src]; const n = qs.map(hwNo); return SRCNAME[src] + " " + n.slice(0, 6).join(", ") + (n.length > 6 ? ` + ${n.length - 6} more` : ""); }
+// "8.1, 8.4-8.7" -> the matching questions, plus anything typed that isn't there
+function hwParse(txt, list){
+  const at = n => list.findIndex(q => String(q.qno) === n), out = [], bad = [];
+  txt.replace(/\s*(?:-|–|—|\bto\b)\s*/gi, "-").split(/[\s,;&]+|\band\b/i).filter(Boolean).forEach(tok => {
+    const t = tok.replace(/^q\.?/i, "").replace(/\.$/, ""); if (!t) return;
+    const [a, b] = t.split("-"), i = at(a), j = b === undefined ? i : at(b);
+    if (i < 0 || j < i) bad.push(tok); else out.push(...list.slice(i, j + 1)); });
+  return {out, bad}; }
+function hwPickHTML(ch, src){
+  const list = ch[src], typed = !PYQ_PFX[src] && new Set(list.map(q => String(q.qno))).size === list.length, tops = [...new Set(list.map(q => q.topic))];
+  return `${typed ? `<label for="hwNums">Type question numbers</label><div class="hwnum"><input id="hwNums" autocomplete="off" placeholder="${esc(`${list[0].qno}, ${list[Math.min(3, list.length-1)].qno}-${list[Math.min(6, list.length-1)].qno}`)}"><button class="btn ghost" id="hwAdd">Tick</button></div><div class="err" id="hwNumErr"></div>` : ""}
+    <label for="hwF">${typed ? "Or tick them here" : "Tick the questions"}</label><select id="hwF"><option value="">All topics</option>${tops.map(t => `<option>${esc(t)}</option>`).join("")}</select>
+    <div class="hwbar"><b id="hwCnt"></b><span><button class="link" id="hwAll">Tick all shown</button><button class="link" id="hwNone">Clear</button></span></div>
+    <div class="hwlist" id="hwList">${list.map(q => `<div class="hwq" data-top="${esc(q.topic)}"><label><input type="checkbox" data-hwq="${esc(q.id)}" ${HWPICK.has(q.id)?"checked":""}><span><b>${esc(hwNo(q))}</b> <span class="muted small">${isW(q) ? "Written" : isN(q) ? "Numerical" : isM(q) ? "Multi-correct" : "MCQ"}</span><span class="hwt">${q.q ? fx(q.q) : "Question is in the picture. Tap View."}</span></span></label><button class="link" data-hwv="${esc(q.id)}">View</button><div class="hwfull" hidden></div></div>`).join("")}</div>`; }
+function hwPickWire(cid, ch, src){
+  const list = ch[src], boxes = () => [...document.querySelectorAll("[data-hwq]")];
+  const draw = () => { boxes().forEach(b => b.checked = HWPICK.has(b.dataset.hwq)); $("hwCnt").textContent = `${HWPICK.size} question${HWPICK.size===1?"":"s"} ticked`; };
+  boxes().forEach(b => b.onchange = () => { b.checked ? HWPICK.add(b.dataset.hwq) : HWPICK.delete(b.dataset.hwq); draw(); });
+  $("hwF").onchange = e => { document.querySelectorAll(".hwq").forEach(d => d.hidden = !!e.target.value && d.dataset.top !== e.target.value); $("hwList").scrollTop = 0; };
+  $("hwAll").onclick = () => { document.querySelectorAll(".hwq:not([hidden]) [data-hwq]").forEach(b => HWPICK.add(b.dataset.hwq)); draw(); };
+  $("hwNone").onclick = () => { HWPICK.clear(); draw(); };
+  document.querySelectorAll("[data-hwv]").forEach(b => b.onclick = () => { const d = b.nextElementSibling, q = qOf(cid, b.dataset.hwv);
+    if (!d.innerHTML) d.innerHTML = qHTML(q) + (!q.lettered && (q.options||[]).length ? `<ol type="A">${q.options.map(o => `<li>${fx(o)}</li>`).join("")}</ol>` : "");
+    d.hidden = !d.hidden; b.textContent = d.hidden ? "View" : "Hide"; b.parentNode.classList.toggle("open", !d.hidden); });
+  if ($("hwAdd")){ const add = () => { const {out, bad} = hwParse($("hwNums").value, list); out.forEach(q => HWPICK.add(q.id)); draw();
+      $("hwNumErr").textContent = bad.length ? "Not found: " + bad.join(", ") : ""; $("hwNums").value = bad.join(", ");
+      if (out.length){ $("hwF").value = ""; $("hwF").onchange({target:$("hwF")}); const r = document.querySelector(`[data-hwq="${CSS.escape(out[0].id)}"]`).closest(".hwq"); $("hwList").scrollTop = r.offsetTop - $("hwList").offsetTop; } };
+    $("hwAdd").onclick = add; $("hwNums").onkeydown = e => { if (e.key === "Enter"){ e.preventDefault(); add(); } }; }
+  draw(); }
 Views.tHomework = () => { if (tOnly()) return Views.teacherLock();
-  const live = Object.keys(CHAPTERS).filter(cid => COURSE[cid] && CHAPTERS[cid].some(ch => ch.qs.length));
-  const cid = live.includes(VIEW.hwc) ? VIEW.hwc : live[0]; const chs = (CHAPTERS[cid]||[]).filter(ch => ch.qs.length);
+  const live = Object.keys(CHAPTERS).filter(cid => COURSE[cid] && CHAPTERS[cid].some(ch => allQs(ch).length));
+  const cid = live.includes(VIEW.hwc) ? VIEW.hwc : live[0]; const chs = (CHAPTERS[cid]||[]).filter(ch => allQs(ch).length);
   const ch = chs.find(c => c.id === VIEW.hwch) || chs[0];
+  const srcs = ch ? chSrcs(ch, cid) : [], src = srcs.some(([k]) => k === VIEW.hws) ? VIEW.hws : ch && ch.qs.length ? "" : srcs[0]?.[0] || "";
+  if (VIEW.hwk !== cid + ch?.id + src){ HWPICK = new Set(); VIEW.hwk = cid + ch?.id + src; }
   const aps = TUSERS.filter(u => u.acepoint);
   const list = THW.slice().sort((p,q) => dueTs(q.due) - dueTs(p.due));
   return `<button class="back" id="bk">← Dashboard</button>${tTabsHTML("hw")}
   <div class="card"><h1>📚 Set homework</h1>
     <label for="hwC">Course</label><select id="hwC">${live.map(c => `<option value="${c}" ${c===cid?"selected":""}>${esc(COURSE[c].name)}</option>`).join("")}</select>
     <label for="hwCh">Chapter</label><select id="hwCh">${chs.map(c => `<option value="${c.id}" ${c===ch?"selected":""}>${esc(c.name)}</option>`).join("")}</select>
-    <label for="hwT">Topic</label><select id="hwT"><option value="">Whole chapter</option>${ch && ch.parts ? ch.parts.map((p, j) => `<option value="part:${j}">${esc(p.name)} (whole part)</option>`).join("") : ""}${ch ? liveTopics(ch).map(t => `<option>${esc(t)}</option>`).join("") : ""}</select>
-    <label for="hwN">Number of questions</label><select id="hwN">${[5,10,15,20,30].map(n => `<option ${n===10?"selected":""}>${n}</option>`).join("")}</select>
-    <label for="hwDue">Due date</label><input id="hwDue" type="date" value="${localDate(new Date(Date.now()+3*DAY))}">
+    <label for="hwS">Questions from</label><select id="hwS">${ch && ch.qs.length ? `<option value="">Practice questions (the app picks)</option>` : ""}${srcs.map(([k, l]) => `<option value="${k}" ${k===src?"selected":""}>${esc(l)} (you pick the numbers)</option>`).join("")}</select>
+    ${src ? hwPickHTML(ch, src) : `<label for="hwT">Topic</label><select id="hwT"><option value="">Whole chapter</option>${ch && ch.parts ? ch.parts.map((p, j) => `<option value="part:${j}">${esc(p.name)} (whole part)</option>`).join("") : ""}${ch ? liveTopics(ch).map(t => `<option>${esc(t)}</option>`).join("") : ""}</select>
+    <label for="hwN">Number of questions</label><select id="hwN">${[5,10,15,20,30].map(n => `<option ${n===10?"selected":""}>${n}</option>`).join("")}</select>`}
+    <label for="hwDue">Due date</label><input id="hwDue" type="date" value="${VIEW.hwd || localDate(new Date(Date.now()+3*DAY))}">
     <label>Students</label>
-    ${aps.length ? aps.map(u => `<label class="chk"><input type="checkbox" data-hwu="${esc(u.uid)}"> ${esc(u.name)} <span class="muted small">${esc((u.courses||[]).map(c => COURSE[c]?.name||c).join(", "))}</span></label>`).join("")
+    ${aps.length ? aps.map(u => `<label class="chk"><input type="checkbox" data-hwu="${esc(u.uid)}" ${(VIEW.hwu||[]).includes(u.uid)?"checked":""}> ${esc(u.name)} <span class="muted small">${esc((u.courses||[]).map(c => COURSE[c]?.name||c).join(", "))}</span></label>`).join("")
       : '<p class="muted small">No ACE POINT students yet. Open a student from the dashboard and turn on "ACE POINT student".</p>'}
     <div class="err" id="hwErr"></div>
     <button class="btn block" id="hwSave" ${aps.length?"":"disabled"}>Set homework</button></div>
   <h2>Homework set (${list.length})</h2>
-  ${list.map(h => `<div class="card"><div class="bar" style="margin:0"><div><b>${esc(hwTitle(h))}</b><div class="muted small">${esc(COURSE[h.course]?.name||"")} · ${h.n} questions · due ${fmtDay(dueTs(h.due))}</div></div>
+  ${list.map(h => `<div class="card"><div class="bar" style="margin:0"><div><b>${esc(hwTitle(h))}</b><div class="muted small">${esc(COURSE[h.course]?.name||"")} · ${h.n} questions · due ${fmtDay(dueTs(h.due))}</div>${h.qids && (h.qids.length > 6 || PYQ_PFX[h.src]) ? `<div class="muted small">Question numbers: ${esc(hwNums(h).join(", "))}</div>` : ""}</div>
       <button class="link" data-hwdel="${esc(h.id)}" style="color:var(--red)">Delete</button></div>
       <table><tr><th>Student</th><th>Status</th></tr>${(h.students||[]).map(uid => { const u = Store.getUser(uid); return u ? `<tr><td>${esc(u.name)}</td><td>${hwStatusHTML(h, u)}</td></tr>` : ""; }).join("")}</table></div>`).join("") || '<p class="muted">No homework set yet.</p>'}`; };
 Views.tHomework.after = () => { $("bk").onclick = () => go("teacher"); tTabsWire();
-  $("hwC").onchange = e => go("tHomework", {hwc:e.target.value});
-  $("hwCh").onchange = e => go("tHomework", {hwc:$("hwC").value, hwch:e.target.value});
+  const ticked = () => [...document.querySelectorAll("[data-hwu]")].filter(b => b.checked).map(b => b.dataset.hwu), keep = x => go("tHomework", {hwu:ticked(), hwd:$("hwDue").value, hws:$("hwS").value, ...x});
+  $("hwC").onchange = e => keep({hwc:e.target.value});
+  $("hwCh").onchange = e => keep({hwc:$("hwC").value, hwch:e.target.value});
+  $("hwS").onchange = e => keep({hwc:$("hwC").value, hwch:$("hwCh").value, hws:e.target.value});
+  const src = $("hwS").value; if (src) hwPickWire($("hwC").value, chapterOf($("hwC").value, $("hwCh").value), src);
   $("hwSave").onclick = async () => {
-    const students = [...document.querySelectorAll("[data-hwu]")].filter(b => b.checked).map(b => b.dataset.hwu);
+    const students = ticked();
     const due = $("hwDue").value;
     if (!students.length) return $("hwErr").textContent = "Tick at least one student.";
     if (!due) return $("hwErr").textContent = "Choose a due date.";
-    const tv = $("hwT").value, hch = chapterOf($("hwC").value, $("hwCh").value), pt = tv.startsWith("part:") && hch && hch.parts ? hch.parts[+tv.slice(5)] : null;
-    const h = {course:$("hwC").value, chapter:$("hwCh").value, topic: pt ? pt.topics : (tv || null), n:+$("hwN").value, due, students, created:Date.now()}; if (pt) h.label = pt.name;
+    const hch = chapterOf($("hwC").value, $("hwCh").value), pk = src ? hch[src].filter(q => HWPICK.has(q.id)) : null;
+    if (pk && !pk.length) return $("hwErr").textContent = "Tick at least one question.";
+    const tv = src ? "" : $("hwT").value, pt = tv.startsWith("part:") && hch && hch.parts ? hch.parts[+tv.slice(5)] : null;
+    const h = {course:$("hwC").value, chapter:$("hwCh").value, topic: pt ? pt.topics : (tv || null), n: pk ? pk.length : +$("hwN").value, due, students, created:Date.now()}; if (pt) h.label = pt.name;
+    if (pk){ h.src = src; h.qids = pk.map(q => q.id); h.label = hwLabel(src, pk); }
     $("hwSave").disabled = true;
-    try { const id = await Store.addHomework(h); THW.push({...h, id}); toast("Homework set! Students will see it on their home page."); go("tHomework", {hwc:h.course, hwch:h.chapter}); }
+    try { const id = await Store.addHomework(h); THW.push({...h, id}); HWPICK = new Set(); toast("Homework set! Students will see it on their home page."); go("tHomework", {hwc:h.course, hwch:h.chapter, hws:src}); }
     catch(e){ console.error(e); $("hwSave").disabled = false; $("hwErr").textContent = "Couldn't save. Please publish the new database rules, then try again."; }
   };
   document.querySelectorAll("[data-hwdel]").forEach(b => b.onclick = () => confirmBox("Delete this homework?", "Students will no longer see it. Their quiz results stay saved.", "Delete", async () => {
