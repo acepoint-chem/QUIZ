@@ -1,0 +1,3868 @@
+{
+ "c11-8": {
+  "ncert": [
+   {
+    "id": "c11-8-N01",
+    "group": "Exercise",
+    "qno": "8.1",
+    "topic": "Hybridisation and Shapes",
+    "level": "easy",
+    "type": "written",
+    "q": "State the hybridisation of every carbon atom in each compound:\n(a) CH₂=C=O\n(b) CH₃CH=CH₂\n(c) (CH₃)₂CO\n(d) CH₂=CHCN\n(e) C₆H₆ (benzene)",
+    "answer": "Count the σ bonds on each carbon (no lone pairs here): 4 σ → sp³, 3 σ → sp², 2 σ → sp. Carbons are read from left to right.\n(a) CH₂=C=O: sp², sp\n(b) CH₃CH=CH₂: sp³, sp², sp²\n(c) (CH₃)₂CO: both CH₃ carbons sp³, the C=O carbon sp²\n(d) CH₂=CHCN: sp², sp², sp\n(e) C₆H₆: all six carbons sp²",
+    "marks": 3,
+    "keywords": [
+     "sp² / sp2",
+     "sp",
+     "sp³ / sp3",
+     "all six / all sp2"
+    ],
+    "explain": "A carbon with only single bonds is sp³, one double bond makes it sp², and a triple bond or two double bonds make it sp.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N02",
+    "group": "Exercise",
+    "qno": "8.2",
+    "topic": "Hybridisation and Shapes",
+    "level": "medium",
+    "type": "written",
+    "q": "Count the σ and π bonds in each molecule:\n(a) C₆H₆ (benzene)\n(b) C₆H₁₂ (cyclohexane)\n(c) CH₂Cl₂\n(d) CH₂=C=CH₂\n(e) CH₃NO₂\n(f) HCONHCH₃",
+    "answer": "Single bond = 1 σ. Double bond = 1 σ + 1 π.\n(a) C₆H₆: 6 C–C + 6 C–H = 12 σ, and 3 π\n(b) C₆H₁₂ (cyclohexane): 6 C–C + 12 C–H = 18 σ, no π\n(c) CH₂Cl₂: 2 C–H + 2 C–Cl = 4 σ, no π\n(d) CH₂=C=CH₂: 2 C–C + 4 C–H = 6 σ, and 2 π\n(e) CH₃NO₂: 3 C–H + 1 C–N + 2 N–O = 6 σ, and 1 π\n(f) HCONHCH₃: 4 C–H + 2 C–N + 1 C–O + 1 N–H = 8 σ, and 1 π",
+    "marks": 3,
+    "keywords": [
+     "12",
+     "18",
+     "4",
+     "6",
+     "8"
+    ],
+    "explain": "Every bond has exactly one σ; the extra bonds of a double or triple bond are π. In nitromethane only one N–O bond is drawn as a double bond.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N03",
+    "group": "Exercise",
+    "qno": "8.3",
+    "topic": "Structural, Condensed and Bond-line Formulas",
+    "level": "easy",
+    "type": "written",
+    "q": "Draw the bond-line formulas of:\n(a) isopropyl alcohol\n(b) 2,3-dimethylbutanal\n(c) heptan-4-one",
+    "answer": "In a bond-line formula each corner and each free end is a carbon; hydrogens on carbon are not written, but hetero atoms (and H on them) are.\n(a) Propan-2-ol: a three-carbon zigzag with –OH on the middle carbon.\n(b) A four-carbon zigzag ending in CHO, with a methyl branch on C-2 and on C-3.\n(c) A seven-carbon zigzag with =O on the middle carbon (C-4).\nThe drawings are shown below.",
+    "marks": 3,
+    "keywords": [
+     "OH on middle carbon / propan-2-ol",
+     "CHO / aldehyde",
+     "middle carbon / C-4"
+    ],
+    "explain": "Count the corners and ends to check: 3 carbons in (a), 4 + 2 in (b), 7 in (c).",
+    "aimg": [
+     "img/cbse/c11-8-N03s.webp"
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N04",
+    "group": "Exercise",
+    "qno": "8.4",
+    "topic": "IUPAC Nomenclature",
+    "level": "medium",
+    "type": "written",
+    "q": "Six compounds are shown in the picture. Write the IUPAC name of each.",
+    "answer": "(a) Propylbenzene\n(b) 3-Methylpentanenitrile (the C of –CN is C-1)\n(c) 2,5-Dimethylheptane (locants 2,5 are lower than 3,6)\n(d) 3-Bromo-3-chloroheptane (bromo before chloro, alphabetical order)\n(e) 3-Chloropropanal (the CHO carbon is C-1)\n(f) 2,2-Dichloroethan-1-ol (2,2-dichloroethanol)",
+    "marks": 3,
+    "keywords": [
+     "propylbenzene",
+     "3-methylpentanenitrile",
+     "2,5-dimethylheptane",
+     "3-bromo-3-chloroheptane",
+     "3-chloropropanal",
+     "2,2-dichloroethanol"
+    ],
+    "explain": "The main functional group gets C-1; if there is none, use the lowest set of locants. Prefixes go in alphabetical order.",
+    "img": [
+     "img/cbse/c11-8-N04.webp"
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N05",
+    "group": "Exercise",
+    "qno": "8.5",
+    "topic": "IUPAC Nomenclature",
+    "level": "medium",
+    "type": "written",
+    "q": "In each pair only one name follows the IUPAC rules. Pick it and say why.\n(a) 2-dimethylpentane or 2,2-dimethylpentane\n(b) 2,5,7-trimethyloctane or 2,4,7-trimethyloctane\n(c) 4-chloro-2-methylpentane or 2-chloro-4-methylpentane\n(d) but-4-ol-1-yne or but-3-yn-1-ol",
+    "answer": "(a) 2,2-Dimethylpentane: two methyl groups need two locants, even on the same carbon.\n(b) 2,4,7-Trimethyloctane: the set 2,4,7 is lower than 2,5,7 at the first point of difference.\n(c) 2-Chloro-4-methylpentane: the locants are 2,4 from both ends, so the lower number goes to the group that comes first alphabetically (chloro).\n(d) But-3-yn-1-ol: –OH is the principal group, so it gets the lowest number and is written as the suffix.",
+    "marks": 2,
+    "keywords": [
+     "2,2-dimethylpentane",
+     "2,4,7-trimethyloctane",
+     "2-chloro-4-methylpentane",
+     "but-3-yn-1-ol"
+    ],
+    "explain": "Order of rules: principal group lowest → lowest set of locants → alphabetical order for ties.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N06",
+    "group": "Exercise",
+    "qno": "8.6",
+    "topic": "Functional Groups and Homologous Series",
+    "level": "easy",
+    "type": "written",
+    "q": "Write the first five members of the homologous series that starts with:\n(a) HCOOH\n(b) CH₃COCH₃\n(c) CH₂=CH₂",
+    "answer": "Add one –CH₂– each time.\n(a) Carboxylic acids: HCOOH, CH₃COOH, CH₃CH₂COOH, CH₃CH₂CH₂COOH, CH₃CH₂CH₂CH₂COOH\n(b) Ketones: CH₃COCH₃, CH₃COCH₂CH₃, CH₃COCH₂CH₂CH₃, CH₃COCH₂CH₂CH₂CH₃, CH₃COCH₂CH₂CH₂CH₂CH₃\n(c) Alkenes: CH₂=CH₂, CH₃CH=CH₂, CH₃CH₂CH=CH₂, CH₃CH₂CH₂CH=CH₂, CH₃CH₂CH₂CH₂CH=CH₂",
+    "marks": 3,
+    "keywords": [
+     "CH₂ difference / add CH₂",
+     "CH₃COOH",
+     "CH₃COCH₂CH₃",
+     "CH₃CH=CH₂"
+    ],
+    "explain": "Neighbours in a homologous series differ by –CH₂– (14 u) and have the same functional group.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N07",
+    "group": "Exercise",
+    "qno": "8.7",
+    "topic": "Structural, Condensed and Bond-line Formulas",
+    "level": "medium",
+    "type": "written",
+    "q": "For each compound write the condensed formula and the bond-line formula, and name the functional group(s), if there are any:\n(a) 2,2,4-trimethylpentane\n(b) 2-hydroxypropane-1,2,3-tricarboxylic acid\n(c) hexanedial",
+    "answer": "(a) (CH₃)₃CCH₂CH(CH₃)₂. It is an alkane, so it has no functional group.\n(b) HOOCCH₂C(OH)(COOH)CH₂COOH (citric acid). It has three –COOH groups (carboxylic acid) and one –OH group (alcohol).\n(c) OHC(CH₂)₄CHO. It has two –CHO groups (aldehyde).\nThe bond-line formulas are shown below.",
+    "marks": 3,
+    "keywords": [
+     "no functional group",
+     "COOH / carboxylic acid",
+     "OH / hydroxyl / alcohol",
+     "CHO / aldehyde"
+    ],
+    "explain": "In hexanedial the two CHO carbons are C-1 and C-6, so only four CH₂ groups lie between them.",
+    "aimg": [
+     "img/cbse/c11-8-N07s.webp"
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N08",
+    "group": "Exercise",
+    "qno": "8.8",
+    "topic": "Functional Groups and Homologous Series",
+    "level": "easy",
+    "type": "written",
+    "q": "Name all the functional groups in the three compounds shown in the picture. (Me = CH₃)",
+    "answer": "(a) Aldehyde (–CHO), methoxy, i.e. ether (–OCH₃), and phenolic hydroxyl (–OH). This is vanillin.\n(b) Primary aromatic amine (–NH₂), ester (–COO–) and tertiary amine (–N(C₂H₅)₂). This is procaine.\n(c) Carbon–carbon double bond (–CH=CH–) and nitro (–NO₂).\nAll three also contain a benzene ring.",
+    "marks": 3,
+    "keywords": [
+     "aldehyde / CHO",
+     "ether / methoxy / OCH₃",
+     "hydroxyl / phenol / OH",
+     "amine / amino / NH₂",
+     "ester",
+     "nitro / NO₂",
+     "double bond / alkene"
+    ],
+    "explain": "In (b) the N of –N(C₂H₅)₂ carries three carbon groups, so it is a tertiary amine.",
+    "img": [
+     "img/cbse/c11-8-N08.webp"
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N09",
+    "group": "Exercise",
+    "qno": "8.9",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "type": "written",
+    "q": "Which ion is more stable, O₂NCH₂CH₂O⁻ or CH₃CH₂O⁻? Give the reason.",
+    "answer": "O₂NCH₂CH₂O⁻ is more stable.\nThe –NO₂ group has a –I effect. It pulls electrons through the σ bonds, spreads out the negative charge on oxygen and so stabilises the ion.\nIn CH₃CH₂O⁻ the alkyl group has a +I effect. It pushes electrons towards oxygen, increases the negative charge and makes the ion less stable.",
+    "marks": 2,
+    "keywords": [
+     "O₂NCH₂CH₂O- / nitro ion",
+     "-I effect / electron withdrawing",
+     "disperses charge / spreads charge",
+     "+I effect / electron releasing"
+    ],
+    "explain": "Groups that withdraw electrons stabilise anions; groups that release electrons destabilise them.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N10",
+    "group": "Exercise",
+    "qno": "8.10",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "written",
+    "q": "An alkyl group joined to a π system releases electrons. Explain how.",
+    "answer": "This happens by hyperconjugation (no-bond resonance).\nThe C–H σ bond of the alkyl carbon next to the π system (an α C–H bond) can line up with the p orbital of the π system. The σ electrons then overlap sideways and become partly delocalised into the π system, so the alkyl group acts as an electron donor.\nExample, propene:\nH–CH₂–CH=CH₂ ↔ H⁺ CH₂=CH–CH₂⁻\nThe more α-hydrogens there are, the stronger the effect.",
+    "marks": 2,
+    "keywords": [
+     "hyperconjugation",
+     "C-H sigma bond / σ electrons",
+     "delocalised / overlap",
+     "alpha hydrogen / α-hydrogen"
+    ],
+    "explain": "σ(C–H) electrons overlapping with a neighbouring p or π orbital is called hyperconjugation.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N11",
+    "group": "Exercise",
+    "qno": "8.11",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "hard",
+    "type": "written",
+    "q": "Draw the main resonance structures of each species and show the electron movement with curved arrows:\n(a) C₆H₅OH\n(b) C₆H₅NO₂\n(c) CH₃CH=CHCHO\n(d) C₆H₅CHO\n(e) C₆H₅CH₂⁺\n(f) CH₃CH=CHCH₂⁺",
+    "answer": "(a) Phenol: a lone pair on O moves into the ring (+R). The negative charge appears at the ortho, para and ortho carbons.\n(b) Nitrobenzene: ring π electrons move towards –NO₂ (–R). The positive charge appears at the ortho, para and ortho carbons.\n(c) But-2-enal: CH₃CH=CH–CHO ↔ CH₃CH⁺–CH=CH–O⁻. The π electrons move towards oxygen.\n(d) Benzaldehyde: ring π electrons move towards C=O (–R). The positive charge appears at the ortho, para and ortho carbons.\n(e) Benzyl cation: ring π electrons move to the CH₂⁺ carbon. The positive charge appears at the ortho, para and ortho carbons.\n(f) CH₃CH=CH–CH₂⁺ ↔ CH₃CH⁺–CH=CH₂.\nThe drawings below show the structures; red arrows show how the electrons move.",
+    "marks": 5,
+    "keywords": [
+     "curved arrows / electron movement",
+     "ortho and para",
+     "phenol +R / lone pair on O",
+     "nitro -R / withdraws",
+     "allyl / CH₃CH+"
+    ],
+    "explain": "Only π electrons and lone pairs move; atoms stay where they are. +R groups put negative charge, and –R groups put positive charge, on the ortho and para carbons.",
+    "aimg": [
+     "img/cbse/c11-8-N11a.webp",
+     "img/cbse/c11-8-N11b.webp",
+     "img/cbse/c11-8-N11c.webp"
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N12",
+    "group": "Exercise",
+    "qno": "8.12",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "type": "written",
+    "q": "Define electrophile and nucleophile, with examples of each.",
+    "answer": "Electrophile: an electron-seeking species. It is short of electrons and accepts an electron pair. It can be a positive ion or a neutral molecule with an electron-deficient atom. Examples: H⁺, NO₂⁺, CH₃⁺, BF₃, AlCl₃, SO₃.\nNucleophile: a nucleus-seeking species. It is electron-rich and donates an electron pair. It can be a negative ion or a neutral molecule with a lone pair. Examples: OH⁻, CN⁻, Br⁻, NH₃, H₂O.",
+    "marks": 2,
+    "keywords": [
+     "accepts electron pair / electron deficient",
+     "donates electron pair / electron rich",
+     "example electrophile NO₂+ / BF₃ / H+",
+     "example nucleophile OH- / CN- / NH₃"
+    ],
+    "explain": "Electrophiles are Lewis acids and nucleophiles are Lewis bases.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N13",
+    "group": "Exercise",
+    "qno": "8.13",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "type": "written",
+    "q": "In each reaction, say whether the reagent named in brackets acts as a nucleophile or an electrophile:\n(a) CH₃COOH + HO⁻ → CH₃COO⁻ + H₂O  (reagent: HO⁻)\n(b) CH₃COCH₃ + CN⁻ → (CH₃)₂C(CN)O⁻, which then takes up H⁺ to give (CH₃)₂C(CN)OH  (reagent: CN⁻)\n(c) C₆H₆ + CH₃CO⁺ → C₆H₅COCH₃ + H⁺  (reagent: CH₃CO⁺)",
+    "answer": "(a) HO⁻ is a nucleophile. It gives an electron pair (here to the acidic H, so it also acts as a base).\n(b) CN⁻ is a nucleophile. It gives an electron pair to the electron-poor carbon of C=O.\n(c) CH₃CO⁺ is an electrophile. Its positive carbon accepts π electrons from the benzene ring.",
+    "marks": 3,
+    "keywords": [
+     "HO- nucleophile",
+     "CN- nucleophile",
+     "CH₃CO+ electrophile"
+    ],
+    "explain": "Look at the direction of electron flow: the giver is the nucleophile, the taker is the electrophile.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N14",
+    "group": "Exercise",
+    "qno": "8.14",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "written",
+    "q": "Name the type of each reaction (substitution, addition, elimination or rearrangement):\n(a) CH₃CH₂Br + HS⁻ → CH₃CH₂SH + Br⁻\n(b) (CH₃)₂C=CH₂ + HCl → (CH₃)₂CClCH₃\n(c) CH₃CH₂Br + HO⁻ → CH₂=CH₂ + H₂O + Br⁻\n(d) (CH₃)₃CCH₂OH + HBr → (CH₃)₂CBrCH₂CH₃ + H₂O",
+    "answer": "(a) Nucleophilic substitution: HS⁻ replaces Br⁻.\n(b) Electrophilic addition: H and Cl add across the C=C bond.\n(c) Elimination (β-elimination): H and Br are lost from neighbouring carbons and a C=C bond forms.\n(d) Nucleophilic substitution with rearrangement: Br replaces OH, but a methyl group shifts so that the primary carbocation (CH₃)₃CCH₂⁺ becomes the more stable tertiary one, (CH₃)₂C⁺CH₂CH₃.",
+    "marks": 2,
+    "keywords": [
+     "nucleophilic substitution",
+     "electrophilic addition",
+     "elimination",
+     "rearrangement"
+    ],
+    "explain": "The product in (d) is printed with one CH₂ too many in the textbook; a C₅ alcohol must give a C₅ bromide, so it is corrected here.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N15",
+    "group": "Exercise",
+    "qno": "8.15",
+    "topic": "Isomerism",
+    "level": "medium",
+    "type": "written",
+    "q": "For each pair in the picture, decide whether the two structures are structural isomers, geometrical isomers or resonance contributors.",
+    "answer": "(a) Structural isomers. Both are C₅H₁₀O ketones, but the C=O is at C-3 in one (pentan-3-one) and at C-2 in the other (pentan-2-one).\n(b) Geometrical isomers. The two D atoms are on opposite sides in one (trans) and on the same side in the other (cis).\n(c) Resonance contributors. The atoms are in the same places; only the position of electrons (and the charge) is different.",
+    "marks": 3,
+    "keywords": [
+     "structural isomers",
+     "pentan-3-one and pentan-2-one / position",
+     "geometrical isomers / cis trans",
+     "resonance contributors / only electrons differ"
+    ],
+    "explain": "Atoms joined differently → structural isomers. Same joining, different arrangement in space → stereoisomers. Only electrons moved → resonance structures.",
+    "img": [
+     "img/cbse/c11-8-N15.webp"
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N16",
+    "group": "Exercise",
+    "qno": "8.16",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "hard",
+    "type": "written",
+    "q": "For each bond cleavage, say how the electrons move, whether it is homolysis or heterolysis, and what reactive intermediate forms:\n(a) CH₃O–OCH₃ → 2 CH₃O•\n(b) CH₃COCH₃ + OH⁻ → CH₃COCH₂⁻ + H₂O\n(c) (CH₃)₃C–Br → (CH₃)₃C⁺ + Br⁻\n(d) C₆H₆ + E⁺ → [C₆H₆E]⁺",
+    "answer": "(a) Homolysis. One electron of the O–O bond goes to each O (two half-headed arrows). Intermediate: free radicals.\n(b) Heterolysis. OH⁻ takes H⁺ and the C–H electron pair stays on carbon. Intermediate: carbanion (stabilised by the C=O group).\n(c) Heterolysis. The C–Br electron pair goes to Br. Intermediate: carbocation (tertiary).\n(d) Heterolysis of a π bond. A π pair of the ring attacks E⁺. Intermediate: carbocation (arenium ion).\nThe arrows are shown below.",
+    "marks": 3,
+    "keywords": [
+     "homolysis",
+     "free radical",
+     "heterolysis",
+     "carbanion",
+     "carbocation"
+    ],
+    "explain": "Half-headed arrow = one electron moves; full-headed arrow = a pair moves.",
+    "aimg": [
+     "img/cbse/c11-8-N16s.webp"
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N17",
+    "group": "Exercise",
+    "qno": "8.17",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "written",
+    "q": "(i) What are the inductive effect and the electromeric effect?\n(ii) Name the effect that explains each acidity order:\n(a) Cl₃CCOOH > Cl₂CHCOOH > ClCH₂COOH\n(b) CH₃CH₂COOH > (CH₃)₂CHCOOH > (CH₃)₃CCOOH",
+    "answer": "(i) Inductive effect: the permanent shift of σ electrons along a carbon chain, caused by a more (or less) electronegative atom or group. It gets weaker with distance and is almost zero after three carbons.\nElectromeric effect: the complete transfer of a shared π electron pair to one of the two atoms of a multiple bond when an attacking reagent comes near. It is temporary; it disappears when the reagent is removed.\n(ii) (a) –I effect of Cl. More Cl atoms pull more electrons, spread the negative charge of the –COO⁻ ion better and make the acid stronger.\n(b) +I effect of the alkyl groups. More methyl groups push more electrons towards –COO⁻, increase its negative charge and make the acid weaker.",
+    "marks": 5,
+    "keywords": [
+     "sigma electrons / permanent",
+     "pi electrons / temporary",
+     "-I effect of Cl",
+     "+I effect of alkyl"
+    ],
+    "explain": "Whatever stabilises the carboxylate ion makes the acid stronger.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N18",
+    "group": "Exercise",
+    "qno": "8.18",
+    "topic": "Purification Methods",
+    "level": "medium",
+    "type": "written",
+    "q": "Explain briefly the principle of each technique, with one example:\n(a) crystallisation\n(b) distillation\n(c) chromatography",
+    "answer": "(a) Crystallisation: used for solids. It depends on the difference in solubility of the compound and its impurities in a solvent. The solvent must dissolve little of the compound when cold but plenty when hot. The hot, nearly saturated solution is filtered and cooled; pure crystals separate. Example: benzoic acid from hot water.\n(b) Distillation: used to separate a volatile liquid from non-volatile impurities, or liquids with a large difference in boiling point. The liquid is boiled, and the vapour is condensed and collected. Example: chloroform (b.p. 334 K) and aniline (b.p. 457 K).\n(c) Chromatography: the components of a mixture move at different speeds when a mobile phase carries them over a stationary phase, because they are adsorbed or partitioned to different extents. Example: separating the coloured pigments of a plant extract or of an ink.",
+    "marks": 5,
+    "keywords": [
+     "difference in solubility",
+     "difference in boiling point",
+     "stationary phase",
+     "mobile phase",
+     "example"
+    ],
+    "explain": "Match the method to the property that differs: solubility, boiling point, or adsorption/partition.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N19",
+    "group": "Exercise",
+    "qno": "8.19",
+    "topic": "Purification Methods",
+    "level": "medium",
+    "type": "written",
+    "q": "Two solids have different solubilities in the same solvent S. Describe how you would separate them.",
+    "answer": "Use fractional crystallisation.\n1. Dissolve the mixture in the minimum amount of hot solvent S to get a nearly saturated solution.\n2. Filter hot to remove anything insoluble, then let it cool.\n3. The less soluble compound crystallises first. Filter it off.\n4. Concentrate the mother liquor (the solution left behind) by heating and cool again. The more soluble compound now crystallises.\n5. Repeat the process if the crystals are not pure.",
+    "marks": 3,
+    "keywords": [
+     "fractional crystallisation / crystallisation",
+     "hot saturated solution",
+     "less soluble crystallises first",
+     "mother liquor"
+    ],
+    "explain": "On cooling, the compound with the lower solubility reaches saturation first.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N20",
+    "group": "Exercise",
+    "qno": "8.20",
+    "topic": "Purification Methods",
+    "level": "medium",
+    "type": "written",
+    "q": "Compare ordinary distillation, distillation under reduced pressure and steam distillation.",
+    "answer": "Distillation: the liquid boils at its normal boiling point at atmospheric pressure. Used for liquids that are stable at their boiling point and mixed with non-volatile impurities, or for liquids whose boiling points differ a lot. Example: chloroform and aniline.\nDistillation under reduced pressure: the pressure above the liquid is lowered with a pump, so it boils below its normal boiling point. Used for liquids that boil very high or decompose at or below their boiling point. Example: glycerol from spent lye.\nSteam distillation: steam is passed through the heated mixture. The compound and water distil together below 373 K. Used for compounds that are steam volatile and do not mix with water. Example: aniline.",
+    "marks": 3,
+    "keywords": [
+     "atmospheric pressure / stable at boiling point",
+     "reduced pressure / decompose",
+     "steam volatile",
+     "immiscible with water / insoluble in water"
+    ],
+    "explain": "Low pressure and steam both let a liquid distil below its normal boiling point.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N21",
+    "group": "Exercise",
+    "qno": "8.21",
+    "topic": "Detection of Elements",
+    "level": "medium",
+    "type": "written",
+    "q": "Describe the chemistry of Lassaigne's test for nitrogen, sulphur and the halogens.",
+    "answer": "The compound is fused with sodium metal, and the fused mass is boiled with distilled water and filtered. The filtrate is the sodium fusion extract. Covalently bound elements become ions:\nNa + C + N → NaCN\n2Na + S → Na₂S\nNa + X → NaX (X = Cl, Br, I)\nNitrogen: boil the extract with FeSO₄ and acidify with conc. H₂SO₄. A Prussian blue colour shows nitrogen.\n6CN⁻ + Fe²⁺ → [Fe(CN)₆]⁴⁻\n3[Fe(CN)₆]⁴⁻ + 4Fe³⁺ → Fe₄[Fe(CN)₆]₃ (Prussian blue)\nSulphur: (i) acetic acid + lead acetate gives a black precipitate: Pb²⁺ + S²⁻ → PbS. (ii) Sodium nitroprusside gives a violet colour: S²⁻ + [Fe(CN)₅NO]²⁻ → [Fe(CN)₅NOS]⁴⁻.\nNitrogen and sulphur together: NaSCN forms and gives a blood-red colour with Fe³⁺: Fe³⁺ + SCN⁻ → [Fe(SCN)]²⁺.\nHalogens: boil with dil. HNO₃, then add AgNO₃: X⁻ + Ag⁺ → AgX. AgCl is white and soluble in NH₄OH, AgBr is yellowish and sparingly soluble, AgI is yellow and insoluble.",
+    "marks": 5,
+    "keywords": [
+     "fusion with sodium",
+     "NaCN / cyanide",
+     "Prussian blue / Fe₄[Fe(CN)₆]₃",
+     "PbS black / nitroprusside violet",
+     "AgNO₃ / silver halide"
+    ],
+    "explain": "Sodium fusion changes covalent N, S and X into the ions CN⁻, S²⁻ and X⁻, which ordinary ionic tests can detect.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N22",
+    "group": "Exercise",
+    "qno": "8.22",
+    "topic": "Estimation of Elements",
+    "level": "medium",
+    "type": "written",
+    "q": "How do the Dumas method and the Kjeldahl method for estimating nitrogen differ in principle?",
+    "answer": "Dumas method: the compound is heated with CuO in an atmosphere of CO₂. Nitrogen comes out as N₂ gas. The gas mixture is collected over KOH solution, which absorbs CO₂, and the volume of N₂ is measured. It works for all nitrogen compounds.\nKjeldahl method: the compound is heated with conc. H₂SO₄ (with a little CuSO₄). Nitrogen is converted to (NH₄)₂SO₄. Heating this with excess NaOH sets free NH₃, which is absorbed in a known excess of standard H₂SO₄. The acid left over is titrated to find the NH₃. It does not work for nitro and azo compounds or for nitrogen in a ring (such as pyridine).",
+    "marks": 3,
+    "keywords": [
+     "Dumas N₂ gas / volume of nitrogen",
+     "CuO / copper oxide",
+     "Kjeldahl ammonium sulphate / ammonia",
+     "titration / standard acid",
+     "not nitro, azo, ring nitrogen"
+    ],
+    "explain": "Dumas measures N₂ gas; Kjeldahl measures NH₃ by titration.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N23",
+    "group": "Exercise",
+    "qno": "8.23",
+    "topic": "Estimation of Elements",
+    "level": "medium",
+    "type": "written",
+    "q": "Explain the principle used to estimate (a) halogens, (b) sulphur and (c) phosphorus in an organic compound.",
+    "answer": "(a) Halogens (Carius method): a known mass is heated with fuming HNO₃ and AgNO₃ in a sealed Carius tube. C and H are oxidised to CO₂ and H₂O, and the halogen forms AgX, which is filtered, dried and weighed.\n% X = (atomic mass of X × mass of AgX × 100) ÷ (molar mass of AgX × mass of compound)\n(b) Sulphur: a known mass is heated with fuming HNO₃ (or Na₂O₂) in a Carius tube. S is oxidised to H₂SO₄, which is precipitated as BaSO₄ with excess BaCl₂ and weighed.\n% S = (32 × mass of BaSO₄ × 100) ÷ (233 × mass of compound)\n(c) Phosphorus: heating with fuming HNO₃ oxidises P to H₃PO₄. It is precipitated as ammonium phosphomolybdate, (NH₄)₃PO₄·12MoO₃ (molar mass 1877), or as MgNH₄PO₄, which is ignited to Mg₂P₂O₇ (molar mass 222).\n% P = (31 × mass of phosphomolybdate × 100) ÷ (1877 × mass of compound), or (62 × mass of Mg₂P₂O₇ × 100) ÷ (222 × mass of compound)",
+    "marks": 5,
+    "keywords": [
+     "fuming nitric acid / HNO₃",
+     "AgX / silver halide",
+     "BaSO₄ / barium sulphate",
+     "phosphomolybdate / Mg₂P₂O₇"
+    ],
+    "explain": "In every case the element is converted fully into a precipitate of known formula, which is weighed.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N24",
+    "group": "Exercise",
+    "qno": "8.24",
+    "topic": "Purification Methods",
+    "level": "easy",
+    "type": "written",
+    "q": "What is the principle behind paper chromatography?",
+    "answer": "It is a type of partition chromatography. Chromatography paper holds water trapped in it; this water is the stationary phase. A solvent (or solvent mixture) that rises up the paper by capillary action is the mobile phase.\nThe components of the spot keep dividing (partitioning) themselves between the two phases. A component that is more soluble in the mobile phase moves further, so the components separate into different spots.",
+    "marks": 2,
+    "keywords": [
+     "partition",
+     "water in paper / stationary phase",
+     "solvent / mobile phase",
+     "different speeds / different distances"
+    ],
+    "explain": "Paper chromatography = partition between water held in the paper and the moving solvent.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N25",
+    "group": "Exercise",
+    "qno": "8.25",
+    "topic": "Detection of Elements",
+    "level": "easy",
+    "type": "written",
+    "q": "Before AgNO₃ is added to test for halogens, the sodium extract is boiled with nitric acid. Why?",
+    "answer": "If the compound also has nitrogen or sulphur, the extract contains NaCN or Na₂S. These would react with AgNO₃ to give white AgCN or black Ag₂S and spoil the test.\nBoiling with nitric acid destroys them:\nNaCN + HNO₃ → NaNO₃ + HCN↑\nNa₂S + 2HNO₃ → 2NaNO₃ + H₂S↑\nIt also neutralises any NaOH left from the extra sodium, which would give a brown precipitate of Ag₂O.",
+    "marks": 2,
+    "keywords": [
+     "NaCN / cyanide",
+     "Na₂S / sulphide",
+     "AgCN / Ag₂S interfere",
+     "HCN / H₂S driven off"
+    ],
+    "explain": "Remove CN⁻ and S²⁻ first, so that any precipitate seen is only silver halide.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N26",
+    "group": "Exercise",
+    "qno": "8.26",
+    "topic": "Detection of Elements",
+    "level": "easy",
+    "type": "written",
+    "q": "Why must an organic compound be fused with sodium metal before testing it for nitrogen, sulphur or halogens?",
+    "answer": "In organic compounds these elements are held by covalent bonds, so they do not form ions in solution and do not give the usual ionic tests.\nFusion with sodium, a very reactive metal, breaks these bonds and changes the elements into water-soluble ionic salts: NaCN, Na₂S and NaX. The ions CN⁻, S²⁻ and X⁻ can then be detected easily.",
+    "marks": 2,
+    "keywords": [
+     "covalent",
+     "ionic / ions",
+     "NaCN / Na₂S / NaX"
+    ],
+    "explain": "Covalent → ionic: that is the whole purpose of the fusion.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N27",
+    "group": "Exercise",
+    "qno": "8.27",
+    "topic": "Purification Methods",
+    "level": "easy",
+    "type": "written",
+    "q": "A mixture contains camphor and calcium sulphate. Which technique will separate them, and why?",
+    "answer": "Sublimation. Camphor sublimes: on heating it goes straight from solid to vapour, and the vapour gives pure solid camphor on a cold surface. Calcium sulphate does not sublime, so it stays behind.",
+    "marks": 1,
+    "keywords": [
+     "sublimation",
+     "camphor sublimes",
+     "calcium sulphate stays / non-volatile"
+    ],
+    "explain": "Sublimation separates a sublimable solid from one that does not sublime.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N28",
+    "group": "Exercise",
+    "qno": "8.28",
+    "topic": "Purification Methods",
+    "level": "medium",
+    "type": "written",
+    "q": "During steam distillation an organic liquid distils at a temperature lower than its boiling point. Explain.",
+    "answer": "A mixture boils when its total vapour pressure equals the atmospheric pressure. For two liquids that do not mix, each gives its own vapour pressure:\np = p1 (organic liquid) + p2 (water)\nBecause p1 + p2 = atmospheric pressure, p1 is less than the atmospheric pressure. So the organic liquid vaporises before its own vapour pressure reaches atmospheric pressure, that is, below its normal boiling point (and below 373 K).",
+    "marks": 2,
+    "keywords": [
+     "p1 + p2 = atmospheric pressure",
+     "vapour pressure",
+     "p1 less than atmospheric",
+     "below 373 K"
+    ],
+    "explain": "Water supplies part of the pressure, so the organic liquid needs to supply less.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N29",
+    "group": "Exercise",
+    "qno": "8.29",
+    "topic": "Detection of Elements",
+    "level": "easy",
+    "type": "written",
+    "q": "CCl₄ is warmed with silver nitrate solution. Will a white precipitate of AgCl appear? Explain.",
+    "answer": "No. In CCl₄ the chlorine atoms are held by covalent C–Cl bonds, so the compound does not give Cl⁻ ions. AgNO₃ needs free Cl⁻ ions to form AgCl, so no white precipitate appears.",
+    "marks": 2,
+    "keywords": [
+     "no",
+     "covalent",
+     "no Cl- ions / chloride ions"
+    ],
+    "explain": "AgNO₃ detects chloride ions, not covalently bound chlorine.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N30",
+    "group": "Exercise",
+    "qno": "8.30",
+    "topic": "Estimation of Elements",
+    "level": "easy",
+    "type": "written",
+    "q": "In the estimation of carbon, the CO₂ formed is passed into potassium hydroxide solution. Why is KOH used?",
+    "answer": "CO₂ is an acidic oxide and KOH is a strong base, so CO₂ is absorbed completely:\n2KOH + CO₂ → K₂CO₃ + H₂O\nThe increase in mass of the KOH tube is the mass of CO₂ formed. From this the percentage of carbon is calculated:\n% C = (12 × mass of CO₂ × 100) ÷ (44 × mass of compound)",
+    "marks": 2,
+    "keywords": [
+     "acidic",
+     "K₂CO₃ / potassium carbonate",
+     "increase in mass"
+    ],
+    "explain": "The gain in mass of the KOH solution gives the mass of CO₂.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N31",
+    "group": "Exercise",
+    "qno": "8.31",
+    "topic": "Detection of Elements",
+    "level": "medium",
+    "type": "written",
+    "q": "In the lead acetate test for sulphur, the sodium extract is acidified with acetic acid, not sulphuric acid. Give the reason.",
+    "answer": "Lead acetate reacts with sulphuric acid to give a white precipitate of lead sulphate:\n(CH₃COO)₂Pb + H₂SO₄ → PbSO₄↓ + 2CH₃COOH\nThis white precipitate would hide the black PbS that shows sulphur. Acetic acid does not react with lead acetate, so it does not interfere.",
+    "marks": 2,
+    "keywords": [
+     "PbSO₄ / lead sulphate",
+     "white precipitate",
+     "acetic acid does not react"
+    ],
+    "explain": "The acid must not give a precipitate of its own with Pb²⁺.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N32",
+    "group": "Exercise",
+    "qno": "8.32",
+    "topic": "Estimation of Elements",
+    "level": "medium",
+    "type": "written",
+    "q": "A compound of C, H and O has 69% carbon and 4.8% hydrogen. What masses of CO₂ and H₂O form when 0.20 g of it burns completely?",
+    "answer": "Mass of C in 0.20 g = 0.69 × 0.20 = 0.138 g\nMass of CO₂ = 0.138 × 44/12 = 0.506 g\nMass of H in 0.20 g = 0.048 × 0.20 = 0.0096 g\nMass of H₂O = 0.0096 × 18/2 = 0.0864 g\nSo 0.506 g of CO₂ and 0.0864 g of H₂O are formed.",
+    "marks": 3,
+    "keywords": [
+     "0.138",
+     "0.506",
+     "0.0096",
+     "0.0864"
+    ],
+    "explain": "12 g of C gives 44 g of CO₂; 2 g of H gives 18 g of H₂O.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N33",
+    "group": "Exercise",
+    "qno": "8.33",
+    "topic": "Estimation of Elements",
+    "level": "hard",
+    "type": "num",
+    "time": 180,
+    "q": "0.50 g of an organic compound was analysed by the Kjeldahl method. The NH₃ set free was absorbed in 50 mL of 0.5 M H₂SO₄. The acid left over needed 60 mL of 0.5 M NaOH for neutralisation. Find the percentage of nitrogen in the compound.",
+    "answer": "56%",
+    "range": [
+     55.9,
+     56.1
+    ],
+    "explain": "H₂SO₄ taken = 50 × 0.5 = 25 mmol. NaOH used = 60 × 0.5 = 30 mmol, which neutralises 30/2 = 15 mmol of H₂SO₄. H₂SO₄ used by NH₃ = 25 – 15 = 10 mmol. Since H₂SO₄ + 2NH₃ → (NH₄)₂SO₄, NH₃ = 20 mmol, so N = 20 mmol = 0.020 × 14 = 0.28 g. % N = (0.28 ÷ 0.50) × 100 = 56%.",
+    "traps": [
+     "Taking NaOH : H₂SO₄ as 1 : 1. One mole of H₂SO₄ needs two moles of NaOH.",
+     "Using the acid left over instead of the acid used up by NH₃.",
+     "Forgetting that one mole of H₂SO₄ takes up two moles of NH₃ (this gives 28%)."
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N34",
+    "group": "Exercise",
+    "qno": "8.34",
+    "topic": "Estimation of Elements",
+    "level": "medium",
+    "type": "num",
+    "time": 180,
+    "q": "In a Carius estimation, 0.3780 g of a chlorine compound gave 0.5740 g of AgCl. Find the percentage of chlorine. (Ag = 108, Cl = 35.5; give two decimal places.)",
+    "answer": "37.57%",
+    "range": [
+     37.4,
+     37.7
+    ],
+    "explain": "Molar mass of AgCl = 108 + 35.5 = 143.5. Mass of Cl = (35.5 ÷ 143.5) × 0.5740 = 0.142 g. % Cl = (0.142 ÷ 0.3780) × 100 = 37.57%.",
+    "traps": [
+     "Using the mass of AgCl as if it were the mass of Cl.",
+     "Using 108 (Ag) in place of 143.5 (AgCl) as the molar mass."
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N35",
+    "group": "Exercise",
+    "qno": "8.35",
+    "topic": "Estimation of Elements",
+    "level": "medium",
+    "type": "num",
+    "time": 180,
+    "q": "0.468 g of a sulphur compound gave 0.668 g of BaSO₄ in a Carius estimation. Find the percentage of sulphur. (Ba = 137, S = 32, O = 16; give one decimal place.)",
+    "answer": "19.6%",
+    "range": [
+     19.5,
+     19.7
+    ],
+    "explain": "Molar mass of BaSO₄ = 137 + 32 + 64 = 233. Mass of S = (32 ÷ 233) × 0.668 = 0.0917 g. % S = (0.0917 ÷ 0.468) × 100 = 19.6%.",
+    "traps": [
+     "Taking the mass of BaSO₄ as the mass of sulphur.",
+     "Dividing by 0.668 instead of by the mass of the compound, 0.468 g."
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N36",
+    "group": "Exercise",
+    "qno": "8.36",
+    "topic": "Hybridisation and Shapes",
+    "level": "medium",
+    "time": 90,
+    "q": "Look at CH₂=CH–CH₂–CH₂–C≡CH, numbered from the CH₂= end. Which hybrid orbitals overlap to form the C-2–C-3 σ bond?",
+    "options": [
+     "sp and sp²",
+     "sp and sp³",
+     "sp² and sp³",
+     "sp³ and sp³"
+    ],
+    "answer": 2,
+    "explain": "C-2 is part of the double bond, so it is sp². C-3 is a CH₂ with four single bonds, so it is sp³. The bond is sp²–sp³.",
+    "mistakes": {
+     "0": "No sp carbon is involved here; the sp carbons are C-5 and C-6. Tip: number the chain first.",
+     "1": "That is the C-4–C-5 bond. Tip: C-2 belongs to the double bond, not the triple bond.",
+     "3": "That is the C-3–C-4 bond. Tip: C-2 has only three σ bonds, so it is sp²."
+    },
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N37",
+    "group": "Exercise",
+    "qno": "8.37",
+    "topic": "Detection of Elements",
+    "level": "medium",
+    "time": 90,
+    "q": "The Prussian blue colour seen in Lassaigne's test for nitrogen is due to:",
+    "options": [
+     "Na₄[Fe(CN)₆]",
+     "Fe₄[Fe(CN)₆]₃",
+     "Fe₂[Fe(CN)₆]",
+     "Fe₃[Fe(CN)₆]₄"
+    ],
+    "answer": 1,
+    "explain": "Fe²⁺ and CN⁻ give [Fe(CN)₆]⁴⁻. Some Fe²⁺ is oxidised to Fe³⁺, and 4Fe³⁺ + 3[Fe(CN)₆]⁴⁻ → Fe₄[Fe(CN)₆]₃, which is Prussian blue (ferric ferrocyanide).",
+    "mistakes": {
+     "0": "This forms first, but it is not blue. Tip: the blue colour needs Fe³⁺.",
+     "2": "This would have Fe²⁺ outside the bracket. Tip: Prussian blue needs Fe³⁺ outside.",
+     "3": "The subscripts are swapped: 4 × (+3) must balance 3 × (–4). Tip: check the charges."
+    },
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N38",
+    "group": "Exercise",
+    "qno": "8.38",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "q": "Which carbocation is the most stable?",
+    "options": [
+     "(CH₃)₃CCH₂⁺",
+     "(CH₃)₃C⁺",
+     "CH₃CH₂CH₂⁺",
+     "CH₃CH⁺CH₂CH₃"
+    ],
+    "answer": 1,
+    "explain": "(CH₃)₃C⁺ is tertiary. It is stabilised by the +I effect of three methyl groups and by hyperconjugation with nine α-hydrogens.",
+    "mistakes": {
+     "0": "The charge is on a CH₂, so it is primary, even though a big group is attached. Tip: look at the carbon that has the charge.",
+     "2": "It is primary, with only two α-hydrogens. Tip: 3° > 2° > 1°.",
+     "3": "It is secondary, with five α-hydrogens, so it is less stable than the tertiary ion. Tip: count the α-hydrogens."
+    },
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N39",
+    "group": "Exercise",
+    "qno": "8.39",
+    "topic": "Purification Methods",
+    "level": "easy",
+    "q": "Which of these is the most modern and most useful technique for isolating, purifying and separating organic compounds?",
+    "options": [
+     "Crystallisation",
+     "Distillation",
+     "Sublimation",
+     "Chromatography"
+    ],
+    "answer": 3,
+    "explain": "Chromatography works for solids and liquids, coloured or colourless, even in very small amounts and when the components have very similar properties.",
+    "mistakes": {
+     "0": "It works only for solids with suitable solubility. Tip: think of the method with the widest use.",
+     "1": "It works only for liquids that differ in boiling point or volatility. Tip: it cannot handle tiny amounts well.",
+     "2": "It works only for the few solids that sublime. Tip: very limited use."
+    },
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-8-N40",
+    "group": "Exercise",
+    "qno": "8.40",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "q": "CH₃CH₂I + KOH(aq) → CH₃CH₂OH + KI\nWhat type of reaction is this?",
+    "options": [
+     "Electrophilic substitution",
+     "Nucleophilic substitution",
+     "Elimination",
+     "Addition"
+    ],
+    "answer": 1,
+    "explain": "OH⁻ is a nucleophile. It attacks the carbon joined to iodine and replaces I⁻, so this is nucleophilic substitution.",
+    "mistakes": {
+     "0": "OH⁻ donates an electron pair, so it is not an electrophile. Tip: negative ion = nucleophile.",
+     "2": "No C=C bond is formed. Tip: aqueous KOH gives substitution; alcoholic KOH gives elimination.",
+     "3": "CH₃CH₂I has no multiple bond to add to. Tip: addition needs a double or triple bond."
+    },
+    "paper": "Exercise"
+   }
+  ],
+  "exemplar": [
+   {
+    "id": "c11-8-E01",
+    "group": "Exemplar MCQ",
+    "qno": "1",
+    "topic": "IUPAC Nomenclature",
+    "level": "medium",
+    "time": 90,
+    "q": "An alkane has a seven-carbon chain with one ethyl group on C-3 and two methyl groups on C-4. Which name is correct?",
+    "options": [
+     "3-Ethyl-4,4-dimethylheptane",
+     "4,4-Dimethyl-3-ethylheptane",
+     "5-Ethyl-4,4-dimethylheptane",
+     "4,4-Bis(methyl)-3-ethylheptane"
+    ],
+    "answer": 0,
+    "explain": "The locants 3,4,4 are lower than 4,4,5. Prefixes go in alphabetical order without counting \"di\": ethyl comes before methyl. So the name is 3-ethyl-4,4-dimethylheptane. (The answer printed in some copies of the Exemplar, 4,4-dimethyl-3-ethylheptane, breaks the alphabetical rule.)",
+    "mistakes": {
+     "1": "\"Di\" is not counted in alphabetical order, so ethyl must come first. Tip: compare e with m, not e with d.",
+     "2": "The chain is numbered from the wrong end; 3,4,4 is lower than 4,4,5. Tip: lowest set of locants wins.",
+     "3": "\"Bis\" is used only for complex groups, and the order is also wrong. Tip: simple groups take di, tri, tetra."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E02",
+    "group": "Exemplar MCQ",
+    "qno": "2",
+    "topic": "IUPAC Nomenclature",
+    "level": "easy",
+    "q": "What is the IUPAC name of CH₃–CO–CH₂–CH₂–COOH?",
+    "options": [
+     "1-Hydroxypentane-1,4-dione",
+     "1,4-Dioxopentanol",
+     "1-Carboxybutan-3-one",
+     "4-Oxopentanoic acid"
+    ],
+    "answer": 3,
+    "explain": "–COOH is the principal group, so its carbon is C-1 and the suffix is \"oic acid\". The C=O on C-4 is named by the prefix oxo: 4-oxopentanoic acid.",
+    "mistakes": {
+     "0": "–COOH is one group; it cannot be split into C=O and OH. Tip: acid is the top-priority group.",
+     "1": "The acid group is again split up. Tip: use the suffix \"oic acid\".",
+     "2": "The COOH carbon must be counted in the main chain. Tip: five carbons, so pentanoic acid."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E03",
+    "group": "Exemplar MCQ",
+    "qno": "3",
+    "topic": "IUPAC Nomenclature",
+    "level": "medium",
+    "time": 90,
+    "q": "Choose the correct IUPAC name of the compound shown in the picture.",
+    "options": [
+     "1-Chloro-2-nitro-4-methylbenzene",
+     "1-Chloro-4-methyl-2-nitrobenzene",
+     "2-Chloro-1-nitro-5-methylbenzene",
+     "m-Nitro-p-chlorotoluene"
+    ],
+    "answer": 1,
+    "explain": "The lowest set of locants is 1,2,4. With Cl at C-1, NO₂ at C-2 and CH₃ at C-4, the prefixes are written alphabetically: chloro, methyl, nitro. So it is 1-chloro-4-methyl-2-nitrobenzene.",
+    "mistakes": {
+     "0": "The numbers are right but nitro is written before methyl. Tip: write prefixes alphabetically.",
+     "2": "The locants 1,2,5 are higher than 1,2,4. Tip: try both directions and take the lower set.",
+     "3": "o, m, p cannot be used in the IUPAC name when there are three groups. Tip: use numbers."
+    },
+    "img": [
+     "img/cbse/c11-8-E03.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E04",
+    "group": "Exemplar MCQ",
+    "qno": "4",
+    "topic": "Hybridisation and Shapes",
+    "level": "easy",
+    "q": "The more s-character a carbon has, the more electronegative it is. In which compound is the starred carbon the most electronegative?",
+    "options": [
+     "CH₃–CH₂–*CH₂–CH₃",
+     "CH₃–*CH=CH–CH₃",
+     "CH₃–CH₂–C≡*CH",
+     "CH₃–CH₂–CH=*CH₂"
+    ],
+    "answer": 2,
+    "explain": "The starred carbon in C≡CH is sp hybridised (50% s-character). sp² has 33% and sp³ has 25%. So electronegativity is sp > sp² > sp³.",
+    "mistakes": {
+     "0": "This carbon is sp³, the least electronegative. Tip: only single bonds = sp³.",
+     "1": "This carbon is sp² (33% s). Tip: triple-bond carbon has more s-character.",
+     "3": "This carbon is also sp². Tip: double bond = sp², triple bond = sp."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E05",
+    "group": "Exemplar MCQ",
+    "qno": "5",
+    "topic": "Isomerism",
+    "level": "easy",
+    "q": "Which class of compounds cannot show functional group isomerism?",
+    "options": [
+     "Alcohols",
+     "Aldehydes",
+     "Alkyl halides",
+     "Cyanides"
+    ],
+    "answer": 2,
+    "explain": "Alkyl halides (RX) have no other class of compounds with the same formula, so they cannot show functional isomerism.",
+    "mistakes": {
+     "0": "Alcohols and ethers are functional isomers (C₂H₅OH and CH₃OCH₃). Tip: CₙH₂ₙ₊₂O.",
+     "1": "Aldehydes and ketones are functional isomers. Tip: propanal and propanone.",
+     "3": "Cyanides (RCN) and isocyanides (RNC) are functional isomers. Tip: the C or N end is joined to R."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E06",
+    "group": "Exemplar MCQ",
+    "qno": "6",
+    "topic": "Purification Methods",
+    "level": "easy",
+    "q": "Essential oils give flowers their smell. They do not dissolve in water at room temperature, but they pass over with water vapour. Which method is best for getting them out of the flowers?",
+    "options": [
+     "Simple distillation",
+     "Crystallisation",
+     "Distillation under reduced pressure",
+     "Steam distillation"
+    ],
+    "answer": 3,
+    "explain": "Substances that are steam volatile and insoluble in water are separated by steam distillation. The oil distils with steam below 373 K and then separates from the water as a layer.",
+    "mistakes": {
+     "0": "The strong heating needed may spoil the oils. Tip: \"passes over with water vapour\" points to steam.",
+     "1": "This is for purifying solids. Tip: essential oils are liquids.",
+     "2": "This is for liquids that decompose at their boiling point; it does not use the steam-volatile property. Tip: read the clue in the question."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E07",
+    "group": "Exemplar MCQ",
+    "qno": "7",
+    "topic": "Purification Methods",
+    "level": "medium",
+    "time": 90,
+    "q": "A document may have been changed using a different ink. A forensic lab has only tiny ink samples from two places. Which technique is best for comparing them?",
+    "options": [
+     "Column chromatography",
+     "Solvent extraction",
+     "Distillation",
+     "Thin layer chromatography"
+    ],
+    "answer": 3,
+    "explain": "TLC works with very small amounts and separates the dyes of an ink into spots. If the two samples give different spots (different Rf values), the inks are different.",
+    "mistakes": {
+     "0": "It needs a much larger sample. Tip: tiny sample = TLC.",
+     "1": "It does not separate a mixture of similar dyes. Tip: you need a pattern of spots to compare.",
+     "2": "It is for volatile liquids. Tip: ink dyes are not separated by boiling."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E08",
+    "group": "Exemplar MCQ",
+    "qno": "8",
+    "topic": "Purification Methods",
+    "level": "easy",
+    "q": "On what principle does paper chromatography work?",
+    "options": [
+     "Adsorption",
+     "Partition",
+     "Solubility",
+     "Volatility"
+    ],
+    "answer": 1,
+    "explain": "Water held in the paper is the stationary phase and the solvent is the mobile phase. The components divide (partition) themselves between the two liquids.",
+    "mistakes": {
+     "0": "Adsorption is the principle of TLC and column chromatography. Tip: solid stationary phase = adsorption.",
+     "2": "Solubility difference is the basis of crystallisation. Tip: here two phases share the solute.",
+     "3": "Volatility is the basis of distillation. Tip: nothing is boiled here."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E09",
+    "group": "Exemplar MCQ",
+    "qno": "9",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "time": 90,
+    "q": "Three cations are given:\n(I) CH₃–CH⁺–CH₃\n(II) CH₃–CH⁺–OCH₃\n(III) CH₃–CH⁺–CH₂–OCH₃\nWhich is the correct order of decreasing stability?",
+    "options": [
+     "II > I > III",
+     "II > III > I",
+     "III > I > II",
+     "I > II > III"
+    ],
+    "answer": 0,
+    "explain": "In II the lone pair on O is next to C⁺ and is donated by resonance (+R), so it is the most stable. I is a secondary cation stabilised by +I and hyperconjugation. In III the O is one carbon away, so only its –I effect acts and destabilises the ion.",
+    "mistakes": {
+     "1": "In III the oxygen only withdraws electrons (–I). Tip: resonance needs O directly on C⁺.",
+     "2": "II is the most stable, not the least. Tip: lone pair next to C⁺ = strong +R.",
+     "3": "+R of OCH₃ is stronger than +I and hyperconjugation of alkyl groups. Tip: II gives every atom an octet."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E10",
+    "group": "Exemplar MCQ",
+    "qno": "10",
+    "topic": "IUPAC Nomenclature",
+    "level": "medium",
+    "time": 90,
+    "q": "What is the correct IUPAC name of CH₃–CH(C₂H₅)–CH(C₂H₅)–CH₃?",
+    "options": [
+     "2-Ethyl-3-methylpentane",
+     "3,4-Dimethylhexane",
+     "2-sec-Butylbutane",
+     "2,3-Dimethylbutane"
+    ],
+    "answer": 1,
+    "explain": "The longest chain passes through both ethyl groups: CH₃CH₂–CH(CH₃)–CH(CH₃)–CH₂CH₃. That is six carbons with methyl groups on C-3 and C-4, so 3,4-dimethylhexane.",
+    "mistakes": {
+     "0": "The chain chosen is too short, and a 2-ethyl group always means a longer chain exists. Tip: turn the corner into the ethyl group.",
+     "2": "The parent chain is not the longest. Tip: find the longest chain first.",
+     "3": "The two ethyl groups are ignored; the compound has 8 carbons, not 6. Tip: count all the carbons."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E11",
+    "group": "Exemplar MCQ",
+    "qno": "11",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "time": 90,
+    "q": "In which compound does the starred carbon carry the largest partial positive charge?",
+    "options": [
+     "*CH₃–CH₂–Cl",
+     "*CH₃–CH₂–MgCl",
+     "*CH₃–CH₂–Br",
+     "*CH₃–CH₂–CH₃"
+    ],
+    "answer": 0,
+    "explain": "The –I effect passes along the chain: Cl makes the CH₂ carbon δ⁺, and this makes the CH₃ carbon δδ⁺. Cl is more electronegative than Br, so the effect is larger in chloroethane.",
+    "mistakes": {
+     "1": "Mg is less electronegative than carbon, so it pushes electrons towards carbon. Tip: metals show +I.",
+     "2": "Br also has a –I effect, but weaker than Cl. Tip: electronegativity Cl > Br.",
+     "3": "There is no electron-withdrawing atom. Tip: alkyl groups do not create a positive charge here."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E12",
+    "group": "Exemplar MCQ",
+    "qno": "12",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "q": "A carboxylate ion is more stable when its charge is spread out more. Which of these is the most stable?",
+    "options": [
+     "CH₃COO⁻",
+     "ClCH₂COO⁻",
+     "FCH₂COO⁻",
+     "F₂CHCOO⁻"
+    ],
+    "answer": 3,
+    "explain": "F has the strongest –I effect, and F₂CHCOO⁻ has two F atoms. They pull electrons away from –COO⁻ the most and spread out the negative charge best.",
+    "mistakes": {
+     "0": "CH₃ has a +I effect and increases the charge. Tip: electron donors destabilise anions.",
+     "1": "One Cl has a weaker –I effect than two F atoms. Tip: F > Cl in –I effect.",
+     "2": "Only one F atom. Tip: more –I groups, more stable anion."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E13",
+    "group": "Exemplar MCQ",
+    "qno": "13",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "q": "Electrophilic addition to an alkene has two steps. What intermediate forms in the first step here?\nCH₃–CH=CH₂ + H⁺ → ?",
+    "options": [
+     "2° carbanion",
+     "1° carbocation",
+     "2° carbocation",
+     "1° carbanion"
+    ],
+    "answer": 2,
+    "explain": "H⁺ takes the π electrons and joins the end CH₂ carbon. This gives CH₃–CH⁺–CH₃, a 2° carbocation, which is more stable than the 1° ion CH₃CH₂CH₂⁺.",
+    "mistakes": {
+     "0": "An electrophile takes electrons away, so a positive ion forms. Tip: H⁺ adds → carbocation.",
+     "1": "The 1° cation is less stable, so it is not the main one. Tip: H goes to the carbon with more H atoms.",
+     "3": "A carbanion cannot form by adding H⁺. Tip: check the total charge; it must stay +1."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E14",
+    "group": "Exemplar MCQ",
+    "qno": "14",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "time": 90,
+    "q": "The C–Br bond in CH₃–Br breaks heterolytically. Which description is correct?",
+    "options": [
+     "The curved arrow goes from the C–Br bond to CH₃; products CH₃⁺ and Br⁻",
+     "The curved arrow goes from the C–Br bond to Br; products CH₃⁺ and Br⁻",
+     "The curved arrow goes from the C–Br bond to Br; products CH₃⁻ and Br⁺",
+     "Two half-headed arrows go to CH₃ and Br; products CH₃• and Br•"
+    ],
+    "answer": 1,
+    "explain": "Br is more electronegative, so the electron pair of the bond goes to Br. The arrow points to Br, and CH₃⁺ and Br⁻ are formed.",
+    "mistakes": {
+     "0": "An arrow to CH₃ would give CH₃⁻, so the arrow and the products do not agree. Tip: the atom at the arrowhead gains the pair.",
+     "2": "If Br takes the pair it becomes Br⁻, not Br⁺. Tip: the arrowhead shows who gets the negative charge.",
+     "3": "That is homolysis. Tip: half-headed arrows = one electron each = radicals."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E15",
+    "group": "Exemplar MCQ",
+    "qno": "15",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "time": 90,
+    "q": "HCl adds to an alkene in two steps. Which curved arrow correctly shows the first step, between H⁺ and C=C?",
+    "options": [
+     "From H⁺ to one carbon of C=C, with the π pair moving to the other carbon",
+     "From the π bond of C=C to H⁺",
+     "From H⁺ to the middle of the C=C bond",
+     "All of these are correct"
+    ],
+    "answer": 1,
+    "explain": "A curved arrow always starts at the electrons that move. The π electron pair is given to H⁺, so the arrow goes from the π bond to H⁺.",
+    "mistakes": {
+     "0": "H⁺ has no electrons to give, so an arrow cannot start from it. Tip: arrows start from electrons.",
+     "2": "This arrow is drawn backwards: H⁺ has no electrons to give. Tip: start the arrow at the π bond.",
+     "3": "Only one direction of electron flow is right. Tip: nucleophile → electrophile."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E16",
+    "group": "Exemplar Multi-correct",
+    "qno": "16",
+    "topic": "Hybridisation and Shapes",
+    "level": "easy",
+    "type": "multi",
+    "time": 90,
+    "q": "In which compounds are all the carbon atoms in the same state of hybridisation?",
+    "options": [
+     "HC≡C–C≡CH",
+     "CH₃–C≡C–CH₃",
+     "CH₂=C=CH₂",
+     "CH₂=CH–CH=CH₂"
+    ],
+    "answer": [
+     0,
+     3
+    ],
+    "explain": "In HC≡C–C≡CH all four carbons are sp. In CH₂=CH–CH=CH₂ all four are sp². CH₃–C≡C–CH₃ has sp³ and sp carbons, and CH₂=C=CH₂ has sp², sp, sp².",
+    "traps": [
+     "The middle carbon of CH₂=C=CH₂ has two double bonds, so it is sp, not sp².",
+     "CH₃ groups are always sp³."
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E17",
+    "group": "Exemplar Multi-correct",
+    "qno": "17",
+    "topic": "Isomerism",
+    "level": "hard",
+    "type": "multi",
+    "time": 90,
+    "q": "The picture shows molecule X and four other drawings, A to D. In which drawings is the arrangement of the groups in space different from that in X?",
+    "options": [
+     "Drawing A",
+     "Drawing B",
+     "Drawing C",
+     "Drawing D"
+    ],
+    "answer": [
+     0,
+     2,
+     3
+    ],
+    "explain": "Swapping any two groups on a carbon with four different groups gives the mirror image; two swaps bring back the same arrangement. Compared with X, drawings A, C and D each need one swap, so they are different (mirror images). Drawing B only has Cl, H and Br moved round in a circle (two swaps), so it is the same as X.",
+    "traps": [
+     "Turning the whole molecule does not change it. Moving three groups round in a circle is just a turn.",
+     "One swap = mirror image; two swaps = same molecule."
+    ],
+    "img": [
+     "img/cbse/c11-8-E17.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E18",
+    "group": "Exemplar Multi-correct",
+    "qno": "18",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "multi",
+    "time": 90,
+    "q": "In which sets are all the species electrophiles?",
+    "options": [
+     "BF₃, NH₃, H₂O",
+     "AlCl₃, SO₃, NO₂⁺",
+     "NO₂⁺, CH₃⁺, CH₃–C⁺=O",
+     "C₂H₅⁻, C₂H₅•, C₂H₅⁺"
+    ],
+    "answer": [
+     1,
+     2
+    ],
+    "explain": "AlCl₃ and SO₃ are neutral but electron-deficient; NO₂⁺, CH₃⁺ and CH₃CO⁺ are positive. All of these accept an electron pair. NH₃ and H₂O have lone pairs and C₂H₅⁻ is negative, so they are nucleophiles.",
+    "traps": [
+     "BF₃ is an electrophile, but NH₃ and H₂O in the same set are nucleophiles. Check every member.",
+     "C₂H₅⁻ is a carbanion, which is a nucleophile."
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E19",
+    "group": "Exemplar MCQ",
+    "qno": "19",
+    "topic": "Isomerism",
+    "level": "easy",
+    "q": "Four compounds are given:\n(I) CH₃CH₂CH₂CH₂CHO\n(II) CH₃CH₂CH₂COCH₃\n(III) CH₃CH₂COCH₂CH₃\n(IV) (CH₃)₂CHCH₂CHO\nWhich pair are position isomers?",
+    "options": [
+     "I and II",
+     "II and III",
+     "II and IV",
+     "III and IV"
+    ],
+    "answer": 1,
+    "explain": "II is pentan-2-one and III is pentan-3-one. Both are ketones with the same straight chain; only the position of C=O is different.",
+    "mistakes": {
+     "0": "I is an aldehyde and II is a ketone, so they are functional isomers. Tip: position isomers have the same functional group.",
+     "2": "II is a ketone and IV is an aldehyde. Tip: compare the functional groups first.",
+     "3": "III is a ketone and IV is an aldehyde. Tip: these are functional isomers."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E20",
+    "group": "Exemplar Multi-correct",
+    "qno": "20",
+    "topic": "Isomerism",
+    "level": "medium",
+    "type": "multi",
+    "time": 90,
+    "q": "Four compounds are given:\n(I) CH₃CH₂CH₂CH₂CHO\n(II) CH₃CH₂CH₂COCH₃\n(III) CH₃CH₂COCH₂CH₃\n(IV) (CH₃)₂CHCH₂CHO\nWhich pairs are NOT functional group isomers?",
+    "options": [
+     "II and III",
+     "II and IV",
+     "I and IV",
+     "I and II"
+    ],
+    "answer": [
+     0,
+     2
+    ],
+    "explain": "II and III are both ketones (position isomers). I and IV are both aldehydes (chain isomers). II–IV and I–II are ketone–aldehyde pairs, so they are functional isomers.",
+    "traps": [
+     "Read the question again: it asks for pairs that are NOT functional isomers.",
+     "I and IV have the same group (CHO); only the carbon chain is different."
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E21",
+    "group": "Exemplar Multi-correct",
+    "qno": "21",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "type": "multi",
+    "time": 90,
+    "q": "What should a species have to act as a nucleophile?",
+    "options": [
+     "A pair of electrons to donate",
+     "A positive charge",
+     "A negative charge",
+     "A shortage of electrons"
+    ],
+    "answer": [
+     0,
+     2
+    ],
+    "explain": "A nucleophile gives an electron pair. A negative charge (OH⁻, CN⁻) makes this easier. Note: the negative charge is common but not essential; neutral molecules with a lone pair, such as NH₃ and H₂O, are also nucleophiles.",
+    "traps": [
+     "A positive charge or a shortage of electrons makes a species an electrophile.",
+     "The electron pair is the essential point; the negative charge is an extra help."
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E22",
+    "group": "Exemplar Multi-correct",
+    "qno": "22",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "multi",
+    "time": 90,
+    "q": "Hyperconjugation is the delocalisation of which electrons?",
+    "options": [
+     "σ electrons of a C–H bond of an alkyl group joined directly to an atom of an unsaturated system",
+     "σ electrons of a C–H bond of an alkyl group joined directly to a positively charged carbon",
+     "π electrons of a C=C bond",
+     "A lone pair of electrons"
+    ],
+    "answer": [
+     0,
+     1
+    ],
+    "explain": "In hyperconjugation the σ electrons of an α C–H bond overlap with a neighbouring π orbital (as in propene) or an empty p orbital (as in CH₃CH₂⁺). Delocalisation of π electrons or lone pairs is resonance.",
+    "traps": [
+     "π electrons and lone pairs take part in resonance, not hyperconjugation.",
+     "The C–H bond must be on the carbon next to the π system or C⁺ (the α carbon)."
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E23",
+    "group": "Exemplar Short answer",
+    "qno": "23",
+    "topic": "Isomerism",
+    "level": "medium",
+    "type": "written",
+    "q": "Seven compounds of formula C₄H₁₀O are given:\n(I) CH₃CH₂CH₂CH₂OH\n(II) CH₃CH₂CH(OH)CH₃\n(III) (CH₃)₃COH\n(IV) (CH₃)₂CHCH₂OH\n(V) CH₃CH₂OCH₂CH₃\n(VI) CH₃OCH₂CH₂CH₃\n(VII) CH₃OCH(CH₃)₂\nWhich pairs are metamers?",
+    "answer": "V and VI, and V and VII.\nMetamers have the same functional group but different alkyl groups on its two sides. V has ethyl + ethyl. VI has methyl + propyl. VII has methyl + isopropyl.\n(VI and VII have the same number of carbons on each side; they differ only in where O is joined to the propane chain, so they are better called position isomers.)",
+    "marks": 2,
+    "keywords": [
+     "V and VI",
+     "V and VII",
+     "different alkyl groups on two sides"
+    ],
+    "explain": "Count carbons on each side of O: 2 + 2 in V, 1 + 3 in VI and VII.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E24",
+    "group": "Exemplar Short answer",
+    "qno": "24",
+    "topic": "Isomerism",
+    "level": "easy",
+    "type": "written",
+    "q": "Seven compounds of formula C₄H₁₀O are given:\n(I) CH₃CH₂CH₂CH₂OH\n(II) CH₃CH₂CH(OH)CH₃\n(III) (CH₃)₃COH\n(IV) (CH₃)₂CHCH₂OH\n(V) CH₃CH₂OCH₂CH₃\n(VI) CH₃OCH₂CH₂CH₃\n(VII) CH₃OCH(CH₃)₂\nWhich pairs are functional group isomers?",
+    "answer": "Every alcohol (I, II, III, IV) is a functional isomer of every ether (V, VI, VII):\nI–V, I–VI, I–VII\nII–V, II–VI, II–VII\nIII–V, III–VI, III–VII\nIV–V, IV–VI, IV–VII\nThat makes 12 pairs.",
+    "marks": 2,
+    "keywords": [
+     "alcohol and ether",
+     "I to IV with V to VII / 12 pairs"
+    ],
+    "explain": "Same molecular formula, different functional group: –OH in one, –O– in the other.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E25",
+    "group": "Exemplar Short answer",
+    "qno": "25",
+    "topic": "Isomerism",
+    "level": "medium",
+    "type": "written",
+    "q": "Seven compounds of formula C₄H₁₀O are given:\n(I) CH₃CH₂CH₂CH₂OH\n(II) CH₃CH₂CH(OH)CH₃\n(III) (CH₃)₃COH\n(IV) (CH₃)₂CHCH₂OH\n(V) CH₃CH₂OCH₂CH₃\n(VI) CH₃OCH₂CH₂CH₃\n(VII) CH₃OCH(CH₃)₂\nWhich pairs are position isomers?",
+    "answer": "I and II: the same butane chain, with –OH on C-1 or C-2.\nIII and IV: the same 2-methylpropane chain, with –OH on C-2 or C-1.\nVI and VII: the same propane chain, with –OCH₃ on C-1 or C-2.",
+    "marks": 2,
+    "keywords": [
+     "I and II",
+     "III and IV",
+     "VI and VII"
+    ],
+    "explain": "Keep the carbon skeleton the same and move only the group.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E26",
+    "group": "Exemplar Short answer",
+    "qno": "26",
+    "topic": "Isomerism",
+    "level": "medium",
+    "type": "written",
+    "q": "Seven compounds of formula C₄H₁₀O are given:\n(I) CH₃CH₂CH₂CH₂OH\n(II) CH₃CH₂CH(OH)CH₃\n(III) (CH₃)₃COH\n(IV) (CH₃)₂CHCH₂OH\n(V) CH₃CH₂OCH₂CH₃\n(VI) CH₃OCH₂CH₂CH₃\n(VII) CH₃OCH(CH₃)₂\nWhich pairs are chain isomers?",
+    "answer": "I and III, I and IV, II and III, II and IV.\nI and II have a straight chain of four carbons, while III and IV have a branched chain (three carbons in the main chain and one methyl branch).",
+    "marks": 2,
+    "keywords": [
+     "I and III",
+     "I and IV",
+     "II and III",
+     "II and IV"
+    ],
+    "explain": "Chain isomers have the same functional group on different carbon skeletons.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E27",
+    "group": "Exemplar Short answer",
+    "qno": "27",
+    "topic": "Detection of Elements",
+    "level": "medium",
+    "type": "written",
+    "q": "In the AgNO₃ test for halogens, a student acidifies the Lassaigne's extract with dilute H₂SO₄ instead of dilute HNO₃. What will be seen, and why is it a problem?",
+    "answer": "A white precipitate of silver sulphate forms even if no halogen is present:\n2AgNO₃ + H₂SO₄ → Ag₂SO₄↓ + 2HNO₃\nIt can be mistaken for AgCl, so the test gives a wrong result. Dilute HNO₃ gives no precipitate with AgNO₃.",
+    "marks": 2,
+    "keywords": [
+     "white precipitate",
+     "Ag₂SO₄ / silver sulphate",
+     "mistaken for AgCl / interferes"
+    ],
+    "explain": "Silver nitrate is soluble; silver sulphate is only sparingly soluble.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E28",
+    "group": "Exemplar Short answer",
+    "qno": "28",
+    "topic": "Hybridisation and Shapes",
+    "level": "easy",
+    "type": "written",
+    "q": "Write the hybridisation of each carbon in CH₂=C=CH₂.",
+    "answer": "The two end carbons are sp² (three σ bonds each). The middle carbon is sp (two σ bonds, two π bonds).",
+    "marks": 1,
+    "keywords": [
+     "sp² / sp2 end carbons",
+     "sp middle carbon"
+    ],
+    "explain": "σ bonds: 3 → sp², 2 → sp.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E29",
+    "group": "Exemplar Short answer",
+    "qno": "29",
+    "topic": "Hybridisation and Shapes",
+    "level": "easy",
+    "type": "written",
+    "q": "How does the electronegativity of a carbon atom depend on its hybridisation?",
+    "answer": "Electronegativity increases with s-character. An s orbital is closer to the nucleus than a p orbital, so electrons in an orbital with more s-character are held more tightly.\ns-character: sp³ = 25%, sp² = 33%, sp = 50%\nElectronegativity: sp³ < sp² < sp",
+    "marks": 2,
+    "keywords": [
+     "s-character",
+     "sp³ < sp² < sp / sp most electronegative",
+     "closer to nucleus"
+    ],
+    "explain": "This is why the H in ethyne is acidic: the sp carbon pulls the bonding electrons strongly.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E30",
+    "group": "Exemplar Short answer",
+    "qno": "30",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "type": "written",
+    "q": "Show the polarity of the C–Mg bond in CH₃CH₂CH₂CH₂MgX and explain it.",
+    "answer": "CH₃CH₂CH₂–C(δ⁻)H₂–Mg(δ⁺)X\nCarbon (electronegativity 2.5) is more electronegative than magnesium (1.2), so the bonding electrons move towards carbon. Carbon becomes δ⁻ and Mg becomes δ⁺. The butyl group therefore behaves like a carbanion, CH₃CH₂CH₂CH₂⁻, and acts as a nucleophile.",
+    "marks": 2,
+    "keywords": [
+     "carbon δ- / C negative",
+     "Mg δ+ / Mg positive",
+     "carbon more electronegative",
+     "carbanion / nucleophile"
+    ],
+    "explain": "In Grignard reagents carbon is the negative end, the opposite of what we see in alkyl halides.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E31",
+    "group": "Exemplar Short answer",
+    "qno": "31",
+    "topic": "Isomerism",
+    "level": "medium",
+    "type": "written",
+    "q": "CH₃–S–CH₂CH₂CH₃ and CH₃–S–CH(CH₃)₂ have the same molecular formula. What type of structural isomerism does the Exemplar expect here, and why?",
+    "answer": "Metamerism. The same functional group (–S–) is present, but the alkyl groups joined to S are different: methyl and propyl in one, methyl and isopropyl in the other.\nNote: since each side has the same number of carbons, many books call this pair position isomers. In a CBSE answer, write metamerism with the reason above.",
+    "marks": 2,
+    "keywords": [
+     "metamerism",
+     "different alkyl groups",
+     "same functional group / sulphur"
+    ],
+    "explain": "Metamers differ in the alkyl groups on the two sides of a polyvalent group such as –O–, –S–, –NH– or –CO–.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E32",
+    "group": "Exemplar Short answer",
+    "qno": "32",
+    "topic": "IUPAC Nomenclature",
+    "level": "medium",
+    "type": "written",
+    "q": "The compound in the picture could be named from a chain of 4, 5, 6 or 7 carbon atoms. Which chain should be the parent chain according to IUPAC rules? Give the reason.",
+    "answer": "The four-carbon chain that contains both –COOH and –CH₂OH:\nHOOC–CH–CH₂–CH₂OH\nThe parent chain must contain the maximum number of functional groups, even if a longer chain is available. The longer chains leave out one of the two groups.\nName: 4-hydroxy-2-(2-methylbutyl)butanoic acid.",
+    "marks": 2,
+    "keywords": [
+     "four carbon chain",
+     "maximum number of functional groups",
+     "both COOH and OH"
+    ],
+    "explain": "Functional groups come before chain length when choosing the parent chain.",
+    "img": [
+     "img/cbse/c11-8-E32.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E33",
+    "group": "Exemplar Short answer",
+    "qno": "33",
+    "topic": "Estimation of Elements",
+    "level": "medium",
+    "type": "written",
+    "q": "DNA and RNA have nitrogen in their heterocyclic rings. Can the Kjeldahl method be used to estimate this nitrogen? Give the reason.",
+    "answer": "No. The Kjeldahl method works only when heating with conc. H₂SO₄ changes all the nitrogen into ammonium sulphate. Nitrogen in a ring (as in DNA and RNA bases), in azo groups and in nitro groups is not converted into (NH₄)₂SO₄ under these conditions, so the result would be too low. The Dumas method can be used instead.",
+    "marks": 2,
+    "keywords": [
+     "no",
+     "ring nitrogen / heterocyclic",
+     "not converted to ammonium sulphate / ammonia",
+     "Dumas"
+    ],
+    "explain": "Kjeldahl fails for –NO₂, –N=N– and ring nitrogen.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E34",
+    "group": "Exemplar Short answer",
+    "qno": "34",
+    "topic": "Purification Methods",
+    "level": "easy",
+    "type": "written",
+    "q": "A liquid decomposes at its boiling point. It is stable at low pressure, steam volatile and insoluble in water. Which method or methods can purify it?",
+    "answer": "1. Distillation under reduced pressure: at low pressure it boils below its normal boiling point, so it does not decompose.\n2. Steam distillation: it is steam volatile and does not mix with water, so it distils with steam below 373 K.",
+    "marks": 2,
+    "keywords": [
+     "reduced pressure",
+     "steam distillation",
+     "boils below normal boiling point"
+    ],
+    "explain": "Both methods keep the temperature below the decomposition temperature.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E35",
+    "group": "Exemplar Short answer",
+    "qno": "35",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "written",
+    "q": "Draw the resonance structures of CH₃–O–CH₂⁺ and say, with a reason, which one is more stable.",
+    "answer": "CH₃–O–CH₂⁺ (I) ↔ CH₃–O⁺=CH₂ (II)\nA lone pair on O moves to form a C=O bond.\nStructure II is more stable because every atom (except H) has a complete octet, and it has one more covalent bond. In I the CH₂ carbon has only six electrons.",
+    "marks": 2,
+    "keywords": [
+     "CH₃-O+=CH₂ / lone pair of O donated",
+     "complete octet",
+     "structure II more stable"
+    ],
+    "explain": "A complete octet matters more than having the positive charge on the more electronegative atom.",
+    "aimg": [
+     "img/cbse/c11-8-E35s.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E36",
+    "group": "Exemplar Short answer",
+    "qno": "36",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "written",
+    "q": "Two cations are shown in the picture: P has a C=C next to the CH₂⁺ carbon and Q does not. Which is more stable? Use resonance to explain.",
+    "answer": "P is more stable. It is an allylic cation: the π electrons of the ring C=C move towards CH₂⁺, so the positive charge is shared by two carbon atoms (see the drawing).\nIn Q the CH₂⁺ is joined to a saturated ring. There are no π electrons or lone pairs next to it, so no resonance is possible.",
+    "marks": 2,
+    "keywords": [
+     "P more stable",
+     "allylic / resonance",
+     "charge spread / delocalised",
+     "no resonance in Q"
+    ],
+    "explain": "Charge spread over more atoms means a more stable ion.",
+    "img": [
+     "img/cbse/c11-8-E36.webp"
+    ],
+    "aimg": [
+     "img/cbse/c11-8-E36s.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E37",
+    "group": "Exemplar Short answer",
+    "qno": "37",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "written",
+    "q": "The triphenylmethyl cation, (C₆H₅)₃C⁺, is so stable that some of its salts can be kept for months. Why?",
+    "answer": "The central C⁺ is joined to three benzene rings. π electrons from each ring move towards the central carbon, so the positive charge is spread over the ortho, para and ortho positions of all three rings. That gives nine more structures (3 positions × 3 rings).\nSuch extensive delocalisation makes the cation very stable.",
+    "marks": 2,
+    "keywords": [
+     "resonance / delocalisation",
+     "three benzene rings",
+     "nine structures / nine canonical structures",
+     "ortho and para"
+    ],
+    "explain": "More resonance structures → more charge spreading → greater stability.",
+    "img": [
+     "img/cbse/c11-8-E37.webp"
+    ],
+    "aimg": [
+     "img/cbse/c11-8-E37s.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E38",
+    "group": "Exemplar Short answer",
+    "qno": "38",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "written",
+    "q": "Removing H⁻ from different carbons of 2-methylbutane gives different carbocations. Write their structures and arrange them in increasing order of stability.",
+    "answer": "Four carbocations are possible:\n(I) (CH₃)₂CHCH₂CH₂⁺ (1°)\n(II) (CH₃)₂CHCH⁺CH₃ (2°)\n(III) (CH₃)₂C⁺CH₂CH₃ (3°)\n(IV) ⁺CH₂CH(CH₃)CH₂CH₃ (1°)\nIncreasing stability: I < IV < II < III\nIII is tertiary, with the most +I effect and hyperconjugation (8 α-hydrogens). II is secondary. I and IV are primary; in IV the branch is next to CH₂⁺, so its +I effect is stronger than in I.",
+    "marks": 3,
+    "keywords": [
+     "four carbocations",
+     "tertiary most stable",
+     "secondary",
+     "I < IV < II < III"
+    ],
+    "explain": "3° > 2° > 1°. Between the two 1° ions, a branch closer to C⁺ gives a stronger +I effect.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E39",
+    "group": "Exemplar Short answer",
+    "qno": "39",
+    "topic": "Detection of Elements",
+    "level": "hard",
+    "type": "written",
+    "q": "Three students tested the same compound. Each fused it with sodium, then added FeSO₄ and dil. H₂SO₄ to the Lassaigne's extract. Manish and Rajni got a Prussian blue colour, but Ramesh got a red colour both times he used his extract. Explain this and write the equations.",
+    "answer": "The compound contains both nitrogen and sulphur.\nRamesh used too little sodium during fusion, so N and S stayed together as thiocyanate:\nNa + C + N + S → NaSCN\nThiocyanate gives a blood-red colour with Fe³⁺ (some Fe²⁺ is oxidised by air):\nFe³⁺ + SCN⁻ → [Fe(SCN)]²⁺ (blood red)\nManish and Rajni used excess sodium. It breaks up any thiocyanate:\nNaSCN + 2Na → NaCN + Na₂S\nThe cyanide then gives Prussian blue:\nFe²⁺ + 6CN⁻ → [Fe(CN)₆]⁴⁻\n4Fe³⁺ + 3[Fe(CN)₆]⁴⁻ → Fe₄[Fe(CN)₆]₃ (Prussian blue)\nRepeating the test with the same extract could not help Ramesh; he needed a new fusion with excess sodium.",
+    "marks": 5,
+    "keywords": [
+     "nitrogen and sulphur",
+     "NaSCN / thiocyanate",
+     "insufficient sodium / excess sodium",
+     "blood red [Fe(SCN)]²⁺",
+     "Prussian blue Fe₄[Fe(CN)₆]₃"
+    ],
+    "explain": "Red colour = N and S both present, and not enough sodium was used.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E40",
+    "group": "Exemplar Short answer",
+    "qno": "40",
+    "topic": "IUPAC Nomenclature",
+    "level": "medium",
+    "type": "written",
+    "q": "Write the IUPAC names of the two compounds in the picture.",
+    "answer": "(i) 3-Ethyl-4-methylhept-5-en-2-one\n(The C=O gets the lowest number, C-2; the chain has seven carbons with C=C at C-5; ethyl on C-3, methyl on C-4.)\n(ii) 3-Nitrocyclohex-1-ene (3-nitrocyclohexene)\n(The C=C is C-1 and C-2; the nitro group is then on C-3.)",
+    "marks": 2,
+    "keywords": [
+     "3-ethyl-4-methylhept-5-en-2-one",
+     "3-nitrocyclohex-1-ene / 3-nitrocyclohexene"
+    ],
+    "explain": "Number from the end that gives the principal group (C=O) the lower number; in a ring alkene, C=C is always C-1 and C-2.",
+    "img": [
+     "img/cbse/c11-8-E40.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E41",
+    "group": "Exemplar Short answer",
+    "qno": "41",
+    "topic": "Structural, Condensed and Bond-line Formulas",
+    "level": "easy",
+    "type": "written",
+    "q": "Write the structural formulas of:\n(a) 1-bromoheptane\n(b) 5-bromoheptanoic acid",
+    "answer": "(a) CH₃CH₂CH₂CH₂CH₂CH₂CH₂Br\n(b) CH₃CH₂CHBrCH₂CH₂CH₂COOH\nIn (b) the COOH carbon is C-1, so Br is on the fifth carbon counted from it.",
+    "marks": 2,
+    "keywords": [
+     "CH₂Br at end",
+     "COOH is C-1",
+     "CHBr"
+    ],
+    "explain": "Count seven carbons in each; in the acid, COOH is included in the seven.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E42",
+    "group": "Exemplar Short answer",
+    "qno": "42",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "written",
+    "q": "Draw the resonance structures of:\n(i) CH₂=CH–Cl\n(ii) CH₂=CH–CH=CH₂\n(iii) CH₂=CH–CHO",
+    "answer": "(i) CH₂=CH–Cl ↔ CH₂⁻–CH=Cl⁺ (a lone pair on Cl moves in: +R)\n(ii) CH₂=CH–CH=CH₂ ↔ CH₂⁺–CH=CH–CH₂⁻ ↔ CH₂⁻–CH=CH–CH₂⁺\n(iii) CH₂=CH–CH=O ↔ CH₂⁺–CH=CH–O⁻ (π electrons move towards O: –R)\nThe drawings with curved arrows are shown below.",
+    "marks": 3,
+    "keywords": [
+     "CH=Cl+",
+     "CH₂+ and CH₂-",
+     "O-",
+     "curved arrows"
+    ],
+    "explain": "Lone pairs push in (+R); electronegative atoms of multiple bonds pull out (–R).",
+    "aimg": [
+     "img/cbse/c11-8-E42s.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E43",
+    "group": "Exemplar Short answer",
+    "qno": "43",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "written",
+    "q": "Using the inductive effect only, pick the most stable ion in each set and give the reason:\n(i) CH₃⁺, CH₂Br⁺, CHBr₂⁺, CBr₃⁺\n(ii) CH₃⁻, CH₂Cl⁻, CHCl₂⁻, CCl₃⁻",
+    "answer": "(i) CH₃⁺. Br has a –I effect. Each Br that replaces H pulls electrons away and increases the positive charge on carbon, which destabilises the cation.\n(ii) CCl₃⁻. Cl has a –I effect. Three Cl atoms pull electrons away and spread out the negative charge, which stabilises the anion.",
+    "marks": 3,
+    "keywords": [
+     "CH₃+",
+     "CCl₃-",
+     "-I effect",
+     "negative charge dispersed / spread"
+    ],
+    "explain": "–I groups destabilise cations and stabilise anions.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E44",
+    "group": "Exemplar Short answer",
+    "qno": "44",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "type": "written",
+    "q": "Write three differences between the inductive effect and the resonance effect.",
+    "answer": "1. Electrons involved: the inductive effect shifts σ electrons; the resonance effect moves π electrons or lone pairs.\n2. Distance: the inductive effect dies out after about three carbon atoms; the resonance effect acts all along the conjugated system.\n3. Extent: in the inductive effect the electrons shift only slightly (partial charges δ⁺ and δ⁻); in resonance structures the electron pair is shown as completely transferred (full charges).",
+    "marks": 3,
+    "keywords": [
+     "sigma electrons / π electrons",
+     "three carbon atoms / whole conjugated system",
+     "partial / complete transfer"
+    ],
+    "explain": "Inductive: σ, slight, short range. Resonance: π or lone pair, complete, long range.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E45",
+    "group": "Exemplar Short answer",
+    "qno": "45",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "written",
+    "q": "Decide which of these cannot exist as a resonance hybrid, with the reason:\n(i) CH₃OH\n(ii) RCONH₂\n(iii) CH₃CH=CHCH₂NH₂",
+    "answer": "(i) CH₃OH cannot. It has no π bond. Any other structure would need charge separation and an atom without a complete octet (such as CH₃⁺ OH⁻), which is too unstable to count.\n(ii) RCONH₂ can. The lone pair on N is conjugated with C=O: R–C(=O)–NH₂ ↔ R–C(–O⁻)=NH₂⁺.\n(iii) The Exemplar key lists only (i) as the answer. But notice that in (iii) an sp³ CH₂ stands between N and C=C, so the lone pair on N is not conjugated with the double bond either.",
+    "marks": 2,
+    "keywords": [
+     "CH₃OH",
+     "no π bond / no pi electrons",
+     "incomplete octet / charge separation",
+     "RCONH₂ lone pair conjugated"
+    ],
+    "explain": "Resonance needs π electrons or lone pairs on neighbouring atoms, without any sp³ atom in between.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E46",
+    "group": "Exemplar Short answer",
+    "qno": "46",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "type": "written",
+    "q": "Why does SO₃ behave as an electrophile?",
+    "answer": "Sulphur in SO₃ is joined to three highly electronegative oxygen atoms. They pull electrons away from S, and the resonance structures also place a positive charge on S. So S is electron-deficient and accepts an electron pair, for example from benzene in sulphonation.",
+    "marks": 2,
+    "keywords": [
+     "three oxygen / electronegative",
+     "sulphur electron deficient",
+     "resonance positive charge on S",
+     "accepts electron pair"
+    ],
+    "explain": "A neutral molecule can be an electrophile if one atom in it is short of electrons.",
+    "aimg": [
+     "img/cbse/c11-8-E46s.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E47",
+    "group": "Exemplar Short answer",
+    "qno": "47",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "type": "written",
+    "q": "Two resonance structures of propenal are:\n(I) CH₂=CH–CH=O\n(II) CH₂⁺–CH=CH–O⁻\nWhich is more stable? Give reasons.",
+    "answer": "I is more stable.\n1. It has no charge separation; II has separate + and – charges.\n2. In I every atom has a complete octet; in II the CH₂⁺ carbon has only six electrons.\n3. I has one more covalent bond than II.",
+    "marks": 2,
+    "keywords": [
+     "I more stable",
+     "no charge separation / neutral",
+     "complete octet",
+     "more covalent bonds"
+    ],
+    "explain": "Rule: neutral structures with full octets contribute the most.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E48",
+    "group": "Exemplar Short answer",
+    "qno": "48",
+    "topic": "Purification Methods",
+    "level": "easy",
+    "type": "written",
+    "q": "An alcohol (b.p. 97 °C) got mixed with a hydrocarbon (b.p. 68 °C). How will you separate them? Explain your choice.",
+    "answer": "By simple distillation. The boiling points differ by 29 °C, which is more than 20 °C, and both liquids can be distilled without decomposing. The hydrocarbon (68 °C) distils first and is collected; the alcohol (97 °C) distils later.",
+    "marks": 2,
+    "keywords": [
+     "simple distillation",
+     "more than 20 / 29",
+     "hydrocarbon first"
+    ],
+    "explain": "NCERT Exemplar takes a 20° difference as enough for simple distillation.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E49",
+    "group": "Exemplar Short answer",
+    "qno": "49",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "type": "written",
+    "q": "Which is stabilised more by resonance, CH₃COOH (A) or CH₃COO⁻ (B)? Explain.",
+    "answer": "B, the acetate ion.\nCH₃COO⁻: the two resonance structures are equivalent, the negative charge is shared equally by two oxygen atoms, and no charge separation is needed.\nCH₃COOH: the second structure, CH₃–C(–O⁻)=OH⁺, has charge separation, so it contributes little.\nThe drawings are shown below.",
+    "marks": 2,
+    "keywords": [
+     "CH₃COO- / B / acetate ion",
+     "equivalent structures",
+     "no charge separation",
+     "negative charge on two oxygen"
+    ],
+    "explain": "Equivalent resonance structures give the greatest stabilisation. This is also why acetic acid is acidic.",
+    "aimg": [
+     "img/cbse/c11-8-E49s.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E50",
+    "group": "Exemplar Matching",
+    "qno": "50",
+    "topic": "Purification Methods",
+    "level": "medium",
+    "time": 120,
+    "q": "Match each mixture with the best method of separation or purification.\nList-I:\nP. Two solids with different solubilities in a solvent (no reaction)\nQ. A liquid that decomposes at its boiling point\nR. A steam-volatile liquid\nS. Two liquids with close boiling points\nT. Two liquids with a large difference in boiling points\nList-II:\n1. Steam distillation\n2. Fractional distillation\n3. Simple distillation\n4. Distillation under reduced pressure\n5. Crystallisation\nChoose the correct matching.",
+    "options": [
+     "P-5, Q-4, R-1, S-2, T-3",
+     "P-5, Q-1, R-4, S-2, T-3",
+     "P-5, Q-4, R-1, S-3, T-2",
+     "P-3, Q-4, R-1, S-2, T-5"
+    ],
+    "answer": 0,
+    "explain": "Different solubility → crystallisation. Decomposes on boiling → reduced pressure. Steam volatile → steam distillation. Close boiling points → fractional distillation. Large difference → simple distillation.",
+    "mistakes": {
+     "1": "Q and R are swapped. Tip: \"decomposes\" → lower the pressure.",
+     "2": "S and T are swapped. Tip: close boiling points need a fractionating column.",
+     "3": "P and T are swapped. Tip: solids are crystallised, not distilled."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E51",
+    "group": "Exemplar Matching",
+    "qno": "51",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "time": 120,
+    "q": "Match each term with its description.\nList-I:\nP. Carbocation\nQ. Nucleophile\nR. Hyperconjugation\nS. Isomers\nT. sp hybridisation\nU. Electrophile\nList-II:\n1. Cyclohexane and hex-1-ene\n2. Overlap of C–H σ electrons with the empty p orbital of a neighbouring positive carbon\n3. An sp² carbon with an empty p orbital\n4. Ethyne\n5. A species that accepts an electron pair\n6. A species that gives an electron pair\nChoose the correct matching.",
+    "options": [
+     "P-3, Q-6, R-2, S-1, T-4, U-5",
+     "P-3, Q-5, R-2, S-1, T-4, U-6",
+     "P-2, Q-6, R-3, S-1, T-4, U-5",
+     "P-3, Q-6, R-2, S-4, T-1, U-5"
+    ],
+    "answer": 0,
+    "explain": "Carbocation: sp² carbon with an empty p orbital. Nucleophile gives, electrophile accepts, an electron pair. Hyperconjugation: C–H σ electrons with an empty p orbital. Cyclohexane and hex-1-ene are both C₆H₁₂. Ethyne has sp carbons.",
+    "mistakes": {
+     "1": "Q and U are swapped. Tip: nucleophile gives, electrophile takes.",
+     "2": "P and R are swapped. Tip: hyperconjugation is about C–H σ electrons.",
+     "3": "S and T are swapped. Tip: ethyne, HC≡CH, is the sp example."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E52",
+    "group": "Exemplar Matching",
+    "qno": "52",
+    "topic": "Estimation of Elements",
+    "level": "easy",
+    "time": 120,
+    "q": "Match each method or process with the item linked to it.\nList-I:\nP. Dumas method\nQ. Kjeldahl method\nR. Carius method\nS. Chromatography\nT. Homolysis\nList-II:\n1. AgNO₃\n2. Silica gel\n3. Nitrogen gas\n4. Free radicals\n5. Ammonium sulphate\nChoose the correct matching.",
+    "options": [
+     "P-3, Q-5, R-1, S-2, T-4",
+     "P-5, Q-3, R-1, S-2, T-4",
+     "P-3, Q-5, R-2, S-1, T-4",
+     "P-3, Q-1, R-5, S-2, T-4"
+    ],
+    "answer": 0,
+    "explain": "Dumas gives N₂ gas. Kjeldahl gives (NH₄)₂SO₄. Carius uses AgNO₃ (with fuming HNO₃) for halogens. Silica gel is an adsorbent in chromatography. Homolysis gives free radicals.",
+    "mistakes": {
+     "1": "P and Q are swapped. Tip: Dumas = N₂ gas; Kjeldahl = ammonia as (NH₄)₂SO₄.",
+     "2": "R and S are swapped. Tip: silica gel is the stationary phase.",
+     "3": "Q and R are swapped. Tip: Carius is for halogens and sulphur."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E53",
+    "group": "Exemplar Matching",
+    "qno": "53",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "easy",
+    "q": "Match each reaction intermediate with its usual shape. (An item of List-II may be used more than once.)\nList-I:\nP. Free radical\nQ. Carbocation\nR. Carbanion\nList-II:\n1. Trigonal planar\n2. Pyramidal\n3. Linear\nChoose the correct matching.",
+    "options": [
+     "P-1, Q-1, R-2",
+     "P-2, Q-1, R-1",
+     "P-1, Q-2, R-1",
+     "P-1, Q-3, R-2"
+    ],
+    "answer": 0,
+    "explain": "Simple alkyl radicals and carbocations have an sp² carbon, so they are trigonal planar. A carbanion has an sp³ carbon with a lone pair, so it is pyramidal (like NH₃).",
+    "mistakes": {
+     "1": "The carbanion has a lone pair and is pyramidal, not planar. Tip: compare it with NH₃.",
+     "2": "A carbocation has only three bond pairs and no lone pair, so it is planar. Tip: compare it with BF₃.",
+     "3": "A carbocation is not linear. Tip: linear needs sp carbon."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E54",
+    "group": "Exemplar Matching",
+    "qno": "54",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "hard",
+    "time": 120,
+    "q": "Match each ion with its features. (More than one match is possible for an ion.)\nList-I:\nP. CH₃–O–CH⁺–CH₃\nQ. F₃C⁺\nR. (CH₃)₃C⁻\nS. CH₃–CH⁺–CH₃\nList-II:\n1. Stable due to resonance\n2. Destabilised by the inductive effect\n3. Stabilised by hyperconjugation\n4. A secondary carbocation\nChoose the correct matching.",
+    "options": [
+     "P-1,2,4; Q-2; R-2; S-3,4",
+     "P-1,4; Q-1; R-3; S-3,4",
+     "P-2,4; Q-2; R-3; S-1,4",
+     "P-1,2,4; Q-3; R-2; S-2,4"
+    ],
+    "answer": 0,
+    "explain": "P: O donates a lone pair (resonance) but also has a –I effect, and the ion is secondary. Q: three F atoms pull electrons from C⁺ (–I). R: three CH₃ groups push electrons towards C⁻ (+I), which destabilises it. S: a secondary cation stabilised by hyperconjugation.",
+    "mistakes": {
+     "1": "(CH₃)₃C⁻ is a carbanion; hyperconjugation with C–H bonds needs an empty or π orbital. Tip: +I destabilises carbanions.",
+     "2": "P has a lone pair on O next to C⁺, so resonance must be included. S has no resonance. Tip: look for lone pairs next to the charge.",
+     "3": "F₃C⁺ has no C–H bonds, so no hyperconjugation. Tip: hyperconjugation needs α C–H bonds."
+    },
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E55",
+    "group": "Exemplar Assertion–Reason",
+    "qno": "55",
+    "topic": "Purification Methods",
+    "level": "easy",
+    "q": "Read the two statements.\nAssertion (A): Propan-1-ol (b.p. 97 °C) and propanone (b.p. 56 °C) can be separated by simple distillation.\nReason (R): Liquids whose boiling points differ by more than 20 °C can be separated by simple distillation.",
+    "options": [
+     "Both A and R are correct, and R explains A.",
+     "Both A and R are correct, but R does not explain A.",
+     "Both A and R are incorrect.",
+     "A is incorrect but R is correct."
+    ],
+    "answer": 0,
+    "explain": "The difference is 97 – 56 = 41 °C, which is more than 20 °C. So A is correct, and R is the reason.",
+    "mistakes": {
+     "1": "R gives exactly the reason for A. Tip: ask \"why is A true?\"",
+     "2": "Both statements are correct. Tip: find the difference in boiling points.",
+     "3": "A is correct: the difference is 41 °C. Tip: subtract first."
+    },
+    "fixed": true,
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E56",
+    "group": "Exemplar Assertion–Reason",
+    "qno": "56",
+    "topic": "Reaction Mechanism and Electronic Effects",
+    "level": "medium",
+    "time": 90,
+    "q": "Read the two statements.\nAssertion (A): The energy of a resonance hybrid is the average of the energies of all its canonical forms.\nReason (R): A resonance hybrid cannot be shown by a single structure.",
+    "options": [
+     "Both A and R are correct, and R explains A.",
+     "Both A and R are correct, but R does not explain A.",
+     "Both A and R are incorrect.",
+     "A is incorrect but R is correct."
+    ],
+    "answer": 3,
+    "explain": "The hybrid has lower energy than every canonical form, even the most stable one (the difference is the resonance energy). So A is wrong. R is correct.",
+    "mistakes": {
+     "0": "A is wrong: the hybrid is lower in energy than any single form. Tip: think of resonance energy.",
+     "1": "A is wrong, so this cannot be the answer. Tip: check each statement separately.",
+     "2": "R is a correct statement. Tip: that is why we draw several structures."
+    },
+    "fixed": true,
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E57",
+    "group": "Exemplar Assertion–Reason",
+    "qno": "57",
+    "topic": "Isomerism",
+    "level": "easy",
+    "q": "Read the two statements.\nAssertion (A): Pent-1-ene and pent-2-ene are position isomers.\nReason (R): Position isomers differ in the position of a functional group or a substituent.",
+    "options": [
+     "Both A and R are correct, and R explains A.",
+     "Both A and R are correct, but R does not explain A.",
+     "Both A and R are incorrect.",
+     "A is incorrect but R is correct."
+    ],
+    "answer": 0,
+    "explain": "Both have the same five-carbon chain, but the C=C is at C-1 in one and C-2 in the other. R is the definition that explains A.",
+    "mistakes": {
+     "1": "R is the definition used to decide A, so it does explain it. Tip: definition → example.",
+     "2": "Both statements are correct. Tip: compare where the C=C is.",
+     "3": "A is correct: only the place of the C=C changes. Tip: the chain is the same."
+    },
+    "fixed": true,
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E58",
+    "group": "Exemplar Assertion–Reason",
+    "qno": "58",
+    "topic": "Hybridisation and Shapes",
+    "level": "easy",
+    "q": "Read the two statements.\nAssertion (A): All the carbon atoms in CH₂=C=CH₂ are sp² hybridised.\nReason (R): In this molecule all the carbon atoms are joined to each other by double bonds.",
+    "options": [
+     "Both A and R are correct, and R explains A.",
+     "Both A and R are correct, but R does not explain A.",
+     "Both A and R are incorrect.",
+     "A is incorrect but R is correct."
+    ],
+    "answer": 3,
+    "explain": "The end carbons are sp², but the middle carbon has two double bonds (2 σ + 2 π), so it is sp. A is wrong and R is correct.",
+    "mistakes": {
+     "0": "A is wrong: the middle carbon is sp. Tip: count its σ bonds.",
+     "1": "A is wrong. Tip: two double bonds on one carbon = sp.",
+     "2": "R is correct: both C–C links are double bonds. Tip: look at the formula."
+    },
+    "fixed": true,
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E59",
+    "group": "Exemplar Assertion–Reason",
+    "qno": "59",
+    "topic": "Estimation of Elements",
+    "level": "medium",
+    "time": 90,
+    "q": "Read the two statements.\nAssertion (A): Sulphur in an organic compound can be estimated by the Carius method.\nReason (R): Sulphur separates easily from the other atoms of the molecule and precipitates as a light yellow solid.",
+    "options": [
+     "Both A and R are correct, and R explains A.",
+     "Both A and R are correct, but R does not explain A.",
+     "A is correct but R is incorrect.",
+     "A is incorrect but R is correct."
+    ],
+    "answer": 2,
+    "explain": "In the Carius method sulphur is oxidised by fuming HNO₃ to H₂SO₄ and weighed as white BaSO₄. So A is correct. R is wrong, because sulphur does not separate as a yellow solid. (The Exemplar options do not include \"A correct, R incorrect\" and its key says both are wrong, so we changed one option here.)",
+    "mistakes": {
+     "0": "R is wrong: S is weighed as white BaSO₄. Tip: think of what is actually precipitated.",
+     "1": "R is wrong. Tip: no yellow sulphur is formed in the Carius tube.",
+     "3": "It is the other way round: A is correct and R is wrong. Tip: recall % S from BaSO₄."
+    },
+    "fixed": true,
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E60",
+    "group": "Exemplar Assertion–Reason",
+    "qno": "60",
+    "topic": "Purification Methods",
+    "level": "medium",
+    "time": 90,
+    "q": "Read the two statements.\nAssertion (A): A mixture of red and blue inks can be separated by paper chromatography, as the components distribute themselves between the stationary and mobile phases.\nReason (R): The coloured components move at different speeds because the paper holds them back differently, according to their partition between the two phases.",
+    "options": [
+     "Both A and R are correct, and R explains A.",
+     "Both A and R are correct, but R does not explain A.",
+     "Both A and R are incorrect.",
+     "A is incorrect but R is correct."
+    ],
+    "answer": 0,
+    "explain": "Paper chromatography is partition chromatography. The dyes partition differently between the water in the paper and the solvent, so they travel at different speeds and separate. R explains A.",
+    "mistakes": {
+     "1": "The different speeds in R are the very reason the inks separate. Tip: ask \"why do they separate?\"",
+     "2": "Both statements are correct. Tip: recall the principle: partition.",
+     "3": "A is correct: this is a common use of paper chromatography. Tip: inks are mixtures of dyes."
+    },
+    "fixed": true,
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E61",
+    "group": "Exemplar Long answer",
+    "qno": "61",
+    "topic": "Hybridisation and Shapes",
+    "level": "hard",
+    "type": "written",
+    "q": "What is hybridisation? Are the carbon atoms in CH₂=C=CH₂ sp or sp² hybridised? Is the molecule planar?",
+    "answer": "Hybridisation is the mixing of atomic orbitals of slightly different energies of an atom to form an equal number of new orbitals that have the same energy and shape.\nIn CH₂=C=CH₂ the two end carbons are sp² (3 σ bonds) and the middle carbon is sp (2 σ bonds).\nThe molecule is not planar. The sp carbon has two unhybridised p orbitals at right angles to each other. One forms a π bond with the left carbon and the other forms a π bond with the right carbon. So the two π bonds lie in perpendicular planes, and the two CH₂ groups are also in planes at right angles to each other.",
+    "marks": 5,
+    "keywords": [
+     "mixing of orbitals",
+     "same energy / equivalent",
+     "sp middle carbon",
+     "sp² / sp2 end carbons",
+     "not planar",
+     "perpendicular / right angles"
+    ],
+    "explain": "The three carbons lie in a straight line, but the H atoms at the two ends lie in perpendicular planes.",
+    "aimg": [
+     "img/cbse/c11-8-E61s.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E62",
+    "group": "Exemplar Long answer",
+    "qno": "62",
+    "topic": "Purification Methods",
+    "level": "medium",
+    "type": "written",
+    "q": "Crude benzoic acid can be purified by crystallising it from hot water. Which properties of benzoic acid and of its impurities make this possible?",
+    "answer": "Benzoic acid:\n1. It is much more soluble in hot water than in cold water, so it dissolves on heating and crystallises on cooling.\n2. It does not react with water and is stable at the temperature used.\nThe impurities must be either:\n3. insoluble in hot water, so that they are removed when the hot solution is filtered, or\n4. so soluble in water (or present in such a small amount) that they stay in the mother liquor when the solution cools.\nSo pure benzoic acid crystallises and the impurities are left behind on the filter paper or in the solution.",
+    "marks": 5,
+    "keywords": [
+     "more soluble in hot water",
+     "less soluble in cold water",
+     "does not react with water",
+     "insoluble impurities filtered",
+     "soluble impurities stay in mother liquor"
+    ],
+    "explain": "The key idea is the difference in solubility, both between hot and cold water and between the compound and its impurities.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E63",
+    "group": "Exemplar Long answer",
+    "qno": "63",
+    "topic": "Purification Methods",
+    "level": "medium",
+    "type": "written",
+    "q": "Liquids A and B are separated by fractional distillation. A has a lower boiling point than B. Which one comes out first? Explain.",
+    "answer": "Liquid A comes out first.\nWhen the mixture boils, the vapour is richer in the more volatile liquid, A. As the vapour rises up the fractionating column, it meets cooler surfaces and the descending liquid. The vapour of B (higher boiling point) condenses more easily and flows back to the flask, while A stays as vapour and rises.\nThis condensation and evaporation is repeated many times in the column. By the time the vapour reaches the top it is almost pure A, which passes into the condenser and is collected first. B distils later, at its own boiling point.",
+    "marks": 5,
+    "keywords": [
+     "A first",
+     "more volatile / lower boiling point",
+     "B condenses",
+     "repeated condensation and vaporisation",
+     "fractionating column"
+    ],
+    "explain": "Lower boiling point → more volatile → reaches the top of the column first.",
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E64",
+    "group": "Exemplar Long answer",
+    "qno": "64",
+    "topic": "Purification Methods",
+    "level": "hard",
+    "type": "written",
+    "q": "A, B and C are three liquids mixed together. The boiling points of B and C are close, with B lower than C. A boils at a much higher temperature than both. How will you separate them? Describe and sketch the set-up.",
+    "answer": "Step 1: heat the mixture. B and C have much lower boiling points than A, so they distil over together and A is left in the flask. Simple distillation is enough here because of the large difference in boiling points.\nStep 2: separate B and C by fractional distillation, because their boiling points are close. Put the mixture in a round-bottomed flask fitted with a fractionating column. B, with the lower boiling point, reaches the top first and is collected. C is collected next (or stays in the flask).\nSet-up for step 2: flask with the mixture on a heater → fractionating column with a thermometer at the top → water condenser (water in at the lower end, out at the upper end) → receiver. The sketch is shown below.",
+    "marks": 5,
+    "keywords": [
+     "simple distillation",
+     "A left in flask",
+     "fractional distillation",
+     "B first",
+     "fractionating column",
+     "condenser"
+    ],
+    "explain": "Large gap → simple distillation; small gap → fractional distillation.",
+    "aimg": [
+     "img/cbse/c11-8-E64s.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E65",
+    "group": "Exemplar Long answer",
+    "qno": "65",
+    "topic": "Purification Methods",
+    "level": "hard",
+    "type": "written",
+    "q": "Sketch a bubble plate fractionating column. When do we need such a column? Explain how a fractionating column separates liquids, and give one industrial use.",
+    "answer": "When needed: when the boiling points of the two liquids are very close, so their vapours form in the same temperature range and condense together in simple distillation.\nPrinciple: the vapour rising in the column is richer in the more volatile liquid. On each plate it bubbles through liquid that is flowing down. The less volatile part condenses and gives out heat, and this heat vaporises the more volatile part of the liquid. So on each plate the vapour becomes richer in the low-boiling liquid and the liquid flowing down becomes richer in the high-boiling liquid. Each such condensation and vaporisation is called a theoretical plate. After enough plates, the vapour at the top is almost pure low-boiling liquid.\nIndustrial use: separating crude oil into petrol, kerosene, diesel and other fractions in petroleum refining.\nThe sketch is shown below.",
+    "marks": 5,
+    "keywords": [
+     "close boiling points",
+     "more volatile rises",
+     "less volatile condenses / flows down",
+     "theoretical plate",
+     "petroleum / crude oil"
+    ],
+    "explain": "More plates give a better separation of liquids with close boiling points.",
+    "aimg": [
+     "img/cbse/c11-8-E65s.webp"
+    ],
+    "paper": "Unit 12"
+   },
+   {
+    "id": "c11-8-E66",
+    "group": "Exemplar Long answer",
+    "qno": "66",
+    "topic": "Purification Methods",
+    "level": "medium",
+    "type": "written",
+    "q": "A high-boiling liquid decomposes in simple distillation, but it can be purified by steam distillation. How is this possible?",
+    "answer": "In simple distillation the liquid must reach its normal boiling point, where its vapour pressure equals the atmospheric pressure. This liquid decomposes at such a high temperature.\nIn steam distillation, steam is passed through the hot liquid, which does not mix with water. The mixture boils when\np(organic liquid) + p(water) = atmospheric pressure\nWater provides a large part of the pressure, so the organic liquid vaporises at a temperature much lower than its boiling point, and always below 373 K. At this low temperature it does not decompose.\nThe vapours are condensed. The organic liquid and water form two layers, which are separated with a separating funnel.\nCondition: the compound must be steam volatile and insoluble in water.",
+    "marks": 5,
+    "keywords": [
+     "p1 + p2 = atmospheric pressure",
+     "lower temperature / below 373 K",
+     "does not decompose",
+     "steam volatile",
+     "insoluble in water / immiscible"
+    ],
+    "explain": "Steam distillation lowers the boiling temperature without needing a vacuum pump.",
+    "paper": "Unit 12"
+   }
+  ]
+ },
+ "c11-9": {
+  "ncert": [
+   {
+    "id": "c11-9-N01",
+    "group": "Exercise",
+    "qno": "9.1",
+    "topic": "Alkanes",
+    "level": "medium",
+    "type": "written",
+    "q": "A little ethane is always found among the products when methane is chlorinated. Where does it come from?",
+    "answer": "Chlorination of methane is a free radical chain reaction.\nInitiation: Cl₂ → 2Cl• (light or heat)\nPropagation: CH₄ + Cl• → CH₃• + HCl, then CH₃• + Cl₂ → CH₃Cl + Cl•\nTermination: two methyl radicals can combine:\nCH₃• + CH₃• → CH₃–CH₃\nThis termination step gives the small amount of ethane.",
+    "marks": 2,
+    "keywords": [
+     "free radical",
+     "methyl radical / CH₃",
+     "termination",
+     "CH₃• + CH₃• / combine"
+    ],
+    "explain": "Ethane as a by-product is good evidence that CH₃• radicals are formed.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N02",
+    "group": "Exercise",
+    "qno": "9.2",
+    "topic": "Alkenes",
+    "level": "medium",
+    "type": "written",
+    "q": "Give the IUPAC names of the hydrocarbons and the phenol shown in the picture, (a) to (g).",
+    "answer": "(a) 2-Methylbut-2-ene\n(b) Pent-1-en-3-yne\n(c) Buta-1,3-diene\n(d) 4-Phenylbut-1-ene\n(e) 2-Methylphenol\n(f) 5-(2-Methylpropyl)decane\n(g) 4-Ethyldeca-1,5,8-triene",
+    "marks": 3,
+    "keywords": [
+     "2-methylbut-2-ene",
+     "pent-1-en-3-yne",
+     "buta-1,3-diene",
+     "4-phenylbut-1-ene",
+     "2-methylphenol",
+     "5-(2-methylpropyl)decane",
+     "4-ethyldeca-1,5,8-triene"
+    ],
+    "explain": "In (g) numbering from the right gives 1,5,8, which is lower than 2,5,9 from the left.",
+    "img": [
+     "img/cbse/c11-9-N02.webp"
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N03",
+    "group": "Exercise",
+    "qno": "9.3",
+    "topic": "Alkenes",
+    "level": "medium",
+    "type": "written",
+    "q": "Write the structures and IUPAC names of all the isomers of:\n(a) C₄H₈ with one double bond\n(b) C₅H₈ with one triple bond",
+    "answer": "(a) C₄H₈:\nCH₂=CHCH₂CH₃: but-1-ene\nCH₃CH=CHCH₃: but-2-ene (exists as cis and trans forms)\nCH₂=C(CH₃)₂: 2-methylprop-1-ene\n(b) C₅H₈:\nHC≡CCH₂CH₂CH₃: pent-1-yne\nCH₃C≡CCH₂CH₃: pent-2-yne\nHC≡CCH(CH₃)₂: 3-methylbut-1-yne",
+    "marks": 3,
+    "keywords": [
+     "but-1-ene",
+     "but-2-ene",
+     "2-methylprop-1-ene / 2-methylpropene",
+     "pent-1-yne",
+     "pent-2-yne",
+     "3-methylbut-1-yne"
+    ],
+    "explain": "Move the multiple bond first, then branch the chain. 2-Methylbutyne with an internal triple bond is impossible, as carbon would have five bonds.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N04",
+    "group": "Exercise",
+    "qno": "9.4",
+    "topic": "Alkenes",
+    "level": "medium",
+    "type": "written",
+    "q": "What are the IUPAC names of the products of ozonolysis (O₃, then Zn/H₂O) of:\n(i) pent-2-ene\n(ii) 3,4-dimethylhept-3-ene\n(iii) 2-ethylbut-1-ene\n(iv) 1-phenylbut-1-ene",
+    "answer": "Cut the C=C bond and put =O on each carbon.\n(i) CH₃CH=CHCH₂CH₃ → CH₃CHO + CH₃CH₂CHO: ethanal and propanal\n(ii) CH₃CH₂C(CH₃)=C(CH₃)CH₂CH₂CH₃ → CH₃CH₂COCH₃ + CH₃COCH₂CH₂CH₃: butan-2-one and pentan-2-one\n(iii) CH₂=C(CH₂CH₃)₂ → HCHO + CH₃CH₂COCH₂CH₃: methanal and pentan-3-one\n(iv) C₆H₅CH=CHCH₂CH₃ → C₆H₅CHO + CH₃CH₂CHO: benzaldehyde (benzenecarbaldehyde) and propanal",
+    "marks": 3,
+    "keywords": [
+     "ethanal and propanal",
+     "butan-2-one and pentan-2-one",
+     "methanal and pentan-3-one",
+     "benzaldehyde and propanal"
+    ],
+    "explain": "=CHR gives an aldehyde, =CR₂ gives a ketone and =CH₂ gives methanal.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N05",
+    "group": "Exercise",
+    "qno": "9.5",
+    "topic": "Alkenes",
+    "level": "easy",
+    "type": "written",
+    "q": "Ozonolysis of an alkene A gives ethanal and pentan-3-one. Find the structure and IUPAC name of A.",
+    "answer": "Write the products with the C=O groups facing each other, remove both O atoms and join the carbons:\nCH₃CH=O + O=C(CH₂CH₃)₂ → CH₃CH=C(CH₂CH₃)₂\nA is 3-ethylpent-2-ene.",
+    "marks": 2,
+    "keywords": [
+     "CH₃CH=C(CH₂CH₃)₂",
+     "3-ethylpent-2-ene"
+    ],
+    "explain": "Work backwards: replace the two =O by a C=C bond.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N06",
+    "group": "Exercise",
+    "qno": "9.6",
+    "topic": "Alkenes",
+    "level": "medium",
+    "type": "written",
+    "q": "An alkene A has three C–C σ bonds, eight C–H σ bonds and one C–C π bond. One mole of A gives two moles of an aldehyde of molar mass 44 u on ozonolysis. Name A.",
+    "answer": "Three C–C σ bonds in an open chain means four carbon atoms; eight C–H bonds means eight H atoms. So A is C₄H₈.\nAldehyde of molar mass 44: CₙH₂ₙO → 14n + 16 = 44, so n = 2. It is CH₃CHO (ethanal).\nTwo moles of the same aldehyde means A is symmetrical:\nCH₃CH=O + O=CHCH₃ → CH₃CH=CHCH₃\nA is but-2-ene.",
+    "marks": 3,
+    "keywords": [
+     "C₄H₈",
+     "ethanal / CH₃CHO",
+     "symmetrical",
+     "but-2-ene"
+    ],
+    "explain": "Two moles of one product show that the two halves of the alkene are the same.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N07",
+    "group": "Exercise",
+    "qno": "9.7",
+    "topic": "Alkenes",
+    "level": "easy",
+    "type": "written",
+    "q": "An alkene gives propanal and pentan-3-one on ozonolysis. Write its structural formula and name.",
+    "answer": "CH₃CH₂CH=O + O=C(CH₂CH₃)₂ → CH₃CH₂CH=C(CH₂CH₃)₂\nThe alkene is 3-ethylhex-3-ene.",
+    "marks": 2,
+    "keywords": [
+     "CH₃CH₂CH=C(CH₂CH₃)₂",
+     "3-ethylhex-3-ene"
+    ],
+    "explain": "Longest chain through C=C: CH₃CH₂–CH=C–CH₂CH₃ (six carbons), with an ethyl group on C-3.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N08",
+    "group": "Exercise",
+    "qno": "9.8",
+    "topic": "Alkanes",
+    "level": "easy",
+    "type": "written",
+    "q": "Write balanced equations for the complete combustion of:\n(i) butane\n(ii) pentene\n(iii) hexyne\n(iv) toluene",
+    "answer": "(i) 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O\n(ii) 2C₅H₁₀ + 15O₂ → 10CO₂ + 10H₂O\n(iii) 2C₆H₁₀ + 17O₂ → 12CO₂ + 10H₂O\n(iv) C₇H₈ + 9O₂ → 7CO₂ + 4H₂O",
+    "marks": 2,
+    "keywords": [
+     "13O₂ / 13/2 O₂",
+     "15O₂ / 15/2 O₂",
+     "17O₂ / 17/2 O₂",
+     "9O₂"
+    ],
+    "explain": "General equation: CxHy + (x + y/4) O₂ → x CO₂ + (y/2) H₂O.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N09",
+    "group": "Exercise",
+    "qno": "9.9",
+    "topic": "Alkenes",
+    "level": "medium",
+    "type": "written",
+    "q": "Draw the cis and trans forms of hex-2-ene. Which one has the higher boiling point, and why?",
+    "answer": "The structures are shown below. In the cis form CH₃ and CH₂CH₂CH₃ are on the same side of C=C; in the trans form they are on opposite sides.\nThe cis isomer has the higher boiling point. In the cis form the bond dipoles of the two alkyl groups do not cancel, so the molecule is slightly polar and has stronger dipole–dipole attraction. In the trans form the dipoles nearly cancel, so the attraction is weaker.",
+    "marks": 3,
+    "keywords": [
+     "cis higher",
+     "same side",
+     "dipole moment / polar",
+     "dipole-dipole"
+    ],
+    "explain": "cis: more polar → higher boiling point. trans: packs better → usually higher melting point.",
+    "aimg": [
+     "img/cbse/c11-9-N09s.webp"
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N10",
+    "group": "Exercise",
+    "qno": "9.10",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "easy",
+    "type": "written",
+    "q": "Benzene has three double bonds in its structure, yet it is unusually stable. Why?",
+    "answer": "The three double bonds are not fixed. Benzene is a resonance hybrid of two Kekulé structures. All six carbons are sp² hybridised, and their unhybridised p orbitals overlap sideways to form a ring of delocalised π electrons above and below the plane.\nThe six π electrons are attracted by all six carbon nuclei. This delocalisation lowers the energy and makes benzene very stable. All the C–C bonds are equal (139 pm).",
+    "marks": 2,
+    "keywords": [
+     "delocalised / delocalisation",
+     "resonance",
+     "six π electrons / 6 pi electrons",
+     "sp² / p orbitals overlap"
+    ],
+    "explain": "Resonance stabilisation is also why benzene prefers substitution to addition.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N11",
+    "group": "Exercise",
+    "qno": "9.11",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "easy",
+    "type": "written",
+    "q": "List the conditions a system must satisfy to be aromatic.",
+    "answer": "1. It must be a planar ring.\n2. The π electrons must be completely delocalised over the ring: every ring atom must have an unhybridised p orbital.\n3. The ring must have (4n + 2) π electrons, where n = 0, 1, 2, … (Hückel rule), that is 2, 6, 10, 14 …",
+    "marks": 2,
+    "keywords": [
+     "planar",
+     "cyclic / ring",
+     "complete delocalisation",
+     "4n + 2 / Huckel"
+    ],
+    "explain": "All three conditions must be met together.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N12",
+    "group": "Exercise",
+    "qno": "9.12",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "written",
+    "q": "The three systems in the picture are not aromatic. Give the reason for each.",
+    "answer": "(i) The ring has an sp³ carbon (a CH₂ group), and one double bond is outside the ring. The six π electrons are not all in the ring and are not delocalised around it.\n(ii) Cyclopentadiene has an sp³ carbon (CH₂) with no p orbital, so the delocalisation is broken. It also has only 4 π electrons.\n(iii) Cyclooctatetraene has 8 π electrons, which does not fit 4n + 2, and the ring is tub-shaped, not planar.",
+    "marks": 3,
+    "keywords": [
+     "sp³ / sp3 carbon",
+     "4 π electrons / four pi electrons",
+     "8 π electrons / eight pi electrons",
+     "not planar"
+    ],
+    "explain": "Check in this order: is every ring atom sp² (or has a p orbital)? Is the ring planar? Is it 4n + 2?",
+    "img": [
+     "img/cbse/c11-9-N12.webp"
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N13",
+    "group": "Exercise",
+    "qno": "9.13",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "hard",
+    "type": "written",
+    "q": "How will you prepare these from benzene?\n(i) p-nitrobromobenzene\n(ii) m-nitrochlorobenzene\n(iii) p-nitrotoluene\n(iv) acetophenone",
+    "answer": "Decide which group must go in first. It directs the second one.\n(i) Br is o,p-directing, so brominate first: C₆H₆ + Br₂ (anhydrous FeBr₃) → C₆H₅Br. Then nitrate (conc. HNO₃ + conc. H₂SO₄) → p-BrC₆H₄NO₂ (main product) + ortho isomer.\n(ii) NO₂ is m-directing, so nitrate first: C₆H₆ + conc. HNO₃/conc. H₂SO₄ (323–333 K) → C₆H₅NO₂. Then Cl₂/anhydrous AlCl₃ → m-ClC₆H₄NO₂.\n(iii) CH₃ is o,p-directing: C₆H₆ + CH₃Cl (anhydrous AlCl₃) → C₆H₅CH₃. Then nitrate → p-CH₃C₆H₄NO₂ + ortho isomer; separate them.\n(iv) C₆H₆ + CH₃COCl (anhydrous AlCl₃) → C₆H₅COCH₃ + HCl (Friedel–Crafts acylation).",
+    "marks": 5,
+    "keywords": [
+     "bromination first / Br₂",
+     "nitration first / HNO₃ and H₂SO₄",
+     "Cl₂ AlCl₃",
+     "CH₃Cl AlCl₃ / Friedel-Crafts alkylation",
+     "CH₃COCl / acylation"
+    ],
+    "explain": "For para: put the o,p-director in first. For meta: put the m-director in first.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N14",
+    "group": "Exercise",
+    "qno": "9.14",
+    "topic": "Alkanes",
+    "level": "easy",
+    "type": "written",
+    "q": "In CH₃–CH₂–C(CH₃)₂–CH₂–CH(CH₃)₂, find the 1°, 2° and 3° carbon atoms and the number of H atoms joined to each type.",
+    "answer": "1° carbons (the five CH₃ groups): 3 H on each, 15 H in all.\n2° carbons (the two CH₂ groups): 2 H on each, 4 H in all.\n3° carbon (the CH group): 1 H.\nThe carbon of C(CH₃)₂ is quaternary (4°) and has no H.\nCheck: 15 + 4 + 1 = 20 H, which fits C₉H₂₀.",
+    "marks": 2,
+    "keywords": [
+     "five primary / 15",
+     "two secondary / 4",
+     "one tertiary / 1",
+     "quaternary no H"
+    ],
+    "explain": "Count how many carbons each carbon is joined to: 1, 2, 3 or 4.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N15",
+    "group": "Exercise",
+    "qno": "9.15",
+    "topic": "Alkanes",
+    "level": "easy",
+    "type": "written",
+    "q": "How does branching of the carbon chain change the boiling point of an alkane? Explain with an example.",
+    "answer": "The boiling point falls as branching increases.\nBranching makes the molecule more compact and closer to a sphere. The surface area in contact with neighbouring molecules becomes smaller, so the van der Waals forces are weaker and less energy is needed to separate the molecules.\nExample, C₅H₁₂: pentane 309 K > 2-methylbutane 301 K > 2,2-dimethylpropane 282.5 K.",
+    "marks": 2,
+    "keywords": [
+     "decreases",
+     "surface area",
+     "van der Waals forces weaker",
+     "pentane 309 / example"
+    ],
+    "explain": "More branching → smaller surface area → lower boiling point.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N16",
+    "group": "Exercise",
+    "qno": "9.16",
+    "topic": "Alkenes",
+    "level": "hard",
+    "type": "written",
+    "q": "HBr adds to propene to give 2-bromopropane. With benzoyl peroxide present, the product is 1-bromopropane. Explain both results with mechanisms.",
+    "answer": "Without peroxide (ionic, Markovnikov addition):\n1. CH₃CH=CH₂ + H⁺ → CH₃CH⁺CH₃ (2°, more stable) rather than CH₃CH₂CH₂⁺ (1°)\n2. CH₃CH⁺CH₃ + Br⁻ → CH₃CHBrCH₃ (2-bromopropane)\nWith peroxide (free radical, anti-Markovnikov addition, the Kharasch effect):\n1. (C₆H₅COO)₂ → 2C₆H₅COO• → 2C₆H₅• + 2CO₂\n2. C₆H₅• + HBr → C₆H₆ + Br•\n3. CH₃CH=CH₂ + Br• → CH₃CH•CH₂Br (2°, more stable) rather than CH₃CHBrCH₂• (1°)\n4. CH₃CH•CH₂Br + HBr → CH₃CH₂CH₂Br (1-bromopropane) + Br•\nIn the first case H⁺ adds first; in the second case Br• adds first. Each time the more stable 2° intermediate is formed.",
+    "marks": 5,
+    "keywords": [
+     "secondary carbocation",
+     "Markovnikov",
+     "free radical",
+     "Br• adds first / bromine radical",
+     "secondary free radical",
+     "peroxide effect / Kharasch / anti-Markovnikov"
+    ],
+    "explain": "The rule is the same in both: go through the more stable intermediate. What changes is which atom adds first.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N17",
+    "group": "Exercise",
+    "qno": "9.17",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "hard",
+    "type": "written",
+    "q": "Which products form when 1,2-dimethylbenzene (o-xylene) undergoes ozonolysis? How do they support the Kekulé structure of benzene?",
+    "answer": "Three products form: butane-2,3-dione (CH₃CO–COCH₃), 2-oxopropanal, i.e. methylglyoxal (CH₃CO–CHO), and ethanedial, i.e. glyoxal (OHC–CHO).\nKekulé structure I (C=C between the two C–CH₃ carbons) gives CH₃CO–COCH₃ + 2 OHC–CHO.\nKekulé structure II (C–C single bond between them) gives 2 CH₃CO–CHO + OHC–CHO.\nNo single structure can give all three products. So o-xylene must be a resonance hybrid of the two Kekulé structures.\nThe drawings are shown below.",
+    "marks": 3,
+    "keywords": [
+     "glyoxal / ethanedial",
+     "methylglyoxal / 2-oxopropanal",
+     "butane-2,3-dione / dimethylglyoxal",
+     "two Kekulé structures / resonance hybrid"
+    ],
+    "explain": "Cut all three C=C bonds of each Kekulé structure and put O on every cut end.",
+    "aimg": [
+     "img/cbse/c11-9-N17s.webp"
+    ],
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N18",
+    "group": "Exercise",
+    "qno": "9.18",
+    "topic": "Alkynes",
+    "level": "medium",
+    "type": "written",
+    "q": "Arrange benzene, n-hexane and ethyne in decreasing order of acidic character, and explain.",
+    "answer": "Ethyne > benzene > n-hexane\nThe H is on an sp carbon in ethyne (50% s), an sp² carbon in benzene (33% s) and an sp³ carbon in hexane (25% s). More s-character makes carbon more electronegative, so it pulls the C–H bonding electrons more strongly and H leaves as H⁺ more easily. The carbanion that forms is also more stable, as its lone pair is held closer to the nucleus.",
+    "marks": 2,
+    "keywords": [
+     "ethyne > benzene > n-hexane",
+     "s-character",
+     "electronegative",
+     "sp > sp² > sp³"
+    ],
+    "explain": "Acidity of C–H follows s-character: sp > sp² > sp³.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N19",
+    "group": "Exercise",
+    "qno": "9.19",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "written",
+    "q": "Benzene easily undergoes electrophilic substitution but hardly undergoes nucleophilic substitution. Why?",
+    "answer": "Benzene has a cloud of six delocalised π electrons above and below the ring. It is electron-rich, so it attracts electrophiles, and after losing H⁺ the stable aromatic ring is restored.\nNucleophiles are electron-rich themselves, so the π cloud repels them. Also, H⁻ would have to leave, and it is a very poor leaving group.",
+    "marks": 2,
+    "keywords": [
+     "π electron cloud / electron rich",
+     "attracts electrophiles",
+     "repels nucleophiles",
+     "aromatic ring restored / poor leaving group"
+    ],
+    "explain": "Like repels like: an electron-rich ring and an electron-rich nucleophile do not react easily.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N20",
+    "group": "Exercise",
+    "qno": "9.20",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "written",
+    "q": "How will you convert each of these into benzene?\n(i) ethyne\n(ii) ethene\n(iii) hexane",
+    "answer": "(i) Ethyne: pass it through a red-hot iron tube at 873 K (cyclic polymerisation).\n3HC≡CH → C₆H₆\n(ii) Ethene: first change it to ethyne.\nCH₂=CH₂ + Br₂ → BrCH₂CH₂Br\nBrCH₂CH₂Br + alc. KOH → CH₂=CHBr; then NaNH₂ → HC≡CH\n3HC≡CH → C₆H₆ (red-hot iron tube, 873 K)\n(iii) Hexane: heat to 773 K at 10–20 atm over Cr₂O₃, V₂O₅ or Mo₂O₃ supported on alumina (aromatisation).\nC₆H₁₄ → C₆H₆ + 4H₂",
+    "marks": 3,
+    "keywords": [
+     "red hot iron tube / 873 K",
+     "1,2-dibromoethane / Br₂",
+     "alcoholic KOH / NaNH₂",
+     "Cr₂O₃ / V₂O₅ / Mo₂O₃ / aromatisation"
+    ],
+    "explain": "Ethene must go through ethyne; hexane loses 4 H₂ (cyclisation and dehydrogenation).",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N21",
+    "group": "Exercise",
+    "qno": "9.21",
+    "topic": "Alkenes",
+    "level": "medium",
+    "type": "written",
+    "q": "Which alkenes give 2-methylbutane on hydrogenation? Write all their structures.",
+    "answer": "Keep the carbon skeleton of 2-methylbutane, (CH₃)₂CH–CH₂–CH₃, and place one C=C in every possible position:\nCH₂=C(CH₃)CH₂CH₃: 2-methylbut-1-ene\n(CH₃)₂C=CHCH₃: 2-methylbut-2-ene\n(CH₃)₂CHCH=CH₂: 3-methylbut-1-ene",
+    "marks": 2,
+    "keywords": [
+     "2-methylbut-1-ene",
+     "2-methylbut-2-ene",
+     "3-methylbut-1-ene"
+    ],
+    "explain": "Hydrogenation does not change the carbon skeleton, so only the place of C=C can differ.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N22",
+    "group": "Exercise",
+    "qno": "9.22",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "written",
+    "q": "Arrange each set in decreasing order of reactivity towards an electrophile E⁺:\n(a) chlorobenzene, 2,4-dinitrochlorobenzene, p-nitrochlorobenzene\n(b) toluene, p-CH₃C₆H₄NO₂, p-O₂NC₆H₄NO₂",
+    "answer": "(a) Chlorobenzene > p-nitrochlorobenzene > 2,4-dinitrochlorobenzene\n(b) Toluene > p-CH₃C₆H₄NO₂ > p-O₂NC₆H₄NO₂\nAn electrophile prefers an electron-rich ring. –NO₂ withdraws electrons strongly (–I and –R) and deactivates the ring; two –NO₂ groups deactivate it more than one. –CH₃ releases electrons (+I and hyperconjugation) and activates the ring.",
+    "marks": 2,
+    "keywords": [
+     "chlorobenzene > p-nitrochlorobenzene > 2,4-dinitrochlorobenzene",
+     "toluene > p-nitrotoluene > p-dinitrobenzene",
+     "NO₂ deactivates / electron withdrawing",
+     "CH₃ activates / electron releasing"
+    ],
+    "explain": "Count the –NO₂ groups: the more there are, the less reactive the ring.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N23",
+    "group": "Exercise",
+    "qno": "9.23",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "easy",
+    "type": "written",
+    "q": "Among benzene, m-dinitrobenzene and toluene, which is nitrated most easily? Give the reason.",
+    "answer": "Toluene. Nitration is an electrophilic substitution by NO₂⁺, so a ring with more electron density reacts faster. –CH₃ releases electrons (+I effect and hyperconjugation) and activates the ring. The two –NO₂ groups in m-dinitrobenzene withdraw electrons and strongly deactivate it.\nOrder: toluene > benzene > m-dinitrobenzene",
+    "marks": 2,
+    "keywords": [
+     "toluene",
+     "electron releasing / activates",
+     "NO₂+ / electrophile",
+     "m-dinitrobenzene deactivated"
+    ],
+    "explain": "Activating groups make electrophilic substitution faster.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N24",
+    "group": "Exercise",
+    "qno": "9.24",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "easy",
+    "type": "written",
+    "q": "Benzene is ethylated with chloroethane. Name a Lewis acid, other than anhydrous AlCl₃, that can be used as the catalyst.",
+    "answer": "Anhydrous FeCl₃. (SnCl₄ or BF₃ can also be used.) It accepts Cl⁻ from C₂H₅Cl and helps to form the electrophile C₂H₅⁺.",
+    "marks": 1,
+    "keywords": [
+     "FeCl₃ / SnCl₄ / BF₃"
+    ],
+    "explain": "Any strong Lewis acid that can pull off Cl⁻ will work.",
+    "paper": "Exercise"
+   },
+   {
+    "id": "c11-9-N25",
+    "group": "Exercise",
+    "qno": "9.25",
+    "topic": "Alkanes",
+    "level": "medium",
+    "type": "written",
+    "q": "The Wurtz reaction is not a good way to make an alkane with an odd number of carbon atoms. Explain with an example.",
+    "answer": "To get an odd number of carbons, two different alkyl halides must be used. Each halide can also couple with itself, so a mixture of three alkanes forms. Their boiling points are close, so they are hard to separate and the yield is low.\nExample, propane from CH₃Br and C₂H₅Br (Na, dry ether):\nCH₃Br + C₂H₅Br + 2Na → CH₃CH₂CH₃ + 2NaBr\n2CH₃Br + 2Na → CH₃CH₃ + 2NaBr\n2C₂H₅Br + 2Na → CH₃CH₂CH₂CH₃ + 2NaBr",
+    "marks": 3,
+    "keywords": [
+     "two different alkyl halides",
+     "mixture of alkanes",
+     "difficult to separate / close boiling points",
+     "ethane, propane, butane / example"
+    ],
+    "explain": "R–X + R′–X gives R–R, R–R′ and R′–R′.",
+    "paper": "Exercise"
+   }
+  ],
+  "exemplar": [
+   {
+    "id": "c11-9-E01",
+    "group": "Exemplar MCQ",
+    "qno": "1",
+    "topic": "Alkanes",
+    "level": "easy",
+    "q": "Put these alkanes in decreasing order of boiling point:\n(A) n-butane\n(B) 2-methylbutane\n(C) n-pentane\n(D) 2,2-dimethylpropane",
+    "options": [
+     "A > B > C > D",
+     "B > C > D > A",
+     "D > C > B > A",
+     "C > B > D > A"
+    ],
+    "answer": 3,
+    "explain": "More carbon atoms → higher boiling point, so butane (C₄) is the lowest. Among the C₅ isomers, branching lowers it: n-pentane (309 K) > 2-methylbutane (301 K) > 2,2-dimethylpropane (282.5 K) > n-butane (273 K).",
+    "mistakes": {
+     "0": "Butane has the fewest carbons, so it cannot be the highest. Tip: first compare the number of carbons.",
+     "1": "The unbranched pentane boils higher than 2-methylbutane. Tip: straight chain > branched.",
+     "2": "The most branched C₅ isomer cannot be the highest. Tip: branching lowers the boiling point."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E02",
+    "group": "Exemplar MCQ",
+    "qno": "2",
+    "topic": "Alkanes",
+    "level": "easy",
+    "q": "Which is the correct order of increasing reactivity of halogens with alkanes?",
+    "options": [
+     "I₂ < Br₂ < Cl₂ < F₂",
+     "Br₂ < Cl₂ < F₂ < I₂",
+     "F₂ < Cl₂ < Br₂ < I₂",
+     "Br₂ < I₂ < Cl₂ < F₂"
+    ],
+    "answer": 0,
+    "explain": "Fluorine reacts explosively, chlorine reacts fast, bromine slowly, and iodine very slowly and reversibly. So I₂ < Br₂ < Cl₂ < F₂.",
+    "mistakes": {
+     "1": "Iodine is the least reactive, not the most. Tip: reactivity falls down the group.",
+     "2": "This is the reverse order. Tip: F₂ with methane is explosive.",
+     "3": "Iodine is less reactive than bromine. Tip: iodination needs an oxidising agent such as HIO₃."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E03",
+    "group": "Exemplar MCQ",
+    "qno": "3",
+    "topic": "Alkanes",
+    "level": "medium",
+    "time": 90,
+    "q": "Alkyl halides are reduced to alkanes by zinc and dilute HCl. Which is the increasing order of ease of reduction?",
+    "options": [
+     "R–Cl < R–I < R–Br",
+     "R–Cl < R–Br < R–I",
+     "R–I < R–Br < R–Cl",
+     "R–Br < R–I < R–Cl"
+    ],
+    "answer": 1,
+    "explain": "The C–X bond must break. Bond strength falls from C–Cl to C–Br to C–I, so R–I is reduced most easily: R–Cl < R–Br < R–I.",
+    "mistakes": {
+     "0": "C–I is weaker than C–Br, so R–I reacts faster. Tip: bigger halogen, weaker bond.",
+     "2": "This is the reverse order; it follows bond strength. Tip: the weakest bond breaks first.",
+     "3": "C–Cl is the strongest of the three, so R–Cl is the slowest. Tip: compare bond enthalpies."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E04",
+    "group": "Exemplar MCQ",
+    "qno": "4",
+    "topic": "Alkanes",
+    "level": "medium",
+    "time": 90,
+    "q": "What is the correct IUPAC name of CH₃CH₂–CH[CH(CH₃)₂]–CH₂CH₂–CH(C₂H₅)–CH₂CH₃?",
+    "options": [
+     "3,6-Diethyl-2-methyloctane",
+     "5-Isopropyl-3-ethyloctane",
+     "3-Ethyl-5-isopropyloctane",
+     "3-Isopropyl-6-ethyloctane"
+    ],
+    "answer": 0,
+    "explain": "There are several eight-carbon chains. The chain with more substituents is chosen. It goes through the isopropyl group: CH₃–CH(CH₃)–CH(C₂H₅)–CH₂–CH₂–CH(C₂H₅)–CH₂–CH₃. So the name is 3,6-diethyl-2-methyloctane.",
+    "mistakes": {
+     "1": "The chain with fewer branches has been used, and isopropyl is not at C-5. Tip: if chains are equal, choose the one with more substituents.",
+     "2": "Again this uses the chain with fewer branches. Tip: turn into the isopropyl group and count again.",
+     "3": "This chain also has 8 carbons but only two substituents. Tip: three simple substituents are better than two."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E05",
+    "group": "Exemplar MCQ",
+    "qno": "5",
+    "topic": "Alkenes",
+    "level": "hard",
+    "time": 90,
+    "q": "HBr adds to but-1-ene. Three products are possible: A and B, which are the two mirror-image forms of 2-bromobutane, and C, which is 1-bromobutane. What does the mixture contain?",
+    "options": [
+     "A and B as major and C as minor products",
+     "B as major, A and C as minor products",
+     "B as minor, A and C as major products",
+     "A and B as minor and C as major products"
+    ],
+    "answer": 0,
+    "explain": "By Markovnikov rule the reaction goes through the 2° carbocation CH₃CH⁺CH₂CH₃, so 2-bromobutane is the major product. The carbocation is planar, and Br⁻ attacks from both sides equally, so A and B form in equal amounts. 1-Bromobutane (C) is minor.",
+    "mistakes": {
+     "1": "A and B form in equal amounts because C⁺ is planar. Tip: both faces are attacked equally.",
+     "2": "A and B cannot differ in amount, and C comes from the less stable 1° carbocation. Tip: Markovnikov first.",
+     "3": "That would need the peroxide effect. Tip: no peroxide here, so H goes to CH₂."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E06",
+    "group": "Exemplar MCQ",
+    "qno": "6",
+    "topic": "Alkenes",
+    "level": "medium",
+    "time": 90,
+    "q": "Which alkene cannot show geometrical isomerism?",
+    "options": [
+     "CFCl=CHD",
+     "CFCl=CFCl",
+     "CH₃(C₂H₅)C=C(CH₃)C₂H₅",
+     "(CH₃)₂C=C(CH₃)C₂H₅"
+    ],
+    "answer": 3,
+    "explain": "For geometrical isomerism each C of C=C must carry two different groups. In (CH₃)₂C=C(CH₃)C₂H₅ one carbon has two CH₃ groups, so no cis–trans forms exist.",
+    "mistakes": {
+     "0": "F ≠ Cl and H ≠ D, so it shows the isomerism. Tip: H and D count as different.",
+     "1": "Each carbon has F and Cl, which are different. Tip: check each carbon separately.",
+     "2": "Each carbon has CH₃ and C₂H₅, which are different. Tip: the two carbons may carry the same pair."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E07",
+    "group": "Exemplar MCQ",
+    "qno": "7",
+    "topic": "Alkenes",
+    "level": "easy",
+    "q": "Which is the correct order of decreasing reactivity of hydrogen halides with propene?",
+    "options": [
+     "HCl > HBr > HI",
+     "HBr > HI > HCl",
+     "HI > HBr > HCl",
+     "HCl > HI > HBr"
+    ],
+    "answer": 2,
+    "explain": "In the slow step the H–X bond breaks and H⁺ adds to the alkene. H–I is the weakest bond, so HI reacts fastest: HI > HBr > HCl.",
+    "mistakes": {
+     "0": "H–Cl is the strongest bond, so HCl is the slowest. Tip: weaker H–X bond, faster addition.",
+     "1": "HI has a weaker bond than HBr. Tip: bond enthalpy falls down the group.",
+     "3": "HCl cannot be the fastest. Tip: bond enthalpies are about 430, 364 and 297 kJ mol⁻¹ for HCl, HBr and HI."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E08",
+    "group": "Exemplar MCQ",
+    "qno": "8",
+    "topic": "Alkynes",
+    "level": "medium",
+    "time": 90,
+    "q": "Put these carbanions in decreasing order of stability:\n(A) CH₃–C≡C⁻\n(B) H–C≡C⁻\n(C) CH₃–CH₂⁻",
+    "options": [
+     "A > B > C",
+     "B > A > C",
+     "C > B > A",
+     "C > A > B"
+    ],
+    "answer": 1,
+    "explain": "In A and B the negative charge is on an sp carbon (50% s), which holds the lone pair tightly; in C it is on an sp³ carbon. In A the +I effect of CH₃ increases the negative charge, so A is less stable than B. So B > A > C.",
+    "mistakes": {
+     "0": "CH₃ pushes electrons and destabilises the anion, so A comes after B. Tip: +I is bad for carbanions.",
+     "2": "An sp³ carbanion is the least stable. Tip: more s-character, more stable carbanion.",
+     "3": "The order of sp and sp³ is reversed. Tip: ethyne is acidic but ethane is not."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E09",
+    "group": "Exemplar MCQ",
+    "qno": "9",
+    "topic": "Alkenes",
+    "level": "medium",
+    "time": 90,
+    "q": "These bromides undergo β-elimination with alcoholic KOH:\n(A) (CH₃)₂CHCH₂Br\n(B) CH₃CH₂Br\n(C) CH₃CH₂CH₂Br\nWhich is the decreasing order of rate?",
+    "options": [
+     "A > B > C",
+     "C > B > A",
+     "B > C > A",
+     "A > C > B"
+    ],
+    "answer": 3,
+    "explain": "The more substituted (more stable) the alkene formed, the faster the elimination. A gives (CH₃)₂C=CH₂ (two alkyl groups on C=C), C gives CH₃CH=CH₂ (one) and B gives CH₂=CH₂ (none). So A > C > B.",
+    "mistakes": {
+     "0": "C gives propene, which is more stable than ethene from B. Tip: write the alkene formed from each.",
+     "1": "A gives the most substituted alkene, so it is the fastest. Tip: count the alkyl groups on C=C.",
+     "2": "B gives ethene, the least stable alkene here. Tip: more alkyl groups on C=C, faster elimination."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E10",
+    "group": "Exemplar MCQ",
+    "qno": "10",
+    "topic": "Alkanes",
+    "level": "easy",
+    "q": "Which reaction of methane is an incomplete combustion?",
+    "options": [
+     "2CH₄ + O₂ → 2CH₃OH (Cu, 523 K, 100 atm)",
+     "CH₄ + O₂ → HCHO + H₂O (Mo₂O₃)",
+     "CH₄ + O₂ → C(s) + 2H₂O",
+     "CH₄ + 2O₂ → CO₂ + 2H₂O"
+    ],
+    "answer": 2,
+    "explain": "With too little oxygen, methane burns to give carbon black (soot) and water: CH₄ + O₂ → C(s) + 2H₂O. This is incomplete combustion.",
+    "mistakes": {
+     "0": "This is controlled oxidation with a catalyst, not burning. Tip: a useful organic product = controlled oxidation.",
+     "1": "This is also controlled oxidation; it gives methanal. Tip: look for a catalyst above the arrow.",
+     "3": "This is complete combustion. Tip: CO₂ + H₂O only = complete."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E11",
+    "group": "Exemplar Multi-correct",
+    "qno": "11",
+    "topic": "Alkanes",
+    "level": "easy",
+    "type": "multi",
+    "time": 90,
+    "q": "Which of these are controlled oxidation reactions of methane?",
+    "options": [
+     "CH₄ + 2O₂ → CO₂ + 2H₂O",
+     "CH₄ + O₂ → C(s) + 2H₂O",
+     "CH₄ + O₂ → HCHO + H₂O (Mo₂O₃, heat)",
+     "2CH₄ + O₂ → 2CH₃OH (Cu, 523 K, 100 atm)"
+    ],
+    "answer": [
+     2,
+     3
+    ],
+    "explain": "Controlled oxidation uses a limited supply of oxygen, a suitable catalyst and fixed conditions to stop at a useful product: methanal with Mo₂O₃, and methanol with Cu at 523 K and 100 atm.",
+    "traps": [
+     "CO₂ + H₂O means complete combustion.",
+     "C(s) + H₂O means incomplete combustion, not controlled oxidation."
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E12",
+    "group": "Exemplar Multi-correct",
+    "qno": "12",
+    "topic": "Alkenes",
+    "level": "medium",
+    "type": "multi",
+    "time": 90,
+    "q": "Which alkenes give only ketones on ozonolysis?",
+    "options": [
+     "CH₃CH=CHCH₃",
+     "(CH₃)₂CHCH=CH₂",
+     "(CH₃)₂C=C₅H₈ (isopropylidenecyclopentane: C=C joins a cyclopentane ring to C(CH₃)₂)",
+     "(CH₃)₂C=C(CH₃)₂"
+    ],
+    "answer": [
+     2,
+     3
+    ],
+    "explain": "A carbon of C=C gives a ketone only if it has no H on it. Isopropylidenecyclopentane gives cyclopentanone + propanone, and 2,3-dimethylbut-2-ene gives two moles of propanone. But-2-ene gives ethanal; 3-methylbut-1-ene gives 2-methylpropanal + methanal.",
+    "traps": [
+     "A =CHR carbon gives an aldehyde, and =CH₂ gives methanal.",
+     "A branch away from C=C (as in 3-methylbut-1-ene) does not give a ketone."
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E13",
+    "group": "Exemplar Multi-correct",
+    "qno": "13",
+    "topic": "Alkanes",
+    "level": "hard",
+    "type": "multi",
+    "time": 90,
+    "q": "Which names are correct for this compound?\nCH₃CH₂CH₂–CH[CH(CH₃)₂]–CH[CH(CH₃)CH₂CH₃]–CH₂CH₂CH₂CH₂CH₃",
+    "options": [
+     "5-Butyl-4-isopropyldecane",
+     "5-Ethyl-4-propyldecane",
+     "5-sec-Butyl-4-isopropyldecane",
+     "4-(1-Methylethyl)-5-(1-methylpropyl)decane"
+    ],
+    "answer": [
+     2,
+     3
+    ],
+    "explain": "The main chain has 10 carbons. C-4 carries –CH(CH₃)₂, which is isopropyl or 1-methylethyl. C-5 carries –CH(CH₃)CH₂CH₃, which is sec-butyl or 1-methylpropyl. IUPAC accepts both ways of naming the branches.",
+    "traps": [
+     "Butyl means the straight chain –CH₂CH₂CH₂CH₃; here the branch is joined through its second carbon, so it is sec-butyl.",
+     "For alphabetical order, \"sec-\" is ignored (b), but \"iso\" is counted (i)."
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E14",
+    "group": "Exemplar Multi-correct",
+    "qno": "14",
+    "topic": "Alkanes",
+    "level": "hard",
+    "type": "multi",
+    "time": 90,
+    "q": "Which names are correct for this compound?\nCH₃CH₂CH₂CH₂–CH[CH₂C(CH₃)₃]–CH₂CH₂CH₂CH₂CH₃",
+    "options": [
+     "5-(2,2-Dimethylpropyl)decane",
+     "4-Butyl-2,2-dimethylnonane",
+     "2,2-Dimethyl-4-pentyloctane",
+     "5-neo-Pentyldecane"
+    ],
+    "answer": [
+     0,
+     3
+    ],
+    "explain": "The longest chain has 10 carbons (4 + 1 + 5), so the parent is decane. The branch on C-5 is –CH₂C(CH₃)₃, called neopentyl or 2,2-dimethylpropyl.",
+    "traps": [
+     "Nonane and octane chains are shorter than the 10-carbon chain, so they cannot be the parent.",
+     "The number of substituents matters only when two chains have the same length."
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E15",
+    "group": "Exemplar Multi-correct",
+    "qno": "15",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "multi",
+    "time": 90,
+    "q": "A halogen atom on a benzene ring has which effects on electrophilic substitution?",
+    "options": [
+     "It deactivates the ring by the inductive effect",
+     "It deactivates the ring by resonance",
+     "It increases the electron density at ortho and para positions relative to meta by resonance",
+     "It directs the electrophile to the meta position by increasing its electron density"
+    ],
+    "answer": [
+     0,
+     2
+    ],
+    "explain": "Halogens have a strong –I effect, which deactivates the whole ring. Their lone pairs have a weaker +R effect, which puts more electron density on ortho and para than on meta. So halogens are deactivating but o,p-directing.",
+    "traps": [
+     "Resonance (+R) gives electrons to the ring; it does not deactivate it.",
+     "Halogens are o,p-directing even though they deactivate the ring."
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E16",
+    "group": "Exemplar Multi-correct",
+    "qno": "16",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "multi",
+    "time": 90,
+    "q": "What does the nitro group in nitrobenzene do in electrophilic substitution?",
+    "options": [
+     "It deactivates the ring by the inductive effect",
+     "It activates the ring by the inductive effect",
+     "It decreases the electron density at ortho and para positions relative to meta by resonance",
+     "It increases the electron density at meta relative to ortho and para by resonance"
+    ],
+    "answer": [
+     0,
+     2
+    ],
+    "explain": "–NO₂ has –I and –R effects. Resonance removes electron density from the ortho and para positions. The meta position is not made richer; it is only less poor than ortho and para. So substitution takes place at meta.",
+    "traps": [
+     "–NO₂ never adds electron density to the meta position. Ortho and para simply lose more.",
+     "–NO₂ is a strong –I group, so it cannot activate the ring."
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E17",
+    "group": "Exemplar Multi-correct",
+    "qno": "17",
+    "topic": "Alkanes",
+    "level": "hard",
+    "type": "multi",
+    "time": 90,
+    "q": "Which statements about the stability of carbocations are correct?",
+    "options": [
+     "CH₃–O–CH₂⁺ is more stable than CH₃–CH₂⁺",
+     "(CH₃)₂CH⁺ is less stable than CH₃–CH₂–CH₂⁺",
+     "CH₂=CH–CH₂⁺ is more stable than CH₃–CH₂–CH₂⁺",
+     "CH₂=CH⁺ is more stable than CH₃–CH₂⁺"
+    ],
+    "answer": [
+     0,
+     2
+    ],
+    "explain": "In CH₃–O–CH₂⁺ the lone pair on O gives resonance (every atom gets an octet). The allyl cation is also stabilised by resonance. (CH₃)₂CH⁺ is 2°, so it is more stable than the 1° ion. In the vinyl cation the charge is on an sp carbon, which is more electronegative, so it is less stable than CH₃CH₂⁺.",
+    "traps": [
+     "Do not confuse vinyl (CH₂=CH⁺, no resonance) with allyl (CH₂=CH–CH₂⁺, resonance).",
+     "2° carbocations are more stable than 1°."
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E18",
+    "group": "Exemplar Multi-correct",
+    "qno": "18",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "multi",
+    "time": 90,
+    "q": "Look at the four structures in the picture. Which of them are aromatic?",
+    "options": [
+     "Structure A",
+     "Structure B",
+     "Structure C",
+     "Structure D"
+    ],
+    "answer": [
+     0,
+     2
+    ],
+    "explain": "A, the cyclopropenyl cation, has 2 π electrons (n = 0) in a planar ring: aromatic. C, biphenyl, has two benzene rings with 6 π electrons each: aromatic. B, cyclooctatetraene, has 8 π electrons and is not planar. D, the cyclopropenyl anion, has 4 π electrons: not aromatic.",
+    "traps": [
+     "2 is also a Hückel number: put n = 0 in 4n + 2.",
+     "A lone pair on a carbanion counts as 2 π electrons, so the cyclopropenyl anion has 4."
+    ],
+    "img": [
+     "img/cbse/c11-9-E18.webp"
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E19",
+    "group": "Exemplar Multi-correct",
+    "qno": "19",
+    "topic": "Alkenes",
+    "level": "medium",
+    "type": "multi",
+    "time": 90,
+    "q": "Which of these molecules have a dipole moment?",
+    "options": [
+     "2,2-Dimethylpropane",
+     "trans-Pent-2-ene",
+     "cis-Hex-3-ene",
+     "2,2,3,3-Tetramethylbutane"
+    ],
+    "answer": [
+     1,
+     2
+    ],
+    "explain": "trans-Pent-2-ene has CH₃ on one side and C₂H₅ on the other; their bond moments are not exactly equal, so they do not cancel completely. In cis-hex-3-ene both C₂H₅ groups are on the same side, so the moments add up. The other two are symmetrical and have zero dipole moment.",
+    "traps": [
+     "trans does not always mean zero: the dipole is zero only when the two groups are the same.",
+     "Highly symmetrical alkanes have no dipole moment."
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E20",
+    "group": "Exemplar Short answer",
+    "qno": "20",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "written",
+    "q": "Alkenes usually undergo electrophilic addition, while arenes undergo electrophilic substitution. Explain.",
+    "answer": "Both have π electrons, so both attract electrophiles.\nAlkenes: in addition a weak π bond is replaced by two strong σ bonds, so the product is more stable.\nArenes: addition would destroy the aromatic ring and its resonance energy. In substitution the ring loses H⁺ and gets its delocalised π system back. So arenes prefer substitution.",
+    "marks": 2,
+    "keywords": [
+     "electron rich / π electrons",
+     "σ bonds formed",
+     "resonance / aromatic stability",
+     "substitution keeps the ring"
+    ],
+    "explain": "Addition costs an arene its resonance energy; substitution does not.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E21",
+    "group": "Exemplar Short answer",
+    "qno": "21",
+    "topic": "Alkynes",
+    "level": "medium",
+    "type": "written",
+    "q": "But-2-yne is reduced with sodium in liquid ammonia. Can the butene formed show geometrical isomerism? Explain.",
+    "answer": "Yes.\nCH₃–C≡C–CH₃ + 2H (Na/liq. NH₃) → trans-CH₃–CH=CH–CH₃\nThe product is trans-but-2-ene. Each C of C=C has two different groups (H and CH₃), so but-2-ene can exist as cis and trans isomers. This reagent gives the trans form; Lindlar catalyst with H₂ gives the cis form.",
+    "marks": 2,
+    "keywords": [
+     "yes",
+     "but-2-ene",
+     "trans",
+     "H and CH₃ on each carbon / two different groups"
+    ],
+    "explain": "Na/liq. NH₃ → trans; Lindlar catalyst → cis.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E22",
+    "group": "Exemplar Short answer",
+    "qno": "22",
+    "topic": "Alkanes",
+    "level": "easy",
+    "type": "written",
+    "q": "Rotation about the C–C bond of ethane is not completely free. Justify this.",
+    "answer": "As one CH₃ group turns relative to the other, the C–H bonds on the two carbons come closer and move apart. In the eclipsed form their electron clouds are nearest and repel each other (torsional strain); in the staggered form they are farthest apart.\nThe molecule must cross an energy barrier of about 12.5 kJ mol⁻¹. So rotation is slightly hindered. The barrier is small, so at room temperature the forms change into each other very fast and cannot be separated.",
+    "marks": 2,
+    "keywords": [
+     "repulsion between electron clouds / torsional strain",
+     "eclipsed",
+     "staggered",
+     "energy barrier / 12.5"
+    ],
+    "explain": "Small barrier: rotation is hindered, but still very fast.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E23",
+    "group": "Exemplar Short answer",
+    "qno": "23",
+    "topic": "Alkanes",
+    "level": "medium",
+    "type": "written",
+    "q": "Draw the Newman and sawhorse projections of the eclipsed and staggered conformations of ethane. Which one is more stable, and why?",
+    "answer": "The drawings are shown below.\nThe staggered conformation is more stable. The H atoms (and the C–H bond electron clouds) on the two carbons are as far apart as possible, so the repulsion between them is least. In the eclipsed form they are closest, so torsional strain is highest and the energy is about 12.5 kJ mol⁻¹ more.",
+    "marks": 3,
+    "keywords": [
+     "staggered more stable",
+     "H atoms far apart",
+     "minimum repulsion / torsional strain",
+     "eclipsed less stable"
+    ],
+    "explain": "Dihedral angle: 60° in staggered, 0° in eclipsed.",
+    "aimg": [
+     "img/cbse/c11-9-E23s.webp"
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E24",
+    "group": "Exemplar Short answer",
+    "qno": "24",
+    "topic": "Alkenes",
+    "level": "easy",
+    "type": "written",
+    "q": "HCl, HBr and HI all give the same carbocation with propene. The bond enthalpies are H–Cl 430.5, H–Br 363.7 and H–I 296.8 kJ mol⁻¹. What is the order of reactivity of the three acids, and why?",
+    "answer": "HI > HBr > HCl\nThe carbocation is the same, so the rate depends on how easily the H–X bond breaks to give H⁺. H–I has the lowest bond enthalpy, so it breaks most easily; H–Cl has the highest.",
+    "marks": 2,
+    "keywords": [
+     "HI > HBr > HCl",
+     "bond enthalpy lowest for HI",
+     "bond breaks easily"
+    ],
+    "explain": "Weaker H–X bond → faster addition.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E25",
+    "group": "Exemplar Short answer",
+    "qno": "25",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "written",
+    "q": "Benzene is treated with 1-chloropropane and anhydrous AlCl₃. What is the main product, and why?",
+    "answer": "Isopropylbenzene (cumene), C₆H₅CH(CH₃)₂.\n1. CH₃CH₂CH₂Cl + AlCl₃ → CH₃CH₂CH₂⁺ + AlCl₄⁻\n2. This 1° carbocation is unstable. A hydride (H⁻) shift changes it to the more stable 2° carbocation: CH₃CH₂CH₂⁺ → CH₃CH⁺CH₃\n3. Benzene attacks CH₃CH⁺CH₃ to give isopropylbenzene (after loss of H⁺).",
+    "marks": 2,
+    "keywords": [
+     "isopropylbenzene / cumene",
+     "1° carbocation / primary",
+     "rearranges / hydride shift",
+     "2° carbocation / secondary"
+    ],
+    "explain": "To get propylbenzene, use acylation (CH₃CH₂COCl/AlCl₃) and then reduce C=O.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E26",
+    "group": "Exemplar Short answer",
+    "qno": "26",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "written",
+    "q": "How will you convert benzene into (i) p-nitrobromobenzene and (ii) m-nitrobromobenzene?",
+    "answer": "(i) Br is o,p-directing, so put Br in first:\nC₆H₆ + Br₂ (anhydrous FeBr₃) → C₆H₅Br + HBr\nC₆H₅Br + conc. HNO₃/conc. H₂SO₄ → p-BrC₆H₄NO₂ (major) + o-BrC₆H₄NO₂. Separate the isomers.\n(ii) NO₂ is m-directing, so put NO₂ in first:\nC₆H₆ + conc. HNO₃/conc. H₂SO₄ (323–333 K) → C₆H₅NO₂ + H₂O\nC₆H₅NO₂ + Br₂ (anhydrous FeBr₃, heat) → m-BrC₆H₄NO₂ + HBr",
+    "marks": 3,
+    "keywords": [
+     "bromination first",
+     "o,p-directing",
+     "nitration first",
+     "m-directing"
+    ],
+    "explain": "Same two reactions, opposite order: the first group decides where the second one goes.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E27",
+    "group": "Exemplar Short answer",
+    "qno": "27",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "written",
+    "q": "Arrange anisole (C₆H₅OCH₃), chlorobenzene and nitrobenzene in decreasing order of reactivity with an electrophile. Give reasons.",
+    "answer": "C₆H₅OCH₃ > C₆H₅Cl > C₆H₅NO₂\n–OCH₃: its +R effect is stronger than its –I effect, so it activates the ring.\n–Cl: its –I effect is stronger than its weak +R effect, so it slightly deactivates the ring.\n–NO₂: both –I and –R effects withdraw electrons, so it strongly deactivates the ring.",
+    "marks": 2,
+    "keywords": [
+     "anisole > chlorobenzene > nitrobenzene",
+     "+R of OCH₃ / activates",
+     "-I of Cl",
+     "-R of NO₂ / deactivates"
+    ],
+    "explain": "More electron density in the ring → faster attack by the electrophile.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E28",
+    "group": "Exemplar Short answer",
+    "qno": "28",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "type": "written",
+    "q": "Halogens withdraw electrons by the –I effect, but still direct the electrophile to ortho and para positions. Explain.",
+    "answer": "The halogen has two opposite effects.\n–I effect: pulls electrons from the whole ring, so haloarenes react more slowly than benzene.\n+R effect: a lone pair on the halogen moves into the ring and increases the electron density at the ortho and para positions, but not at meta.\nSo the ring as a whole is deactivated, but ortho and para are richer in electrons than meta. The attack also gives a carbocation (arenium ion) that the halogen lone pair can stabilise only when the attack is at ortho or para.",
+    "marks": 2,
+    "keywords": [
+     "+R effect / lone pair",
+     "ortho and para electron density",
+     "-I effect deactivates",
+     "less at meta"
+    ],
+    "explain": "–I decides the rate (slow); +R decides the position (o, p).",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E29",
+    "group": "Exemplar Short answer",
+    "qno": "29",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "easy",
+    "type": "written",
+    "q": "Why is nitrobenzene less reactive than benzene in electrophilic substitution?",
+    "answer": "The –NO₂ group withdraws electrons from the ring by both –I and –R effects. The electron density of the ring falls, especially at ortho and para positions, so an electrophile is attracted less. The intermediate carbocation is also destabilised by the electron-withdrawing group. So the reaction is slower than with benzene.",
+    "marks": 2,
+    "keywords": [
+     "-I and -R / electron withdrawing",
+     "electron density decreases",
+     "deactivates",
+     "carbocation destabilised"
+    ],
+    "explain": "Nitrobenzene is so unreactive that it does not give Friedel–Crafts reactions.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E30",
+    "group": "Exemplar Short answer",
+    "qno": "30",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "easy",
+    "type": "written",
+    "q": "Give a route from ethyne (acetylene) to nitrobenzene.",
+    "answer": "Step 1: pass ethyne through a red-hot iron tube at 873 K.\n3HC≡CH → C₆H₆\nStep 2: nitrate the benzene with conc. HNO₃ and conc. H₂SO₄ at 323–333 K.\nC₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O",
+    "marks": 2,
+    "keywords": [
+     "red hot iron tube / 873 K",
+     "benzene",
+     "conc. HNO₃ and conc. H₂SO₄ / nitration"
+    ],
+    "explain": "Cyclic polymerisation, then nitration.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E31",
+    "group": "Exemplar Short answer",
+    "qno": "31",
+    "topic": "Alkenes",
+    "level": "medium",
+    "type": "written",
+    "q": "What is the major product when propene reacts with (i) HBr in the presence of (C₆H₅COO)₂ and (ii) HBr alone? Explain.",
+    "answer": "(i) CH₃CH₂CH₂Br (1-bromopropane). The peroxide starts a free radical reaction. Br• adds first, to the CH₂ carbon, because this gives the more stable 2° radical CH₃CH•CH₂Br, which then takes H from HBr (anti-Markovnikov).\n(ii) CH₃CHBrCH₃ (2-bromopropane). H⁺ adds first, to the CH₂ carbon, giving the more stable 2° carbocation CH₃CH⁺CH₃, which is attacked by Br⁻ (Markovnikov).",
+    "marks": 3,
+    "keywords": [
+     "1-bromopropane",
+     "free radical / peroxide effect",
+     "2-bromopropane",
+     "secondary carbocation / Markovnikov"
+    ],
+    "explain": "In both cases the first species to add goes to the CH₂ carbon: Br• in (i), H⁺ in (ii).",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E32",
+    "group": "Exemplar Short answer",
+    "qno": "32",
+    "topic": "Alkenes",
+    "level": "medium",
+    "type": "written",
+    "q": "Sort these species into nucleophiles and electrophiles:\nCH₃O⁻, CH₃COO⁻, Cl•, Cl₂C:, (CH₃)₃C⁺, Br⁻, CH₃OH, R–NH–R",
+    "answer": "Nucleophiles (electron-rich, give an electron pair): CH₃O⁻, CH₃COO⁻, Br⁻, CH₃OH, R–NH–R\nElectrophiles (electron-deficient, seek electrons): Cl•, Cl₂C:, (CH₃)₃C⁺\nCl• has seven valence electrons, and the carbon of Cl₂C: (a carbene) and of (CH₃)₃C⁺ has only six, so they look for electrons.",
+    "marks": 2,
+    "keywords": [
+     "nucleophiles CH₃O- CH₃COO- Br-",
+     "CH₃OH / R₂NH nucleophile",
+     "electrophiles (CH₃)₃C+",
+     "Cl₂C / carbene electrophile"
+    ],
+    "explain": "The carbene has a lone pair, but its carbon has only six electrons, so it behaves as an electrophile.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E33",
+    "group": "Exemplar Short answer",
+    "qno": "33",
+    "topic": "Alkanes",
+    "level": "hard",
+    "type": "written",
+    "q": "In chlorination, the relative reactivity of 1°, 2° and 3° hydrogens is 1 : 3.8 : 5. Calculate the percentage of each monochloro product (by type of H replaced) from 2-methylbutane.",
+    "answer": "2-Methylbutane, (CH₃)₂CHCH₂CH₃, has nine 1° H, two 2° H and one 3° H.\nRelative amount = number of H × relative reactivity\n1°: 9 × 1 = 9\n2°: 2 × 3.8 = 7.6\n3°: 1 × 5 = 5\nTotal = 21.6\n1° product(s) = (9 ÷ 21.6) × 100 = 41.7%\n2° product = (7.6 ÷ 21.6) × 100 = 35.2%\n3° product = (5 ÷ 21.6) × 100 = 23.1%\n(The 41.7% is shared by two compounds: 1-chloro-2-methylbutane from 6 H and 1-chloro-3-methylbutane from 3 H.)",
+    "marks": 3,
+    "keywords": [
+     "9 primary, 2 secondary, 1 tertiary",
+     "21.6",
+     "41.7",
+     "35.2",
+     "23.1"
+    ],
+    "explain": "Always multiply the number of H atoms by the reactivity of one H.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E34",
+    "group": "Exemplar Short answer",
+    "qno": "34",
+    "topic": "Alkanes",
+    "level": "medium",
+    "type": "written",
+    "q": "A mixture of 1-iodo-2-methylpropane and 2-iodopropane is treated with sodium in dry ether. Write the structures and names of the products.",
+    "answer": "This is a Wurtz reaction with two halides, so three alkanes form:\n1. (CH₃)₂CHCH₂–CH₂CH(CH₃)₂: 2,5-dimethylhexane (from two molecules of 1-iodo-2-methylpropane)\n2. (CH₃)₂CH–CH(CH₃)₂: 2,3-dimethylbutane (from two molecules of 2-iodopropane)\n3. (CH₃)₂CHCH₂–CH(CH₃)₂: 2,4-dimethylpentane (from one molecule of each)",
+    "marks": 3,
+    "keywords": [
+     "2,5-dimethylhexane",
+     "2,3-dimethylbutane",
+     "2,4-dimethylpentane"
+    ],
+    "explain": "R–R, R′–R′ and R–R′: always look for all three.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E35",
+    "group": "Exemplar Short answer",
+    "qno": "35",
+    "topic": "Alkanes",
+    "level": "easy",
+    "type": "written",
+    "q": "Which alkyl radicals can form when 2-methylpropane is monochlorinated? Which one is more stable, and why?",
+    "answer": "I: (CH₃)₃C• (tertiary), by loss of the H on the CH carbon.\nII: (CH₃)₂CHCH₂• (primary), by loss of an H from a CH₃ group.\nRadical I is more stable. It has nine α-hydrogens for hyperconjugation, while II has only one.",
+    "marks": 2,
+    "keywords": [
+     "(CH₃)₃C / tertiary radical",
+     "(CH₃)₂CHCH₂ / primary radical",
+     "tertiary more stable",
+     "hyperconjugation / nine"
+    ],
+    "explain": "Stability of radicals: 3° > 2° > 1° > CH₃•.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E36",
+    "group": "Exemplar Short answer",
+    "qno": "36",
+    "topic": "Alkanes",
+    "level": "hard",
+    "type": "written",
+    "q": "A primary alkyl halide gives only one alkane, C₈H₁₈, in the Wurtz reaction. Monobromination of this alkane gives a single tertiary bromide. Find the alkane and the bromide.",
+    "answer": "Only one alkane forms, so two identical C₄H₉ groups have joined. The halide is primary: CH₃CH₂CH₂CH₂X or (CH₃)₂CHCH₂X.\nThe alkane must have a tertiary H, so the halide is (CH₃)₂CHCH₂X:\n2(CH₃)₂CHCH₂X + 2Na → (CH₃)₂CHCH₂CH₂CH(CH₃)₂ + 2NaX\nAlkane: 2,5-dimethylhexane\nIts two 3° hydrogens are equivalent, so only one tertiary bromide forms:\n(CH₃)₂CBrCH₂CH₂CH(CH₃)₂: 2-bromo-2,5-dimethylhexane",
+    "marks": 3,
+    "keywords": [
+     "2,5-dimethylhexane",
+     "(CH₃)₂CHCH₂X / isobutyl halide",
+     "2-bromo-2,5-dimethylhexane",
+     "equivalent tertiary hydrogen"
+    ],
+    "explain": "Bromination is very selective for the 3° hydrogen.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E37",
+    "group": "Exemplar Short answer",
+    "qno": "37",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "hard",
+    "type": "written",
+    "q": "An aromatic ring is planar, has complete delocalisation of π electrons (every ring atom has a p orbital) and has (4n + 2) π electrons. Use these rules to classify the seven systems A to G in the picture as aromatic or not aromatic.",
+    "answer": "A (pyridine): 6 π electrons, all ring atoms sp², planar. Aromatic. (The lone pair on N is not part of the ring π system.)\nB (cycloheptatriene): 6 π electrons, but one ring carbon is sp³ (CH₂), so the delocalisation is broken. Not aromatic.\nC (cyclopentadienyl anion): 4 π electrons + 2 of the lone pair = 6. Aromatic.\nD (cyclopentadienyl cation): only 4 π electrons. Not aromatic.\nE (tropylium cation): 6 π electrons delocalised over seven sp² carbons. Aromatic.\nF (cyclopropenyl cation): 2 π electrons (n = 0). Aromatic.\nG: 8 π electrons and one sp³ carbon in the ring. Not aromatic.\nAromatic: A, C, E, F. Not aromatic: B, D, G.",
+    "marks": 5,
+    "keywords": [
+     "A aromatic",
+     "B not aromatic / sp3 carbon",
+     "C aromatic",
+     "D not aromatic / 4 π",
+     "E aromatic",
+     "F aromatic",
+     "G not aromatic / 8 π"
+    ],
+    "explain": "A carbanion lone pair adds 2 π electrons; an empty p orbital (C⁺) adds none but keeps the ring conjugated.",
+    "img": [
+     "img/cbse/c11-9-E37.webp"
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E38",
+    "group": "Exemplar Short answer",
+    "qno": "38",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "hard",
+    "type": "written",
+    "q": "Which of the six compounds A to F in the picture are aromatic according to the Hückel rule? Give the reason for each.",
+    "answer": "A: 8 π electrons and two sp³ carbons in the rings. Not aromatic.\nB (pyrrole): 4 π electrons + the lone pair on N = 6 π electrons in a planar ring. Aromatic.\nC: 6 π electrons, but two of the C=C bonds point outside the ring and two ring carbons are sp³. Not aromatic.\nD (naphthalene): 10 π electrons (n = 2) in planar rings. Aromatic.\nE (1,2-dihydronaphthalene): 8 π electrons in all, but one ring is a complete benzene ring with 6 delocalised π electrons. Aromatic.\nF ([14]annulene): 14 π electrons (n = 3), all in conjugation in the ring. Aromatic, if the ring is planar.\nAromatic: B, D, E, F.",
+    "marks": 5,
+    "keywords": [
+     "A not aromatic",
+     "B aromatic / pyrrole",
+     "C not aromatic",
+     "D aromatic / 10 π",
+     "E aromatic / benzene ring",
+     "F aromatic / 14 π"
+    ],
+    "explain": "If any one ring of the compound is a complete benzene ring, the compound is aromatic.",
+    "img": [
+     "img/cbse/c11-9-E38.webp"
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E39",
+    "group": "Exemplar Short answer",
+    "qno": "39",
+    "topic": "Alkenes",
+    "level": "medium",
+    "type": "written",
+    "q": "Suggest a way to make ethyl hydrogensulphate, CH₃CH₂OSO₂OH, from ethanol.",
+    "answer": "Step 1: dehydrate ethanol with conc. H₂SO₄ at about 443 K.\nC₂H₅OH → CH₂=CH₂ + H₂O\nStep 2: pass the ethene into cold conc. H₂SO₄ (electrophilic addition).\nCH₂=CH₂ + H–OSO₂OH → CH₃CH₂–OSO₂OH\nMechanism of step 2: CH₂=CH₂ + H⁺ → CH₃CH₂⁺, then CH₃CH₂⁺ + ⁻OSO₂OH → CH₃CH₂OSO₂OH.\n(Warming ethanol gently with conc. H₂SO₄, at about 383 K or below, also gives it directly: C₂H₅OH + H₂SO₄ → C₂H₅HSO₄ + H₂O.)",
+    "marks": 2,
+    "keywords": [
+     "ethene",
+     "conc. H₂SO₄ / 443 K",
+     "cold conc. H₂SO₄",
+     "electrophilic addition / CH₃CH₂+"
+    ],
+    "explain": "Alkenes add cold conc. H₂SO₄ following Markovnikov rule.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E40",
+    "group": "Exemplar Matching",
+    "qno": "40",
+    "topic": "Alkenes",
+    "level": "medium",
+    "time": 120,
+    "q": "Propene, CH₃CH=CH₂, reacts with each reagent in List-I. Match the reagent with the product.\nList-I:\nP. O₃, then Zn + H₂O\nQ. KMnO₄/H⁺ (hot, acidic)\nR. KMnO₄/OH⁻ (cold, dilute)\nS. H₂O/H⁺\nT. B₂H₆, then H₂O₂ and NaOH\nList-II:\n1. Acetic acid and CO₂\n2. Propan-1-ol\n3. Propan-2-ol\n4. Acetaldehyde and formaldehyde\n5. Propane-1,2-diol\nChoose the correct matching.",
+    "options": [
+     "P-4, Q-1, R-5, S-3, T-2",
+     "P-1, Q-4, R-5, S-3, T-2",
+     "P-4, Q-5, R-1, S-3, T-2",
+     "P-4, Q-1, R-5, S-2, T-3"
+    ],
+    "answer": 0,
+    "explain": "Ozonolysis cuts C=C to give aldehydes. Hot acidic KMnO₄ cuts it and oxidises further to acid + CO₂. Cold dilute alkaline KMnO₄ (Baeyer reagent) gives the diol. H₂O/H⁺ gives the Markovnikov alcohol, and hydroboration–oxidation gives the anti-Markovnikov alcohol.",
+    "mistakes": {
+     "1": "P and Q are swapped. Tip: Zn stops the oxidation at the aldehyde.",
+     "2": "Q and R are swapped. Tip: cold and alkaline → diol; hot and acidic → C=C breaks.",
+     "3": "S and T are swapped. Tip: hydroboration puts OH on the end carbon."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E41",
+    "group": "Exemplar Matching",
+    "qno": "41",
+    "topic": "Alkanes",
+    "level": "easy",
+    "q": "Match each isomer of C₅H₁₂ with its boiling point.\nList-I:\nP. n-Pentane\nQ. Isopentane\nR. Neopentane\nList-II:\n1. 282.5 K\n2. 309 K\n3. 301 K\nChoose the correct matching.",
+    "options": [
+     "P-2, Q-3, R-1",
+     "P-1, Q-3, R-2",
+     "P-3, Q-2, R-1",
+     "P-2, Q-1, R-3"
+    ],
+    "answer": 0,
+    "explain": "More branching means less surface area and weaker van der Waals forces. So n-pentane (309 K) > isopentane (301 K) > neopentane (282.5 K).",
+    "mistakes": {
+     "1": "The order is reversed. Tip: the straight chain boils highest.",
+     "2": "n-Pentane has no branch, so it boils higher than isopentane. Tip: count the branches.",
+     "3": "Neopentane is the most branched, so it boils lowest. Tip: nearly spherical = lowest boiling point."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E42",
+    "group": "Exemplar Matching",
+    "qno": "42",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "easy",
+    "time": 120,
+    "q": "Match the reactants in List-I with the main product in List-II.\nList-I:\nP. Benzene + Cl₂ (anhydrous AlCl₃)\nQ. Benzene + CH₃Cl (anhydrous AlCl₃)\nR. Benzene + CH₃COCl (anhydrous AlCl₃)\nS. Toluene + KMnO₄/NaOH, then H⁺\nList-II:\n1. Benzoic acid\n2. Methyl phenyl ketone\n3. Toluene\n4. Chlorobenzene\n5. Benzene hexachloride\nChoose the correct matching.",
+    "options": [
+     "P-4, Q-3, R-2, S-1",
+     "P-5, Q-3, R-2, S-1",
+     "P-4, Q-2, R-3, S-1",
+     "P-4, Q-3, R-1, S-2"
+    ],
+    "answer": 0,
+    "explain": "Cl₂/AlCl₃ gives substitution (chlorobenzene). CH₃Cl/AlCl₃ is alkylation (toluene). CH₃COCl/AlCl₃ is acylation (methyl phenyl ketone, i.e. acetophenone). KMnO₄ oxidises the side chain of toluene to –COOH (benzoic acid).",
+    "mistakes": {
+     "1": "Benzene hexachloride needs Cl₂ and UV light, not AlCl₃. Tip: Lewis acid = substitution.",
+     "2": "Q and R are swapped. Tip: CH₃Cl adds CH₃; CH₃COCl adds COCH₃.",
+     "3": "R and S are swapped. Tip: oxidation of an alkyl side chain gives –COOH."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E43",
+    "group": "Exemplar Matching",
+    "qno": "43",
+    "topic": "Alkenes",
+    "level": "easy",
+    "q": "Match each reaction with its type.\nList-I:\nP. CH₂=CH₂ + H₂O → CH₃CH₂OH (H⁺)\nQ. CH₂=CH₂ + H₂ → CH₃CH₃ (Pd)\nR. CH₂=CH₂ + Cl₂ → ClCH₂CH₂Cl\nS. 3HC≡CH → C₆H₆ (hot metal tube)\nList-II:\n1. Hydrogenation\n2. Halogenation\n3. Polymerisation\n4. Hydration\n5. Condensation\nChoose the correct matching.",
+    "options": [
+     "P-4, Q-1, R-2, S-3",
+     "P-1, Q-4, R-2, S-3",
+     "P-4, Q-1, R-2, S-5",
+     "P-4, Q-2, R-1, S-3"
+    ],
+    "answer": 0,
+    "explain": "Adding water is hydration, adding H₂ is hydrogenation, adding a halogen is halogenation. Three ethyne molecules join to form benzene: cyclic polymerisation.",
+    "mistakes": {
+     "1": "P and Q are swapped. Tip: hydration = water; hydrogenation = hydrogen.",
+     "2": "No small molecule is lost, so it is not condensation. Tip: 3 C₂H₂ = C₆H₆ exactly.",
+     "3": "Q and R are swapped. Tip: Cl₂ is a halogen."
+    },
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E44",
+    "group": "Exemplar Assertion–Reason",
+    "qno": "44",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "medium",
+    "time": 90,
+    "q": "Read the two statements.\nAssertion (A): Cyclooctatetraene (picture) is cyclic and has a conjugated 8π electron system, but it is not an aromatic compound.\nReason (R): The (4n + 2) π electron rule is not obeyed, and the ring is not planar.",
+    "options": [
+     "Both A and R are correct, and R explains A.",
+     "Both A and R are correct, but R does not explain A.",
+     "Both A and R are incorrect.",
+     "A is incorrect but R is correct."
+    ],
+    "answer": 0,
+    "explain": "8 does not fit 4n + 2, and the ring is tub-shaped. Both conditions for aromaticity fail, so R explains A. (The Exemplar prints the name as \"cyclooctane\"; the structure is cyclooctatetraene.)",
+    "mistakes": {
+     "1": "R gives the two exact reasons why the compound is not aromatic. Tip: link R to the conditions for aromaticity.",
+     "2": "Both statements are correct. Tip: 4n + 2 gives 2, 6, 10, not 8.",
+     "3": "A is correct: the compound is not aromatic. Tip: count the π electrons."
+    },
+    "fixed": true,
+    "img": [
+     "img/cbse/c11-9-E44.webp"
+    ],
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E45",
+    "group": "Exemplar Assertion–Reason",
+    "qno": "45",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "easy",
+    "q": "Read the two statements.\nAssertion (A): Friedel–Crafts methylation of toluene gives o- and p-xylene.\nReason (R): The –CH₃ group on the ring increases the electron density at the ortho and para positions.",
+    "options": [
+     "Both A and R are correct, and R explains A.",
+     "Both A and R are correct, but R does not explain A.",
+     "Both A and R are incorrect.",
+     "A is incorrect but R is correct."
+    ],
+    "answer": 0,
+    "explain": "–CH₃ releases electrons (+I and hyperconjugation), mainly to the ortho and para positions. The electrophile CH₃⁺ therefore attacks there, giving o- and p-xylene. R explains A.",
+    "mistakes": {
+     "1": "The higher electron density is the reason for attack at ortho and para. Tip: electrophiles go where electrons are.",
+     "2": "Both statements are correct. Tip: alkyl groups are o,p-directing.",
+     "3": "A is correct. Tip: xylenes are dimethylbenzenes."
+    },
+    "fixed": true,
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E46",
+    "group": "Exemplar Assertion–Reason",
+    "qno": "46",
+    "topic": "Aromatic Hydrocarbons",
+    "level": "easy",
+    "q": "Read the two statements.\nAssertion (A): Nitration of benzene with nitric acid needs concentrated sulphuric acid.\nReason (R): A mixture of concentrated H₂SO₄ and concentrated HNO₃ produces the electrophile NO₂⁺.",
+    "options": [
+     "Both A and R are correct, and R explains A.",
+     "Both A and R are correct, but R does not explain A.",
+     "Both A and R are incorrect.",
+     "A is incorrect but R is correct."
+    ],
+    "answer": 0,
+    "explain": "H₂SO₄ gives H⁺ to HNO₃, which then loses water to form the nitronium ion: HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻. Without it, enough NO₂⁺ is not formed. R explains A.",
+    "mistakes": {
+     "1": "Making NO₂⁺ is exactly why H₂SO₄ is needed. Tip: find the electrophile first.",
+     "2": "Both statements are correct. Tip: recall the \"nitrating mixture\".",
+     "3": "A is correct: H₂SO₄ is essential here. Tip: HNO₃ acts as a base with H₂SO₄."
+    },
+    "fixed": true,
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E47",
+    "group": "Exemplar Assertion–Reason",
+    "qno": "47",
+    "topic": "Alkanes",
+    "level": "easy",
+    "q": "Read the two statements.\nAssertion (A): Among the isomeric pentanes, 2,2-dimethylpropane has the highest boiling point.\nReason (R): Branching does not affect the boiling point.",
+    "options": [
+     "Both A and R are correct, and R explains A.",
+     "Both A and R are correct, but R does not explain A.",
+     "Both A and R are incorrect.",
+     "A is incorrect but R is correct."
+    ],
+    "answer": 2,
+    "explain": "2,2-Dimethylpropane is the most branched isomer and has the lowest boiling point (282.5 K). Branching lowers the boiling point, so both statements are wrong. (The Exemplar prints \"2,2-dimethylpentane\", which is not a pentane isomer; we have corrected it.)",
+    "mistakes": {
+     "0": "Both statements are wrong. Tip: compare 309 K, 301 K and 282.5 K.",
+     "1": "A is wrong: neopentane boils lowest. Tip: more branching, lower boiling point.",
+     "3": "R is also wrong. Tip: branching reduces the surface area."
+    },
+    "fixed": true,
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E48",
+    "group": "Exemplar Long answer",
+    "qno": "48",
+    "topic": "Alkynes",
+    "level": "hard",
+    "type": "written",
+    "q": "An alkyl halide A (C₅H₁₁Br) reacts with ethanolic KOH to give an alkene B. B adds Br₂ to give C, and C loses 2HBr to give an alkyne D. One mole of D reacts with sodium in liquid ammonia to give one mole of its sodium salt and half a mole of H₂. Complete hydrogenation of D gives a straight-chain alkane. Identify A, B, C and D and write the reactions.",
+    "answer": "One mole of D gives ½ mole of H₂ with Na, so D has one acidic H: it is a terminal alkyne. D gives a straight-chain alkane (pentane), so D is pent-1-yne.\nA: CH₃CH₂CH₂CH₂CH₂Br (1-bromopentane)\nB: CH₃CH₂CH₂CH=CH₂ (pent-1-ene)\nC: CH₃CH₂CH₂CHBrCH₂Br (1,2-dibromopentane)\nD: CH₃CH₂CH₂C≡CH (pent-1-yne)\nReactions:\nA → B: C₅H₁₁Br + KOH (alc.) → C₅H₁₀ + KBr + H₂O\nB → C: CH₃CH₂CH₂CH=CH₂ + Br₂ (CS₂ or CCl₄) → CH₃CH₂CH₂CHBrCH₂Br\nC → D: loss of 2HBr with alc. KOH, then NaNH₂\nD + Na → CH₃CH₂CH₂C≡C⁻Na⁺ + ½H₂\nD + 2H₂ → CH₃CH₂CH₂CH₂CH₃",
+    "marks": 5,
+    "keywords": [
+     "1-bromopentane",
+     "pent-1-ene",
+     "1,2-dibromopentane",
+     "pent-1-yne",
+     "terminal alkyne / acidic hydrogen"
+    ],
+    "explain": "½ H₂ per mole with Na = one acidic H = terminal alkyne. The second HBr is lost easily only with a strong base such as NaNH₂.",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E49",
+    "group": "Exemplar Long answer",
+    "qno": "49",
+    "topic": "Alkynes",
+    "level": "hard",
+    "type": "written",
+    "q": "896 mL of the vapour of a hydrocarbon A (87.80% C, 12.19% H) weighs 3.28 g at STP. A gives 2-methylpentane on hydrogenation. With H₂SO₄ and HgSO₄, A adds water to give a ketone B (C₆H₁₂O), which gives a positive iodoform test. Find A and explain. (Molar volume at STP = 22700 mL)",
+    "answer": "Step 1, molar mass: 3.28 × 22700 ÷ 896 = 83.1 g mol⁻¹\nStep 2, empirical formula: C = 87.80/12 = 7.32; H = 12.19/1 = 12.19; ratio 1 : 1.67 = 3 : 5. So it is C₃H₅ (mass 41).\nn = 83.1 ÷ 41 ≈ 2, so A is C₆H₁₀.\nStep 3: C₆H₁₀ that adds one H₂O with Hg²⁺/H⁺ is an alkyne. It has the 2-methylpentane skeleton, so it is one of:\n(CH₃)₂CHCH₂C≡CH or (CH₃)₂CHC≡CCH₃\nStep 4: B is a methyl ketone (iodoform test positive). A terminal alkyne adds water by Markovnikov rule to give only the methyl ketone:\n(CH₃)₂CHCH₂C≡CH + H₂O → (CH₃)₂CHCH₂COCH₃\nThe internal alkyne would give a mixture of two ketones.\nA is 4-methylpent-1-yne; B is 4-methylpentan-2-one.\nHydrogenation: (CH₃)₂CHCH₂C≡CH + 2H₂ → (CH₃)₂CHCH₂CH₂CH₃ (2-methylpentane)",
+    "marks": 5,
+    "keywords": [
+     "83.1 / 82",
+     "C₃H₅",
+     "C₆H₁₀",
+     "methyl ketone / COCH₃",
+     "4-methylpent-1-yne",
+     "4-methylpentan-2-one"
+    ],
+    "explain": "Iodoform test positive → B has a CH₃CO– group. Only one ketone forms → the triple bond is at the end of the chain (the internal alkyne would give two ketones).",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E50",
+    "group": "Exemplar Long answer",
+    "qno": "50",
+    "topic": "Alkenes",
+    "level": "hard",
+    "type": "written",
+    "q": "One mole of an unsaturated hydrocarbon A adds two moles of H₂. Reductive ozonolysis of A gives butane-1,4-dial, ethanal and propanone. Find the structure and IUPAC name of A and explain the reactions.",
+    "answer": "Two moles of H₂ are added, so A has two C=C bonds or one C≡C bond. Ozonolysis gives three fragments, so A was cut at two places: it has two C=C bonds.\nThe dialdehyde has two C=O groups, so it comes from the middle of the molecule:\nCH₃CH=O + O=CHCH₂CH₂CH=O + O=C(CH₃)₂\nJoin the fragments by replacing each pair of =O with C=C:\nCH₃CH=CH–CH₂–CH₂–CH=C(CH₃)₂\nA is 2-methylocta-2,6-diene.\nReactions:\nA + 2O₃, then Zn/H₂O → CH₃CHO + OHC–CH₂–CH₂–CHO + CH₃COCH₃\nA + 2H₂ (Ni) → CH₃(CH₂)₄CH₂CH(CH₃)₂, i.e. 2-methyloctane",
+    "marks": 5,
+    "keywords": [
+     "two double bonds / diene",
+     "dialdehyde in the middle",
+     "CH₃CH=CHCH₂CH₂CH=C(CH₃)₂",
+     "2-methylocta-2,6-diene"
+    ],
+    "explain": "Number of fragments = number of C=C bonds + 1 (for an open chain).",
+    "paper": "Unit 13"
+   },
+   {
+    "id": "c11-9-E51",
+    "group": "Exemplar Long answer",
+    "qno": "51",
+    "topic": "Alkenes",
+    "level": "hard",
+    "type": "written",
+    "q": "HBr adds to propene against Markovnikov rule when a peroxide is present, but HCl and HI do not show this peroxide effect. Explain.",
+    "answer": "The peroxide effect is a free radical chain reaction. Two steps repeat in the chain:\n(1) X• + CH₃CH=CH₂ → CH₃CH•CH₂X\n(2) CH₃CH•CH₂X + HX → CH₃CH₂CH₂X + X•\nFor the chain to go on, both steps must be energetically favourable.\nHBr: both steps are exothermic, so the chain runs and 1-bromopropane forms.\nHCl: the H–Cl bond is very strong (430.5 kJ mol⁻¹). The radical cannot break it easily, so step 2 fails.\nHI: the H–I bond is weak (296.8 kJ mol⁻¹), so I• forms easily. But I• does not add to C=C (step 1 is endothermic); two iodine radicals combine to give I₂ instead.\nSo HCl and HI add only by the ionic (Markovnikov) path.",
+    "marks": 5,
+    "keywords": [
+     "free radical",
+     "H-Cl bond strong / 430.5",
+     "iodine radicals combine / I₂",
+     "both steps exothermic for HBr"
+    ],
+    "explain": "Only HBr has the right bond strength for both chain steps.",
+    "paper": "Unit 13"
+   }
+  ]
+ }
+}
