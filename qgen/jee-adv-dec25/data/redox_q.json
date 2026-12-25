@@ -1,0 +1,489 @@
+{
+ "passages": {
+  "P1": "A sample of iron(II) oxide of composition Fe<sub>x</sub>O contains only Fe<sup>2+</sup>, Fe<sup>3+</sup> and O<sup>2−</sup> ions. It is dissolved completely in dilute H<sub>2</sub>SO<sub>4</sub> in the absence of air and the solution is made up to 250 mL. 25.0 mL of this solution needs 20.5 mL of 0.020 M KMnO<sub>4</sub> to reach the end point. Another 25.0 mL is saturated with H<sub>2</sub>S, filtered, and boiled without contact with air until all the H<sub>2</sub>S is removed; it now needs 23.5 mL of the same KMnO<sub>4</sub> solution.",
+  "P2": "A 12.70 g sample of pure bleaching powder, Ca(OCl)Cl, is kept in a closed vessel. During storage, part of it changes into Ca(ClO<sub>3</sub>)<sub>2</sub> and CaCl<sub>2</sub>, and another part changes into CaCl<sub>2</sub> and O<sub>2</sub>. The O<sub>2</sub> evolved is 0.224 L at 0 °C and 1 atm. The solid is then shaken with water and made up to 500 mL. 25.0 mL of this well-shaken mixture is treated with excess KI and dilute acetic acid, and the iodine set free needs 25.0 mL of 0.200 M Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>. Ca(ClO<sub>3</sub>)<sub>2</sub> does not react with KI under these conditions.<br>[Atomic masses: O = 16, Cl = 35.5, Ca = 40. Molar volume at 0 °C and 1 atm = 22.4 L mol<sup>−1</sup>.]"
+ },
+ "questions": [
+  {
+   "no": 1,
+   "topic": "R9",
+   "format": "SCQ",
+   "passage": null,
+   "stem": "NaClO<sub>3</sub> is warmed with oxalic acid at 90 °C to give ClO<sub>2</sub>, CO<sub>2</sub> and sodium oxalate. The ClO<sub>2</sub> is treated with O<sub>3</sub>, and the dark red liquid oxide formed is dissolved in aqueous NaOH. The chlorate in this solution is separated and taken through the same steps again and again until practically all the chlorine is present as perchlorate. The number of moles of O<sub>3</sub> used and of CO<sub>2</sub> formed per mole of NaClO<sub>3</sub> taken at the start are, respectively,",
+   "options": [
+    "2 and 2",
+    "1 and 1",
+    "2 and 4",
+    "1.5 and 1"
+   ]
+  },
+  {
+   "no": 2,
+   "topic": "R3",
+   "format": "SCQ",
+   "passage": null,
+   "stem": "A solution containing 0.020 mol of MnSO<sub>4</sub> is treated with just the amount of (NH<sub>4</sub>)<sub>2</sub>S<sub>2</sub>O<sub>8</sub> needed to convert all the manganese into a purple ion. Excess BaCl<sub>2</sub> solution is then added; a pink solid forms and is filtered off. H<sub>2</sub>O<sub>2</sub> is added to the purple filtrate until it just becomes colourless. If the small amount of manganese held on the solid is neglected, the pink solid and the amount of O<sub>2</sub> evolved are",
+   "options": [
+    "BaSO<sub>4</sub>, 0.100 mol; O<sub>2</sub>, 0.050 mol",
+    "BaSO<sub>4</sub>, 0.120 mol; O<sub>2</sub>, 0.050 mol",
+    "BaSO<sub>4</sub>, 0.120 mol; O<sub>2</sub>, 0.030 mol",
+    "Ba(MnO<sub>4</sub>)<sub>2</sub>, 0.010 mol; O<sub>2</sub>, 0.050 mol"
+   ]
+  },
+  {
+   "no": 3,
+   "topic": "R12",
+   "format": "SCQ",
+   "passage": null,
+   "stem": "10 mol of PbS is roasted in air for some time. Part of it is converted into PbO and PbSO<sub>4</sub>, formed in the mole ratio 2 : 1. The air is then cut off and the mixture is heated strongly; only Pb and SO<sub>2</sub> are obtained and no solid other than Pb is left. The percentage of the PbS that escaped roasting, and the moles of SO<sub>2</sub> evolved after the air was cut off, are respectively",
+   "options": [
+    "25% and 5 mol",
+    "33.3% and 3.33 mol",
+    "40% and 6 mol",
+    "40% and 4 mol"
+   ]
+  },
+  {
+   "no": 4,
+   "topic": "R6",
+   "format": "SCQ",
+   "passage": null,
+   "stem": "SO<sub>2</sub> takes part in three reactions: (I) with FeCl<sub>3</sub> in water, when the yellow solution turns light green; (II) with FeCl<sub>2</sub> in conc. HCl, when the solution turns yellow and a pale solid element separates; (III) with SnCl<sub>2</sub> in very strongly acidic solution, when SnCl<sub>4</sub> and a yellow sulphide of tin containing all the sulphur are formed. The metal is in the same oxidation state in SnCl<sub>4</sub> and in the sulphide. If one mole of the metal ion is taken and fully converted in each case, the moles of SO<sub>2</sub> used in I, II and III are in the ratio",
+   "options": [
+    "2 : 1 : 2",
+    "1 : 2 : 3",
+    "6 : 3 : 4",
+    "6 : 3 : 2"
+   ]
+  },
+  {
+   "no": 5,
+   "topic": "R11",
+   "format": "SCQ",
+   "passage": null,
+   "stem": "An M<sup>3+</sup>/M<sup>2+</sup> couple can catalyse the decomposition of H<sub>2</sub>O<sub>2</sub> in acidic solution if M<sup>3+</sup> can oxidise H<sub>2</sub>O<sub>2</sub> to O<sub>2</sub> and the M<sup>2+</sup> formed can be oxidised back by H<sub>2</sub>O<sub>2</sub>. All species are in their standard states.<br><i>E</i>° values (in V): M<sup>3+</sup>/M<sup>2+</sup>: Cr, −0.41; Mn, +1.57; Fe, +0.77; Co, +1.97; H<sub>2</sub>O<sub>2</sub>/H<sub>2</sub>O, +1.78; O<sub>2</sub>/H<sub>2</sub>O<sub>2</sub>, +0.68<br>On the basis of these values, the metal(s) M whose couple can act in this way is(are)",
+   "options": [
+    "Fe only",
+    "Mn and Fe",
+    "Cr, Mn and Fe",
+    "Mn, Fe and Co"
+   ]
+  },
+  {
+   "no": 6,
+   "topic": "R10",
+   "format": "SCQ",
+   "passage": null,
+   "stem": "A mixture of Pb(NO<sub>3</sub>)<sub>2</sub> and AgNO<sub>3</sub>, 0.60 mol in all, is heated strongly until no more gas comes off. The gas contains NO<sub>2</sub> and O<sub>2</sub> in the mole ratio 3 : 1. The residue, after cooling, is warmed with excess 20% HNO<sub>3</sub> until it dissolves completely. The amount of NO (in mol) formed in this last step is",
+   "options": [
+    "0.30",
+    "0.20",
+    "0.15",
+    "0.10"
+   ]
+  },
+  {
+   "no": 7,
+   "topic": "R1",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "X and Y are two acids with the same molecular formula H<sub>4</sub>P<sub>2</sub>O<sub>6</sub>. X is tetrabasic and Y is tribasic. On complete hydrolysis, one mole of either acid gives one mole each of H<sub>3</sub>PO<sub>3</sub> and H<sub>3</sub>PO<sub>4</sub>. The correct statement(s) is(are)",
+   "options": [
+    "Each phosphorus atom in X and in Y is in the +4 oxidation state.",
+    "Hydrolysis of X is a disproportionation, but hydrolysis of Y is not a redox reaction.",
+    "When the hydrolysis products of one mole of X are heated at 200 °C, 0.25 mol of PH<sub>3</sub> is formed.",
+    "Y has one P–H bond and no P–P bond."
+   ]
+  },
+  {
+   "no": 8,
+   "topic": "R1",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "A mixture of Pb<sub>3</sub>O<sub>4</sub> and Pb<sub>2</sub>O<sub>3</sub> is stirred with excess dilute HNO<sub>3</sub>. A brown solid (0.010 mol) is left, and the filtrate contains 0.016 mol of Pb<sup>2+</sup>. The correct statement(s) is(are)",
+   "options": [
+    "No lead atom changes its oxidation state when the mixture reacts with dilute HNO<sub>3</sub>.",
+    "The mole ratio Pb<sub>3</sub>O<sub>4</sub> : Pb<sub>2</sub>O<sub>3</sub> in the mixture is 2 : 3.",
+    "If the brown solid is treated with HNO<sub>3</sub> and H<sub>2</sub>O<sub>2</sub> until it just dissolves, 0.010 mol of O<sub>2</sub> is evolved.",
+    "5/8 of the lead atoms in the original mixture are in the +4 oxidation state."
+   ]
+  },
+  {
+   "no": 9,
+   "topic": "R3",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "Four separate solutions, each containing 2 mol of KMnO<sub>4</sub> in neutral or faintly alkaline medium, are treated with just enough of KI, Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>, H<sub>2</sub>O<sub>2</sub> and MnSO<sub>4</sub>, respectively, for complete reaction. No Mn<sup>2+</sup> remains in any of them. The correct statement(s) is(are)",
+   "options": [
+    "The largest amount of MnO<sub>2</sub> is formed with MnSO<sub>4</sub>, and it is 5 mol.",
+    "6 mol of KI is needed.",
+    "1.5 mol of sulphate ion is formed from Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>.",
+    "The solution becomes acidic only in the reaction with MnSO<sub>4</sub>."
+   ]
+  },
+  {
+   "no": 10,
+   "topic": "R4",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "A solution contains oxalic acid and sodium oxalate. 10.0 mL of it needs 12.0 mL of 0.10 M NaOH for complete neutralisation. Another 10.0 mL portion, acidified with dilute H<sub>2</sub>SO<sub>4</sub> and warmed to 60 °C, needs 20.0 mL of 0.020 M KMnO<sub>4</sub>. The correct statement(s) is(are)",
+   "options": [
+    "The mole ratio of oxalic acid to sodium oxalate in the solution is 3 : 2.",
+    "If the portion already neutralised by NaOH is acidified with dilute H<sub>2</sub>SO<sub>4</sub> and titrated at 60 °C, it also needs 20.0 mL of the KMnO<sub>4</sub> solution.",
+    "If HCl is used in place of H<sub>2</sub>SO<sub>4</sub>, more than 20.0 mL of the KMnO<sub>4</sub> solution is needed.",
+    "If too little acid is present and all the permanganate is reduced only to MnO<sub>2</sub>, 33.3 mL of the KMnO<sub>4</sub> solution is needed."
+   ]
+  },
+  {
+   "no": 11,
+   "topic": "R5",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> solution is added to separate solutions of AgNO<sub>3</sub>, FeCl<sub>3</sub>, CuSO<sub>4</sub> and Cl<sub>2</sub> in water. AgNO<sub>3</sub> gives a white solid that slowly turns black, FeCl<sub>3</sub> gives a violet colour that fades, and CuSO<sub>4</sub> finally gives a black solid on heating. The correct statement(s) is(are)",
+   "options": [
+    "The black solid obtained from AgNO<sub>3</sub> is silver, formed by reduction of Ag<sup>+</sup>.",
+    "The violet colour fades because Fe<sup>3+</sup> oxidises S<sub>2</sub>O<sub>3</sub><sup>2−</sup> to SO<sub>4</sub><sup>2−</sup>.",
+    "One mole of Cu<sup>2+</sup> oxidises one mole of S<sub>2</sub>O<sub>3</sub><sup>2−</sup> to tetrathionate, and the black solid is a sulphide of copper(I).",
+    "One mole of S<sub>2</sub>O<sub>3</sub><sup>2−</sup> needs 8 mol of Cl<sub>2</sub> for complete oxidation to sulphate."
+   ]
+  },
+  {
+   "no": 12,
+   "topic": "R6",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "The correct statement(s) about reactions of metal ions with cyanide ion and cyanido complexes in aqueous solution is(are)",
+   "options": [
+    "When Cu<sup>2+</sup> is converted by excess KCN into [Cu(CN)<sub>4</sub>]<sup>3−</sup>, 5 mol of CN<sup>−</sup> is consumed and 0.5 mol of (CN)<sub>2</sub> is formed per mole of Cu<sup>2+</sup>.",
+    "When Fe<sup>2+</sup> and [Fe(CN)<sub>6</sub>]<sup>3−</sup> are mixed, electron transfer takes place before the blue solid is formed.",
+    "Brown Fe[Fe(CN)<sub>6</sub>] turns blue with SnCl<sub>2</sub> and also with H<sub>2</sub>O<sub>2</sub>; SnCl<sub>2</sub> acts as a reducing agent and H<sub>2</sub>O<sub>2</sub> as an oxidising agent.",
+    "The white solid formed from Fe<sup>2+</sup> and K<sub>4</sub>[Fe(CN)<sub>6</sub>] in the absence of air turns blue in air because the iron(III) in it is reduced."
+   ]
+  },
+  {
+   "no": 13,
+   "topic": "R8",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "The correct statement(s) about HNO<sub>2</sub>, NaNO<sub>2</sub> and NH<sub>2</sub>OH is(are)",
+   "options": [
+    "One mole of HNO<sub>2</sub> accepts from KI (in dilute acid) as many electrons as it gives to acidified KMnO<sub>4</sub>.",
+    "When NaNO<sub>2</sub> and NH<sub>4</sub>Cl are warmed in solution, 3 mol of electrons is transferred for each mole of N<sub>2</sub> formed.",
+    "One mole of urea with excess HNO<sub>2</sub> gives one mole of N<sub>2</sub>.",
+    "On decomposition of NH<sub>2</sub>OH, 2/3 of the nitrogen is oxidised in alkaline solution but only 1/2 of it in acidic solution."
+   ]
+  },
+  {
+   "no": 14,
+   "topic": "R9",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "One mole of F<sub>2</sub> is completely used up in each of the following separate reactions:<br>(I) with cold 2% NaOH solution, giving OF<sub>2</sub><br>(II) with water, giving O<sub>2</sub> as the only gas containing oxygen<br>(III) with water, giving O<sub>3</sub> as the only gas containing oxygen<br>(IV) with ice at −40 °C, giving HOF<br>The correct statement(s) is(are)",
+   "options": [
+    "Two moles of electrons are gained by fluorine in each of the four reactions.",
+    "The oxidation state of oxygen in the product is +2 in (I) and 0 in (II), (III) and (IV).",
+    "The largest number of moles of the product formed by oxidation of oxygen is obtained in (IV).",
+    "If Cl<sub>2</sub> is used in place of F<sub>2</sub> in (I), the halogen itself is both oxidised and reduced, which does not happen with F<sub>2</sub>."
+   ]
+  },
+  {
+   "no": 15,
+   "topic": "R10",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "Three separate 4 mol samples of zinc are completely dissolved in HNO<sub>3</sub> of different strengths: (I) 6%, (II) 20% and (III) 70%. The only reduction product of HNO<sub>3</sub> is NH<sub>4</sub>NO<sub>3</sub> in (I), N<sub>2</sub>O in (II) and NO<sub>2</sub> in (III). The correct statement(s) is(are)",
+   "options": [
+    "More HNO<sub>3</sub> is consumed in (II) than in (I).",
+    "The fraction of the consumed HNO<sub>3</sub> that is reduced is 1/10 in (I) and 1/2 in (III).",
+    "If zinc in (II) is replaced by copper, N<sub>2</sub>O is again the main reduction product.",
+    "Warming the solution from (I) with excess NaOH gives 1 mol of NH<sub>3</sub>."
+   ]
+  },
+  {
+   "no": 16,
+   "topic": "R10",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "One mole each of NH<sub>4</sub>NO<sub>3</sub> (at 280 °C), NH<sub>4</sub>NO<sub>2</sub>, (NH<sub>4</sub>)<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> and NH<sub>4</sub>ClO<sub>4</sub> is heated separately until decomposition is complete. The correct statement(s) is(are)",
+   "options": [
+    "Nitrogen atoms in two different oxidation states in NH<sub>4</sub>NO<sub>3</sub> end up in the same oxidation state.",
+    "The number of moles of electrons transferred per mole of N<sub>2</sub> formed is the same for NH<sub>4</sub>NO<sub>2</sub> and (NH<sub>4</sub>)<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>.",
+    "NH<sub>4</sub>ClO<sub>4</sub> gives 4 mol of gaseous products, counting water as vapour.",
+    "The dry gas from (NH<sub>4</sub>)<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> is fully absorbed by hot CaC<sub>2</sub>; hydrolysis of the calcium compound formed gives 2 mol of NH<sub>3</sub>."
+   ]
+  },
+  {
+   "no": 17,
+   "topic": "R11",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "Given (acidic solution, 298 K): <i>E</i>°(MnO<sub>4</sub><sup>−</sup>/MnO<sub>4</sub><sup>2−</sup>) = 0.56 V, <i>E</i>°(MnO<sub>4</sub><sup>2−</sup>/MnO<sub>2</sub>) = 2.26 V, <i>E</i>°(MnO<sub>4</sub><sup>−</sup>/Mn<sup>2+</sup>) = 1.52 V, <i>E</i>°(Mn<sup>3+</sup>/Mn<sup>2+</sup>) = 1.57 V. On the basis of these values, the correct statement(s) is(are)",
+   "options": [
+    "<i>E</i>°(MnO<sub>4</sub><sup>−</sup>/MnO<sub>2</sub>) is 1.41 V.",
+    "MnO<sub>4</sub><sup>2−</sup> is unstable to disproportionation in acidic solution.",
+    "<i>E</i>°(MnO<sub>2</sub>/Mn<sup>2+</sup>) is 1.26 V.",
+    "Mn<sup>3+</sup> is unstable to disproportionation into Mn<sup>2+</sup> and MnO<sub>2</sub> in acidic solution."
+   ]
+  },
+  {
+   "no": 18,
+   "topic": "R12",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "An ore contains 1 mol of Ag<sub>2</sub>S and 2 mol of metallic silver. It is leached completely with NaCN solution while air is passed. All the sulphide set free is oxidised by air to Na<sub>2</sub>SO<sub>4</sub> and sulphur, formed in equal moles. The clear solution is then treated with zinc to recover all the silver. The correct statement(s) is(are)",
+   "options": [
+    "In the leaching of Ag<sub>2</sub>S, air oxidises the silver.",
+    "8 mol of NaCN is used in the leaching.",
+    "1.75 mol of O<sub>2</sub> is used in all.",
+    "4 mol of zinc is needed for the recovery."
+   ]
+  },
+  {
+   "no": 19,
+   "topic": "R12",
+   "format": "MSQ",
+   "passage": null,
+   "stem": "Copper pyrites, CuFeS<sub>2</sub> (which may be taken as Cu<sub>2</sub>S.Fe<sub>2</sub>S<sub>3</sub>), is roasted to Cu<sub>2</sub>S and FeO, the FeO is removed as slag, and the Cu<sub>2</sub>S is partly oxidised by an air blast so that the rest of the process needs no air. All the copper is obtained as blister copper. The correct statement(s) is(are)",
+   "options": [
+    "2.5 mol of O<sub>2</sub> is used per mole of copper obtained.",
+    "1.5 mol of SO<sub>2</sub> is formed per mole of copper obtained.",
+    "In the step that needs no air, Cu<sub>2</sub>S acts as the oxidising agent and Cu<sub>2</sub>O as the reducing agent.",
+    "When blister copper is refined electrolytically, silver and gold present in it dissolve at the anode before copper does."
+   ]
+  },
+  {
+   "no": 20,
+   "topic": "R1",
+   "format": "INT",
+   "passage": null,
+   "stem": "A potassium salt A has an anion made of sulphur and oxygen in the atomic ratio 1 : 4. The anion has one O–O bond and every sulphur atom in it is in the +6 oxidation state. A solution of A gives a black, diamagnetic solid of formula AgO with AgNO<sub>3</sub>. In acidic medium it converts Cr<sup>3+</sup> into an oxoanion of Cr(VI) and Mn<sup>2+</sup> into a purple solution.<br>x = moles of A needed to oxidise 2 mol of Cr<sup>3+</sup> and 2 mol of Mn<sup>2+</sup> completely in separate solutions<br>y = moles of AgO formed from 1 mol of A with excess AgNO<sub>3</sub><br>z = highest oxidation state of silver in the black solid<br>The value of (x + y + z) is",
+   "options": []
+  },
+  {
+   "no": 21,
+   "topic": "R5",
+   "format": "INT",
+   "passage": null,
+   "stem": "A solution containing 6 mol of NaIO<sub>3</sub> is divided into two parts. One part is treated with just enough NaHSO<sub>3</sub> to reduce all its iodate to iodide, with sulphate as the other product. It is then mixed with the other part, and no iodate or iodide is left. No other acid or base is added.<br>x = moles of NaHSO<sub>3</sub> used<br>y = moles of H<sup>+</sup> left in the final solution (take all the sulphate as SO<sub>4</sub><sup>2−</sup>)<br>z = moles of Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> needed to react with all the iodine formed<br>The value of (x + y + z) is",
+   "options": []
+  },
+  {
+   "no": 22,
+   "topic": "R3",
+   "format": "INT",
+   "passage": null,
+   "stem": "9 mol of solid KMnO<sub>4</sub> is heated at about 200 °C until no more gas is evolved. The residue is treated with water and filtered. The green filtrate is diluted with a large amount of water until the green colour has completely gone, and filtered again. All the KMnO<sub>4</sub> in the final solution is recovered as a solid and taken through the whole process once more. If x and y are the total moles of MnO<sub>2</sub> and O<sub>2</sub> formed in the two rounds, the value of (x + y) is",
+   "options": []
+  },
+  {
+   "no": 23,
+   "topic": "R8",
+   "format": "INT",
+   "passage": null,
+   "stem": "Two samples, each of 1 mol of white phosphorus (P<sub>4</sub>), are treated as follows.<br>(I) It is burnt in a limited supply of air to P<sub>4</sub>O<sub>6</sub>; the oxide is dissolved in cold water and the acid formed is heated at 200 °C until no more gas comes off.<br>(II) It is boiled with NaOH solution in an inert atmosphere, giving NaH<sub>2</sub>PO<sub>2</sub> and a gas; the NaH<sub>2</sub>PO<sub>2</sub> is isolated and heated strongly, giving Na<sub>2</sub>HPO<sub>4</sub> and more of the same gas.<br>All the gas from (I) and (II) is passed into excess AgNO<sub>3</sub> solution, where it is converted completely into H<sub>3</sub>PO<sub>3</sub>. The number of moles of silver deposited is",
+   "options": []
+  },
+  {
+   "no": 24,
+   "topic": "R9",
+   "format": "INT",
+   "passage": null,
+   "stem": "12 mol of XeF<sub>4</sub> is completely hydrolysed by water to Xe, XeO<sub>3</sub>, HF and O<sub>2</sub>, the Xe and XeO<sub>3</sub> being formed in the mole ratio 2 : 1. The XeO<sub>3</sub> is then dissolved in excess NaOH solution, where all of it slowly changes into perxenate ion, XeO<sub>6</sub><sup>4−</sup>, with evolution of Xe and O<sub>2</sub> in equal moles. The total number of moles of gas (Xe and O<sub>2</sub>) obtained in the two steps is",
+   "options": []
+  },
+  {
+   "no": 25,
+   "topic": "R2",
+   "format": "INT",
+   "passage": null,
+   "stem": "4 mol of chromite, FeCr<sub>2</sub>O<sub>4</sub>, is heated strongly with excess Na<sub>2</sub>CO<sub>3</sub> in air. The products are Na<sub>2</sub>CrO<sub>4</sub>, Fe<sub>2</sub>O<sub>3</sub> and CO<sub>2</sub>. The mass is extracted with water and filtered, and all of the filtrate is made strongly acidic with dilute H<sub>2</sub>SO<sub>4</sub>. If x is the number of moles of O<sub>2</sub> used in the heating, and y is the number of moles of Fe<sup>2+</sup> needed to reduce all the chromium in the acidified filtrate to Cr<sup>3+</sup>, the value of (x + y) is",
+   "options": []
+  },
+  {
+   "no": 26,
+   "topic": "R7",
+   "format": "INT",
+   "passage": null,
+   "stem": "8 mol of CrCl<sub>3</sub> in water is treated with NaOH until the green precipitate first formed just dissolves. The solution is then warmed with the exact amount of H<sub>2</sub>O<sub>2</sub> needed to turn it yellow. The yellow solution is cooled and acidified, and the exact amount of H<sub>2</sub>O<sub>2</sub> needed to convert all the chromium into a deep blue compound is added. On standing in acid, the blue compound changes completely into Cr<sup>3+</sup> with evolution of O<sub>2</sub>. If x is the total number of moles of H<sub>2</sub>O<sub>2</sub> used and y is the number of moles of O<sub>2</sub> evolved, the value of (x + y) is",
+   "options": []
+  },
+  {
+   "no": 27,
+   "topic": "R5",
+   "format": "NUM",
+   "passage": null,
+   "stem": "250 mL of a solution contains CuSO<sub>4</sub>, FeCl<sub>3</sub> and 0.015 mol of CdSO<sub>4</sub>. 25.0 mL of it is treated with excess KI. The iodine set free needs 30.0 mL of 0.10 M Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>, and the white solid left, after washing and drying, weighs 0.381 g. H<sub>2</sub>S is passed in excess through the remaining 225 mL after adding dilute HCl. The mass (in g) of the solid that separates, correct to two decimal places, is<br>[Atomic masses: S = 32, Cu = 63.5, Cd = 112, I = 127]",
+   "options": []
+  },
+  {
+   "no": 28,
+   "topic": "R13",
+   "format": "NUM",
+   "passage": null,
+   "stem": "0.400 g of a pyrolusite sample (its impurities do not react) is warmed with 50.0 mL of 0.100 M oxalic acid and excess dilute H<sub>2</sub>SO<sub>4</sub> until all the MnO<sub>2</sub> is reduced to Mn<sup>2+</sup>. The solution is made up to 100 mL. 20.0 mL of it needs 8.0 mL of 0.020 M KMnO<sub>4</sub> at 60 °C. The volume (in L, at 0 °C and 1 atm) of Cl<sub>2</sub> obtained when 10.0 g of the same pyrolusite is heated with excess conc. HCl, correct to two decimal places, is<br>[Molar volume at 0 °C and 1 atm = 22.4 L mol<sup>−1</sup>]",
+   "options": []
+  },
+  {
+   "no": 29,
+   "topic": "R7",
+   "format": "NUM",
+   "passage": null,
+   "stem": "A mixture of KO<sub>2</sub> and Na<sub>2</sub>O<sub>2</sub> is dissolved in excess ice-cold water and 0.448 L of O<sub>2</sub> is evolved. The H<sub>2</sub>O<sub>2</sub> in the solution does not decompose. The solution is acidified with dilute H<sub>2</sub>SO<sub>4</sub> and needs 0.020 mol of KMnO<sub>4</sub> to reach the end point. If an identical mixture is left in contact with excess dry CO<sub>2</sub> until it is completely changed into carbonates, the volume (in L) of O<sub>2</sub> evolved, correct to two decimal places, is<br>[All gas volumes are at 0 °C and 1 atm; molar volume = 22.4 L mol<sup>−1</sup>]",
+   "options": []
+  },
+  {
+   "no": 30,
+   "topic": "R6",
+   "format": "NUM",
+   "passage": null,
+   "stem": "A solution of 19.0 g of anhydrous SnCl<sub>2</sub> in dilute HCl is added to a solution containing 0.120 mol of HgCl<sub>2</sub>. The mixture is stirred until the reaction is complete, and the insoluble matter is filtered off, washed and dried. Its mass (in g), correct to two decimal places, is<br>[Atomic masses: Cl = 35.5, Sn = 119, Hg = 200]",
+   "options": []
+  },
+  {
+   "no": 31,
+   "topic": "R13",
+   "format": "NUM",
+   "passage": null,
+   "stem": "The volume strength of an H<sub>2</sub>O<sub>2</sub> solution is the volume (in L) of O<sub>2</sub>, measured at 0 °C and 1 atm, given by complete decomposition of 1 L of the solution. A bottle labelled ‘20.0 volume’ is stored for some months. 5.0 mL of the stored solution is then diluted to 250 mL, and 25.0 mL of the diluted solution is treated with excess KI and dilute H<sub>2</sub>SO<sub>4</sub>. The iodine set free needs 16.0 mL of 0.050 M Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>. The volume (in L, at 0 °C and 1 atm) of O<sub>2</sub> lost from each litre of the solution during storage, correct to two decimal places, is<br>[Molar volume at 0 °C and 1 atm = 22.4 L mol<sup>−1</sup>. Neglect any change in the volume of the solution.]",
+   "options": []
+  },
+  {
+   "no": 32,
+   "topic": "R2",
+   "format": "NUM",
+   "passage": null,
+   "stem": "When heated in the absence of air, sodium oxalate decomposes to Na<sub>2</sub>CO<sub>3</sub>, CO<sub>2</sub>, CO and carbon, with CO<sub>2</sub> and CO formed in the mole ratio 2 : 3, while FeC<sub>2</sub>O<sub>4</sub> gives FeO, CO and CO<sub>2</sub>. A mixture of the two oxalates is decomposed completely in this way. The residue is treated with excess dilute H<sub>2</sub>SO<sub>4</sub> without contact with air. 0.24 g of carbon is left undissolved, and the filtrate needs 20.0 mL of 0.10 M KMnO<sub>4</sub> to reach the end point. The total volume (in L, at 0 °C and 1 atm) of gas evolved during the heating, correct to two decimal places, is<br>[Atomic mass: C = 12. Molar volume at 0 °C and 1 atm = 22.4 L mol<sup>−1</sup>. Assume no other reactions.]",
+   "options": []
+  },
+  {
+   "no": 33,
+   "topic": "R2",
+   "format": "MATCH",
+   "passage": null,
+   "stem": "1 mol of MnO<sub>4</sub><sup>−</sup> in dilute acid is completely reduced to Mn<sup>2+</sup> by each reductant in List-I. Match each reductant with the change in H<sup>+</sup> and H<sub>2</sub>O caused by the reaction, given in List-II.",
+   "options": [
+    "P → 3, Q → 2, R → 1, S → 4",
+    "P → 3, Q → 5, R → 1, S → 4",
+    "P → 3, Q → 2, R → 4, S → 1",
+    "P → 4, Q → 2, R → 1, S → 3"
+   ],
+   "list1": [
+    "Fe<sup>2+</sup>",
+    "SO<sub>2</sub> (aqueous)",
+    "NO<sub>2</sub><sup>−</sup>",
+    "H<sub>2</sub>S"
+   ],
+   "list2": [
+    "3 mol of H<sup>+</sup> used; 1.5 mol of H<sub>2</sub>O formed",
+    "2 mol of H<sup>+</sup> formed; 1 mol of H<sub>2</sub>O used",
+    "8 mol of H<sup>+</sup> used; 4 mol of H<sub>2</sub>O formed",
+    "3 mol of H<sup>+</sup> used; 4 mol of H<sub>2</sub>O formed",
+    "2 mol of H<sup>+</sup> used; 1 mol of H<sub>2</sub>O formed"
+   ]
+  },
+  {
+   "no": 34,
+   "topic": "R7",
+   "format": "MATCH",
+   "passage": null,
+   "stem": "List-I gives a substance and the medium in which it reacts completely with H<sub>2</sub>O<sub>2</sub>. List-II gives the role of H<sub>2</sub>O<sub>2</sub> and the moles of H<sub>2</sub>O<sub>2</sub> used per mole of the substance. Match List-I with List-II.",
+   "options": [
+    "P → 1, Q → 3, R → 5, S → 2",
+    "P → 3, Q → 1, R → 5, S → 2",
+    "P → 3, Q → 1, R → 4, S → 2",
+    "P → 3, Q → 5, R → 1, S → 4"
+   ],
+   "list1": [
+    "K<sub>4</sub>[Fe(CN)<sub>6</sub>], dilute H<sub>2</sub>SO<sub>4</sub>",
+    "K<sub>3</sub>[Fe(CN)<sub>6</sub>], NaOH solution",
+    "KMnO<sub>4</sub>, neutral solution",
+    "PbS, suspended in water"
+   ],
+   "list2": [
+    "Reducing agent, 0.5 mol",
+    "Oxidising agent, 4 mol",
+    "Oxidising agent, 0.5 mol",
+    "Reducing agent, 2.5 mol",
+    "Reducing agent, 1.5 mol"
+   ]
+  },
+  {
+   "no": 35,
+   "topic": "R8",
+   "format": "MATCH",
+   "passage": null,
+   "stem": "Each acid in List-I undergoes disproportionation on heating. List-II gives the fraction of the central atoms (S, N or P) that is oxidised and the moles of electrons transferred per mole of the acid. Match List-I with List-II.",
+   "options": [
+    "P → 3, Q → 4, R → 1, S → 2",
+    "P → 4, Q → 3, R → 1, S → 5",
+    "P → 4, Q → 3, R → 2, S → 1",
+    "P → 4, Q → 3, R → 1, S → 2"
+   ],
+   "list1": [
+    "H<sub>2</sub>SO<sub>3</sub>",
+    "HNO<sub>2</sub> (NO is the only gas)",
+    "H<sub>3</sub>PO<sub>3</sub>",
+    "H<sub>3</sub>PO<sub>2</sub>"
+   ],
+   "list2": [
+    "3/4 and 3/2",
+    "1/2 and 2",
+    "1/3 and 2/3",
+    "2/3 and 4/3",
+    "1/2 and 1"
+   ]
+  },
+  {
+   "no": 36,
+   "topic": "R4",
+   "format": "PARA",
+   "passage": "P1",
+   "stem": "The value of x is",
+   "options": [
+    "0.94",
+    "0.93",
+    "0.87",
+    "0.85"
+   ]
+  },
+  {
+   "no": 37,
+   "topic": "R4",
+   "format": "PARA",
+   "passage": "P1",
+   "stem": "The remaining 200 mL of the original solution is saturated with H<sub>2</sub>S, filtered, boiled without contact with air until all the H<sub>2</sub>S is removed, and then titrated with 0.020 M K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>. The mass (in mg) of the sulphur filtered off and the volume (in mL) of the K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> solution needed are, respectively, closest to<br>[Atomic mass: S = 32]",
+   "options": [
+    "38.4 and 136.7",
+    "76.8 and 156.7",
+    "38.4 and 156.7",
+    "38.4 and 188.0"
+   ]
+  },
+  {
+   "no": 38,
+   "topic": "R13",
+   "format": "PARA",
+   "passage": "P2",
+   "stem": "The available chlorine in the solid at the end of storage, that is, the mass of Cl<sub>2</sub> it can set free with excess dilute acid as a percentage of the mass of the solid, is closest to (assume that only the unchanged Ca(OCl)Cl sets chlorine free)",
+   "options": [
+    "28.0%",
+    "28.7%",
+    "55.9%",
+    "57.4%"
+   ]
+  },
+  {
+   "no": 39,
+   "topic": "R13",
+   "format": "PARA",
+   "passage": "P2",
+   "stem": "The mass (in g) of Ca(ClO<sub>3</sub>)<sub>2</sub> formed during storage is closest to",
+   "options": [
+    "6.21",
+    "3.11",
+    "1.73",
+    "1.04"
+   ]
+  }
+ ]
+}

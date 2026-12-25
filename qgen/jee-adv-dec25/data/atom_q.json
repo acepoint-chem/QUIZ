@@ -1,0 +1,564 @@
+[
+ {
+  "no": 1,
+  "type": "NUM",
+  "para_id": null,
+  "stem_html": "A particle of charge −<i>e</i> and mass 208 times that of an electron moves in a circular orbit around an infinitely heavy nucleus of charge +<i>Ze</i>. In a certain orbit, its radius is nearly equal to the radius of the first Bohr orbit of the hydrogen atom, and its speed is 0.12 times the speed of the electron in that orbit of the hydrogen atom. According to the Bohr model, the energy (in keV) of the photon emitted when this particle jumps from its third orbit to its first orbit is ____. (Round off to one decimal place.)<br>[Use: ground state energy of the H atom = −13.6 eV]",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 2,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "The de Broglie wavelength of the electron of He<sup>+</sup> in a Bohr orbit P is equal to that of the electron of Li<sup>2+</sup> in a Bohr orbit Q. P and Q are the smallest orbits of the two ions for which this is possible. The correct statement(s) is(are)",
+  "figures": [],
+  "options": {
+   "A": "The forces of attraction on the electron in P and Q are in the ratio 3 : 2",
+   "B": "The orbit of Q contains one complete wave more than the orbit of P",
+   "C": "The times taken for one revolution in P and Q are in the ratio 2 : 3",
+   "D": "The energy needed to take the electron from P to the next higher orbit of He<sup>+</sup> is greater than that needed to take the electron from Q to the next higher orbit of Li<sup>2+</sup>"
+  }
+ },
+ {
+  "no": 3,
+  "type": "MATCH",
+  "para_id": null,
+  "stem_html": "According to the Bohr model, the speed of the electron in the ground state of a one-electron ion X is 2.92% of the speed of light. X absorbs a photon, and the time taken by its electron for one revolution becomes eight times the earlier value. List-I gives quantities for the electron of X in the new orbit. List-II gives the ratios of these quantities to their values for the electron in the first orbit of the H atom. Match List-I with List-II.<br>[Use: speed of light = 3.0 × 10<sup>8</sup> m s<sup>−1</sup>; speed of the electron in the first orbit of the H atom = 2.19 × 10<sup>6</sup> m s<sup>−1</sup>]<br>The correct option is",
+  "figures": [],
+  "options": {
+   "A": "P → 3 ; Q → 2 ; R → 4 ; S → 1",
+   "B": "P → 3 ; Q → 4 ; R → 2 ; S → 1",
+   "C": "P → 1 ; Q → 2 ; R → 4 ; S → 3",
+   "D": "P → 1 ; Q → 4 ; R → 2 ; S → 3"
+  },
+  "list1": {
+   "P": "Radius of the orbit",
+   "Q": "Speed of the electron",
+   "R": "Time taken for one revolution",
+   "S": "Kinetic energy of the electron"
+  },
+  "list2": {
+   "1": "4",
+   "2": "<span class=\"frac\"><span>1</span><span>2</span></span>",
+   "3": "1",
+   "4": "2",
+   "5": "<span class=\"frac\"><span>1</span><span>4</span></span>"
+  }
+ },
+ {
+  "no": 4,
+  "type": "MSQ",
+  "para_id": "P1",
+  "para_text_html": "Positronium consists of an electron and a positron revolving around their common centre of mass. A positron has the same mass as an electron and a charge of +<i>e</i>. The Bohr equations for the hydrogen atom can be used for positronium if the mass of the electron is replaced by the reduced mass μ = <span class=\"frac\"><span><i>m</i><sub>1</sub><i>m</i><sub>2</sub></span><span><i>m</i><sub>1</sub> + <i>m</i><sub>2</sub></span></span>, and <i>r</i> is taken as the distance between the two particles.<br>For the hydrogen atom, treat the nucleus as infinitely heavy and use: radius of the first orbit = 52.9 pm; energy of the ground state = −13.6 eV.",
+  "stem_html": "The correct statement(s) about positronium is(are)",
+  "figures": [],
+  "options": {
+   "A": "In the ground state, the distance between the electron and the positron is 52.9 pm",
+   "B": "In the ground state, each particle moves in a circle of radius 52.9 pm",
+   "C": "The wavelength of each spectral line is twice that of the line of the H atom for the same transition",
+   "D": "The ratio of the wavelengths of the first two lines of the Balmer series is different from that for the H atom"
+  }
+ },
+ {
+  "no": 5,
+  "type": "NUM",
+  "para_id": "P1",
+  "stem_html": "A positronium atom in a certain excited state absorbs a photon of energy 2.76 eV and breaks up. When the two particles are very far apart, the de Broglie wavelength of the electron is 1.227 nm. The centre of mass remains at rest throughout. The distance (in pm) between the electron and the positron in the excited state, according to the Bohr model, was ____. (Round off to the nearest integer.)<br>[Use: the de Broglie wavelength of an electron accelerated from rest through <i>V</i> volt is <span class=\"frac\"><span>1.227</span><span><span class=\"sqrt\"><i>V</i></span></span></span> nm]",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 6,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "The energy needed to remove the electron from He<sup>+</sup> in its ground state is 54.36 eV. On a certain scale, the energy of He<sup>+</sup> in its ground state is taken as zero. [Use: the de Broglie wavelength of an electron accelerated from rest through <i>V</i> volt is <span class=\"frac\"><span>1.227</span><span><span class=\"sqrt\"><i>V</i></span></span></span> nm.] The correct statement(s) is(are)",
+  "figures": [],
+  "options": {
+   "A": "An electron of energy +60.36 eV on this scale, very far from the nucleus, has a de Broglie wavelength of about 0.50 nm",
+   "B": "In the state of He<sup>+</sup> with energy +40.77 eV on this scale, the kinetic energy of the electron is 40.77 eV",
+   "C": "He<sup>+</sup> in the ground state can absorb a photon of energy 45.0 eV",
+   "D": "In the state of He<sup>+</sup> with energy +48.32 eV on this scale, the angular momentum of the electron in the Bohr model is <span class=\"frac\"><span>3<i>h</i></span><span>2π</span></span>"
+  }
+ },
+ {
+  "no": 7,
+  "type": "NUM",
+  "para_id": null,
+  "stem_html": "Consider the following simple model of a species with two electrons and nuclear charge <i>Ze</i>. The total energy of the species is the sum of the energies of its two electrons, and each of these is equal to the energy of a 1s electron in a one-electron species of nuclear charge (<i>Z</i> − σ)<i>e</i>. The value of σ is taken to be the same for He and Be<sup>2+</sup>. The ionization energy is the difference between the total energies of the species before and after the loss of an electron. The ionization energy of the H atom is 1.3120 MJ mol<sup>−1</sup>, and the first and second ionization energies of He are 2.3723 and 5.2504 MJ mol<sup>−1</sup>, respectively. According to this model, the third ionization energy (in MJ mol<sup>−1</sup>) of Be (<i>Z</i> = 4) is ____. (Round off to one decimal place.)",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 8,
+  "type": "INT",
+  "para_id": null,
+  "stem_html": "All the hydrogen atoms in a sample are in the same excited state. They return to the ground state through all possible transitions. Of all the lines emitted, the one with the longest wavelength is at 12368 nm. The series of lines of hydrogen that ends at the lower level of this transition converges to 3281.4 nm. The number of lines emitted by this sample that have wavelengths longer than 3281.4 nm is ____.",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 9,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "Three consecutive lines of a series in the emission spectrum of a one-electron ion X<sup><i>q</i>+</sup> are at 740747, 877924 and 925933 cm<sup>−1</sup>. The series and the levels from which these lines start are not known. For the hydrogen atom, Rydberg constant = 109737 cm<sup>−1</sup>. The correct statement(s) is(are)",
+  "figures": [],
+  "options": {
+   "A": "The three lines start from <i>n</i> = 3, 4 and 5",
+   "B": "<i>q</i> = 2",
+   "C": "X<sup><i>q</i>+</sup> also has a line at 185186 cm<sup>−1</sup>",
+   "D": "The series converges to about 987663 cm<sup>−1</sup>"
+  }
+ },
+ {
+  "no": 10,
+  "type": "NUM",
+  "para_id": null,
+  "stem_html": "The first line of the Lyman series of <sup>1</sup>H is at 8.23 × 10<sup>4</sup> cm<sup>−1</sup>, and that of <sup>2</sup>H is at a wavenumber higher by 22.4 cm<sup>−1</sup>. The energy levels of both atoms are given by <i>E</i> = −<i>C</i>/<i>n</i><sup>2</sup>, where <i>C</i> is slightly different for the two isotopes. The first line of the Balmer series of <sup>1</sup>H is at 656 nm. The first line of the Balmer series of <sup>2</sup>H is at a wavelength shorter than this by ____ nm. (Round off to two decimal places.)",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 11,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "The wavelengths of the Balmer series of the hydrogen atom are given by λ/nm = 364.56 × <span class=\"frac\"><span><i>n</i><sub>2</sub><sup>2</sup></span><span><i>n</i><sub>2</sub><sup>2</sup> − 4</span></span>. For a series of a one-electron ion that ends at the level <i>n</i><sub>1</sub>, the formula becomes λ/nm = <i>C</i> × <span class=\"frac\"><span><i>n</i><sub>2</sub><sup>2</sup></span><span><i>n</i><sub>2</sub><sup>2</sup> − <i>n</i><sub>1</sub><sup>2</sup></span></span>, where <i>C</i> is a constant. Neglect the motion of the nuclei. The correct statement(s) is(are)",
+  "figures": [],
+  "options": {
+   "A": "For He<sup>+</sup> and <i>n</i><sub>1</sub> = 4, <i>C</i> = 364.56",
+   "B": "For He<sup>+</sup> and <i>n</i><sub>1</sub> = 2, <i>C</i> = 182.28",
+   "C": "For Li<sup>2+</sup> and <i>n</i><sub>1</sub> = 6, <i>C</i> = 364.56",
+   "D": "Every line of the He<sup>+</sup> series with <i>n</i><sub>1</sub> = 4 has the same wavelength as some line of the Balmer series of the H atom"
+  }
+ },
+ {
+  "no": 12,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "An electron accelerated from rest through 150.6 V has a de Broglie wavelength of 0.100 nm. A photon with the same energy as this electron has a wavelength of 8.23 nm. The energies of both are now changed to a new value, again equal for the two. At this value the ratio <span class=\"frac\"><span>λ(photon)</span><span>λ(electron)</span></span> is half of its earlier value. Neglect relativistic effects. The correct statement(s) is(are)",
+  "figures": [],
+  "options": {
+   "A": "The new wavelength of the electron is 0.025 nm",
+   "B": "The new wavelength of the photon is 4.12 nm",
+   "C": "The new energy of the electron is 602.4 eV",
+   "D": "The momentum of the photon has become twice its earlier value"
+  }
+ },
+ {
+  "no": 13,
+  "type": "NUM",
+  "para_id": null,
+  "stem_html": "The figure shows the standing wave of the electron (solid line) in a Bohr orbit (dashed circle) of a one-electron ion. The de Broglie wavelength of the electron in this orbit is 415.5 pm. The ion then emits one photon, and the de Broglie wavelength of the electron becomes 166.2 pm. The energy (in eV) of the photon is ____. (Round off to one decimal place.)<br>[Use: radius of the first Bohr orbit of the H atom = 52.9 pm; π = 3.14; ground state energy of the H atom = −13.6 eV]",
+  "figures": [
+   "Atomic_Structure_JEE_Advanced_Q13_standing_wave.png"
+  ],
+  "options": null
+ },
+ {
+  "no": 14,
+  "type": "NUM",
+  "para_id": null,
+  "stem_html": "A hydrogen atom with a de Broglie wavelength of 0.500 nm moves towards a source of light of wavelength 600 nm. It absorbs 800 photons, one after another, all travelling exactly opposite to its motion. Assume that momentum is conserved in each absorption, and neglect the effect of any re-emission and any change in mass. The de Broglie wavelength (in nm) of the atom after this is ____. (Round off to two decimal places.)",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 15,
+  "type": "NUM",
+  "para_id": null,
+  "stem_html": "The speed of a proton is 4.5 × 10<sup>5</sup> m s<sup>−1</sup> and the uncertainty in its momentum is 0.010%. The uncertainty in its position has the minimum possible value, Δ<i>x</i>. An electron, accelerated from rest through <i>V</i> volt, also has an uncertainty Δ<i>x</i> in its position, and the minimum uncertainty in its momentum is 1.0% of its momentum. The value of <i>V</i> is ____. (Round off to the nearest integer.)<br>[Use: mass of electron = 9.11 × 10<sup>−31</sup> kg; mass of proton = 1836 × mass of electron; <i>e</i> = 1.602 × 10<sup>−19</sup> C. Neglect relativistic effects.]",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 16,
+  "type": "SCQ",
+  "para_id": null,
+  "stem_html": "The momentum of an electron moving at 995 km s<sup>−1</sup> is known to within 0.0010%, and the uncertainty in its position has the minimum possible value, Δ<i>x</i>. The kinetic energy of the electron is now made four times. The uncertainty in its position is still Δ<i>x</i>, and the uncertainty in its momentum is the minimum possible for this Δ<i>x</i>. The percentage uncertainty in its momentum and the ratio of Δ<i>x</i> to its de Broglie wavelength, respectively, are now",
+  "figures": [],
+  "options": {
+   "A": "0.00050% and 4.0 × 10<sup>3</sup>",
+   "B": "0.0020% and 1.6 × 10<sup>4</sup>",
+   "C": "0.00050% and 1.6 × 10<sup>4</sup>",
+   "D": "0.0020% and 4.0 × 10<sup>3</sup>"
+  }
+ },
+ {
+  "no": 17,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "An electron is confined to a region of length 100 pm along the <i>x</i> axis; take this length as the uncertainty Δ<i>x</i> in its position. Let Δ<i>p</i> be the minimum uncertainty in its momentum along <i>x</i>, and let <i>K</i> = <span class=\"frac\"><span>(Δ<i>p</i>)<sup>2</sup></span><span>2<i>m</i></span></span>, where <i>m</i> is the mass of the electron. For any other particle, <i>K</i> is defined in the same way with its own mass. [Use: <i>h</i> = 6.626 × 10<sup>−34</sup> J s; mass of electron = 9.11 × 10<sup>−31</sup> kg; 1 eV = 1.602 × 10<sup>−19</sup> J] The correct statement(s) is(are)",
+  "figures": [],
+  "options": {
+   "A": "<i>K</i> for the electron is about 0.95 eV",
+   "B": "For a proton confined to the same length, <i>K</i> is less than that for the electron",
+   "C": "<i>K</i> for the electron becomes 13.6 eV if the length is made about 26.5 pm",
+   "D": "An electron with momentum equal to Δ<i>p</i> has a de Broglie wavelength of about 1.26 × 10<sup>3</sup> pm"
+  }
+ },
+ {
+  "no": 18,
+  "type": "MATCH",
+  "para_id": null,
+  "stem_html": "List-I describes some states of one-electron species, where <i>E</i><sub>1</sub> is the ground state energy of the hydrogen atom. For each state, Δ is the angular momentum given by the Bohr model for the same <i>n</i>, minus the magnitude of the orbital angular momentum given by wave mechanics. List-II gives the values of Δ in units of <span class=\"frac\"><span><i>h</i></span><span>2π</span></span>. Match List-I with List-II.<br>The correct option is",
+  "figures": [],
+  "options": {
+   "A": "P → 5 ; Q → 4 ; R → 2 ; S → 1",
+   "B": "P → 2 ; Q → 1 ; R → 5 ; S → 4",
+   "C": "P → 5 ; Q → 1 ; R → 2 ; S → 4",
+   "D": "P → 2 ; Q → 4 ; R → 5 ; S → 1"
+  },
+  "list1": {
+   "P": "H, energy = <span class=\"frac\"><span><i>E</i><sub>1</sub></span><span>9</span></span>, no radial node",
+   "Q": "He<sup>+</sup>, energy = <span class=\"frac\"><span><i>E</i><sub>1</sub></span><span>4</span></span>, one radial node",
+   "R": "Li<sup>2+</sup>, energy = <i>E</i><sub>1</sub>, as many radial nodes as angular nodes",
+   "S": "Be<sup>3+</sup>, energy = <i>E</i><sub>1</sub>, twice as many radial nodes as angular nodes"
+  },
+  "list2": {
+   "1": "4 − <span class=\"sqrt\">2</span>",
+   "2": "3 − <span class=\"sqrt\">6</span>",
+   "3": "4 − 2<span class=\"sqrt\">3</span>",
+   "4": "4 − <span class=\"sqrt\">6</span>",
+   "5": "3 − <span class=\"sqrt\">2</span>"
+  }
+ },
+ {
+  "no": 19,
+  "type": "SCQ",
+  "para_id": null,
+  "stem_html": "In an imaginary universe, the magnetic quantum number <i>m</i> can have all integral values from 0 to ±(<i>l</i> + 1). Everything else about quantum numbers and the filling of orbitals is the same as in our universe. In that universe, the atomic number of the first element with a completely filled 2p subshell is <i>x</i>, and the number of unpaired electrons in an atom of atomic number 20 in its ground state is <i>y</i>. The values of <i>x</i> and <i>y</i>, respectively, are",
+  "figures": [],
+  "options": {
+   "A": "18 and 0",
+   "B": "18 and 2",
+   "C": "22 and 0",
+   "D": "22 and 2"
+  }
+ },
+ {
+  "no": 20,
+  "type": "INT",
+  "para_id": null,
+  "stem_html": "For an atom in its ground state, take all unpaired electrons to have the spin quantum number +<span class=\"frac\"><span>1</span><span>2</span></span>. An Mn atom (<i>Z</i> = 25) then has 15 electrons with spin quantum number +<span class=\"frac\"><span>1</span><span>2</span></span>. The number of elements with <i>Z</i> ≤ 36, including Mn, whose atoms have exactly 15 electrons with spin quantum number +<span class=\"frac\"><span>1</span><span>2</span></span> is ____.",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 21,
+  "type": "MATCH",
+  "para_id": null,
+  "stem_html": "The ground state energy of the H atom is −<i>A</i>. List-I gives an energy of a one-electron species of nuclear charge <i>Z</i> together with a condition. List-II gives the number of orbitals of that species that have this energy and also satisfy the condition. Match List-I with List-II.<br>The correct option is",
+  "figures": [],
+  "options": {
+   "A": "P → 5 ; Q → 4 ; R → 3 ; S → 2",
+   "B": "P → 2 ; Q → 4 ; R → 3 ; S → 5",
+   "C": "P → 5 ; Q → 3 ; R → 4 ; S → 2",
+   "D": "P → 2 ; Q → 3 ; R → 4 ; S → 5"
+  },
+  "list1": {
+   "P": "<i>Z</i> = 4, energy = −<span class=\"frac\"><span><i>A</i></span><span>4</span></span>; exactly two radial nodes",
+   "Q": "<i>Z</i> = 5, energy = −<i>A</i>; at least two radial nodes",
+   "R": "<i>Z</i> = 1, energy = −<span class=\"frac\"><span><i>A</i></span><span>9</span></span>; at least one angular node",
+   "S": "<i>Z</i> = 4, energy = −<span class=\"frac\"><span><i>A</i></span><span>4</span></span>; <i>m</i> = +2"
+  },
+  "list2": {
+   "1": "5",
+   "2": "6",
+   "3": "8",
+   "4": "9",
+   "5": "11"
+  }
+ },
+ {
+  "no": 22,
+  "type": "NUM",
+  "para_id": null,
+  "stem_html": "In the emission spectrum of the Li atom, the transitions 1s<sup>2</sup>3d<sup>1</sup> → 1s<sup>2</sup>2p<sup>1</sup>, 1s<sup>2</sup>4d<sup>1</sup> → 1s<sup>2</sup>2p<sup>1</sup> and 1s<sup>2</sup>2p<sup>1</sup> → 1s<sup>2</sup>2s<sup>1</sup> give lines at 610.36 nm, 460.29 nm and 670.78 nm, respectively. The energies of the <i>n</i>d electrons in Li are given by −<i>C</i>/<i>n</i><sup>2</sup>, where <i>C</i> is a constant and the energy of the electron at rest, far away from the ion, is zero. The energy of the 2s electron in Li is lower than −<i>C</i>/4 by ____ eV. (Round off to two decimal places.)<br>[Use: <i>hc</i> = 1240 eV nm]",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 23,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "For the carbon atom, the effective nuclear charges (in units of <i>e</i>) felt by the 2s and 2p electrons are 3.2166 and 3.1358, respectively. If hydrogen-like wave functions with these charges are used, the average distances from the nucleus are 99 pm and 84 pm, respectively. The correct statement(s) is(are)",
+  "figures": [],
+  "options": {
+   "A": "The energy difference between the 2s and 2p orbitals is larger in C<sup>5+</sup> than in the C atom",
+   "B": "In the C atom, the 2s orbital has a lower energy than the 2p orbitals although, in this treatment, a 2s electron is, on average, farther from the nucleus",
+   "C": "In C<sup>5+</sup>, an electron in the 2s orbital feels a greater nuclear charge than an electron in a 2p orbital",
+   "D": "In the C atom, a 2s electron is more likely than a 2p electron to be found very close to the nucleus"
+  }
+ },
+ {
+  "no": 24,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "The figure shows <span class=\"sqrt\">−<i>E</i>/eV</span> against atomic number <i>Z</i> for the 3s, 3d and 4s orbitals of neutral atoms, where <i>E</i> is the energy of the orbital. Both scales are logarithmic, and the values on the vertical axis increase downwards. The curves are marked P, Q and R, not necessarily in this order. The dotted lines are at <i>Z</i> = 19 and <i>Z</i> = 30. The correct statement(s) is(are)",
+  "figures": [
+   "Atomic_Structure_JEE_Advanced_Q24_orbital_energies.png"
+  ],
+  "options": {
+   "A": "The orbital of curve P has no radial node",
+   "B": "In the atom with <i>Z</i> = 19, the orbital of curve P has a lower energy than the orbital of curve Q",
+   "C": "In the atom with <i>Z</i> = 30, the orbital of curve P has a higher energy than the orbital of curve Q",
+   "D": "For the ion K<sup>18+</sup> (<i>Z</i> = 19), the value of <span class=\"sqrt\">−<i>E</i>/eV</span> is the same for the orbitals of P and R, and is larger than that for the orbital of Q"
+  }
+ },
+ {
+  "no": 25,
+  "type": "MSQ",
+  "para_id": "P2",
+  "para_text_html": "The table gives the values of the radial wave function <i>R</i> (in 10<sup>15</sup> m<sup>−3/2</sup>) of the hydrogen atom at different distances <i>r</i> from the nucleus for three orbitals X, Y and W. Each of them belongs to <i>n</i> = 1 or <i>n</i> = 2. A value of 0 at <i>r</i> = 0 for X is exact.<br><table><tr><th><i>r</i>/<i>a</i><sub>0</sub></th><th>X</th><th>Y</th><th>W</th></tr><tr><td>0</td><td>0</td><td>5.20</td><td>1.84</td></tr><tr><td>0.50</td><td>0.21</td><td>3.15</td><td>1.07</td></tr><tr><td>1.00</td><td>0.32</td><td>1.91</td><td>0.56</td></tr><tr><td>2.0</td><td>0.39</td><td>0.70</td><td>0</td></tr><tr><td>3.0</td><td>0.36</td><td>0.26</td><td>−0.21</td></tr><tr><td>4.0</td><td>0.29</td><td>0.095</td><td>−0.25</td></tr></table>For a one-electron species of nuclear charge <i>Z</i>, the radial wave function of the same orbital is given by <i>R</i><sub><i>Z</i></sub>(<i>r</i>) = <i>Z</i><sup>3/2</sup> <i>R</i><sub>H</sub>(<i>Z</i><i>r</i>), where <i>R</i><sub>H</sub> is the function for the hydrogen atom.",
+  "stem_html": "The correct statement(s) is(are)",
+  "figures": [],
+  "options": {
+   "A": "The energy of Li<sup>2+</sup> in state W is equal to that of the H atom in state Y",
+   "B": "For Y of the H atom, the electron is more likely to be found in a thin shell at <i>r</i> = <i>a</i><sub>0</sub> than in a shell of the same thickness at <i>r</i> = 0.50<i>a</i><sub>0</sub>, although its probability density is lower at <i>a</i><sub>0</sub>",
+   "C": "For X, the probability density at the nucleus is zero",
+   "D": "Within the rounding of the data, the probability density at the nucleus is the same for the H atom in state Y and He<sup>+</sup> in state W"
+  }
+ },
+ {
+  "no": 26,
+  "type": "NUM",
+  "para_id": "P2",
+  "stem_html": "For He<sup>+</sup> in the state W, the ratio of the probability of finding the electron in a thin spherical shell at <i>r</i> = 2.0<i>a</i><sub>0</sub> to that in a shell of the same thickness at <i>r</i> = 0.50<i>a</i><sub>0</sub> is ____. (Round off to one decimal place.)",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 27,
+  "type": "NUM",
+  "para_id": null,
+  "stem_html": "The figure shows the plot of <i>r</i><sup>2</sup><i>R</i><sup>2</sup> against <i>r</i> for the 2s orbital of a one-electron ion M<sup><i>q</i>+</sup>, where <i>R</i> is the radial wave function. The two maxima occur at the roots of <i>x</i><sup>2</sup> − 6<i>x</i> + 4 = 0, where <i>x</i> = <i>Z</i><i>r</i>/<i>a</i><sub>0</sub>. The energy (in eV) needed to remove the electron from this state is ____. (Round off to one decimal place.)<br>[Use: <i>a</i><sub>0</sub> = 52.9 pm; <span class=\"sqrt\">5</span> = 2.236; ground state energy of the H atom = −13.6 eV]",
+  "figures": [
+   "Atomic_Structure_JEE_Advanced_Q27_rdf_2s_ion.png"
+  ],
+  "options": null
+ },
+ {
+  "no": 28,
+  "type": "MATCH",
+  "para_id": null,
+  "stem_html": "Four plots (P), (Q), (R) and (S) of a quantity <i>y</i> against <i>r</i>/<i>a</i><sub>0</sub> for orbitals of the hydrogen atom are shown in the figure. <i>R</i> is the radial wave function: <i>R</i>(1s) ∝ e<sup>−<i>r</i>/<i>a</i><sub>0</sub></sup>, <i>R</i>(2p) ∝ <i>r</i>e<sup>−<i>r</i>/2<i>a</i><sub>0</sub></sup> and <i>R</i>(3d) ∝ <i>r</i><sup>2</sup>e<sup>−<i>r</i>/3<i>a</i><sub>0</sub></sup>. Match the plots in List-I with the quantity <i>y</i> in List-II.<br>[For <i>c</i> &gt; 0, <i>r</i><sup><i>k</i></sup>e<sup>−<i>cr</i></sup> has its maximum at <i>r</i> = <i>k</i>/<i>c</i>.]<br>The correct option is",
+  "figures": [
+   "Atomic_Structure_JEE_Advanced_Q28_four_plots.png"
+  ],
+  "options": {
+   "A": "P → 4 ; Q → 3 ; R → 2 ; S → 1",
+   "B": "P → 2 ; Q → 1 ; R → 4 ; S → 3",
+   "C": "P → 2 ; Q → 3 ; R → 4 ; S → 1",
+   "D": "P → 4 ; Q → 1 ; R → 2 ; S → 3"
+  },
+  "list1": {
+   "P": "Plot (P)",
+   "Q": "Plot (Q)",
+   "R": "Plot (R)",
+   "S": "Plot (S)"
+  },
+  "list2": {
+   "1": "<i>R</i> for 2p",
+   "2": "<i>R</i> for 3d",
+   "3": "<i>r</i><sup>2</sup><i>R</i><sup>2</sup> for 1s",
+   "4": "<i>r</i><sup>2</sup><i>R</i><sup>2</sup> for 2p",
+   "5": "<i>r</i><sup>2</sup><i>R</i><sup>2</sup> for 3d"
+  }
+ },
+ {
+  "no": 29,
+  "type": "INT",
+  "para_id": null,
+  "stem_html": "The radial wave function of the 4p orbital of a one-electron species of nuclear charge <i>Z</i> is <i>N</i>ρ(20 − 10ρ + ρ<sup>2</sup>)e<sup>−ρ/2</sup>, where ρ = <span class=\"frac\"><span><i>Z</i><i>r</i></span><span>2<i>a</i><sub>0</sub></span></span> and <i>N</i> is a positive constant. For a certain ion, the transition from <i>n</i> = 4 to <i>n</i> = 2 gives a line of the same wavelength as the line of the H atom for the transition from <i>n</i> = 2 to <i>n</i> = 1 (neglect the motion of the nuclei). The number of integral values of <i>r</i>/<i>a</i><sub>0</sub> at which the radial wave function of this ion is negative is ____.",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 30,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "With <i>x</i> = <i>Z</i><i>r</i>/<i>a</i><sub>0</sub>, the radial parts of the orbitals with <i>n</i> = 3 of one-electron species are<br>3s: <i>N</i><sub>1</sub>(27 − 18<i>x</i> + 2<i>x</i><sup>2</sup>)e<sup>−<i>x</i>/3</sup><br>3p: <i>N</i><sub>2</sub>(6<i>x</i> − <i>x</i><sup>2</sup>)e<sup>−<i>x</i>/3</sup><br>3d: <i>N</i><sub>3</sub><i>x</i><sup>2</sup>e<sup>−<i>x</i>/3</sup><br>where <i>N</i><sub>1</sub>, <i>N</i><sub>2</sub> and <i>N</i><sub>3</sub> are positive constants. For Li<sup>2+</sup>, the correct statement(s) is(are)",
+  "figures": [],
+  "options": {
+   "A": "The distance between the two spherical nodes of the 3s orbital is <span class=\"sqrt\">3</span><i>a</i><sub>0</sub>",
+   "B": "The total number of nodes is greater for the 3s orbital than for a 3d orbital",
+   "C": "The spherical node of a 3p orbital lies between the two spherical nodes of the 3s orbital",
+   "D": "The 3s wave function at <i>r</i> = 2<i>a</i><sub>0</sub> has a sign opposite to that at the nucleus"
+  }
+ },
+ {
+  "no": 31,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "The figure shows curves of equal electron density in the <i>xz</i> plane for the 3p<sub><i>z</i></sub> orbital of a one-electron ion M<sup><i>q</i>+</sup>. The dashed circle, of radius 52.9 pm, shows the spherical (radial) node. Points 1, 2, 3 and 4 are on the <i>z</i> axis. The radial part of the orbital is proportional to ρ(6 − ρ)e<sup>−ρ/3</sup>, where ρ = <i>Z</i><i>r</i>/<i>a</i><sub>0</sub> and <i>a</i><sub>0</sub> = 52.9 pm. The correct statement(s) is(are)",
+  "figures": [
+   "Atomic_Structure_JEE_Advanced_Q31_contour_3pz.png"
+  ],
+  "options": {
+   "A": "<i>q</i> = 6",
+   "B": "The wave function has the same sign at points 1 and 4",
+   "C": "The electron density is positive at point 1 and negative at point 2",
+   "D": "On moving along the <i>z</i> axis from one end to the other, the wave function changes sign only once"
+  }
+ },
+ {
+  "no": 32,
+  "type": "SCQ",
+  "para_id": null,
+  "stem_html": "The angular part of a 3d<sub><i>z</i><sup>2</sup></sub> orbital is proportional to (3 cos<sup>2</sup>θ − 1), where θ is the angle with the <i>z</i> axis. The radial part of a 3p orbital of a one-electron species of nuclear charge <i>Z</i> is proportional to <i>x</i>(6 − <i>x</i>)e<sup>−<i>x</i>/3</sup>, where <i>x</i> = <i>Z</i><i>r</i>/<i>a</i><sub>0</sub>. For He<sup>+</sup>, apart from the nucleus, all the points at which the electron densities of both the 3p<sub><i>z</i></sub> and the 3d<sub><i>z</i><sup>2</sup></sub> orbitals are zero lie on two circles. The radius of each circle is",
+  "figures": [],
+  "options": {
+   "A": "<span class=\"sqrt\">3</span><i>a</i><sub>0</sub>",
+   "B": "3<i>a</i><sub>0</sub>",
+   "C": "<span class=\"sqrt\">6</span><i>a</i><sub>0</sub>",
+   "D": "2<span class=\"sqrt\">6</span><i>a</i><sub>0</sub>"
+  }
+ },
+ {
+  "no": 33,
+  "type": "SCQ",
+  "para_id": null,
+  "stem_html": "For the 2p<sub><i>z</i></sub> orbital of a one-electron ion X<sup><i>q</i>+</sup>, ψ ∝ <i>r</i> cosθ e<sup>−<i>Z</i><i>r</i>/2<i>a</i><sub>0</sub></sup>, where θ is the angle with the <i>z</i> axis and <i>a</i><sub>0</sub> = 52.9 pm. The energy needed to remove the electron from this orbital is four times the ionization energy of the H atom. The probability density is maximum at two points on the <i>z</i> axis, and <i>D</i> is the ratio of its value at one of these points to that at a point at the same distance from the nucleus with θ = 60°. [For <i>c</i> &gt; 0, <i>r</i><sup><i>k</i></sup>e<sup>−<i>cr</i></sup> has its maximum at <i>r</i> = <i>k</i>/<i>c</i>.] The value of <i>q</i>, the most probable distance of the electron from the nucleus, and the value of <i>D</i>, respectively, are",
+  "figures": [],
+  "options": {
+   "A": "3, 52.9 pm and 4",
+   "B": "3, 26.45 pm and 2",
+   "C": "1, 52.9 pm and 2",
+   "D": "1, 26.45 pm and 4"
+  }
+ },
+ {
+  "no": 34,
+  "type": "MATCH",
+  "para_id": null,
+  "stem_html": "Consider the nine orbitals with <i>n</i> = 3 of the hydrogen atom: 3s, 3p<sub><i>x</i></sub>, 3p<sub><i>y</i></sub>, 3p<sub><i>z</i></sub>, 3d<sub><i>xy</i></sub>, 3d<sub><i>yz</i></sub>, 3d<sub><i>xz</i></sub>, 3d<sub><i>x</i><sup>2</sup>−<i>y</i><sup>2</sup></sub> and 3d<sub><i>z</i><sup>2</sup></sub>. List-I gives some conditions and List-II gives numbers of orbitals. Match each condition in List-I with the number of these orbitals that satisfy it.<br>The correct option is",
+  "figures": [],
+  "options": {
+   "A": "P → 2 ; Q → 4 ; R → 1 ; S → 3",
+   "B": "P → 2 ; Q → 3 ; R → 1 ; S → 4",
+   "C": "P → 1 ; Q → 4 ; R → 2 ; S → 3",
+   "D": "P → 1 ; Q → 3 ; R → 2 ; S → 4"
+  },
+  "list1": {
+   "P": "Electron density is zero everywhere in the <i>xy</i> plane",
+   "Q": "Electron density is zero everywhere on the <i>z</i> axis",
+   "R": "The orbital has electron density along the <i>x</i> axis",
+   "S": "The orbital has at least one nodal plane"
+  },
+  "list2": {
+   "1": "3",
+   "2": "4",
+   "3": "6",
+   "4": "7",
+   "5": "8"
+  }
+ },
+ {
+  "no": 35,
+  "type": "SCQ",
+  "para_id": null,
+  "stem_html": "The INCORRECT statement about the orbitals of the hydrogen atom is",
+  "figures": [],
+  "options": {
+   "A": "At the same distance from the nucleus, the electron density of a 3d<sub><i>z</i><sup>2</sup></sub> orbital on the <i>z</i> axis is four times that on the <i>x</i> axis",
+   "B": "The sum of the electron densities of the 2p<sub><i>x</i></sub>, 2p<sub><i>y</i></sub> and 2p<sub><i>z</i></sub> orbitals is the same at all points at the same distance from the nucleus",
+   "C": "A 2p<sub><i>x</i></sub> orbital and a 3d<sub><i>xz</i></sub> orbital have a common nodal plane",
+   "D": "A 3d<sub><i>xy</i></sub> orbital and a 3d<sub><i>x</i><sup>2</sup>−<i>y</i><sup>2</sup></sub> orbital have a common nodal plane"
+  }
+ },
+ {
+  "no": 36,
+  "type": "INT",
+  "para_id": "P3",
+  "para_text_html": "In a hypothetical system, shells, subshells and orbitals exist as in our system, and the Pauli exclusion principle and Hund’s rule are obeyed. However, the order of energy of the subshells of an atom or ion is decided by (<i>n</i> − <i>l</i>) in place of (<i>n</i> + <i>l</i>): a subshell with a lower value of (<i>n</i> − <i>l</i>) has lower energy, and for equal values of (<i>n</i> − <i>l</i>), the subshell with the higher value of <i>n</i> has higher energy.",
+  "stem_html": "Consider the elements with <i>Z</i> = 1 to 18 in this system. The number of these elements for which the ion M<sup>+</sup> has more unpaired electrons than the atom M, both in their ground states, is ____.",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 37,
+  "type": "MSQ",
+  "para_id": "P3",
+  "stem_html": "The correct statement(s) about this system is(are)",
+  "figures": [],
+  "options": {
+   "A": "Among the subshells with <i>n</i> ≤ 3, 3s has the highest energy",
+   "B": "In the atom with <i>Z</i> = 10, all the occupied subshells are completely filled",
+   "C": "The atom with <i>Z</i> = 11 has three unpaired electrons",
+   "D": "In the atom with <i>Z</i> = 19, the last electron enters a 4f orbital"
+  }
+ },
+ {
+  "no": 38,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "For each of the ions Ti<sup>3+</sup>, V<sup>2+</sup>, Mn<sup>2+</sup> and Cu<sup>2+</sup>, consider the neutral atom that has the same number of electrons as the ion. All species are in their ground states. The correct statement(s) is(are)<br>[Atomic numbers: Ti = 22, V = 23, Mn = 25, Cu = 29]",
+  "figures": [],
+  "options": {
+   "A": "Only one of the four ions has the same number of unpaired electrons as the atom",
+   "B": "Mn<sup>2+</sup> has two unpaired electrons more than the atom",
+   "C": "Both V<sup>2+</sup> and Cu<sup>2+</sup> have more unpaired electrons than the respective atoms",
+   "D": "None of the four ions has the same electronic configuration as the atom"
+  }
+ },
+ {
+  "no": 39,
+  "type": "INT",
+  "para_id": null,
+  "stem_html": "Suppose that electrons were filled in atoms strictly in the order 1s, 2s, 2p, 3s, 3p, 3d, 4s, with no exceptions, that Hund’s rule were obeyed, and that atoms lost electrons first from the subshell filled last. Consider the ten elements from Sc (<i>Z</i> = 21) to Zn (<i>Z</i> = 30).<br><i>x</i> = number of these elements whose atoms would have the same number of unpaired electrons as they actually have<br><i>y</i> = number of these elements whose M<sup>2+</sup> ions would have the same number of unpaired electrons as they actually have<br>All species are in their ground states. The value of (<i>x</i> + <i>y</i>) is ____.",
+  "figures": [],
+  "options": null
+ },
+ {
+  "no": 40,
+  "type": "MSQ",
+  "para_id": null,
+  "stem_html": "For Cr, compare the configurations 3d<sup>4</sup>4s<sup>2</sup> and 3d<sup>5</sup>4s<sup>1</sup>; for Cu, compare 3d<sup>9</sup>4s<sup>2</sup> and 3d<sup>10</sup>4s<sup>1</sup>. In each configuration the electrons have the maximum possible number of parallel spins. Let <i>P</i> be the number of pairs of electrons with parallel spins, counting the 3d and 4s electrons together, and <i>P</i><sub>d</sub> the number of such pairs counting only the 3d electrons. The correct statement(s) about the change from the first to the second configuration is(are)",
+  "figures": [],
+  "options": {
+   "A": "For Cr, <i>P</i> increases by 4",
+   "B": "For Cu, <i>P</i> does not change",
+   "C": "<i>P</i><sub>d</sub> increases by the same number for Cr and Cu",
+   "D": "The number of doubly occupied orbitals decreases by one for both Cr and Cu"
+  }
+ },
+ {
+  "no": 41,
+  "type": "MATCH",
+  "para_id": null,
+  "stem_html": "In a hypothetical system, an electron can have three values of the spin quantum number: +<span class=\"frac\"><span>1</span><span>2</span></span>, −<span class=\"frac\"><span>1</span><span>2</span></span> and 0. The Pauli exclusion principle, the (<i>n</i> + <i>l</i>) rule and the allowed values of <i>n</i>, <i>l</i> and <i>m</i> are the same as in our system. When a subshell is filled, no orbital receives a second electron until every orbital of the subshell has one, and none receives a third until every orbital has two. List-I gives some quantities for the atom with <i>Z</i> = 22 in its ground state in this system. Match them with the numbers in List-II.<br>The correct option is",
+  "figures": [],
+  "options": {
+   "A": "P → 4 ; Q → 1 ; R → 3 ; S → 2",
+   "B": "P → 4 ; Q → 2 ; R → 3 ; S → 1",
+   "C": "P → 5 ; Q → 2 ; R → 3 ; S → 1",
+   "D": "P → 3 ; Q → 1 ; R → 4 ; S → 2"
+  },
+  "list1": {
+   "P": "Number of electrons with <i>l</i> = 1",
+   "Q": "Number of completely filled orbitals",
+   "R": "Number of electrons with <i>l</i> = 0",
+   "S": "Number of orbitals containing only one electron"
+  },
+  "list2": {
+   "1": "2",
+   "2": "6",
+   "3": "9",
+   "4": "13",
+   "5": "12"
+  }
+ },
+ {
+  "no": 42,
+  "type": "SCQ",
+  "para_id": null,
+  "stem_html": "An arrangement of electrons in a subshell is described by stating which orbitals are occupied and the spin (↑ or ↓) of the electron(s) in each. Arrangements that differ in the orbitals occupied or in any of the spins are counted as different. Let <i>w</i> be the number of arrangements that obey both the Pauli exclusion principle and Hund’s rule. For example, <i>w</i> = 6 for one electron in a 2p subshell.<br>M is an element with <i>Z</i> from 21 to 30. For the 3d electrons of the gaseous ions in their ground states, <i>w</i> = 10 for M<sup>2+</sup> and <i>w</i> = 20 for M<sup>3+</sup>. M<sup>3+</sup> has fewer unpaired electrons than M<sup>2+</sup>. The number of unpaired electrons in an atom of M in its ground state is",
+  "figures": [],
+  "options": {
+   "A": "6",
+   "B": "5",
+   "C": "4",
+   "D": "1"
+  }
+ }
+]

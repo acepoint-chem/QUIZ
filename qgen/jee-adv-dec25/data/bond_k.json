@@ -1,0 +1,2868 @@
+[
+ {
+  "id": 1,
+  "draft_id": 1,
+  "answer": "A, C",
+  "solution_html": "<p>With y as the axis, look at how each orbital changes sign on reflection through the planes that contain the y-axis (xy and yz). Net overlap needs both orbitals to behave in the same way.</p><p>p<sub>y</sub> is the head-on (σ) p orbital; p<sub>x</sub> and p<sub>z</sub> are the sideways (π) ones. d<sub>xy</sub> matches p<sub>x</sub>, and d<sub>yz</sub> matches p<sub>z</sub>. d<sub>xz</sub> lies face-on to the axis, so two of them overlap through all four lobes (δ).</p><p><b>Options</b></p><ul><li>(A) Correct. Both orbitals change sign across the yz-plane, which contains the axis, and both lie in the xy-plane: sideways overlap, π bond.</li><li>(B) Wrong. All four lobes face each other and two nodal planes contain the y-axis: this is a δ bond. It would be π only if x or z were the axis.</li><li>(C) Correct. p<sub>x</sub> changes sign across the yz-plane but d<sub>yz</sub> does not, so positive and negative overlaps cancel.</li><li>(D) Wrong. p<sub>z</sub> is perpendicular to the y-axis, so the overlap is sideways (π).</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "142",
+    "pdf_page": 174,
+    "section_or_exercise": "Ch. 3 Single 33",
+    "package_item": "B1-02",
+    "what_was_used": "orbital pairs classified as σ, π, δ or no bond; axis changed from x to y"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "90",
+    "pdf_page": 122,
+    "section_or_exercise": "§3.10 Fig. 3.41",
+    "package_item": "B1-05",
+    "what_was_used": "p–d and s–p combinations with zero net overlap"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "81",
+    "pdf_page": 113,
+    "section_or_exercise": "§3.8 Figs 3.22–3.23",
+    "package_item": "B1-03",
+    "what_was_used": "pπ–dπ and four-lobe d–d overlap"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "119",
+    "pdf_page": 20,
+    "section_or_exercise": "§4.5.3 Fig. 4.9",
+    "package_item": "B1-04",
+    "what_was_used": "positive, negative and zero overlap"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2022-P1-Q9",
+  "confusion_points": [
+   "BOND-16: 2022-P1-Q9-C3 (2022)"
+  ],
+  "concepts": [
+   "orbital symmetry about a chosen axis",
+   "σ, π and δ overlap",
+   "zero overlap"
+  ],
+  "trap_pattern": "geometry/hybridisation misassigned",
+  "tempting_wrong_answer": "Using the usual z-axis picture: B and D (d<sub>xz</sub> pair taken as π, p<sub>z</sub> pair as σ)",
+  "topic_id": "B1",
+  "topic_name": "Orbital overlap, sigma/pi bonds and bond strength"
+ },
+ {
+  "id": 2,
+  "draft_id": 3,
+  "answer": "B, D",
+  "solution_html": "<p>Test every statement against the numbers, then pick the false ones.</p><p>Contribution of the first π bond = 598 − 346 = 252 kJ mol<sup>−1</sup>; of the second = 813 − 598 = 215 kJ mol<sup>−1</sup>.</p><p>Mean of Cl–Cl and F–F = (240 + 155)/2 = 197.5 kJ mol<sup>−1</sup>, well below 255.</p><p><b>Options</b></p><ul><li>(A) True statement (215 &lt; 252), so it is not an answer.</li><li>(B) False statement. The order is Cl–Cl &gt; Br–Br &gt; F–F &gt; I–I; F–F is the shortest but is weakened by lone pair–lone pair repulsion.</li><li>(C) True statement: 255 is much larger than the mean 197.5.</li><li>(D) False statement. The first half is right only at equal distance; the actual H–H bond (432) is far stronger than F–F (155).</li></ul>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "A-33",
+    "pdf_page": 992,
+    "section_or_exercise": "Table E.1 (halogens)",
+    "package_item": "B1-10",
+    "what_was_used": "F–F, Cl–Cl, Br–Br bond energies and lengths"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "A-32",
+    "pdf_page": 991,
+    "section_or_exercise": "Table E.1 (I–I)",
+    "package_item": "B1-10",
+    "what_was_used": "I–I bond energy"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "194",
+    "pdf_page": 211,
+    "section_or_exercise": "Eqs 5.79–5.81",
+    "package_item": "B1-11",
+    "what_was_used": "Cl–F 255 kJ/mol against the covalent mean"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "80",
+    "pdf_page": 112,
+    "section_or_exercise": "§3.8 Figs 3.20–3.21",
+    "package_item": "B1-01",
+    "what_was_used": "s–s < s–p < p–p at the same distance"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "89",
+    "pdf_page": 121,
+    "section_or_exercise": "§3.10",
+    "package_item": "B1-08",
+    "what_was_used": "C–C 346, C=C 598, C≡C 813 kJ/mol"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "166",
+    "pdf_page": 183,
+    "section_or_exercise": "Table 5.5",
+    "package_item": "B10-02",
+    "what_was_used": "H–H 432 kJ/mol"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 3,
+  "benchmark_pyq": "2025-P1-Q5",
+  "confusion_points": [
+   "PBLK-03: 2018-P1-Q3-C1 (2018)",
+   "ATOM-19: 2025-P1-Q5-C1 (2025)"
+  ],
+  "concepts": [
+   "overlap and distance",
+   "π increments",
+   "ionic contribution to bond energy"
+  ],
+  "trap_pattern": "wording / negation trap",
+  "tempting_wrong_answer": "A, C (choosing the correct statements), or missing D because its first half is true",
+  "topic_id": "B1",
+  "topic_name": "Orbital overlap, sigma/pi bonds and bond strength"
+ },
+ {
+  "id": 3,
+  "draft_id": 7,
+  "answer": "A, C, D",
+  "solution_html": "<p>Draw each structure, check the total number of valence electrons, then assign formal charges.</p><p>HCN and HNC: 10 valence electrons. N<sub>3</sub><sup>−</sup>: 16 valence electrons, formal charges must add up to −1. CO: 10 valence electrons. N–O–N: 16 valence electrons.</p><p><b>Options</b></p><ul><li>(A) Correct. Each has 2 σ bonds, 2 π bonds and 1 lone pair. In HCN all charges are zero; in HNC, N is +1 and C is −1.</li><li>(B) Wrong. In C≡O with one lone pair on each atom, C = 4 − 2 − 3 = −1 and O = 6 − 2 − 3 = +1.</li><li>(C) Correct. N=N=N gives −1, +1, −1 and N–N≡N gives −2, +1, 0. Both add up to −1.</li><li>(D) Correct. O with four bonds and no lone pair: 6 − 0 − 4 = +2, on the most electronegative atom; each N is −1.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "151",
+    "pdf_page": 183,
+    "section_or_exercise": "Ch. 3 Passage 21, Q51–52",
+    "package_item": "B2-11",
+    "what_was_used": "HCN and HNC have equal numbers of σ bonds, π bonds and lone pairs"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "146",
+    "pdf_page": 178,
+    "section_or_exercise": "Ch. 3 Multiple 36",
+    "package_item": "B2-10",
+    "what_was_used": "azide formal-charge sets"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "104",
+    "pdf_page": 5,
+    "section_or_exercise": "Problem 4.1",
+    "package_item": "B2-17",
+    "what_was_used": "CO structure"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "148",
+    "pdf_page": 165,
+    "section_or_exercise": "Formal Charge (CO)",
+    "package_item": "B2-17",
+    "what_was_used": "C −1, O +1"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "200",
+    "pdf_page": 217,
+    "section_or_exercise": "Problem 5.10",
+    "package_item": "B2-09",
+    "what_was_used": "NON compared with NNO"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2024-P1-Q7",
+  "confusion_points": [
+   "PBLK-24: 2015-P1-Q23-C2 (2015)",
+   "BOND-23: 2024-P1-Q7-C3 (2024)"
+  ],
+  "concepts": [
+   "formal charge",
+   "isomers",
+   "isoelectronic species",
+   "sum-to-charge check"
+  ],
+  "trap_pattern": "partially correct option bait",
+  "tempting_wrong_answer": "Including B because oxygen is the more electronegative atom; leaving out C because −2 looks impossible",
+  "topic_id": "B2",
+  "topic_name": "Lewis structures, octet rule and exceptions, resonance and formal charge"
+ },
+ {
+  "id": 4,
+  "draft_id": 11,
+  "answer": "A, B, D",
+  "solution_html": "<p>Work out σ bonds and lone pairs on the central atom, with the charge included.</p><table><tr><th>Species</th><th>σ bonds</th><th>Lone pairs</th><th>Hybridisation</th><th>Shape</th></tr><tr><td>NO<sub>2</sub><sup>−</sup></td><td>2</td><td>1</td><td>sp<sup>2</sup></td><td>bent</td></tr><tr><td>ClO<sub>2</sub><sup>−</sup></td><td>2</td><td>2</td><td>sp<sup>3</sup></td><td>bent</td></tr><tr><td>SnCl<sub>2</sub></td><td>2</td><td>1</td><td>sp<sup>2</sup></td><td>bent</td></tr><tr><td>ICl<sub>2</sub><sup>+</sup></td><td>2</td><td>2</td><td>sp<sup>3</sup></td><td>bent</td></tr><tr><td>ICl<sub>2</sub><sup>−</sup></td><td>2</td><td>3</td><td>sp<sup>3</sup>d</td><td>linear</td></tr><tr><td>BeCl<sub>2</sub>(g)</td><td>2</td><td>0</td><td>sp</td><td>linear</td></tr></table><p><b>Options</b></p><ul><li>(A) Correct: both bent; sp<sup>2</sup> with one lone pair, sp<sup>3</sup> with two.</li><li>(B) Correct: both bent; sp<sup>2</sup> with one lone pair, sp<sup>3</sup> with two.</li><li>(C) Different shapes: bent and linear.</li><li>(D) Correct: both linear; sp with no lone pair, sp<sup>3</sup>d with three.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "143",
+    "pdf_page": 175,
+    "section_or_exercise": "Ch. 3 Single 49",
+    "package_item": "B3-12",
+    "what_was_used": "NO2− and ClO2−: same shape, different hybridisation"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "146",
+    "pdf_page": 178,
+    "section_or_exercise": "Ch. 3 Multiple 29",
+    "package_item": "B3-12",
+    "what_was_used": "SnCl2 and BeCl2 as pair members"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "246",
+    "pdf_page": 263,
+    "section_or_exercise": "Problem 6.2",
+    "package_item": "B5-03",
+    "what_was_used": "ICl2+"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "209",
+    "pdf_page": 226,
+    "section_or_exercise": "Dichloroiodate(I)",
+    "package_item": "B5-04",
+    "what_was_used": "ICl2− electron count"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 3,
+  "benchmark_pyq": "2015-P1-Q25",
+  "confusion_points": [
+   "BOND-01: 2015-P1-Q25-C1 (2015)",
+   "BOND-02: 2015-P1-Q25-C2 (2015)",
+   "BOND-03: 2023-P2-Q9-C1 (2023)"
+  ],
+  "concepts": [
+   "steric number with charge",
+   "shape against hybridisation",
+   "two conditions together"
+  ],
+  "trap_pattern": "familiar-looking but different substrate",
+  "tempting_wrong_answer": "Including C by treating ICl<sub>2</sub><sup>+</sup> like the familiar linear ICl<sub>2</sub><sup>−</sup>, or rejecting D because both are linear",
+  "topic_id": "B3",
+  "topic_name": "Hybridisation of main-group atoms; hybridisation versus shape"
+ },
+ {
+  "id": 5,
+  "draft_id": 12,
+  "answer": "C, D",
+  "solution_html": "<p>•CH<sub>3</sub> is planar (sp<sup>2</sup>) with the single electron in a pure p orbital. In •CF<sub>3</sub> the very electronegative F atoms take orbitals rich in p-character from carbon, so s-character collects in the orbital of the single electron and the radical is pyramidal.</p><p>N(SiH<sub>3</sub>)<sub>3</sub> has a planar NSi<sub>3</sub> skeleton: N is sp<sup>2</sup> and its lone pair is in a p orbital. N(CH<sub>3</sub>)<sub>3</sub> is pyramidal: the lone pair is in an sp<sup>3</sup> type hybrid.</p><p><b>Options</b></p><ul><li>(A) Wrong. CH<sub>3</sub><sup>+</sup> and •CH<sub>3</sub> are both planar with 120°; only CH<sub>3</sub><sup>−</sup> is smaller. The order is CH<sub>3</sub><sup>+</sup> = •CH<sub>3</sub> &gt; CH<sub>3</sub><sup>−</sup>.</li><li>(B) Wrong. The planar skeleton is found in N(SiH<sub>3</sub>)<sub>3</sub>; P(SiH<sub>3</sub>)<sub>3</sub> is pyramidal.</li><li>(C) Correct, as explained above.</li><li>(D) Correct: a p orbital in the planar molecule, against an sp<sup>3</sup> type hybrid in the pyramidal one.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "150",
+    "pdf_page": 182,
+    "section_or_exercise": "Ch. 3 Passage 16, Q37–39",
+    "package_item": "B3-09",
+    "what_was_used": "CH3+, •CH3 and CH3− angles"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "247",
+    "pdf_page": 264,
+    "section_or_exercise": "Problem 6.8",
+    "package_item": "B3-10",
+    "what_was_used": "•CH3 and •CF3: one planar, one pyramidal"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "143",
+    "pdf_page": 175,
+    "section_or_exercise": "Ch. 3 Single 38",
+    "package_item": "B3-10",
+    "what_was_used": "•CHF2 is not planar"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "76",
+    "pdf_page": 108,
+    "section_or_exercise": "Back bonding with N as donor",
+    "package_item": "B3-11",
+    "what_was_used": "N(CH3)3 pyramidal, N(SiH3)3 planar"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "77",
+    "pdf_page": 109,
+    "section_or_exercise": "Back bonding (P(SiH3)3)",
+    "package_item": "B3-11",
+    "what_was_used": "P(SiH3)3 pyramidal"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2023-P2-Q9",
+  "confusion_points": [
+   "BOND-34: 2026-P2-Q2-C1 (2026)",
+   "PBLK-06: 2024-P1-Q15-C1 (2024)"
+  ],
+  "concepts": [
+   "single electron against lone pair",
+   "Bent's rule",
+   "hybridisation of a lone-pair orbital"
+  ],
+  "trap_pattern": "exception to general rule",
+  "tempting_wrong_answer": "A: assuming that adding one electron to CH<sub>3</sub><sup>+</sup> must already reduce the angle",
+  "topic_id": "B3",
+  "topic_name": "Hybridisation of main-group atoms; hybridisation versus shape"
+ },
+ {
+  "id": 6,
+  "draft_id": 15,
+  "answer": "B, C",
+  "solution_html": "<p>Get the oxidation state, then the d-electron count, then the hybridisation: sp<sup>3</sup> (tetrahedral) or dsp<sup>2</sup> (square planar).</p><p>Spin-only moment 1.73 BM means one unpaired electron; 3.87 BM means three.</p><p><b>Options</b></p><ul><li>(A) Wrong. Copper is Cu(I), d<sup>10</sup>: no unpaired electron, sp<sup>3</sup>, tetrahedral.</li><li>(B) Correct. d<sup>7</sup> with one unpaired electron leaves one 3d orbital free: dsp<sup>2</sup>. A tetrahedral Co(II) complex has three unpaired electrons (3.87 BM).</li><li>(C) Correct. Both are sp<sup>3</sup>, tetrahedral; Mn(II) d<sup>5</sup> has 5 unpaired electrons and Ni(II) d<sup>8</sup> has 2.</li><li>(D) Wrong. Pt(II) is 5d<sup>8</sup>; it is square planar with all electrons paired even with Cl<sup>−</sup>.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "195",
+    "pdf_page": 227,
+    "section_or_exercise": "§5.14 Fig. 5.24",
+    "package_item": "B4-07",
+    "what_was_used": "Co(II): tetrahedral 3.87 BM, square planar 1.73 BM"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "209",
+    "pdf_page": 241,
+    "section_or_exercise": "Ch. 5 Multiple 3",
+    "package_item": "B4-06",
+    "what_was_used": "[Cu(CN)4]3− and [MnBr4]2−"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "207",
+    "pdf_page": 239,
+    "section_or_exercise": "Ch. 5 Single 11",
+    "package_item": "B4-03",
+    "what_was_used": "[PtCl4]2− and [NiCl4]2− geometry with magnetism"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "192",
+    "pdf_page": 224,
+    "section_or_exercise": "§5.12",
+    "package_item": "B4-01",
+    "what_was_used": "all Pt(II) complexes square planar"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2024-P2-Q12",
+  "confusion_points": [
+   "BOND-04: 2024-P2-Q12-C2 (2024)",
+   "BOND-05: 2024-P2-Q12-C1 (2024)",
+   "COORD-03: 2018-P2-Q15-C2 (2018)"
+  ],
+  "concepts": [
+   "magnetic moment to geometry",
+   "d-electron count",
+   "valence bond hybridisation"
+  ],
+  "trap_pattern": "ligand field strength misjudged",
+  "tempting_wrong_answer": "A: taking Cu as Cu<sup>2+</sup> because CN<sup>−</sup> is strong field; D: taking Cl<sup>−</sup> as weak field, so two unpaired electrons as in [NiCl<sub>4</sub>]<sup>2−</sup>",
+  "topic_id": "B4",
+  "topic_name": "Four-coordinate species: tetrahedral versus square planar"
+ },
+ {
+  "id": 7,
+  "draft_id": 19,
+  "answer": "A, D",
+  "solution_html": "<p>For each species find the lone pairs on the central atom, with the charge included, and then place them.</p><p>SF<sub>4</sub> and OSF<sub>4</sub> are based on the trigonal bipyramid: a lone pair or a doubly bonded atom takes an equatorial place, where it has only two neighbours at 90°.</p><p><b>Options</b></p><ul><li>(A) Correct: 0, 1 and 2 lone pairs give trigonal planar, pyramidal and T-shaped.</li><li>(B) Wrong. BO<sub>3</sub><sup>3−</sup> is planar; SO<sub>3</sub><sup>2−</sup> and SnCl<sub>3</sub><sup>−</sup> have a lone pair and are pyramidal.</li><li>(C) Wrong. In ClO<sub>2</sub><sup>+</sup>, chlorine has 7 − 1 = 6 electrons; two Cl=O bonds use 4 and one lone pair is left, so the ion is bent.</li><li>(D) Correct: both are equatorial.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "150",
+    "pdf_page": 182,
+    "section_or_exercise": "Ch. 3 Passage 20, Q48",
+    "package_item": "B5-07",
+    "what_was_used": "XeF3+, SF3+ and CF3+ shapes"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "141",
+    "pdf_page": 173,
+    "section_or_exercise": "Ch. 3 Single 3",
+    "package_item": "B5-09",
+    "what_was_used": "cation of solid Cl2O6"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "539",
+    "pdf_page": 571,
+    "section_or_exercise": "Group 17 Multiple 4",
+    "package_item": "B5-09",
+    "what_was_used": "ion pair in solid Cl2O6"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "212",
+    "pdf_page": 229,
+    "section_or_exercise": "Fig. 6.11",
+    "package_item": "B5-11",
+    "what_was_used": "double bond and lone pair equatorial in OSF4 and SF4"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "143",
+    "pdf_page": 175,
+    "section_or_exercise": "Ch. 3 Single 54",
+    "package_item": "B5-08",
+    "what_was_used": "BO3 3− and SO3 2− are not isostructural"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "70",
+    "pdf_page": 102,
+    "section_or_exercise": "sp3 list",
+    "package_item": "B5-08",
+    "what_was_used": "SnCl3− and SO3 2− pyramidal"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 3,
+  "benchmark_pyq": "2026-P1-Q14",
+  "confusion_points": [
+   "BOND-33: 2026-P1-Q14-C1 (2026)",
+   "BOND-30: 2026-P1-Q14-C2 (2026)"
+  ],
+  "concepts": [
+   "ions with the same formula type",
+   "charge in the electron count",
+   "sites in a trigonal bipyramid"
+  ],
+  "trap_pattern": "familiar-looking but different substrate",
+  "tempting_wrong_answer": "C: treating ClO<sub>2</sub><sup>+</sup> like the linear ion NO<sub>2</sub><sup>+</sup>; B: calling all three AO<sub>3</sub> or AX<sub>3</sub> ions planar or pyramidal alike",
+  "topic_id": "B5",
+  "topic_name": "VSEPR: lone-pair counting and molecular shapes"
+ },
+ {
+  "id": 8,
+  "draft_id": 23,
+  "answer": "B, D",
+  "solution_html": "<p>In a trigonal bipyramid the axial orbitals have less s-character, so for the <i>same</i> atom the axial bond is longer. In a pentagonal bipyramid it is the reverse: the equatorial positions are crowded (72°), so equatorial bonds are longer.</p><p>Data (pm): PCl<sub>3</sub>F<sub>2</sub>: P–F(ax) 159.6, P–Cl(eq) 200.5. ClF<sub>3</sub>: 169.8 (two axial), 159.8 (one equatorial). PCl<sub>2</sub>F<sub>3</sub>: P–F(ax) 159.1, P–F(eq) 153.8. SF<sub>4</sub>: axial 164, equatorial 154.</p><p><b>Options</b></p><ul><li>(A) Wrong. The pair at 103° is equatorial (154 pm); the pair almost in line is axial (164 pm) and is longer.</li><li>(B) Correct: two long axial bonds and one short in ClF<sub>3</sub>; five long equatorial and two short axial in IF<sub>7</sub>.</li><li>(C) Wrong. Both F atoms are axial, and P–F (about 160 pm) is much shorter than the equatorial P–Cl (about 200 pm).</li><li>(D) Correct: two F atoms are axial (159.1 pm) and one is equatorial (153.8 pm).</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "72",
+    "pdf_page": 104,
+    "section_or_exercise": "Table 3.4; PCl3F2 and PCl2F3 data",
+    "package_item": "B6-11, B6-12",
+    "what_was_used": "axial and equatorial lengths"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "71",
+    "pdf_page": 103,
+    "section_or_exercise": "Fig. 3.4",
+    "package_item": "B5-11",
+    "what_was_used": "F atoms axial in PCl3F2 and PCl2F3"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "149",
+    "pdf_page": 181,
+    "section_or_exercise": "Ch. 3 Passage 15, Q35",
+    "package_item": "B6-14",
+    "what_was_used": "IF7: axial bonds shorter, five long and two short"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2026-P2-Q2",
+  "confusion_points": [
+   "BOND-28: 2016-P1-Q27-C1 (2016)"
+  ],
+  "concepts": [
+   "positions in trigonal and pentagonal bipyramids",
+   "Bent's rule",
+   "bond length"
+  ],
+  "trap_pattern": "exception to general rule",
+  "tempting_wrong_answer": "C: extending 'axial bonds are longer' to PCl<sub>3</sub>F<sub>2</sub>, where the axial atoms are the small F atoms",
+  "topic_id": "B6",
+  "topic_name": "VSEPR: bond angles and unequal bond lengths"
+ },
+ {
+  "id": 9,
+  "draft_id": 24,
+  "answer": "B, C, D",
+  "solution_html": "<p>All three sulphur species have two axial F and two equatorial F; the third equatorial place holds the lone pair, O or CH<sub>2</sub>. The smaller the equatorial F–S–F angle, the stronger the repeller in the third place: CH<sub>2</sub>= (97°) &gt; lone pair (103°) &gt; O= (110°).</p><p>In the equatorial plane of OSF<sub>4</sub> the three angles add up to 360°: O–S–F = (360 − 110)/2 = 125°.</p><p>In a square pyramid, an apical–basal angle below 90° means that the basal F atoms are bent towards the apical atom, so the central atom lies below their plane. Above 90° the central atom is on the apical side.</p><p><b>Options</b></p><ul><li>(A) Wrong. The =CH<sub>2</sub> group closes the F–S–F angle to 97°, more than the lone pair does (103°).</li><li>(B) Correct: (360° − 110°)/2.</li><li>(C) Correct: 82° is less than 90°, 91° is more than 90°.</li><li>(D) Correct: O=SF<sub>4</sub> has the largest F–S–F angle, 110°.</li></ul>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "212",
+    "pdf_page": 229,
+    "section_or_exercise": "Fig. 6.11",
+    "package_item": "B6-08",
+    "what_was_used": "SF4 103°, OSF4 110°, CH2SF4 97°"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "213",
+    "pdf_page": 230,
+    "section_or_exercise": "Table 6.1",
+    "package_item": "B6-07",
+    "what_was_used": "double bond compared with lone pair; IF5 82°"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "71",
+    "pdf_page": 103,
+    "section_or_exercise": "Fig. 3.5",
+    "package_item": "B6-09",
+    "what_was_used": "IF5 81.9° and XeOF4 91°"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "210",
+    "pdf_page": 227,
+    "section_or_exercise": "Fig. 6.6 ([TeF5]−)",
+    "package_item": "B5-04",
+    "what_was_used": "central atom lies out of the base plane, away from the apical F"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2026-P2-Q2",
+  "confusion_points": [
+   "New confusion point: a double bond can repel more than a lone pair",
+   "BOND-28: 2016-P1-Q27-C1 (2016)"
+  ],
+  "concepts": [
+   "repulsion order from data",
+   "angle sum in a plane",
+   "three-dimensional picture of a square pyramid"
+  ],
+  "trap_pattern": "exception to general rule",
+  "tempting_wrong_answer": "A: quoting the rule that a lone pair always repels more than a bond pair",
+  "topic_id": "B6",
+  "topic_name": "VSEPR: bond angles and unequal bond lengths"
+ },
+ {
+  "id": 10,
+  "draft_id": 26,
+  "answer": "A, D",
+  "solution_html": "<p>List the possible shapes for each n and mark which ones have μ = 0.</p><p>AX<sub>3</sub>: trigonal planar (0); pyramidal and T-shaped (not 0). AX<sub>4</sub>: tetrahedral (0), square planar with two lone pairs (0), see-saw (not 0). AX<sub>5</sub>: trigonal bipyramidal (0), pentagonal planar with two lone pairs (0), square pyramidal with one lone pair (not 0).</p><p><b>Options</b></p><ul><li>(A) Correct: only the trigonal planar shape gives zero, e.g. BF<sub>3</sub>.</li><li>(B) Wrong: square planar XeF<sub>4</sub> and [ICl<sub>4</sub>]<sup>−</sup> have μ = 0 and two lone pairs.</li><li>(C) Wrong: pentagonal planar [XeF<sub>5</sub>]<sup>−</sup> also has μ = 0.</li><li>(D) Correct: the shape is square pyramidal, e.g. [XeF<sub>5</sub>]<sup>+</sup>.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "100",
+    "pdf_page": 132,
+    "section_or_exercise": "§3.14 Application 2 (a–f)",
+    "package_item": "B7-01",
+    "what_was_used": "dipole moment used to predict shape for AX2 to AX7"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "72",
+    "pdf_page": 104,
+    "section_or_exercise": "Fig. 3.6",
+    "package_item": "B5-06",
+    "what_was_used": "[XeF5]− pentagonal planar with two lone pairs"
+   }
+  ],
+  "nature": "Adapted from textbook text",
+  "tier": 3,
+  "benchmark_pyq": "2019-P1-Q9",
+  "confusion_points": [
+   "BOND-25: 2019-P1-Q9-C2 (2019)",
+   "BOND-24: 2019-P1-Q9-C1 (2019)",
+   "BOND-32: 2026-P1-Q3-C2 (2026)"
+  ],
+  "concepts": [
+   "shape and symmetry",
+   "lone pairs hidden by symmetry",
+   "reverse reasoning from μ"
+  ],
+  "trap_pattern": "geometry/hybridisation misassigned",
+  "tempting_wrong_answer": "B and C: assuming that zero dipole moment always means no lone pair",
+  "topic_id": "B7",
+  "topic_name": "Polar or non-polar: net dipole from molecular shape"
+ },
+ {
+  "id": 11,
+  "draft_id": 27,
+  "answer": "B, C",
+  "solution_html": "<p>Pt(II) is 5d<sup>8</sup>, so both complexes are square planar. In R<sub>3</sub>P the only lone pair on P is used to bond to Pt. In R<sub>2</sub>S one lone pair on S is used and a second one remains.</p><p>O<sub>2</sub> is paramagnetic (two unpaired electrons) and non-polar. O<sub>3</sub> has no unpaired electron, but it is bent and polar.</p><p><b>Options</b></p><ul><li>(A) Wrong. It is square planar and trans; the moment comes from the unused lone pair on each S atom, whose moments do not cancel.</li><li>(B) Correct: the trans square planar form is the one whose bond moments cancel.</li><li>(C) Correct: O<sub>2</sub> is paramagnetic and non-polar; O<sub>3</sub> is diamagnetic and polar.</li><li>(D) Wrong. H<sub>2</sub>C=CCl<sub>2</sub> (1,1-dichloroethene) also has a non-zero moment.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "104",
+    "pdf_page": 136,
+    "section_or_exercise": "Special cases 5 and 6",
+    "package_item": "B7-08, B7-06",
+    "what_was_used": "trans-(Et3P)2PtCl2 0 D; trans-(Et2S)2PtCl2 2.4 D; O3 polar"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "101",
+    "pdf_page": 133,
+    "section_or_exercise": "Fig. 3.52",
+    "package_item": "B7-11",
+    "what_was_used": "1,1-dichloroethene is also polar"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "95",
+    "pdf_page": 127,
+    "section_or_exercise": "O2",
+    "package_item": "B7-06",
+    "what_was_used": "O2 paramagnetic"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "146",
+    "pdf_page": 178,
+    "section_or_exercise": "Ch. 3 Multiple 38",
+    "package_item": "B7-06",
+    "what_was_used": "O3 bent, diamagnetic, polar"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "192",
+    "pdf_page": 224,
+    "section_or_exercise": "§5.12",
+    "package_item": "B4-01",
+    "what_was_used": "all Pt(II) complexes square planar"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2020-P2-Q2",
+  "confusion_points": [
+   "BOND-26: 2020-P2-Q2-C1 (2020)",
+   "BOND-25: 2019-P1-Q9-C2 (2019)",
+   "BOND-04: 2024-P2-Q12-C2 (2024)"
+  ],
+  "concepts": [
+   "trans geometry and ligand lone pairs",
+   "isomers and dipole moment",
+   "magnetism against polarity"
+  ],
+  "trap_pattern": "partially correct option bait",
+  "tempting_wrong_answer": "A: concluding from μ ≠ 0 that the sulphur complex cannot be planar; D: forgetting 1,1-dichloroethene",
+  "topic_id": "B7",
+  "topic_name": "Polar or non-polar: net dipole from molecular shape"
+ },
+ {
+  "id": 12,
+  "draft_id": 30,
+  "answer": "A, B, D",
+  "solution_html": "<p>μ = q × d for a bond; for a molecule add all bond moments and lone-pair moments as vectors.</p><p>In NH<sub>3</sub> and H<sub>2</sub>O the bond moments and the lone-pair moments point the same way; in NF<sub>3</sub> and OF<sub>2</sub> they oppose each other.</p><p><b>Options</b></p><ul><li>(A) Correct: 0.3 D against 1.84 D.</li><li>(B) Correct: the longer C–Cl bond more than makes up for its smaller charge in μ = q × d.</li><li>(C) Wrong: in :C≡O: the formal charges are −1 on C and +1 on O. This slightly outweighs the pull of oxygen on the shared electrons, so the moment is very small (0.112 D) and oxygen is the positive end.</li><li>(D) Correct: the resultant of the three N–F moments is slightly larger than the lone-pair moment.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "99",
+    "pdf_page": 131,
+    "section_or_exercise": "Figs 3.47–3.48",
+    "package_item": "B8-01, B8-02",
+    "what_was_used": "NH3, NF3, H2O and OF2: size and direction"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "104",
+    "pdf_page": 136,
+    "section_or_exercise": "Special case 7",
+    "package_item": "B8-04",
+    "what_was_used": "CH3Cl > CH3F > CH3Br > CH3I"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "112",
+    "pdf_page": 13,
+    "section_or_exercise": "Table 4.5",
+    "package_item": "B8-01",
+    "what_was_used": "NH3 1.47 D, NF3 0.23 D"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "103",
+    "pdf_page": 135,
+    "section_or_exercise": "Special case 4",
+    "package_item": "B8-07",
+    "what_was_used": "CO 0.112 D; dative bond reverses the direction"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "201",
+    "pdf_page": 218,
+    "section_or_exercise": "Problem 5.22",
+    "package_item": "B8-07",
+    "what_was_used": "oxygen is the positive end of the CO dipole"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2026-P1-Q3",
+  "confusion_points": [
+   "BOND-31: 2026-P1-Q3-C1 (2026)",
+   "New confusion point: the more electronegative atom need not be the negative end (CO)"
+  ],
+  "concepts": [
+   "lone-pair moment",
+   "direction of the resultant",
+   "μ = q × d",
+   "formal charge against electronegativity"
+  ],
+  "trap_pattern": "partially correct option bait",
+  "tempting_wrong_answer": "C: fixing the direction from electronegativity alone; B left out because F is more electronegative than Cl",
+  "topic_id": "B8",
+  "topic_name": "Size and order of dipole moments"
+ },
+ {
+  "id": 13,
+  "draft_id": 34,
+  "answer": "A, B, C",
+  "solution_html": "<p>Identify the ions: O<sub>2</sub><sup>2−</sup>, O<sub>2</sub><sup>−</sup>, O<sub>2</sub><sup>+</sup>, NO<sup>+</sup> and C<sub>2</sub><sup>2−</sup>.</p><p>Total electrons: O<sub>2</sub><sup>2−</sup> 18, O<sub>2</sub><sup>−</sup> 17, O<sub>2</sub><sup>+</sup> 15, NO<sup>+</sup> 14, C<sub>2</sub><sup>2−</sup> 14.</p><p>Antibonding electrons (core included): O<sub>2</sub><sup>+</sup> 5, O<sub>2</sub> 6, O<sub>2</sub><sup>−</sup> 7, O<sub>2</sub><sup>2−</sup> 8.</p><p><b>Options</b></p><ul><li>(A) Correct: NO<sup>+</sup> and C<sub>2</sub><sup>2−</sup> both have 14 electrons, bond order 3, like N<sub>2</sub>.</li><li>(B) Correct: O<sub>2</sub><sup>+</sup> has bond order 2.5 and one unpaired electron; O<sub>2</sub><sup>−</sup> also has one.</li><li>(C) Correct: 5 + 7 = 12 = 2 × 6.</li><li>(D) Wrong: O<sub>2</sub><sup>2−</sup> has a full π*2p level and no unpaired electron.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "153",
+    "pdf_page": 185,
+    "section_or_exercise": "Ch. 3 Integer 9 and 11",
+    "package_item": "B9-11, B10-09",
+    "what_was_used": "salts K2O2, KO2, O2[PtF6], NO[BF4], Na2C2; NO+ and C2 2− isoelectronic with N2"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "200",
+    "pdf_page": 217,
+    "section_or_exercise": "Problem 5.6",
+    "package_item": "B9-13",
+    "what_was_used": "O2+ and O2− in a hypothetical O2+O2−"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "167",
+    "pdf_page": 184,
+    "section_or_exercise": "Bond Lengths and Ionization Energies",
+    "package_item": "B10-01",
+    "what_was_used": "bond orders of O2+, O2−, O2 2−"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 3,
+  "benchmark_pyq": "2026-P1-Q7",
+  "confusion_points": [
+   "PBLK-68: 2026-P1-Q7-C1 (2026)",
+   "BOND-17: 2022-P2-Q5-C1 (2022)",
+   "BOND-18: 2022-P2-Q5-C2 (2022)"
+  ],
+  "concepts": [
+   "finding the ion in a salt",
+   "isoelectronic species",
+   "unpaired and antibonding electrons"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "D: thinking that both potassium–oxygen salts are paramagnetic like O<sub>2</sub>",
+  "topic_id": "B9",
+  "topic_name": "MO filling: level order, s-p mixing, electron count and magnetism"
+ },
+ {
+  "id": 14,
+  "draft_id": 37,
+  "answer": "A, B",
+  "solution_html": "<p>Find the bond order from molecular orbital theory, then check each reason, not only the first half of the sentence.</p><p>O–O lengths (pm): O<sub>2</sub><sup>+</sup> 112, O<sub>2</sub> 121, O<sub>2</sub><sup>−</sup> 126, O<sub>2</sub><sup>2−</sup> 149. C<sub>2</sub> 134 pm, O<sub>2</sub> 121 pm.</p><p><b>Options</b></p><ul><li>(A) Incorrect statement. Both have bond order ½, but H<sub>2</sub><sup>−</sup> has an electron in σ*1s and is less stable.</li><li>(B) Incorrect statement. N<sub>2</sub> loses a bonding electron, so its bond gets longer; only the O<sub>2</sub> bond gets shorter.</li><li>(C) True: 126 pm in O<sub>2</sub><sup>−</sup>, 112 pm in O<sub>2</sub><sup>+</sup>. Not an answer.</li><li>(D) True: both have bond order 2; 134 pm and 121 pm. Carbon is the larger atom. Not an answer.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "145",
+    "pdf_page": 177,
+    "section_or_exercise": "Ch. 3 Multiple 11",
+    "package_item": "B10-08",
+    "what_was_used": "H2+ and H2−: same bond order, H2+ more stable"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "167",
+    "pdf_page": 184,
+    "section_or_exercise": "Bond Lengths and Ionization Energies",
+    "package_item": "B10-01",
+    "what_was_used": "O2+, O2, O2− lengths"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "166",
+    "pdf_page": 183,
+    "section_or_exercise": "Table 5.5",
+    "package_item": "B10-02",
+    "what_was_used": "C2 134 pm and O2 120.7 pm, both bond order 2"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "153",
+    "pdf_page": 185,
+    "section_or_exercise": "Ch. 3 Integer 11",
+    "package_item": "B9-11",
+    "what_was_used": "KO2 and O2[PtF6]"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2025-P1-Q5",
+  "confusion_points": [
+   "ATOM-19: 2025-P1-Q5-C1 (2025)",
+   "BOND-07: 2025-P1-Q5-C3 (2025)",
+   "BOND-08: 2016-P2-Q25-C2 (2016)",
+   "BOND-20: 2025-P1-Q5-C2 (2025)"
+  ],
+  "concepts": [
+   "bond order",
+   "type of orbital that loses an electron",
+   "stability and length at equal bond order"
+  ],
+  "trap_pattern": "wording / negation trap",
+  "tempting_wrong_answer": "C, D (marking the correct statements); or missing A because the bond orders of H<sub>2</sub><sup>+</sup> and H<sub>2</sub><sup>−</sup> are equal",
+  "topic_id": "B10",
+  "topic_name": "Bond order, bond length, bond energy and stability of diatomic species and ions"
+ },
+ {
+  "id": 15,
+  "draft_id": 41,
+  "answer": "A, C",
+  "solution_html": "<p>Highest occupied and lowest empty orbitals: C<sub>2</sub>: π2p; N<sub>2</sub>: σ2p and π*2p; O<sub>2</sub>: π*2p; F<sub>2</sub>: π*2p and σ*2p.</p><p>A π or π* orbital has a nodal plane containing the internuclear axis, so ψ<sup>2</sup> = 0 everywhere on that axis. A σ orbital has electron density on the axis.</p><p><b>Options</b></p><ul><li>(A) Correct: the electron moves from π*2p to σ*2p. Both are antibonding, so N<sub>b</sub> and N<sub>a</sub> stay the same.</li><li>(B) Wrong: it enters σ*2p in F<sub>2</sub><sup>−</sup> (π*2p is already full) and π*2p in N<sub>2</sub><sup>−</sup>.</li><li>(C) Correct: π2p in C<sub>2</sub> and π*2p in O<sub>2</sub> have the axis in a nodal plane; σ2p in N<sub>2</sub> does not.</li><li>(D) Wrong: true for π*2p of N<sub>2</sub>, but σ*2p of F<sub>2</sub> is symmetrical around the axis.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "144",
+    "pdf_page": 176,
+    "section_or_exercise": "Ch. 3 Multiple 2",
+    "package_item": "B9-12",
+    "what_was_used": "highest occupied orbital of N2; colour of F2 from the frontier-orbital transition"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "96",
+    "pdf_page": 128,
+    "section_or_exercise": "F2, F2− and F3−",
+    "package_item": "B11-11",
+    "what_was_used": "extra electron of F2− enters σ*2p"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "88",
+    "pdf_page": 120,
+    "section_or_exercise": "§3.10, point 2",
+    "package_item": "B11-04",
+    "what_was_used": "ψ and ψ² are zero along the axis for π orbitals"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "539",
+    "pdf_page": 571,
+    "section_or_exercise": "Group 17 Single 10",
+    "package_item": "B11-10",
+    "what_was_used": "halogen colour from HOMO to LUMO transition"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "131",
+    "pdf_page": 32,
+    "section_or_exercise": "Fig. 4.21",
+    "package_item": "B9-03",
+    "what_was_used": "filling of C2, N2, O2, F2"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2017-P1-Q22",
+  "confusion_points": [
+   "BOND-11: 2017-P1-Q22-C2 (2017)",
+   "BOND-16: 2022-P1-Q9-C3 (2022)",
+   "BOND-19: 2023-P2-Q1-C2 (2023)",
+   "BOND-12: 2023-P2-Q1-C1 (2023)"
+  ],
+  "concepts": [
+   "highest occupied and lowest empty orbitals",
+   "electron density on the axis",
+   "bond order"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "B: carrying over the π* orbital of N<sub>2</sub><sup>−</sup> to F<sub>2</sub><sup>−</sup>; A left out because excitation is thought to break the bond completely",
+  "topic_id": "B11",
+  "topic_name": "MO shapes, symmetry, nodal planes and HOMO-LUMO gap"
+ },
+ {
+  "id": 16,
+  "draft_id": 42,
+  "answer": "C, D",
+  "solution_html": "<p>σ and σ* orbitals look the same when turned about the axis, so no nodal plane of theirs can contain it. A nodal plane that contains the axis is the mark of a π or π* orbital.</p><p>All antibonding orbitals have an extra nodal plane midway between the nuclei, perpendicular to the axis.</p><p><b>Options</b></p><ul><li>(A) The conclusion is right but the reason is wrong. The energies are equal; the net overlap is zero because of symmetry.</li><li>(B) Wrong: it is a σ orbital, symmetrical around z. The only nodal plane comes from 2p<sub>z</sub> and is perpendicular to z.</li><li>(C) Correct: π*2p<sub>x</sub> has the yz-plane and the plane midway between the nuclei; π*2p<sub>y</sub> has the xz-plane and the same midway plane. The bonding orbitals have only the yz-plane (π2p<sub>x</sub>) and the xz-plane (π2p<sub>y</sub>), which are different planes.</li><li>(D) Correct: this central plane appears only in antibonding orbitals.</li></ul>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "160",
+    "pdf_page": 177,
+    "section_or_exercise": "Symmetry of Molecular Orbitals",
+    "package_item": "B11-02",
+    "what_was_used": "σ symmetry; extra perpendicular plane in antibonding orbitals"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "161",
+    "pdf_page": 178,
+    "section_or_exercise": "Fig. 5.11",
+    "package_item": "B11-01",
+    "what_was_used": "orientation of nodal planes"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "127",
+    "pdf_page": 28,
+    "section_or_exercise": "§4.7.2",
+    "package_item": "B11-08",
+    "what_was_used": "2pz does not combine with 2px or 2py"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "87",
+    "pdf_page": 119,
+    "section_or_exercise": "Fig. 3.36",
+    "package_item": "B11-12",
+    "what_was_used": "s–p σ combination"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "90",
+    "pdf_page": 122,
+    "section_or_exercise": "§3.10–3.11",
+    "package_item": "B1-05",
+    "what_was_used": "zero overlap when signs cancel"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "128",
+    "pdf_page": 29,
+    "section_or_exercise": "Fig. 4.20",
+    "package_item": "B11-09",
+    "what_was_used": "π2px and π*2px with their nodal planes"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2022-P1-Q9",
+  "confusion_points": [
+   "BOND-14: 2022-P1-Q9-C1 (2022)",
+   "BOND-15: 2022-P1-Q9-C2 (2022)",
+   "BOND-16: 2022-P1-Q9-C3 (2022)"
+  ],
+  "concepts": [
+   "conditions for combination",
+   "orientation of nodal planes",
+   "symmetry about the axis"
+  ],
+  "trap_pattern": "partially correct option bait",
+  "tempting_wrong_answer": "A: accepting the true conclusion with a false reason (2p<sub>x</sub> and 2p<sub>z</sub> have the same energy)",
+  "topic_id": "B11",
+  "topic_name": "MO shapes, symmetry, nodal planes and HOMO-LUMO gap"
+ },
+ {
+  "id": 17,
+  "draft_id": 44,
+  "answer": "B, D",
+  "solution_html": "<p>Compare the strength of one bond, the number of bonds per molecule, and the other forces present, before deciding on a property.</p><p><b>Options</b></p><ul><li>(A) Wrong. The order is PH<sub>3</sub> &lt; AsH<sub>3</sub> &lt; NH<sub>3</sub> &lt; SbH<sub>3</sub>: the N–H···N bond is weak, and dispersion forces in heavy SbH<sub>3</sub> win.</li><li>(B) Correct: HF forms fewer hydrogen bonds per molecule, and many of them survive in the vapour.</li><li>(C) Wrong. The OH<sup>−</sup> is held by hydrogen bonding to N–H and is less free, so this base is the weaker one.</li><li>(D) Correct: the bond in [F–H–F]<sup>−</sup> is symmetrical. One H atom is shared equally by two F atoms, so each H–F distance (about 115–120 pm) is longer than in HF (92 pm).</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "333",
+    "pdf_page": 365,
+    "section_or_exercise": "§8.10, boiling-point order box (after Fig. 8.9)",
+    "package_item": "B12-01",
+    "what_was_used": "Boiling points PH3 < AsH3 < NH3 < SbH3. Note: Fig. 8.8a on p. 332 appears to have the HI and SbH3 labels swapped; Table 10.17 (p. 454) confirms this order."
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "454",
+    "pdf_page": 486,
+    "section_or_exercise": "Table 10.17",
+    "package_item": "B12-01",
+    "what_was_used": "b.p. PH3 −87.5, AsH3 −62.4, NH3 −34.5, SbH3 −18.4 °C"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "337",
+    "pdf_page": 369,
+    "section_or_exercise": "Strength of hydrogen bonding",
+    "package_item": "B12-02",
+    "what_was_used": "F–H···F 29.5, O–H···O 25 kJ/mol"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "342",
+    "pdf_page": 374,
+    "section_or_exercise": "Ch. 8 AR 10",
+    "package_item": "B12-03",
+    "what_was_used": "heat of vaporisation of HF below that of H2O"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "301",
+    "pdf_page": 318,
+    "section_or_exercise": "Table 8.4 (figures not quoted in the question)",
+    "package_item": "B12-05",
+    "what_was_used": "F–H–F: H···F 120 pm, half of F···F 240 pm"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "108",
+    "pdf_page": 9,
+    "section_or_exercise": "H–F bond length (Table 4.3)",
+    "package_item": "B8-05",
+    "what_was_used": "H–F 92 pm"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "330",
+    "pdf_page": 362,
+    "section_or_exercise": "§8.10, Fig. 8.4",
+    "package_item": "B12-11",
+    "what_was_used": "Me3NH+OH− weaker base than Me4N+OH−"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "302",
+    "pdf_page": 319,
+    "section_or_exercise": "Symmetric hydrogen bonds",
+    "package_item": "B12-06",
+    "what_was_used": "FHF− is the standard symmetric case"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2025-P2-Q5",
+  "confusion_points": [
+   "PHEN-01: 2016-P1-Q31-C1 (2016)",
+   "BIO-19: 2024-P2-Q10-C1 (2024)",
+   "GOC-16: 2016-P2-Q23-C1 (2016)"
+  ],
+  "concepts": [
+   "strength and number of hydrogen bonds",
+   "symmetric hydrogen bond",
+   "boiling-point order",
+   "effect on basic strength"
+  ],
+  "trap_pattern": "hydrogen bonding misjudged",
+  "tempting_wrong_answer": "A: assuming that hydrogen bonding must make NH<sub>3</sub> the highest-boiling hydride of its group",
+  "topic_id": "B12",
+  "topic_name": "Hydrogen bond: types, strength and effect on properties"
+ },
+ {
+  "id": 18,
+  "draft_id": 16,
+  "answer": "B",
+  "solution_html": "<p>Three moles of ions means a 2+ complex cation and two free NO<sub>3</sub><sup>−</sup>. So nitrate is not bonded to nickel in either complex.</p><p>Ni(II) is 3d<sup>8</sup>. X has no unpaired electron: the eight d electrons are paired in four orbitals and the fifth is used in dsp<sup>2</sup>. So X is square planar [Ni(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>, and both water molecules lie outside the coordination sphere.</p><p>Y has two unpaired electrons (√(2×4) = 2.83 BM). A six-coordinate Ni(II) ion always has two unpaired electrons, so Y can be [Ni(NH<sub>3</sub>)<sub>4</sub>(H<sub>2</sub>O)<sub>2</sub>](NO<sub>3</sub>)<sub>2</sub>, octahedral.</p><p><b>Options</b></p><ul><li>(A) A tetrahedral d<sup>8</sup> ion has two unpaired electrons, so X could not have zero moment.</li><li>(B) Correct.</li><li>(C) The two are reversed: octahedral Ni(II) is paramagnetic and square planar Ni(II) is diamagnetic.</li><li>(D) This Y has no free ions, so it would not give three moles of ions.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "210",
+    "pdf_page": 242,
+    "section_or_exercise": "Ch. 5 Passage 2, Q3–5",
+    "package_item": "B4-08",
+    "what_was_used": "two complexes with moments 0 and 2.84 BM; first is [Ni(NH3)4](NO3)2·2H2O, square planar"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "182",
+    "pdf_page": 214,
+    "section_or_exercise": "§5.8 valence bond theory",
+    "package_item": "B4-07",
+    "what_was_used": "sp3 and dsp2 arrangements"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "192",
+    "pdf_page": 224,
+    "section_or_exercise": "Table 5.15",
+    "package_item": "B4-02",
+    "what_was_used": "square planar d8 Ni(II) has no unpaired electrons"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 3,
+  "benchmark_pyq": "2023-P2-Q9",
+  "confusion_points": [
+   "BOND-04: 2024-P2-Q12-C2 (2024)"
+  ],
+  "concepts": [
+   "magnetic moment",
+   "d8 geometry",
+   "ions in solution"
+  ],
+  "trap_pattern": "geometry/hybridisation misassigned",
+  "tempting_wrong_answer": "A: giving the diamagnetic complex the common tetrahedral shape of four-coordinate Ni(II)",
+  "topic_id": "B4",
+  "topic_name": "Four-coordinate species: tetrahedral versus square planar"
+ },
+ {
+  "id": 19,
+  "draft_id": 21,
+  "answer": "C",
+  "solution_html": "<p>OF<sub>2</sub> and H<sub>2</sub>O: two lone pairs. The bonding electrons are pulled away from O towards F, so OF<sub>2</sub> (103.1°) is smaller than H<sub>2</sub>O (104.5°).</p><p>Cl<sub>2</sub>O also has two lone pairs, but its angle (110.8°) is larger than in H<sub>2</sub>O.</p><p>O<sub>3</sub>: central O is sp<sup>2</sup> with one lone pair, so a little below 120° (116.8°).</p><p>NO<sub>2</sub>: sp<sup>2</sup> with only a <i>single</i> non-bonding electron, which repels weakly, so the angle opens well above 120° (132°–134°).</p><p>Order: OF<sub>2</sub> &lt; H<sub>2</sub>O &lt; Cl<sub>2</sub>O &lt; O<sub>3</sub> &lt; NO<sub>2</sub>.</p><p><b>Options</b></p><ul><li>(A) One electron repels much less than a lone pair, so NO<sub>2</sub> has a larger angle than O<sub>3</sub>.</li><li>(B) Cl<sub>2</sub>O has a larger angle than H<sub>2</sub>O, not the smallest.</li><li>(C) Correct.</li><li>(D) F pulls bonding electrons away from O, so OF<sub>2</sub> is smaller than H<sub>2</sub>O.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "74",
+    "pdf_page": 106,
+    "section_or_exercise": "Effect of electronegativity",
+    "package_item": "B6-03",
+    "what_was_used": "H2O 104.5°, OF2 103.1°"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "229",
+    "pdf_page": 246,
+    "section_or_exercise": "Cl2O, H2O, OF2 angles",
+    "package_item": "B6-06",
+    "what_was_used": "Cl2O 110.8° > H2O 104.5° > OF2 103.2°"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "484",
+    "pdf_page": 516,
+    "section_or_exercise": "Ozone",
+    "package_item": "B6-02",
+    "what_was_used": "O3 116°48′"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "467",
+    "pdf_page": 499,
+    "section_or_exercise": "Nitrogen dioxide",
+    "package_item": "B6-01",
+    "what_was_used": "NO2 132°"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "211",
+    "pdf_page": 228,
+    "section_or_exercise": "Fig. 6.8",
+    "package_item": "B6-01",
+    "what_was_used": "NO2 134°"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 3,
+  "benchmark_pyq": "2026-P2-Q2",
+  "confusion_points": [
+   "BOND-34: 2026-P2-Q2-C1 (2026)",
+   "BOND-35: 2026-P2-Q2-C2 (2026)"
+  ],
+  "concepts": [
+   "lone pair against single electron",
+   "substituent electronegativity",
+   "hybridisation"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "A: treating the single electron of NO<sub>2</sub> as a full lone pair and placing it below O<sub>3</sub>",
+  "topic_id": "B6",
+  "topic_name": "VSEPR: bond angles and unequal bond lengths"
+ },
+ {
+  "id": 20,
+  "draft_id": 22,
+  "answer": "A",
+  "solution_html": "<p>(I) In NF<sub>3</sub> the bonding electrons are pulled towards F, so they repel each other less: NF<sub>3</sub> (102°) &lt; NH<sub>3</sub> (107°).</p><p>(II) PH<sub>3</sub> does not follow the same pattern. P uses nearly pure p orbitals and its angle is only 93.8°, while PF<sub>3</sub> has 97.8°. So PH<sub>3</sub> &lt; PF<sub>3</sub>.</p><p>(III) CH<sub>2</sub>F<sub>2</sub> has F–C–F 108.3° (below 109.5°) and CH<sub>2</sub>Cl<sub>2</sub> has Cl–C–Cl 111.8° (above 109.5°).</p><p><b>Options</b></p><ul><li>(A) Correct.</li><li>(B) (II) is wrong: the order reverses for phosphorus.</li><li>(C) (I) is wrong: NF<sub>3</sub> has the smaller angle.</li><li>(D) (III) is wrong: the angle is larger with Cl.</li></ul>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "226",
+    "pdf_page": 243,
+    "section_or_exercise": "Table 6.4",
+    "package_item": "B6-03",
+    "what_was_used": "NH3 107.2° and PH3 93.8° (hydrides only)"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "211",
+    "pdf_page": 228,
+    "section_or_exercise": "Phosphorus trihalides",
+    "package_item": "B6-03",
+    "what_was_used": "NF3 102.3°, PF3 97.7°, NH3 107.2°"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "74",
+    "pdf_page": 106,
+    "section_or_exercise": "Effect of electronegativity; Fig. 3.10",
+    "package_item": "B6-03, B6-10",
+    "what_was_used": "NF3 102°, PF3 97.8°, CH2F2 and CH2Cl2 angles"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "141",
+    "pdf_page": 173,
+    "section_or_exercise": "Ch. 3 Single 6 and 10",
+    "package_item": "B6-10, B6-03",
+    "what_was_used": "comparisons CH2F2 < CH2Cl2 and PF3 > PH3 with NF3 < NH3"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "230",
+    "pdf_page": 247,
+    "section_or_exercise": "Halomethane angles",
+    "package_item": "B6-10",
+    "what_was_used": "108.3° and 111.8° in decimal degrees"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2026-P2-Q2",
+  "confusion_points": [
+   "PBLK-06: 2024-P1-Q15-C1 (2024)",
+   "PBLK-67: 2026-P1-Q6-C2 (2026)"
+  ],
+  "concepts": [
+   "substituent electronegativity",
+   "change from period 2 to period 3",
+   "size of halogen"
+  ],
+  "trap_pattern": "exception to periodic trend",
+  "tempting_wrong_answer": "B: carrying the N trend over to P and writing PF<sub>3</sub> &lt; PH<sub>3</sub>",
+  "topic_id": "B6",
+  "topic_name": "VSEPR: bond angles and unequal bond lengths"
+ },
+ {
+  "id": 21,
+  "draft_id": 29,
+  "answer": "D",
+  "solution_html": "<p>(I) –NH<sub>2</sub> releases electrons and –NO<sub>2</sub> withdraws them: one moment points into the ring and the other away from it. They add best when opposite each other: p &gt; m &gt; o (6.2, 4.85, 3.64 D).</p><p>(II) –Cl and –CN both withdraw: both moments point away from the ring. They add best when close: o &gt; m &gt; p (4.75, 3.4, 2.5 D).</p><p>(III) In CH<sub>2</sub>=CHCl the lone pair on Cl moves into the C=C bond, against the C–Cl bond moment: C<sub>2</sub>H<sub>5</sub>Cl (2.05 D) &gt; CH<sub>2</sub>=CHCl (1.44 D).</p><p>(IV) F has the same effect as in (III), and more strongly (2p–2p overlap): C<sub>6</sub>H<sub>5</sub>Cl (1.75 D) &gt; C<sub>6</sub>H<sub>5</sub>F (1.63 D).</p><p><b>Options</b></p><ul><li>(A) (I) is wrong: one group releases electrons and the other withdraws, so the para isomer has the largest moment.</li><li>(B) (IV) is wrong: the mesomeric effect of F lowers its moment more.</li><li>(C) (II) is wrong: both groups withdraw electrons, so their moments partly cancel in the para isomer.</li><li>(D) Correct.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "101",
+    "pdf_page": 133,
+    "section_or_exercise": "Table 3.7",
+    "package_item": "B8-09",
+    "what_was_used": "moments of NH2/NO2 and Cl/CN benzenes"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "103",
+    "pdf_page": 135,
+    "section_or_exercise": "Special cases 2a and 2c",
+    "package_item": "B8-08, B8-10",
+    "what_was_used": "C2H5Cl, CH2=CHCl, C6H5F and C6H5Cl moments"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2026-P1-Q3",
+  "confusion_points": [
+   "BOND-31: 2026-P1-Q3-C1 (2026)"
+  ],
+  "concepts": [
+   "vector addition on a ring",
+   "inductive effect against mesomeric effect"
+  ],
+  "trap_pattern": "resonance vs inductive misjudged",
+  "tempting_wrong_answer": "B: placing C<sub>6</sub>H<sub>5</sub>F above C<sub>6</sub>H<sub>5</sub>Cl because F is more electronegative",
+  "topic_id": "B8",
+  "topic_name": "Size and order of dipole moments"
+ },
+ {
+  "id": 22,
+  "draft_id": 32,
+  "answer": "C",
+  "solution_html": "<p>N<sub>2</sub><sup>+</sup>: …π2p<sup>4</sup> σ2p<sup>1</sup>. The first added electron completes σ2p (bonding); the second goes to π*2p (antibonding). Bond order 2.5 → 3 → 2.5; unpaired electrons 1 → 0 → 1.</p><p>O<sub>2</sub><sup>+</sup>: …π*2p<sup>1</sup>. Both added electrons go into π*2p. Bond order 2.5 → 2 → 1.5; unpaired electrons 1 → 2 → 1.</p><p><b>Options</b></p><ul><li>(A) True for (II) only. In (I) one electron is bonding and the other antibonding, so the bond order is 2.5 before and after.</li><li>(B) N<sub>2</sub><sup>+</sup> has a vacancy in σ2p, which is filled first.</li><li>(C) Correct: each ion has one unpaired electron; (I) uses σ2p and π*2p, (II) uses π*2p only.</li><li>(D) The two electrons in O<sub>2</sub><sup>−</sup> pair up with others in the two π*2p orbitals: three electrons in two orbitals leave one unpaired.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "141",
+    "pdf_page": 173,
+    "section_or_exercise": "Ch. 3 Single 15",
+    "package_item": "B9-08",
+    "what_was_used": "orbitals that receive the electrons in O2+ → O2− and N2+ → N2−"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "144",
+    "pdf_page": 176,
+    "section_or_exercise": "Ch. 3 Single 59",
+    "package_item": "B9-09",
+    "what_was_used": "O2+ → O2−: magnetic moment unchanged"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "145",
+    "pdf_page": 177,
+    "section_or_exercise": "Ch. 3 Multiple 20",
+    "package_item": "B9-09",
+    "what_was_used": "N2− → N2+: magnetic moment unchanged"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2016-P2-Q25",
+  "confusion_points": [
+   "BOND-08: 2016-P2-Q25-C2 (2016)",
+   "BOND-12: 2023-P2-Q1-C1 (2023)",
+   "BOND-07: 2025-P1-Q5-C3 (2025)"
+  ],
+  "concepts": [
+   "orbital that receives each electron",
+   "bond order",
+   "unpaired electrons"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "A: assuming both changes behave alike because both cations have bond order 2.5",
+  "topic_id": "B9",
+  "topic_name": "MO filling: level order, s-p mixing, electron count and magnetism"
+ },
+ {
+  "id": 23,
+  "draft_id": 33,
+  "answer": "B",
+  "solution_html": "<p>C<sub>2</sub> has bond order 2 and 4 antibonding electrons. Among second-period molecules only O<sub>2</sub> also has bond order 2, with 6 antibonding electrons. So X<sub>2</sub> is O<sub>2</sub>.</p><p>For O<sub>2</sub> and F<sub>2</sub>, σ2p lies below π2p. With x as the axis, σ is formed from 2p<sub>x</sub> and the π orbitals from 2p<sub>y</sub> and 2p<sub>z</sub>.</p><p>O<sub>2</sub><sup>+</sup> is formed by losing one electron from π*2p, the highest occupied level.</p><p><b>Options</b></p><ul><li>(A) This is the order for B<sub>2</sub>, C<sub>2</sub> and N<sub>2</sub>. In O<sub>2</sub>, σ2p lies below π2p.</li><li>(B) Correct.</li><li>(C) The electron is lost from the highest level (π*2p), not from the bonding π2p.</li><li>(D) These labels are for z as the axis. With x as the axis, 2p<sub>x</sub> gives the σ orbital.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "147",
+    "pdf_page": 179,
+    "section_or_exercise": "Ch. 3 Passage 3, Q5–6",
+    "package_item": "B9-10",
+    "what_was_used": "X2 identified as O2 from bond order and antibonding electrons"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "91",
+    "pdf_page": 123,
+    "section_or_exercise": "§3.11",
+    "package_item": "B9-01",
+    "what_was_used": "energy order for O2, with x as the axis"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "95",
+    "pdf_page": 127,
+    "section_or_exercise": "O2 and its ions",
+    "package_item": "B9-10",
+    "what_was_used": "O2 configuration"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2023-P2-Q1",
+  "confusion_points": [
+   "BOND-12: 2023-P2-Q1-C1 (2023)",
+   "BOND-17: 2022-P2-Q5-C1 (2022)",
+   "PBLK-68: 2026-P1-Q7-C1 (2026)"
+  ],
+  "concepts": [
+   "identifying a molecule from bond order",
+   "energy order without s–p mixing",
+   "axis labels",
+   "ionisation from π*"
+  ],
+  "trap_pattern": "partially correct option bait",
+  "tempting_wrong_answer": "A: correct number of electrons, but in the N<sub>2</sub>-type order",
+  "topic_id": "B9",
+  "topic_name": "MO filling: level order, s-p mixing, electron count and magnetism"
+ },
+ {
+  "id": 24,
+  "draft_id": 2,
+  "answer": "1126",
+  "solution_html": "<p>Each corner of the tetrahedron is joined to the other three, so X<sub>4</sub> has 6 X–X σ bonds (one per edge).</p><p>ΔH = energy of bonds broken − energy of bonds formed.</p><p>x = 2(942) − 6(167) = 1884 − 1002 = +882 kJ mol<sup>−1</sup>.</p><p>y = 2(481) − 6(201) = 962 − 1206 = −244 kJ mol<sup>−1</sup>.</p><p>x − y = 882 − (−244) = <b>1126</b>.</p><p>Meaning: N–N is weaker than P–P while N≡N is very strong, so nitrogen stays N<sub>2</sub> but phosphorus forms P<sub>4</sub>.</p>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "A-31",
+    "pdf_page": 990,
+    "section_or_exercise": "Table E.1",
+    "package_item": "B1-09",
+    "what_was_used": "N≡N 941.69, N–N 167, P≡P 481, P–P (in P4) 201 kJ/mol"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "96",
+    "pdf_page": 128,
+    "section_or_exercise": "§3.11 F2 (weak bonds between small atoms with lone pairs)",
+    "package_item": "B1-10",
+    "what_was_used": "reason small atoms give weak single bonds"
+   }
+  ],
+  "nature": "Adapted from textbook data table",
+  "tier": 3,
+  "benchmark_pyq": "2018-P1-Q3",
+  "confusion_points": [
+   "PBLK-03: 2018-P1-Q3-C1 (2018)"
+  ],
+  "concepts": [
+   "σ/π bond strength in period 2 and 3",
+   "counting bonds in P4",
+   "bond-energy cycle"
+  ],
+  "trap_pattern": "exception to periodic trend",
+  "tempting_wrong_answer": "Counting 4 P–P (N–N) bonds instead of 6 gives 1058; adding instead of subtracting y gives 638",
+  "topic_id": "B1",
+  "topic_name": "Orbital overlap, sigma/pi bonds and bond strength"
+ },
+ {
+  "id": 25,
+  "draft_id": 4,
+  "answer": "6",
+  "solution_html": "<p>Decide each species one by one.</p><table><tr><th>Species</th><th>Octet/duet complete?</th><th>Formal charges</th><th>Counts?</th></tr><tr><td>O<sub>3</sub></td><td>yes</td><td>central O +1, end O −1</td><td>yes</td></tr><tr><td>CO</td><td>yes (C≡O)</td><td>C −1, O +1</td><td>yes</td></tr><tr><td>CS<sub>2</sub></td><td>yes</td><td>all zero</td><td>no</td></tr><tr><td>HNO<sub>3</sub></td><td>yes</td><td>N +1, one O −1</td><td>yes</td></tr><tr><td>NO<sub>2</sub></td><td>no, 17 e<sup>−</sup></td><td>–</td><td>no</td></tr><tr><td>H<sub>2</sub>CO<sub>3</sub></td><td>yes</td><td>all zero</td><td>no</td></tr><tr><td>HNC</td><td>yes</td><td>N +1, C −1</td><td>yes</td></tr><tr><td>BF<sub>4</sub><sup>−</sup></td><td>yes</td><td>B −1</td><td>yes</td></tr><tr><td>PF<sub>5</sub></td><td>no, 10 e<sup>−</sup> on P</td><td>–</td><td>no</td></tr><tr><td>ClO<sub>2</sub></td><td>no, 19 e<sup>−</sup></td><td>–</td><td>no</td></tr><tr><td>H<sub>2</sub>SO<sub>4</sub></td><td>no, 12 e<sup>−</sup> on S</td><td>–</td><td>no</td></tr><tr><td>N<sub>2</sub>O</td><td>yes</td><td>central N +1</td><td>yes</td></tr><tr><td>NH<sub>2</sub>OH</td><td>yes</td><td>all zero</td><td>no</td></tr></table><p>Species that count: O<sub>3</sub>, CO, HNO<sub>3</sub>, HNC, BF<sub>4</sub><sup>−</sup>, N<sub>2</sub>O. Answer = <b>6</b>.</p>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "200",
+    "pdf_page": 217,
+    "section_or_exercise": "Problems 5.1–5.3, 5.8",
+    "package_item": "B2-22",
+    "what_was_used": "O3, CS2, HNO3, H2CO3, HONH2 and PF5 as Lewis-structure species (NO2 is on NCERT p. 105)"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "105",
+    "pdf_page": 6,
+    "section_or_exercise": "§4.1.4–4.1.5",
+    "package_item": "B2-02, B2-04",
+    "what_was_used": "O3 formal charges; NO2, PF5, H2SO4 (12 e) as exceptions"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "104",
+    "pdf_page": 5,
+    "section_or_exercise": "Problem 4.1",
+    "package_item": "B2-17",
+    "what_was_used": "CO triple-bonded structure"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "145",
+    "pdf_page": 162,
+    "section_or_exercise": "rules 3–4 (N2O)",
+    "package_item": "B2-05",
+    "what_was_used": "N2O contributing structures"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "151",
+    "pdf_page": 183,
+    "section_or_exercise": "Ch. 3 Passage 21",
+    "package_item": "B2-11",
+    "what_was_used": "HNC formal charges"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "143",
+    "pdf_page": 175,
+    "section_or_exercise": "Ch. 3 Single 48",
+    "package_item": "B2-12",
+    "what_was_used": "BF4−"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "65",
+    "pdf_page": 97,
+    "section_or_exercise": "§3.4",
+    "package_item": "B2-01",
+    "what_was_used": "ClO2 as an odd-electron exception"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 5,
+  "benchmark_pyq": "2024-P1-Q7",
+  "confusion_points": [
+   "BOND-21: 2024-P1-Q7-C1 (2024)",
+   "BOND-22: 2024-P1-Q7-C2 (2024)",
+   "BOND-23: 2024-P1-Q7-C3 (2024)"
+  ],
+  "concepts": [
+   "octet and duet",
+   "odd-electron and expanded-octet species",
+   "formal charge"
+  ],
+  "trap_pattern": "exception to general rule",
+  "tempting_wrong_answer": "7 if H<sub>2</sub>SO<sub>4</sub> is drawn with S<sup>2+</sup>; 5 if O<sub>3</sub> is thought to break the octet rule or carry no charge",
+  "topic_id": "B2",
+  "topic_name": "Lewis structures, octet rule and exceptions, resonance and formal charge"
+ },
+ {
+  "id": 26,
+  "draft_id": 6,
+  "answer": "1.33",
+  "solution_html": "<p>Formal charge on terminal N: in I (two lone pairs, double bond) = 5 − 4 − 2 = −1; in II (one lone pair, triple bond) = 5 − 2 − 3 = 0.</p><p>If w is the weight of I: w(−1) + (1 − w)(0) = −⅓, so w = ⅓ and the weight of II is ⅔.</p><p>x = ⅓(2) + ⅔(3) = 8/3 = 2.667.</p><p>y = ⅓(2) + ⅔(1) = 4/3 = 1.333.</p><p>x − y = 4/3 = <b>1.33</b>.</p>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "147",
+    "pdf_page": 164,
+    "section_or_exercise": "Eqs 5.7–5.14",
+    "package_item": "B2-06",
+    "what_was_used": "formal-charge equation applied to N2O"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "148",
+    "pdf_page": 165,
+    "section_or_exercise": "Eq. 5.15 (weighting II twice I)",
+    "package_item": "B2-06",
+    "what_was_used": "weight ratio I : II = 1 : 2"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "465",
+    "pdf_page": 497,
+    "section_or_exercise": "§10.42 Nitrous oxide",
+    "package_item": "B2-07",
+    "what_was_used": "N–N order is above 2.5 and N–O order is between 1 and 2"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2015-P1-Q23",
+  "confusion_points": [
+   "PBLK-24: 2015-P1-Q23-C2 (2015)"
+  ],
+  "concepts": [
+   "formal charge",
+   "weighted resonance",
+   "fractional bond order"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "0.67 if the weights are interchanged; 1.00 if the two forms are given equal weight",
+  "topic_id": "B2",
+  "topic_name": "Lewis structures, octet rule and exceptions, resonance and formal charge"
+ },
+ {
+  "id": 27,
+  "draft_id": 10,
+  "answer": "66.23",
+  "solution_html": "<p>The four orbitals together hold exactly one s orbital (100% s) and three p orbitals.</p><p>NH<sub>3</sub>: −0.30 = S/(S − 1) → −0.30S + 0.30 = S → S = 0.30/1.30 = 0.2308 for each N–H bond.</p><p>s in the lone pair = 1 − 3(0.2308) = 0.3077, so p = 69.23%. x = 69.23.</p><p>SbH<sub>3</sub>: s in the lone pair = 100 − 3(1.0) = 97%, so p = 3%. y = 3.00.</p><p>x − y = <b>66.23</b>.</p>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "246",
+    "pdf_page": 263,
+    "section_or_exercise": "Problem 6.5",
+    "package_item": "B3-04",
+    "what_was_used": "NH3, 107.5°: p-character of bonds and lone pair"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "222",
+    "pdf_page": 239,
+    "section_or_exercise": "Eqs 6.1–6.4",
+    "package_item": "B3-03",
+    "what_was_used": "cos θ = S/(S − 1)"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "142",
+    "pdf_page": 174,
+    "section_or_exercise": "Ch. 3 Single 27",
+    "package_item": "B3-06",
+    "what_was_used": "SbH3 with 1.0% s in each Sb–H bond"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2023-P2-Q9",
+  "confusion_points": [
+   "PBLK-06: 2024-P1-Q15-C1 (2024)"
+  ],
+  "concepts": [
+   "bond angle and s-character",
+   "conservation of s and p character",
+   "lone pairs in near-pure s orbitals"
+  ],
+  "trap_pattern": "geometry/hybridisation misassigned",
+  "tempting_wrong_answer": "−27.77 if the s-character of SbH<sub>3</sub>'s lone pair (97) is used; 73.92 if the bond orbital of NH<sub>3</sub> (76.92% p) is used",
+  "topic_id": "B3",
+  "topic_name": "Hybridisation of main-group atoms; hybridisation versus shape"
+ },
+ {
+  "id": 28,
+  "draft_id": 13,
+  "answer": "4",
+  "solution_html": "<table><tr><th>Species</th><th>σ bonds + lone pairs</th><th>Hybridisation</th><th>Shape</th><th>Planar and uses d?</th></tr><tr><td>[ClF<sub>4</sub>]<sup>−</sup></td><td>4 + 2</td><td>sp<sup>3</sup>d<sup>2</sup></td><td>square planar</td><td>yes</td></tr><tr><td>[XeF<sub>3</sub>]<sup>+</sup></td><td>3 + 2</td><td>sp<sup>3</sup>d</td><td>T-shaped</td><td>yes</td></tr><tr><td>SF<sub>4</sub></td><td>4 + 1</td><td>sp<sup>3</sup>d</td><td>see-saw</td><td>no (not planar)</td></tr><tr><td>[ICl<sub>2</sub>]<sup>+</sup></td><td>2 + 2</td><td>sp<sup>3</sup></td><td>bent</td><td>no (no d)</td></tr><tr><td>[ICl<sub>2</sub>]<sup>−</sup></td><td>2 + 3</td><td>sp<sup>3</sup>d</td><td>linear</td><td>yes</td></tr><tr><td>XeOF<sub>2</sub></td><td>3 + 2</td><td>sp<sup>3</sup>d</td><td>T-shaped</td><td>yes</td></tr><tr><td>XeO<sub>3</sub></td><td>3 + 1</td><td>sp<sup>3</sup></td><td>pyramidal</td><td>no</td></tr><tr><td>NO<sub>3</sub><sup>−</sup></td><td>3 + 0</td><td>sp<sup>2</sup></td><td>trigonal planar</td><td>no (no d)</td></tr><tr><td>XeO<sub>2</sub>F<sub>2</sub></td><td>4 + 1</td><td>sp<sup>3</sup>d</td><td>see-saw</td><td>no (not planar)</td></tr></table><p>Species that count: [ClF<sub>4</sub>]<sup>−</sup>, [XeF<sub>3</sub>]<sup>+</sup>, [ICl<sub>2</sub>]<sup>−</sup>, XeOF<sub>2</sub>. Answer = <b>4</b>.</p>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "70",
+    "pdf_page": 102,
+    "section_or_exercise": "Shape lists, sp3d",
+    "package_item": "B5-01",
+    "what_was_used": "XeF3+, XeOF2 T-shaped; ICl2− linear; SF4, XeO2F2 see-saw; NO3− planar"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "68",
+    "pdf_page": 100,
+    "section_or_exercise": "Calculation of steric number; d-orbital list",
+    "package_item": "B3-01, B3-13",
+    "what_was_used": "steric number to hybridisation"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "246",
+    "pdf_page": 263,
+    "section_or_exercise": "Problem 6.2",
+    "package_item": "B5-03",
+    "what_was_used": "ICl2+, XeO3"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "143",
+    "pdf_page": 175,
+    "section_or_exercise": "Ch. 3 Single 41",
+    "package_item": "B4-11",
+    "what_was_used": "[ClF4]− square planar, [ClF2]− linear"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2015-P1-Q25",
+  "confusion_points": [
+   "BOND-01: 2015-P1-Q25-C1 (2015)",
+   "BOND-02: 2015-P1-Q25-C2 (2015)",
+   "BOND-30: 2026-P1-Q14-C2 (2026)",
+   "PBLK-65: 2024-P1-Q15-C2 (2024)"
+  ],
+  "concepts": [
+   "steric number with charge and Xe=O",
+   "shape",
+   "two filters"
+  ],
+  "trap_pattern": "wording / negation trap",
+  "tempting_wrong_answer": "6 if the d-orbital condition is forgotten ([ICl<sub>2</sub>]<sup>+</sup> and NO<sub>3</sub><sup>−</sup> added); 3 if [ClF<sub>4</sub>]<sup>−</sup> is taken as tetrahedral or see-saw",
+  "topic_id": "B3",
+  "topic_name": "Hybridisation of main-group atoms; hybridisation versus shape"
+ },
+ {
+  "id": 29,
+  "draft_id": 14,
+  "answer": "13",
+  "solution_html": "<table><tr><th>Species</th><th>Centre</th><th>Shape</th></tr><tr><td>[Co(CO)<sub>4</sub>]<sup>−</sup></td><td>Co(−I), d<sup>10</sup></td><td>tetrahedral</td></tr><tr><td>[Cd(CN)<sub>4</sub>]<sup>2−</sup></td><td>Cd(II), d<sup>10</sup></td><td>tetrahedral</td></tr><tr><td>[NiCl<sub>4</sub>]<sup>2−</sup></td><td>Ni(II), 3d<sup>8</sup>, weak field</td><td>tetrahedral</td></tr><tr><td>[AgF<sub>4</sub>]<sup>−</sup></td><td>Ag(III), 4d<sup>8</sup></td><td>square planar</td></tr><tr><td>[AuCl<sub>4</sub>]<sup>−</sup></td><td>Au(III), 5d<sup>8</sup></td><td>square planar</td></tr><tr><td>XeO<sub>4</sub></td><td>4 σ bonds, no lone pair</td><td>tetrahedral</td></tr><tr><td>[BeF<sub>4</sub>]<sup>2−</sup></td><td>4 bonds, no lone pair</td><td>tetrahedral</td></tr><tr><td>[BrF<sub>4</sub>]<sup>−</sup></td><td>4 bonds, 2 lone pairs</td><td>square planar</td></tr><tr><td>[AsF<sub>4</sub>]<sup>−</sup></td><td>4 bonds, 1 lone pair</td><td>see-saw</td></tr><tr><td>SeCl<sub>4</sub></td><td>4 bonds, 1 lone pair</td><td>see-saw</td></tr></table><p>A d<sup>10</sup> centre has no empty inner d orbital, so even CO and CN<sup>−</sup> give sp<sup>3</sup>. 4d<sup>8</sup> and 5d<sup>8</sup> ions are square planar even with F<sup>−</sup> and Cl<sup>−</sup>. So x = 5 ([Co(CO)<sub>4</sub>]<sup>−</sup>, [Cd(CN)<sub>4</sub>]<sup>2−</sup>, [NiCl<sub>4</sub>]<sup>2−</sup>, XeO<sub>4</sub>, [BeF<sub>4</sub>]<sup>2−</sup>) and y = 3 ([AgF<sub>4</sub>]<sup>−</sup>, [AuCl<sub>4</sub>]<sup>−</sup>, [BrF<sub>4</sub>]<sup>−</sup>). The two see-saw species count in neither. 2x + y = 10 + 3 = <b>13</b>.</p>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "207",
+    "pdf_page": 239,
+    "section_or_exercise": "Ch. 5 Single 11 and 13",
+    "package_item": "B4-03, B4-04",
+    "what_was_used": "[Co(CO)4]− and [Cd(CN)4]2− tetrahedral; [NiCl4]2− sp3"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "209",
+    "pdf_page": 241,
+    "section_or_exercise": "Ch. 5 Multiple 14",
+    "package_item": "B4-05",
+    "what_was_used": "[AgF4]− and [AuCl4]− square planar"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "192",
+    "pdf_page": 224,
+    "section_or_exercise": "§5.12, Table 5.15",
+    "package_item": "B4-01, B4-02",
+    "what_was_used": "d8 rule for heavier metals"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "154",
+    "pdf_page": 186,
+    "section_or_exercise": "Ch. 3 Matrix 11 (key on PDF p. 188)",
+    "package_item": "B4-10",
+    "what_was_used": "[BeF4]2−: central atom is sp3, so tetrahedral"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "548",
+    "pdf_page": 580,
+    "section_or_exercise": "Table 10.43",
+    "package_item": "B4-10",
+    "what_was_used": "XeO4 tetrahedral"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "71",
+    "pdf_page": 103,
+    "section_or_exercise": "sp3d2 list",
+    "package_item": "B4-11",
+    "what_was_used": "4 bond pairs + 2 lone pairs = square planar (XeF4, [ICl4]−), applied to [BrF4]−"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "145",
+    "pdf_page": 177,
+    "section_or_exercise": "Ch. 3 Multiple 24, 25",
+    "package_item": "B4-11",
+    "what_was_used": "SeCl4 sp3d and [AsF4]− same shape as SF4 (one lone pair); BrF4− sp3d2"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 5,
+  "benchmark_pyq": "2024-P2-Q12",
+  "confusion_points": [
+   "BOND-04: 2024-P2-Q12-C2 (2024)",
+   "BOND-06: 2024-P2-Q12-C3 (2024)",
+   "COORD-03: 2018-P2-Q15-C2 (2018)",
+   "BOND-30: 2026-P1-Q14-C2 (2026)"
+  ],
+  "concepts": [
+   "hidden oxidation state",
+   "d8 and d10 geometry",
+   "lone-pair count in main-group AX4"
+  ],
+  "trap_pattern": "ligand field strength misjudged",
+  "tempting_wrong_answer": "11 if CO and CN<sup>−</sup> are assumed to force dsp<sup>2</sup> (x = 3, y = 5); 15 if weak-field F<sup>−</sup> and Cl<sup>−</sup> are assumed to make Ag(III) and Au(III) tetrahedral (x = 7, y = 1); 17 if [AsF<sub>4</sub>]<sup>−</sup> and SeCl<sub>4</sub> are called tetrahedral",
+  "topic_id": "B4",
+  "topic_name": "Four-coordinate species: tetrahedral versus square planar"
+ },
+ {
+  "id": 30,
+  "draft_id": 17,
+  "answer": "10",
+  "solution_html": "<p>Lone pairs = (valence electrons of the central atom ± charge − electrons used in bonds)/2. A single bond uses 1 electron of the central atom and a Xe=O bond uses 2.</p><table><tr><th>Species</th><th>Calculation</th><th>Lone pairs</th></tr><tr><td>XeOF<sub>2</sub></td><td>(8 − 2 − 2)/2</td><td>2</td></tr><tr><td>[I(CN)<sub>2</sub>]<sup>−</sup></td><td>(7 + 1 − 2)/2</td><td>3</td></tr><tr><td>[SF<sub>3</sub>]<sup>+</sup></td><td>(6 − 1 − 3)/2</td><td>1</td></tr><tr><td>[TeF<sub>5</sub>]<sup>−</sup></td><td>(6 + 1 − 5)/2</td><td>1</td></tr><tr><td>XeO<sub>2</sub>F<sub>4</sub></td><td>(8 − 4 − 4)/2</td><td>0</td></tr><tr><td>[BrF<sub>4</sub>]<sup>−</sup></td><td>(7 + 1 − 4)/2</td><td>2</td></tr><tr><td>[SbCl<sub>6</sub>]<sup>3−</sup></td><td>(5 + 3 − 6)/2</td><td>1</td></tr></table><p>Total = 2 + 3 + 1 + 1 + 0 + 2 + 1 = <b>10</b>.</p><p>[SbCl<sub>6</sub>]<sup>3−</sup> is a regular octahedron, but the lone pair on Sb is still there (in an s orbital) and must be counted.</p>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "548",
+    "pdf_page": 580,
+    "section_or_exercise": "Table 10.43",
+    "package_item": "B5-02",
+    "what_was_used": "XeOF2: two lone pairs"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "71",
+    "pdf_page": 103,
+    "section_or_exercise": "sp3d2 list",
+    "package_item": "B5-01",
+    "what_was_used": "XeO2F4"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "72",
+    "pdf_page": 104,
+    "section_or_exercise": "sp3d3 list",
+    "package_item": "B5-06",
+    "what_was_used": "[SbCl6]3− octahedral with one inactive lone pair"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "209",
+    "pdf_page": 226,
+    "section_or_exercise": "[TeF5]−",
+    "package_item": "B5-04",
+    "what_was_used": "12 electrons, one lone pair"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "150",
+    "pdf_page": 182,
+    "section_or_exercise": "Ch. 3 Passage 20, Q48",
+    "package_item": "B5-07",
+    "what_was_used": "SF3+ has one lone pair"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "146",
+    "pdf_page": 178,
+    "section_or_exercise": "Ch. 3 Multiple 34",
+    "package_item": "B5-10",
+    "what_was_used": "BrF4− has two lone pairs"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "70",
+    "pdf_page": 102,
+    "section_or_exercise": "sp3d list",
+    "package_item": "B5-01",
+    "what_was_used": "[I(CN)2]− linear, 2 bond pairs + 3 lone pairs; structure drawn in Fig. 3.4 (p. 71)"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2017-P1-Q28",
+  "confusion_points": [
+   "BOND-30: 2026-P1-Q14-C2 (2026)",
+   "BOND-28: 2016-P1-Q27-C1 (2016)",
+   "PBLK-65: 2024-P1-Q15-C2 (2024)"
+  ],
+  "concepts": [
+   "charge in the electron count",
+   "double bonds to oxygen",
+   "inactive lone pair"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "9 if [SbCl<sub>6</sub>]<sup>3−</sup> is given no lone pair because it is octahedral, or if [I(CN)<sub>2</sub>]<sup>−</sup> is given two lone pairs",
+  "topic_id": "B5",
+  "topic_name": "VSEPR: lone-pair counting and molecular shapes"
+ },
+ {
+  "id": 31,
+  "draft_id": 18,
+  "answer": "32",
+  "solution_html": "<p>PF<sub>5</sub>, trigonal bipyramid: each of the 2 axial F makes 90° with 3 equatorial F: 2 × 3 = 6.</p><p>TeF<sub>6</sub>, octahedron: each F has 4 neighbours at 90°: 6 × 4/2 = 12.</p><p>XeF<sub>4</sub>, square planar: 4.</p><p>IF<sub>7</sub>, pentagonal bipyramid: each axial F makes 90° with 5 equatorial F: 2 × 5 = 10. The equatorial neighbours are at 72°.</p><p>[XeF<sub>5</sub>]<sup>−</sup>, 5 bonds and 2 lone pairs: pentagonal planar with the lone pairs on the axis. All neighbouring angles are 72°, so 0.</p><p>Total = 6 + 12 + 4 + 10 + 0 = <b>32</b>.</p>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "153",
+    "pdf_page": 185,
+    "section_or_exercise": "Ch. 3 Integer 13",
+    "package_item": "B5-13",
+    "what_was_used": "no 90° angle in XeF5−"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "149",
+    "pdf_page": 181,
+    "section_or_exercise": "Ch. 3 Passage 15, Q33–34",
+    "package_item": "B5-13",
+    "what_was_used": "IF7: 10 angles of 90°, 5 of 72°"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "148",
+    "pdf_page": 180,
+    "section_or_exercise": "Ch. 3 Passage 6",
+    "package_item": "B5-13",
+    "what_was_used": "octahedral AF6 has 12 angles of 90°"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "246",
+    "pdf_page": 263,
+    "section_or_exercise": "Problem 6.1",
+    "package_item": "B5-03",
+    "what_was_used": "TeF6"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "70",
+    "pdf_page": 102,
+    "section_or_exercise": "sp3d list",
+    "package_item": "B5-01",
+    "what_was_used": "PF5 trigonal bipyramid"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "71",
+    "pdf_page": 103,
+    "section_or_exercise": "sp3d2 list",
+    "package_item": "B5-01",
+    "what_was_used": "XeF4 square planar"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2026-P1-Q14",
+  "confusion_points": [
+   "PBLK-72: 2026-P2-Q6-C2 (2026)",
+   "BOND-30: 2026-P1-Q14-C2 (2026)"
+  ],
+  "concepts": [
+   "shape from electron count",
+   "three-dimensional angle counting"
+  ],
+  "trap_pattern": "geometry/hybridisation misassigned",
+  "tempting_wrong_answer": "40 if [XeF<sub>5</sub>]<sup>−</sup> is taken as square pyramidal (8 right angles); 37 if the 72° angles of IF<sub>7</sub> are counted as well",
+  "topic_id": "B5",
+  "topic_name": "VSEPR: lone-pair counting and molecular shapes"
+ },
+ {
+  "id": 32,
+  "draft_id": 25,
+  "answer": "7",
+  "solution_html": "<table><tr><th>Molecule</th><th>Reason</th><th>Polar?</th></tr><tr><td>O<sub>3</sub></td><td>bent; lone-pair moments do not cancel</td><td>yes</td></tr><tr><td>H<sub>2</sub>S<sub>2</sub></td><td>open-book shape like H<sub>2</sub>O<sub>2</sub></td><td>yes</td></tr><tr><td>PCl<sub>3</sub>F<sub>2</sub></td><td>two F axial, three Cl equatorial: all cancel</td><td>no</td></tr><tr><td>PCl<sub>2</sub>F<sub>3</sub></td><td>equatorial set is Cl, Cl, F</td><td>yes</td></tr><tr><td>POF<sub>3</sub></td><td>P=O differs from P–F in a tetrahedron</td><td>yes</td></tr><tr><td>P(CH<sub>3</sub>)<sub>3</sub>(CF<sub>3</sub>)<sub>2</sub></td><td>two CF<sub>3</sub> axial, three CH<sub>3</sub> equatorial</td><td>no</td></tr><tr><td>H<sub>2</sub>C=C=CH<sub>2</sub></td><td>symmetrical although non-planar</td><td>no</td></tr><tr><td>B<sub>3</sub>N<sub>3</sub>H<sub>6</sub></td><td>symmetrical planar ring</td><td>no</td></tr><tr><td>H<sub>2</sub>C=SF<sub>4</sub></td><td>one =CH<sub>2</sub> in the equatorial plane</td><td>yes</td></tr><tr><td>IF<sub>7</sub></td><td>pentagonal bipyramid</td><td>no</td></tr><tr><td>ClO<sub>2</sub></td><td>bent</td><td>yes</td></tr><tr><td>1,4-dihydroxybenzene</td><td>O–H bonds and lone pairs on O do not point along the ring axis (1.64 D)</td><td>yes</td></tr></table><p>Answer = <b>7</b>.</p>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "104",
+    "pdf_page": 136,
+    "section_or_exercise": "Special case 6, Fig. 3.55",
+    "package_item": "B7-06",
+    "what_was_used": "O3 is polar"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "504",
+    "pdf_page": 536,
+    "section_or_exercise": "Fig. 10.50 (H2O2; H2S2 similar)",
+    "package_item": "B7-05",
+    "what_was_used": "open-book shape"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "143",
+    "pdf_page": 175,
+    "section_or_exercise": "Ch. 3 Single 47",
+    "package_item": "B7-02",
+    "what_was_used": "PClxF5−x polar and non-polar members"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "141",
+    "pdf_page": 173,
+    "section_or_exercise": "Ch. 3 Single 8 and 9",
+    "package_item": "B7-04, B7-13",
+    "what_was_used": "POF3, P(CH3)3(CF3)2, H2C=SF4"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "152",
+    "pdf_page": 184,
+    "section_or_exercise": "Ch. 3 AR 8 and 11",
+    "package_item": "B7-09, B7-10",
+    "what_was_used": "allene and B3N3H6 non-polar"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "100",
+    "pdf_page": 132,
+    "section_or_exercise": "Application 2",
+    "package_item": "B7-01",
+    "what_was_used": "IF7 zero"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "530",
+    "pdf_page": 562,
+    "section_or_exercise": "Chlorine dioxide",
+    "package_item": "B2-15",
+    "what_was_used": "ClO2 bent, 118°"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "102",
+    "pdf_page": 134,
+    "section_or_exercise": "Special case 1",
+    "package_item": "B7-07",
+    "what_was_used": "hydroquinone 1.64 D"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 5,
+  "benchmark_pyq": "2019-P1-Q9",
+  "confusion_points": [
+   "BOND-25: 2019-P1-Q9-C2 (2019)",
+   "BOND-27: 2020-P2-Q2-C2 (2020)",
+   "BOND-24: 2019-P1-Q9-C1 (2019)"
+  ],
+  "concepts": [
+   "shape from electron count",
+   "position of substituents",
+   "vector cancellation"
+  ],
+  "trap_pattern": "geometry/hybridisation misassigned",
+  "tempting_wrong_answer": "6 if the para-disubstituted ring is assumed to be zero, or if O<sub>3</sub> is called non-polar because it contains one element; 8 if PCl<sub>3</sub>F<sub>2</sub> is given equatorial F atoms",
+  "topic_id": "B7",
+  "topic_name": "Polar or non-polar: net dipole from molecular shape"
+ },
+ {
+  "id": 33,
+  "draft_id": 28,
+  "answer": "1.23",
+  "solution_html": "<p>HF has one bond: μ = δ<sub>1</sub>d, so δ<sub>1</sub> = 1.78/92 = 0.01935 D pm<sup>−1</sup>.</p><p>In H<sub>2</sub>O each O–H bond has moment δ<sub>2</sub>d. The two moments add as vectors along the line that bisects the angle: μ = 2δ<sub>2</sub>d cos(θ/2).</p><p>δ<sub>2</sub> = 1.85/(2 × 96 × 0.612) = 0.01574 D pm<sup>−1</sup>.</p><p>δ<sub>1</sub>/δ<sub>2</sub> = 0.01935/0.01574 = <b>1.23</b>. The unit D pm<sup>−1</sup> cancels, so no conversion is needed.</p><p>Check in units of the electronic charge: δ<sub>1</sub> is about 0.40 e and δ<sub>2</sub> about 0.33 e. Although μ(HF) is smaller than μ(H<sub>2</sub>O), the charge on H is larger in HF.</p><p>Common mistakes: μ = δd for water gives 1.00; leaving out cos(θ/2) gives 2.01.</p>",
+  "sources": [
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "111",
+    "pdf_page": 12,
+    "section_or_exercise": "§4.3.6 (H2O dipole moment)",
+    "package_item": "B8-02",
+    "what_was_used": "1.85 D, vector sum of O–H bond moments"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "112",
+    "pdf_page": 13,
+    "section_or_exercise": "Table 4.5",
+    "package_item": "B8-05",
+    "what_was_used": "HF 1.78 D, H2O 1.85 D"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "108",
+    "pdf_page": 9,
+    "section_or_exercise": "Tables 4.2 and 4.3",
+    "package_item": "B8-05",
+    "what_was_used": "O–H 96 pm; H–F 92 pm"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "74",
+    "pdf_page": 106,
+    "section_or_exercise": "Effect of electronegativity",
+    "package_item": "B6-03",
+    "what_was_used": "H–O–H 104.5°"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "100",
+    "pdf_page": 132,
+    "section_or_exercise": "§3.14 Application 1",
+    "package_item": "B8-06",
+    "what_was_used": "percentage ionic character from μ = q × d"
+   }
+  ],
+  "nature": "NCERT Inorganic Theory",
+  "tier": 4,
+  "benchmark_pyq": "2026-P1-Q3",
+  "confusion_points": [
+   "BOND-31: 2026-P1-Q3-C1 (2026)"
+  ],
+  "concepts": [
+   "vector addition of bond moments",
+   "μ = q × d",
+   "comparison of fractional charges"
+  ],
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "tempting_wrong_answer": "1.00 if water is treated like a diatomic molecule (μ = δd); 2.01 if the angle factor is left out",
+  "topic_id": "B8",
+  "topic_name": "Size and order of dipole moments"
+ },
+ {
+  "id": 34,
+  "draft_id": 31,
+  "answer": "17",
+  "solution_html": "<p>Unpaired electrons: Be<sub>2</sub> (σ2s<sup>2</sup> σ*2s<sup>2</sup>) 0; B<sub>2</sub> (…π2p<sup>1</sup> π2p<sup>1</sup>, because s–p mixing puts π2p below σ2p) 2; N<sub>2</sub><sup>−</sup> (one electron in π*2p) 1; O<sub>2</sub> 2; O<sub>2</sub><sup>2−</sup> (π*2p full) 0. So x = 5.</p><p>Antibonding electrons, core included: B<sub>2</sub>: σ*1s<sup>2</sup> σ*2s<sup>2</sup> = 4. O<sub>2</sub><sup>2−</sup>: σ*1s<sup>2</sup> σ*2s<sup>2</sup> π*2p<sup>4</sup> = 8. So y = 12.</p><p>x + y = 5 + 12 = <b>17</b>.</p>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "166",
+    "pdf_page": 183,
+    "section_or_exercise": "Table 5.5",
+    "package_item": "B9-03",
+    "what_was_used": "Be2, B2, O2: electrons, bond order, unpaired electrons"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "164",
+    "pdf_page": 181,
+    "section_or_exercise": "Item 4 (evidence for mixing)",
+    "package_item": "B9-04",
+    "what_was_used": "B2 would be diamagnetic without mixing"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "147",
+    "pdf_page": 179,
+    "section_or_exercise": "Ch. 3 Passage 3, Q5–6",
+    "package_item": "B9-10",
+    "what_was_used": "antibonding electrons counted with σ*1s"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "167",
+    "pdf_page": 184,
+    "section_or_exercise": "Bond lengths (O2 2−)",
+    "package_item": "B10-01",
+    "what_was_used": "O2 2− species"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "145",
+    "pdf_page": 177,
+    "section_or_exercise": "Ch. 3 Multiple 20",
+    "package_item": "B9-09",
+    "what_was_used": "N2− species"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2022-P2-Q5",
+  "confusion_points": [
+   "BOND-12: 2023-P2-Q1-C1 (2023)",
+   "BOND-13: 2017-P1-Q29-C2 (2017)",
+   "BOND-17: 2022-P2-Q5-C1 (2022)"
+  ],
+  "concepts": [
+   "s–p mixing",
+   "Hund's rule",
+   "core antibonding electrons"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "15 if B<sub>2</sub> is filled without s–p mixing (no unpaired electrons); 13 if σ*1s electrons are left out",
+  "topic_id": "B9",
+  "topic_name": "MO filling: level order, s-p mixing, electron count and magnetism"
+ },
+ {
+  "id": 35,
+  "draft_id": 38,
+  "answer": "8",
+  "solution_html": "<p>The bond order rises only if the electron removed is antibonding.</p><table><tr><th>Species</th><th>Highest occupied MO</th><th>Bond order rises?</th></tr><tr><td>H<sub>2</sub><sup>−</sup></td><td>σ*1s</td><td>yes (½ → 1)</td></tr><tr><td>He<sub>2</sub><sup>+</sup></td><td>σ*1s</td><td>yes (½ → 1)</td></tr><tr><td>Li<sub>2</sub></td><td>σ2s</td><td>no</td></tr><tr><td>Be<sub>2</sub></td><td>σ*2s</td><td>yes (0 → ½)</td></tr><tr><td>B<sub>2</sub></td><td>π2p</td><td>no</td></tr><tr><td>C<sub>2</sub></td><td>π2p</td><td>no</td></tr><tr><td>N<sub>2</sub></td><td>σ2p</td><td>no</td></tr><tr><td>N<sub>2</sub><sup>−</sup></td><td>π*2p</td><td>yes (2.5 → 3)</td></tr><tr><td>O<sub>2</sub></td><td>π*2p</td><td>yes (2 → 2.5)</td></tr><tr><td>O<sub>2</sub><sup>2−</sup></td><td>π*2p</td><td>yes (1 → 1.5)</td></tr><tr><td>F<sub>2</sub></td><td>π*2p</td><td>yes (1 → 1.5)</td></tr><tr><td>Ne<sub>2</sub></td><td>σ*2p</td><td>yes (0 → ½)</td></tr></table><p>Answer = <b>8</b>.</p>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "166",
+    "pdf_page": 183,
+    "section_or_exercise": "Table 5.5",
+    "package_item": "B9-03",
+    "what_was_used": "Li2, Be2, B2, C2, N2, O2, F2, Ne2 configurations and bond orders"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "93",
+    "pdf_page": 125,
+    "section_or_exercise": "§3.11 (He2+)",
+    "package_item": "B10-08",
+    "what_was_used": "He2+ bond order ½"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "145",
+    "pdf_page": 177,
+    "section_or_exercise": "Ch. 3 Multiple 11, 20",
+    "package_item": "B10-08, B9-09",
+    "what_was_used": "H2− and N2−"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "167",
+    "pdf_page": 184,
+    "section_or_exercise": "O2 2−",
+    "package_item": "B10-01",
+    "what_was_used": "bond order 1"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2016-P2-Q25",
+  "confusion_points": [
+   "BOND-07: 2025-P1-Q5-C3 (2025)",
+   "BOND-09: 2016-P2-Q25-C3 (2016)",
+   "BOND-13: 2017-P1-Q29-C2 (2017)",
+   "BOND-19: 2023-P2-Q1-C2 (2023)"
+  ],
+  "concepts": [
+   "orbital filling",
+   "nature of the highest occupied orbital",
+   "bond order change"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "6 if Be<sub>2</sub> and Ne<sub>2</sub> are left out because they do not exist; 7 if the highest level of F<sub>2</sub> is taken as σ2p",
+  "topic_id": "B10",
+  "topic_name": "Bond order, bond length, bond energy and stability of diatomic species and ions"
+ },
+ {
+  "id": 36,
+  "draft_id": 40,
+  "answer": "5",
+  "solution_html": "<p>First fill the orbitals, then count the planes. For B<sub>2</sub> and N<sub>2</sub>, s–p mixing puts π2p below σ2p. For F<sub>2</sub> and Ne<sub>2</sub>, σ2p is below π2p.</p><table><tr><th>Species</th><th>Highest occupied orbital</th><th>Planes containing z</th><th>Planes perpendicular to z</th></tr><tr><td>He<sub>2</sub><sup>+</sup> (3 e<sup>−</sup>)</td><td>σ*1s</td><td>0</td><td>1 (midway)</td></tr><tr><td>B<sub>2</sub> (10 e<sup>−</sup>)</td><td>π2p</td><td>1</td><td>0</td></tr><tr><td>N<sub>2</sub> (14 e<sup>−</sup>)</td><td>σ2p<sub>z</sub></td><td>0</td><td>2 (one near each nucleus)</td></tr><tr><td>F<sub>2</sub> (18 e<sup>−</sup>)</td><td>π*2p</td><td>1</td><td>1 (midway)</td></tr><tr><td>Ne<sub>2</sub> (20 e<sup>−</sup>)</td><td>σ*2p<sub>z</sub></td><td>0</td><td>3 (near each nucleus and midway)</td></tr></table><p>x = 0 + 1 + 0 + 1 + 0 = 2. y = 1 + 0 + 2 + 1 + 3 = 7.</p><p>y − x = <b>5</b>.</p><p>Common mistakes: using the O<sub>2</sub> order for N<sub>2</sub> makes its highest orbital π2p and gives 2; using the O<sub>2</sub> order for B<sub>2</sub> gives 8; leaving out the planes at the nuclei gives 1; taking σ2p as the highest orbital of F<sub>2</sub> gives 7.</p>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "161",
+    "pdf_page": 178,
+    "section_or_exercise": "Fig. 5.11",
+    "package_item": "B11-01",
+    "what_was_used": "nodal planes drawn for σ*s (1), σp (2), σ*p (3), πp (1), π*p (2)"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "160",
+    "pdf_page": 177,
+    "section_or_exercise": "Symmetry of Molecular Orbitals",
+    "package_item": "B11-02",
+    "what_was_used": "π: axis lies in a nodal plane; extra central plane in antibonding orbitals"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "131",
+    "pdf_page": 32,
+    "section_or_exercise": "Fig. 4.21",
+    "package_item": "B9-03",
+    "what_was_used": "orbital occupancy and order of B2, N2, F2, Ne2"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "93",
+    "pdf_page": 125,
+    "section_or_exercise": "He2+ molecule ion",
+    "package_item": "B10-08",
+    "what_was_used": "He2+ is σ1s2 σ*1s1"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "164",
+    "pdf_page": 181,
+    "section_or_exercise": "Items 3 and 4",
+    "package_item": "B9-04",
+    "what_was_used": "Ne2 fills σ*2p; mixing in boron, carbon and nitrogen"
+   }
+  ],
+  "nature": "Adapted from textbook figure and table",
+  "tier": 5,
+  "benchmark_pyq": "2022-P1-Q9",
+  "confusion_points": [
+   "BOND-14: 2022-P1-Q9-C1 (2022)",
+   "BOND-15: 2022-P1-Q9-C2 (2022)",
+   "BOND-16: 2022-P1-Q9-C3 (2022)",
+   "BOND-12: 2023-P2-Q1-C1 (2023)",
+   "BOND-19: 2023-P2-Q1-C2 (2023)"
+  ],
+  "concepts": [
+   "orbital filling with and without s–p mixing",
+   "highest occupied orbital",
+   "number and direction of nodal planes"
+  ],
+  "trap_pattern": "geometry/hybridisation misassigned",
+  "tempting_wrong_answer": "2 if N<sub>2</sub> is filled in the O<sub>2</sub> order; 1 if the planes at the nuclei are left out; 7 if σ2p is taken as the highest orbital of F<sub>2</sub>",
+  "topic_id": "B11",
+  "topic_name": "MO shapes, symmetry, nodal planes and HOMO-LUMO gap"
+ },
+ {
+  "id": 37,
+  "draft_id": 45,
+  "answer": "159",
+  "solution_html": "<p>Glycerol has three –OH groups. Each gives 1 bond through H and 2 through lone pairs: x = 3 × 3 = 9.</p><p>Each H<sub>2</sub>O takes part in 2 + 2 = 4 hydrogen bonds, but each bond is shared by two molecules. So there are 4/2 = 2 hydrogen bonds per molecule.</p><p>54 g of ice = 3 mol H<sub>2</sub>O, which has 6 mol of hydrogen bonds: y = 6 × 25 = 150.</p><p>x + y = 9 + 150 = <b>159</b>.</p>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "338",
+    "pdf_page": 370,
+    "section_or_exercise": "Extent of hydrogen bonding, Figs 8.17–8.18",
+    "package_item": "B12-02",
+    "what_was_used": "H2O four sites, glycerol nine sites"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "337",
+    "pdf_page": 369,
+    "section_or_exercise": "Strength of hydrogen bonding",
+    "package_item": "B12-02",
+    "what_was_used": "O–H···O 25 kJ/mol"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "304",
+    "pdf_page": 321,
+    "section_or_exercise": "Fig. 8.6",
+    "package_item": "B12-13",
+    "what_was_used": "each O in ice has two covalent H and two hydrogen-bonded H"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "302",
+    "pdf_page": 319,
+    "section_or_exercise": "Eq. 8.16",
+    "package_item": "B12-04",
+    "what_was_used": "25 kJ/mol for the hydrogen bond in ice"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 3,
+  "benchmark_pyq": "2024-P2-Q10",
+  "confusion_points": [
+   "BIO-19: 2024-P2-Q10-C1 (2024)"
+  ],
+  "concepts": [
+   "donor and acceptor sites",
+   "shared bonds",
+   "mole calculation"
+  ],
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "tempting_wrong_answer": "309 if the sharing of each bond is forgotten (4 per molecule); 156 if glycerol is given only 6",
+  "topic_id": "B12",
+  "topic_name": "Hydrogen bond: types, strength and effect on properties"
+ },
+ {
+  "id": 38,
+  "draft_id": 8,
+  "answer": "B",
+  "solution_html": "<p>Divide each formula into ions. A<sup>+</sup> = NO<sub>2</sub><sup>+</sup>, B<sup>−</sup> = NO<sub>3</sub><sup>−</sup>, C<sup>+</sup> = NO<sup>+</sup>, D<sup>−</sup> = NO<sub>2</sub><sup>−</sup>.</p><p>Sum of the N–O bond orders in each unit: NO<sub>2</sub><sup>+</sup>: 2 + 2 = 4 over 2 bonds. NO<sub>3</sub><sup>−</sup>: 2 + 1 + 1 = 4 over 3 bonds. NO<sup>+</sup>: 3 over 1 bond. NO<sub>2</sub><sup>−</sup>: 2 + 1 = 3 over 2 bonds.</p><table><tr><th>Substance</th><th>Sum of bond orders</th><th>Number of N–O bonds</th><th>Average</th></tr><tr><td>P, NO<sub>2</sub><sup>+</sup>NO<sub>3</sub><sup>−</sup></td><td>4 + 4 = 8</td><td>2 + 3 = 5</td><td>1.60</td></tr><tr><td>Q, NO<sup>+</sup>NO<sub>2</sub><sup>−</sup></td><td>3 + 3 = 6</td><td>1 + 2 = 3</td><td>2.00</td></tr><tr><td>R, NO<sup>+</sup>NO<sub>3</sub><sup>−</sup></td><td>3 + 4 = 7</td><td>1 + 3 = 4</td><td>1.75</td></tr><tr><td>S, O<sub>2</sub>N–O–NO<sub>2</sub></td><td>3 + 3 + 1 + 1 = 8</td><td>6</td><td>1.33</td></tr></table><p>Order: Q &gt; R &gt; P &gt; S, option <b>(B)</b>.</p><p><b>Options</b></p><ul><li>(A) NO<sub>2</sub><sup>+</sup> has order 2, but the three weaker bonds of NO<sub>3</sub><sup>−</sup> pull the average for P down to 1.60.</li><li>(B) Correct: 2.00 &gt; 1.75 &gt; 1.60 &gt; 1.33.</li><li>(C) R (1.75) is above P (1.60), because NO<sup>+</sup> has order 3.</li><li>(D) P and S have the same sum (8), but P has 5 N–O bonds and S has 6. Also Q is above R.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "467",
+    "pdf_page": 499,
+    "section_or_exercise": "N2O3, NO2 and N2O4; Fig. 10.33",
+    "package_item": "B2-16",
+    "what_was_used": "solid N2O3 is [NO]+[NO2]−; liquid N2O4 ionises to NO+ and NO3−"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "468",
+    "pdf_page": 500,
+    "section_or_exercise": "Dinitrogen pentoxide",
+    "package_item": "B2-16",
+    "what_was_used": "solid N2O5 is NO2+ NO3−; gas-phase N2O5 is covalent O2N–O–NO2"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "466",
+    "pdf_page": 498,
+    "section_or_exercise": "Nitric oxide",
+    "package_item": "B10-06",
+    "what_was_used": "NO+ has bond order 3"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "143",
+    "pdf_page": 175,
+    "section_or_exercise": "Ch. 3 Single 37",
+    "package_item": "B2-18",
+    "what_was_used": "N–O order in NO3− is 1⅓"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "469",
+    "pdf_page": 501,
+    "section_or_exercise": "Nitrite",
+    "package_item": "B2-18",
+    "what_was_used": "N–O order in NO2− is 1.5"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2024-P1-Q7",
+  "confusion_points": [
+   "PBLK-24: 2015-P1-Q23-C2 (2015)",
+   "New confusion point: same formula, different N–O links in the solid and the gas"
+  ],
+  "concepts": [
+   "identifying ions from formula and shape",
+   "resonance and average bond order",
+   "averaging over a formula unit"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "D: taking solid and gaseous N<sub>2</sub>O<sub>5</sub> as equal because the formula and the sum of bond orders (8) are the same; C: forgetting the N≡O bond (order 3) in the pair C<sup>+</sup>B<sup>−</sup>",
+  "topic_id": "B2",
+  "topic_name": "Lewis structures, octet rule and exceptions, resonance and formal charge"
+ },
+ {
+  "id": 39,
+  "draft_id": 9,
+  "answer": "D",
+  "solution_html": "<p>Count electrons: lone pairs = (total valence electrons − 2 × number of bonds)/2, counting a double bond as two bonds.</p><p>NO<sub>2</sub><sup>+</sup>: 16 e<sup>−</sup>, 4 bonds, 4 lone pairs. NO<sub>3</sub><sup>−</sup>: 24 e<sup>−</sup>, 4 bonds, 8 lone pairs. NO<sub>2</sub><sup>−</sup>: 18 e<sup>−</sup>, 3 bonds, 6 lone pairs. NO<sup>+</sup>: 10 e<sup>−</sup>, 3 bonds, 2 lone pairs. Covalent N<sub>2</sub>O<sub>5</sub>: 40 e<sup>−</sup>, 8 bonds, 12 lone pairs.</p><p>Formal charges: N is +1 in NO<sub>2</sub><sup>+</sup> and in NO<sub>3</sub><sup>−</sup>; N is 0 in NO<sub>2</sub><sup>−</sup>; in NO<sup>+</sup>, N is 0 and O is +1.</p><p><b>Options</b></p><ul><li>(A) Both have 12: 4 + 8 in the ions, and 4 + 6 + 2 in the molecule (two =O, two –O<sup>−</sup> and the bridging O).</li><li>(B) NO<sub>2</sub><sup>−</sup> has 6 (one of them on N); NO<sub>2</sub><sup>+</sup> has 4.</li><li>(C) The formal charges are equal, but N is sp in linear NO<sub>2</sub><sup>+</sup> and sp<sup>2</sup> in planar NO<sub>3</sub><sup>−</sup>.</li><li>(D) Correct: N is +1 in both NO<sub>2</sub><sup>+</sup> and NO<sub>3</sub><sup>−</sup>; in N≡O<sup>+</sup>, N = 5 − 2 − 3 = 0 and O = 6 − 2 − 3 = +1.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "467",
+    "pdf_page": 499,
+    "section_or_exercise": "N2O3, NO2 and N2O4; Fig. 10.33",
+    "package_item": "B2-16",
+    "what_was_used": "solid N2O3 is [NO]+[NO2]−; liquid N2O4 ionises to NO+ and NO3−"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "468",
+    "pdf_page": 500,
+    "section_or_exercise": "Dinitrogen pentoxide",
+    "package_item": "B2-16",
+    "what_was_used": "solid N2O5 is NO2+ NO3−; gas-phase N2O5 is covalent O2N–O–NO2"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "154",
+    "pdf_page": 186,
+    "section_or_exercise": "Ch. 3 Matrix 5",
+    "package_item": "B2-13",
+    "what_was_used": "Lewis features of NO3−"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2015-P1-Q23",
+  "confusion_points": [
+   "PBLK-24: 2015-P1-Q23-C2 (2015)"
+  ],
+  "concepts": [
+   "lone-pair counting",
+   "formal charge in ions",
+   "hybridisation of N"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "A: counting two lone pairs on every oxygen atom in the covalent molecule",
+  "topic_id": "B2",
+  "topic_name": "Lewis structures, octet rule and exceptions, resonance and formal charge"
+ },
+ {
+  "id": 40,
+  "draft_id": 35,
+  "answer": "A",
+  "solution_html": "<p>B<sub>2</sub> (10 electrons): s–p mixing puts π2p below σ2p, and the last two electrons are in bonding π2p. So B<sub>2</sub> is harder to ionise than B.</p><p>F<sub>2</sub> (18 electrons): the last four electrons fill antibonding π*2p. So F<sub>2</sub> is easier to ionise than F.</p><p><b>Options</b></p><ul><li>(A) Correct.</li><li>(B) The electron lost by B<sub>2</sub> is a bonding π2p electron, so B<sub>2</sub> &gt; B.</li><li>(C) The electron lost by F<sub>2</sub> is an antibonding π*2p electron, so F<sub>2</sub> &lt; F.</li><li>(D) Both relations are reversed.</li></ul>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "167",
+    "pdf_page": 184,
+    "section_or_exercise": "Bond Lengths and Ionization Energies",
+    "package_item": "B10-04",
+    "what_was_used": "ionisation energies: N2 1503, N 1402, O2 1164, O 1314 kJ/mol"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "148",
+    "pdf_page": 180,
+    "section_or_exercise": "Ch. 3 Passage 10, Q20",
+    "package_item": "B10-05",
+    "what_was_used": "B2 > B is correct, F2 > F is wrong"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 3,
+  "benchmark_pyq": "2025-P1-Q5",
+  "confusion_points": [
+   "BOND-07: 2025-P1-Q5-C3 (2025)",
+   "BOND-19: 2023-P2-Q1-C2 (2023)",
+   "BOND-12: 2023-P2-Q1-C1 (2023)"
+  ],
+  "concepts": [
+   "highest occupied orbital",
+   "bonding against antibonding",
+   "ionisation energy"
+  ],
+  "trap_pattern": "partially correct option bait",
+  "tempting_wrong_answer": "C: using the high bond stability or electronegativity of fluorine and writing F<sub>2</sub> &gt; F",
+  "topic_id": "B10",
+  "topic_name": "Bond order, bond length, bond energy and stability of diatomic species and ions"
+ },
+ {
+  "id": 41,
+  "draft_id": 36,
+  "answer": "197",
+  "solution_html": "<p>Go from X<sub>2</sub> to X<sup>+</sup> + X + e<sup>−</sup> in two ways:</p><p>Path 1: break X<sub>2</sub>, then ionise one atom: D(X<sub>2</sub>) + IE(X). Path 2: ionise X<sub>2</sub>, then break X<sub>2</sub><sup>+</sup>: IE(X<sub>2</sub>) + D(X<sub>2</sub><sup>+</sup>).</p><p>So D(X<sub>2</sub><sup>+</sup>) = D(X<sub>2</sub>) + IE(X) − IE(X<sub>2</sub>).</p><p>N<sub>2</sub><sup>+</sup>: 942 + 1402 − 1503 = 841. O<sub>2</sub><sup>+</sup>: 494 + 1314 − 1164 = 644.</p><p>Difference = 841 − 644 = <b>197</b>.</p><p>Check: N<sub>2</sub><sup>+</sup> is weaker than N<sub>2</sub> (bond order 3 → 2.5), O<sub>2</sub><sup>+</sup> is stronger than O<sub>2</sub> (2 → 2.5).</p>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "167",
+    "pdf_page": 184,
+    "section_or_exercise": "Bond Lengths and Ionization Energies",
+    "package_item": "B10-04",
+    "what_was_used": "ionisation energies: N2 1503, N 1402, O2 1164, O 1314 kJ/mol"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "166",
+    "pdf_page": 183,
+    "section_or_exercise": "Table 5.5",
+    "package_item": "B10-02",
+    "what_was_used": "bond energies N2 941.69 and O2 493.59 kJ/mol"
+   }
+  ],
+  "nature": "Adapted from textbook data",
+  "tier": 4,
+  "benchmark_pyq": "2025-P1-Q5",
+  "confusion_points": [
+   "BOND-07: 2025-P1-Q5-C3 (2025)",
+   "PBLK-68: 2026-P1-Q7-C1 (2026)"
+  ],
+  "concepts": [
+   "energy cycle",
+   "ionisation from bonding and antibonding orbitals",
+   "bond energy of ions"
+  ],
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "tempting_wrong_answer": "699 if the two ionisation energies are interchanged in the cycle (1043 − 344); 448 if D(X<sub>2</sub>) values are used unchanged",
+  "topic_id": "B10",
+  "topic_name": "Bond order, bond length, bond energy and stability of diatomic species and ions"
+ },
+ {
+  "id": 42,
+  "draft_id": 5,
+  "answer": "C",
+  "solution_html": "<p>Complete the octets and use: formal charge = valence electrons − lone-pair electrons − ½(bonding electrons).</p><p>P, N=N=O: end N 5 − 4 − 2 = −1; middle N 5 − 0 − 4 = +1; O 6 − 4 − 2 = 0. The negative charge is on N → 2.</p><p>Q, N≡N–O: end N 0; middle N +1; O 6 − 6 − 1 = −1. The negative charge is on the most electronegative atom → 1.</p><p>R, N–N≡O: end N 5 − 6 − 1 = −2; middle N +1; O 6 − 2 − 3 = +1. Adjacent + charges, and one is on O → 4.</p><p>S, ring: all charges are zero, but the angle is 60° instead of 180°, so the nuclei have moved → 3.</p><p>Correct code: P → 2, Q → 1, R → 4, S → 3, which is option <b>(C)</b>.</p><p><b>Options</b></p><ul><li>(A) P and Q are interchanged: in N=N=O oxygen is neutral, and in N≡N–O oxygen is −1.</li><li>(B) R has the correct atom positions (linear N–N–O); its fault is its charges. S has no charges at all.</li><li>(C) Correct.</li><li>(D) The ring has no formal charges, but it needs different positions of the nuclei, so it cannot contribute.</li></ul>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "144",
+    "pdf_page": 161,
+    "section_or_exercise": "Rule 2 (cyclic N2O)",
+    "package_item": "B2-05, B2-08",
+    "what_was_used": "cyclic form rejected: 60° against 180°"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "145",
+    "pdf_page": 162,
+    "section_or_exercise": "Rules 3–4, forms I and II",
+    "package_item": "B2-05",
+    "what_was_used": "the two important N2O structures"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "146",
+    "pdf_page": 163,
+    "section_or_exercise": "Form III",
+    "package_item": "B2-05",
+    "what_was_used": "N–N≡O rejected: + on O and adjacent like charges"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2024-P1-Q7",
+  "confusion_points": [
+   "PBLK-24: 2015-P1-Q23-C2 (2015)",
+   "New confusion point: a structure with no formal charge can still be excluded because the nuclei have moved"
+  ],
+  "concepts": [
+   "completing octets",
+   "formal charge",
+   "rules for resonance structures"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "D: choosing the uncharged ring as the best contributor instead of rejecting it",
+  "topic_id": "B2",
+  "topic_name": "Lewis structures, octet rule and exceptions, resonance and formal charge"
+ },
+ {
+  "id": 43,
+  "draft_id": 20,
+  "answer": "A",
+  "solution_html": "<p>P, [XeF<sub>5</sub>]<sup>+</sup>: 8 − 1 − 5 = 2 electrons, one lone pair; square pyramid with 4 basal F and 1 apical F → 3.</p><p>Q, [XeF<sub>5</sub>]<sup>−</sup>: 8 + 1 − 5 = 4 electrons, two lone pairs on the axis; pentagonal plane, 5 equal F → 1.</p><p>R, [AsF<sub>4</sub>]<sup>−</sup>: 5 + 1 − 4 = 2 electrons, one lone pair; see-saw with 2 axial and 2 equatorial F → 4.</p><p>S, [XeF<sub>3</sub>]<sup>+</sup>: 8 − 1 − 3 = 4 electrons, two lone pairs; T-shape with 2 axial F and 1 equatorial F → 2.</p><p>P → 3, Q → 1, R → 4, S → 2: option <b>(A)</b>.</p><p><b>Options</b></p><ul><li>(A) Correct.</li><li>(B) The two XeF<sub>5</sub> ions are interchanged: the anion has more electrons and so more lone pairs.</li><li>(C) [AsF<sub>4</sub>]<sup>−</sup> is not tetrahedral: the extra electron leaves one lone pair on As.</li><li>(D) [AsF<sub>4</sub>]<sup>−</sup> has four F atoms and [XeF<sub>3</sub>]<sup>+</sup> has three, so the sets do not fit.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "71",
+    "pdf_page": 103,
+    "section_or_exercise": "Figs 3.4–3.5",
+    "package_item": "B5-01",
+    "what_was_used": "[XeF5]+ square pyramidal, [XeF3]+ T-shaped"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "72",
+    "pdf_page": 104,
+    "section_or_exercise": "Fig. 3.6",
+    "package_item": "B5-06",
+    "what_was_used": "[XeF5]− pentagonal planar, lone pairs axial"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "145",
+    "pdf_page": 177,
+    "section_or_exercise": "Ch. 3 Multiple 25",
+    "package_item": "B5-10",
+    "what_was_used": "[AsF4]− has the same shape as SF4"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2026-P1-Q14",
+  "confusion_points": [
+   "BOND-30: 2026-P1-Q14-C2 (2026)",
+   "BOND-33: 2026-P1-Q14-C1 (2026)"
+  ],
+  "concepts": [
+   "charge in the electron count",
+   "shape",
+   "equivalent and non-equivalent atoms"
+  ],
+  "trap_pattern": "electron count / spin state misjudged",
+  "tempting_wrong_answer": "B: ignoring the charges, so that both XeF<sub>5</sub> ions seem alike and [XeF<sub>5</sub>]<sup>+</sup> is given two lone pairs",
+  "topic_id": "B5",
+  "topic_name": "VSEPR: lone-pair counting and molecular shapes"
+ },
+ {
+  "id": 44,
+  "draft_id": 39,
+  "answer": "D",
+  "solution_html": "<p>A nodal plane lies wherever the sign changes.</p><p>P: 2p<sub>z</sub> + 2p<sub>z</sub>, bonding σ. The sign changes at each nucleus: 2 nodal planes, both perpendicular to z. The large lobe between the nuclei makes it bonding → 3.</p><p>Q: antibonding σ*2p<sub>z</sub>. The sign changes at each nucleus and midway: 3 nodal planes, all perpendicular to z. The node between the nuclei makes it antibonding → 1.</p><p>R: bonding π2p. One nodal plane, containing the z-axis. Bonding → 4.</p><p>S: antibonding π*2p. One plane contains the axis and one lies midway, perpendicular to it. Antibonding → 2.</p><p>P → 3, Q → 1, R → 4, S → 2: option <b>(D)</b>.</p><p><b>Options</b></p><ul><li>(A) R has only one nodal plane and S has two; they are interchanged.</li><li>(B) P has a change of sign at each nucleus, so it has two nodal planes. An orbital made from two s orbitals would have none.</li><li>(C) In P the region between the nuclei has one sign, so there is no central node: P has two planes and Q has three.</li><li>(D) Correct.</li></ul>",
+  "sources": [
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "161",
+    "pdf_page": 178,
+    "section_or_exercise": "Fig. 5.11",
+    "package_item": "B11-01",
+    "what_was_used": "lobe pictures and nodal planes of σ, σ*, π and π* orbitals"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "160",
+    "pdf_page": 177,
+    "section_or_exercise": "Symmetry of Molecular Orbitals",
+    "package_item": "B11-02",
+    "what_was_used": "nodal plane containing or perpendicular to the axis"
+   },
+   {
+    "book": "NCERT Chemistry Class XI, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "128",
+    "pdf_page": 29,
+    "section_or_exercise": "Fig. 4.20",
+    "package_item": "B11-09",
+    "what_was_used": "signs of the lobes"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 4,
+  "benchmark_pyq": "2022-P1-Q9",
+  "confusion_points": [
+   "BOND-14: 2022-P1-Q9-C1 (2022)",
+   "BOND-15: 2022-P1-Q9-C2 (2022)",
+   "BOND-16: 2022-P1-Q9-C3 (2022)"
+  ],
+  "concepts": [
+   "nodal planes from pictures",
+   "orbital type",
+   "bonding or antibonding effect on bond order"
+  ],
+  "trap_pattern": "geometry/hybridisation misassigned",
+  "tempting_wrong_answer": "B: taking the bonding σ orbital to have no nodal plane (P → 5) because it is bonding",
+  "topic_id": "B11",
+  "topic_name": "MO shapes, symmetry, nodal planes and HOMO-LUMO gap"
+ },
+ {
+  "id": 45,
+  "draft_id": 43,
+  "answer": "B",
+  "solution_html": "<p>P: after losing one H<sup>+</sup>, maleic acid gives an ion in which the remaining –COOH is hydrogen-bonded to –COO<sup>−</sup> within the ion. The second H<sup>+</sup> is held more strongly than in the trans ion → 4.</p><p>Q: HF vapour contains (HF)<sub>2</sub> to (HF)<sub>6</sub>. Because many hydrogen bonds are still present, there is much less increase in disorder on boiling → 1.</p><p>R: in the 2-isomer –OH is bonded to C=O of the same molecule, so molecules are only weakly held to each other. In the 4-isomer the bonding is between molecules → 2.</p><p>S: each molecule in ice is hydrogen-bonded to four others in an open network → 5.</p><p>P → 4, Q → 1, R → 2, S → 5: option <b>(B)</b>.</p><p><b>Options</b></p><ul><li>(A) K<sub>a2</sub> is about the hydrogen maleate <i>ion</i>, not the neutral acid; and 2-hydroxybenzaldehyde is not an anion.</li><li>(B) Correct.</li><li>(C) HF molecules do not form symmetrical bonds with each other; that is found in HF<sub>2</sub><sup>−</sup>.</li><li>(D) The open network is that of ice; Q is about the vapour of HF.</li></ul>",
+  "sources": [
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "335",
+    "pdf_page": 367,
+    "section_or_exercise": "Fig. 8.12",
+    "package_item": "B12-09",
+    "what_was_used": "Ka2 of maleic acid below Ka2 of fumaric acid"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "334",
+    "pdf_page": 366,
+    "section_or_exercise": "Table 8.4 and footnote",
+    "package_item": "B12-03",
+    "what_was_used": "entropy of vaporisation: HF 26, NH3 97 J/K/mol; HF vapour associated"
+   },
+   {
+    "book": "J.D. Lee Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th edition (Wiley India, 2020)",
+    "printed_page": "336",
+    "pdf_page": 368,
+    "section_or_exercise": "Fig. 8.15",
+    "package_item": "B12-08",
+    "what_was_used": "hydroxybenzaldehydes: ortho 7 °C, para 116 °C"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "304",
+    "pdf_page": 321,
+    "section_or_exercise": "Fig. 8.6",
+    "package_item": "B12-13",
+    "what_was_used": "open structure of ice"
+   },
+   {
+    "book": "Huheey, Keiter & Keiter, Inorganic Chemistry: Principles of Structure and Reactivity",
+    "edition": "4th edition (1993)",
+    "printed_page": "301",
+    "pdf_page": 318,
+    "section_or_exercise": "Symmetric hydrogen bonds",
+    "package_item": "B12-06",
+    "what_was_used": "symmetric bond as the unused List-II entry"
+   }
+  ],
+  "nature": "Adapted from textbook exercise",
+  "tier": 3,
+  "benchmark_pyq": "2016-P1-Q31",
+  "confusion_points": [
+   "PHEN-01: 2016-P1-Q31-C1 (2016)",
+   "GOC-16: 2016-P2-Q23-C1 (2016)",
+   "BIO-19: 2024-P2-Q10-C1 (2024)"
+  ],
+  "concepts": [
+   "inter- and intramolecular hydrogen bonds",
+   "acid ionisation in steps",
+   "association in vapour",
+   "ice structure"
+  ],
+  "trap_pattern": "hydrogen bonding misjudged",
+  "tempting_wrong_answer": "A: using the internal bond of the neutral molecule for the acid (P → 2) and that of the ion for the aldehyde",
+  "topic_id": "B12",
+  "topic_name": "Hydrogen bond: types, strength and effect on properties"
+ }
+]

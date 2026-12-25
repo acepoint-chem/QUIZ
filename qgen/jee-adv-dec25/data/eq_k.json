@@ -1,0 +1,3314 @@
+{
+ "A01": {
+  "qno": 1,
+  "answer": "300",
+  "accept_range": null,
+  "solution": "Remove H<sub>2</sub>S: reaction (2) − reaction (1) gives 2H<sub>2</sub> + SO<sub>2</sub> ⇌ ½S<sub>2</sub> + 2H<sub>2</sub>O, with <i>K</i> = <i>K</i><sub>2</sub>/<i>K</i><sub>1</sub> = 1.8 × 10<sup>4</sup>/0.80 = 2.25 × 10<sup>4</sup>.<br>Let <i>r</i> = <i>p</i>(H<sub>2</sub>O)/<i>p</i>(H<sub>2</sub>). Then <i>K</i> = <i>r</i><sup>2</sup> [<i>p</i>(S<sub>2</sub>)]<sup>½</sup>/<i>p</i>(SO<sub>2</sub>) = <i>r</i><sup>2</sup> × 0.050/0.20.<br><i>r</i><sup>2</sup> = 2.25 × 10<sup>4</sup> × 4 = 9.0 × 10<sup>4</sup>, so <i>r</i> = 300.",
+  "intent": "Combine two equilibria so that an unmeasured species cancels, then use fractional powers in K.",
+  "confusion": [
+   {
+    "point": "Reversing an equation inverts its K; subtracting equations divides K values",
+    "from": "2019-P1-Q15, 2019",
+    "wrong_answer": "240 (multiplying K1 and K2)"
+   },
+   {
+    "point": "Coefficients become powers in K",
+    "from": "2018-P2-Q14, 2018",
+    "wrong_answer": "about 1342 (S2 pressure used to the first power)"
+   }
+  ],
+  "distractors": {
+   "240": "uses <i>K</i><sub>1</sub><i>K</i><sub>2</sub> instead of <i>K</i><sub>2</sub>/<i>K</i><sub>1</sub>",
+   "1342": "uses <i>p</i>(S<sub>2</sub>) to the power 1",
+   "90000": "forgets that the ratio is squared"
+  },
+  "concepts": [
+   "combining equilibria",
+   "law of mass action"
+  ],
+  "steps": 4,
+  "trap_pattern": "hidden second step",
+  "target_tier": 4,
+  "benchmark": "chapter profile (topic never asked): avg 2.62 concepts, 3.57 steps",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C1.1",
+    "book": "KV2",
+    "printed": "382-383",
+    "pdf": "396-397",
+    "section": "7.6, Examples 7.6.1-7.6.4",
+    "used_for": "the two reactions, temperature, K1 = 0.80 and K2 = 1.8 × 10^4 (value of the solution line); partial pressures are ours"
+   }
+  ]
+ },
+ "A02": {
+  "qno": 2,
+  "answer": "8.83",
+  "accept_range": [
+   8.8,
+   8.86
+  ],
+  "solution": "Every reaction leaves the amount of gas unchanged, so it stays 0.30 mol and the pressure is not needed.<br>First equilibrium: H<sub>2</sub>O = CO = 0.03, H<sub>2</sub> = 0.07, CO<sub>2</sub> = 0.17 mol; <i>K</i><sub>1</sub> = (0.03)<sup>2</sup>/(0.07 × 0.17) = 0.0756.<br>Final mixture: H<sub>2</sub>O = 0.09 mol, so H<sub>2</sub> = 0.10 − 0.09 = 0.01 mol; <i>K</i><sub>2</sub> = 0.09/0.01 = 9.<br><i>K</i><sub>3</sub> = <i>K</i><sub>2</sub>/<i>K</i><sub>1</sub> = 119 = <i>n</i>(CO<sub>2</sub>)/<i>n</i>(CO), and <i>n</i>(CO) + <i>n</i>(CO<sub>2</sub>) = 0.20 mol. So <i>n</i>(CO) = 0.20/120 = 0.00167 mol.<br>Oxygen taken from CoO = (rise in H<sub>2</sub>O) + (rise in CO<sub>2</sub>) = (0.09 − 0.03) + (0.19833 − 0.17) = 0.0883 mol = Co formed. <i>x</i> = 8.83.",
+  "intent": "Coupled equilibria with solids omitted, K by division, and an atom balance.",
+  "confusion": [
+   {
+    "point": "Reactant amounts come from mass balance",
+    "from": "2023-P1-Q12, 2023",
+    "wrong_answer": "6.00 (only the rise in H2O is counted)"
+   },
+   {
+    "point": "K of a combined reaction is a quotient of K values",
+    "from": "2019-P1-Q15, 2019",
+    "wrong_answer": "9.00 (all carbon assumed to be CO2)"
+   }
+  ],
+  "distractors": {
+   "6.00": "counts only reduction by H<sub>2</sub>",
+   "9.00": "ignores the CO still present at equilibrium"
+  },
+  "concepts": [
+   "combining equilibria",
+   "heterogeneous K",
+   "mass balance"
+  ],
+  "steps": 6,
+  "trap_pattern": "distractor data in stem",
+  "target_tier": 5,
+  "benchmark": "chapter profile (topic never asked): avg 2.62 concepts, 3.57 steps",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C1.2",
+    "book": "KV2",
+    "printed": "453-454",
+    "pdf": "467-468",
+    "section": "Numerical Problem 7.2",
+    "used_for": "amounts, temperature, pressure, 10 % and 30 % H2O, the three reactions"
+   }
+  ]
+ },
+ "A03": {
+  "qno": 3,
+  "answer": "A",
+  "accept_range": null,
+  "solution": "If every partial pressure is multiplied by <i>f</i>, then <i>Q</i>/<i>K</i> = <i>f</i><sup>Δn</sup>, where Δ<i>n</i> counts gases only.<br>(P) P<sub>4</sub> is a solid, so Δ<i>n</i> = 4 − 6 = −2. Doubling the volume makes <i>f</i> = ½: ratio = (½)<sup>−2</sup> = 4.<br>(Q) CHCl<sub>3</sub> is a liquid, so Δ<i>n</i> = 3 − 4 = −1. Halving the volume makes <i>f</i> = 2: ratio = 2<sup>−1</sup> = 1/2.<br>(R) Argon at constant volume raises only the total pressure. The partial pressures of HN<sub>3</sub>, N<sub>2</sub> and H<sub>2</sub> do not change: ratio = 1.<br>(S) Δ<i>n</i> = 7 − 4 = +3 and <i>f</i> = 2: ratio = 2<sup>3</sup> = 8.",
+  "intent": "Write Q for mixed-phase reactions and decide which partial pressures a given change really alters.",
+  "confusion": [
+   {
+    "point": "Pure solids and liquids are left out of K and of Δn",
+    "from": "2019-P1-Q15, 2019",
+    "wrong_answer": "B"
+   },
+   {
+    "point": "Partial pressure is what enters Q, not the total pressure",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "C (argon taken to double every partial pressure)"
+   },
+   {
+    "point": "Coefficients become powers in Q",
+    "from": "2018-P2-Q14, 2018",
+    "wrong_answer": "D"
+   }
+  ],
+  "distractors": {
+   "B": "counts P<sub>4</sub>(s) and CHCl<sub>3</sub>(l) in Δ<i>n</i>",
+   "C": "takes argon to double every partial pressure",
+   "D": "uses the inverse ratio for S"
+  },
+  "concepts": [
+   "law of mass action",
+   "heterogeneous equilibrium",
+   "volume change",
+   "inert gas"
+  ],
+  "steps": 4,
+  "trap_pattern": "partially correct option bait",
+  "target_tier": 3,
+  "benchmark": "chapter profile (topic never asked): avg 2.62 concepts, 3.57 steps",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "C1.7",
+    "book": "ATK",
+    "printed": "229",
+    "pdf": "261",
+    "section": "Exercises E6A.5(a), E6A.5(b), E6A.10(b)",
+    "used_for": "equations P, Q and (reversed) R; the changes are ours"
+   },
+   {
+    "item": "C1.4",
+    "book": "KV2",
+    "printed": "436",
+    "pdf": "450",
+    "section": "7.15 Numerical 13",
+    "used_for": "equation S; the change is ours"
+   }
+  ]
+ },
+ "A04": {
+  "qno": 4,
+  "answer": "C",
+  "accept_range": null,
+  "solution": "For H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI, <i>K</i> = (8.32)<sup>2</sup> = 69.2 = <i>k</i><sub>f</sub>/<i>k</i><sub>b</sub>.<br>Rate ratio = <i>k</i><sub>f</sub>[H<sub>2</sub>][I<sub>2</sub>]/(<i>k</i><sub>b</sub>[HI]<sup>2</sup>) = <i>K</i>/<i>Q</i>, with <i>Q</i> = 4<sup>2</sup>/(1 × 1) = 16.<br>Ratio = 69.2/16 = 4.33 > 1, so HI is formed.",
+  "intent": "Link K = kf/kb for the equation as written to the ratio of opposing rates.",
+  "confusion": [
+   {
+    "point": "K = kf/kb must belong to the same equation as the rate laws",
+    "from": "2026-P1-Q2, 2026",
+    "wrong_answer": "A (8.32 used directly, direction reversed)"
+   },
+   {
+    "point": "Coefficients become powers in Q",
+    "from": "2018-P2-Q14, 2018",
+    "wrong_answer": "B"
+   }
+  ],
+  "distractors": {
+   "A": "uses 8.32 with <i>Q</i> = 16; the predicted direction becomes wrong",
+   "B": "uses 8.32 with <i>Q</i> = 4, both for the half equation; this is √(rate ratio)",
+   "D": "inverts the ratio <i>K</i>/<i>Q</i>"
+  },
+  "concepts": [
+   "K = kf/kb",
+   "scaling K",
+   "reaction quotient"
+  ],
+  "steps": 4,
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "target_tier": 3,
+  "benchmark": "chapter profile (topic never asked): avg 2.62 concepts, 3.57 steps",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "C1.6",
+    "book": "KV2",
+    "printed": "380-381, 435-436",
+    "pdf": "394-395, 449-450",
+    "section": "7.5 and 7.15 Numerical 12",
+    "used_for": "K = 8.32 at 873 K for the half equation; rate-law form of K; concentrations are ours"
+   }
+  ]
+ },
+ "A05": {
+  "qno": 5,
+  "answer": "3.75",
+  "accept_range": [
+   3.74,
+   3.76
+  ],
+  "solution": "At equilibrium: H<sub>2</sub>S = 0.50, H<sub>2</sub> = 0.50, S<sub>2</sub> = 0.25 mol (half of H<sub>2</sub>); total <i>N</i> = 1.25 + <i>n</i>.<br><i>K</i><sub>p</sub> = (<i>p</i>(H<sub>2</sub>)/<i>p</i>(H<sub>2</sub>S))<sup>2</sup> × <i>p</i>(S<sub>2</sub>) = (0.50/0.50)<sup>2</sup> × 0.25 × 0.516/<i>N</i> = 0.0258.<br><i>N</i> = 5.00 mol, so <i>n</i> = 3.75.",
+  "intent": "Degree of dissociation with 2:2:1 stoichiometry, a non-unit total pressure and an inert gas in the total moles.",
+  "confusion": [
+   {
+    "point": "Stoichiometry of the extent: S2 formed is half the H2S lost",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "8.50 (S2 taken as 0.50 mol)"
+   },
+   {
+    "point": "Use the stated total pressure",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "8.44 (total pressure taken as 1 bar)"
+   },
+   {
+    "point": "Partial pressure = mole fraction × total pressure, inert gas included",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "no positive n if N2 is left out"
+   }
+  ],
+  "distractors": {
+   "8.50": "S<sub>2</sub> taken equal to H<sub>2</sub>S lost",
+   "8.44": "total pressure ignored"
+  },
+  "concepts": [
+   "Kp from extent",
+   "inert gas",
+   "partial pressure"
+  ],
+  "steps": 4,
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "target_tier": 4,
+  "benchmark": "2016-P2-Q33",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C2.2",
+    "book": "KV2",
+    "printed": "428",
+    "pdf": "442",
+    "section": "7.15 Numerical 4",
+    "used_for": "reaction, temperature and Kp = 0.0258; pressure, inert gas and extent are ours"
+   }
+  ]
+ },
+ "A06": {
+  "qno": 6,
+  "answer": "2.5",
+  "accept_range": [
+   2.45,
+   2.55
+  ],
+  "solution": "Δ<sub>r</sub>G° = 2(66.358 − 86.688) = −40.66 kJ mol<sup>−1</sup>; ln <i>K</i> = 40.66/2.48 = 16.4, so <i>K</i> = (3.65 × 10<sup>3</sup>)<sup>2</sup> = 1.33 × 10<sup>7</sup>.<br><i>K</i> is very large, so the mixture is almost pure NOCl: <i>x</i>(NOCl) ≈ 1. The feed ratio 2 : 1 is kept by the leftovers, so <i>x</i>(Cl<sub>2</sub>) = <i>x</i>(NO)/2.<br><i>K</i> = <i>x</i>(NOCl)<sup>2</sup>/[<i>x</i>(NO)<sup>2</sup> × <i>x</i>(NO)/2 × <i>P</i>], so <i>x</i>(NO)<sup>3</sup> = 2/(1.33 × 10<sup>7</sup> × 9.6) = 1.56 × 10<sup>−8</sup>.<br><i>x</i>(NO) = 2.5 × 10<sup>−3</sup>.",
+  "intent": "Near-complete reaction with a stoichiometric feed: leftover fraction from a very large K at a stated pressure.",
+  "confusion": [
+   {
+    "point": "Coefficients in the ΔG° sum and as powers in K",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "39 (K taken as 3.65 × 10^3)"
+   },
+   {
+    "point": "Use the stated total pressure",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "5.3 (P taken as 1 bar)"
+   },
+   {
+    "point": "Leftover Cl2 from mass balance",
+    "from": "2023-P1-Q12, 2023",
+    "wrong_answer": "2.0 (Cl2 taken equal to NO)"
+   }
+  ],
+  "distractors": {
+   "39": "Δ<sub>r</sub>G° for one mole of NOCl used with the equation for two",
+   "5.3": "pressure ignored",
+   "2.0": "<i>x</i>(Cl<sub>2</sub>) taken equal to <i>x</i>(NO)"
+  },
+  "concepts": [
+   "ΔG° and K",
+   "near-complete reaction",
+   "Kp at stated pressure"
+  ],
+  "steps": 5,
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "target_tier": 5,
+  "benchmark": "2016-P2-Q33",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C2.7",
+    "book": "KV2",
+    "printed": "454",
+    "pdf": "468",
+    "section": "Numerical Problem 7.3",
+    "used_for": "reaction, both ΔfG° values, 2:1 feed, 298 K; total pressure is ours"
+   }
+  ]
+ },
+ "A07": {
+  "qno": 7,
+  "answer": "C",
+  "accept_range": null,
+  "solution": "Average molar mass = <i>dRT</i>/<i>P</i> = 1.162 × 0.0831 × 724/1.013 = 69.0 g mol<sup>−1</sup>.<br>99/(1 + α) = 69.0, so α = 0.43.<br>(A) Mole fraction of COCl<sub>2</sub> = (1 − α)/(1 + α) = 0.57/1.43 = 0.39, not 0.57. False.<br>(B) <i>K</i><sub>p</sub> = α<sup>2</sup><i>P</i>/(1 − α<sup>2</sup>) = 0.24. False.<br>(C) <i>K</i><sub>p</sub> < 1, so Δ<sub>r</sub>G° > 0. True.<br>(D) At higher pressure α falls and the average molar mass rises, so the density becomes more than four times. False.",
+  "intent": "Density to degree of dissociation, then Kp, sign of ΔG° and the response to pressure.",
+  "confusion": [
+   {
+    "point": "Mole fraction needs the total after dissociation",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "A"
+   },
+   {
+    "point": "Kp uses total moles 1 + α and the stated P",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "B"
+   },
+   {
+    "point": "K < 1 gives positive ΔG°",
+    "from": "2021-P1-Q8, 2021",
+    "wrong_answer": "omitting C"
+   }
+  ],
+  "distractors": {
+   "A": "1 − α is the fraction of COCl<sub>2</sub> left, not its mole fraction",
+   "B": "leaves the factor (1 + α) out: α<sup>2</sup><i>P</i>/(1 − α)",
+   "D": "treats the composition as fixed"
+  },
+  "concepts": [
+   "vapour density",
+   "Kp and α",
+   "ΔG° sign",
+   "pressure effect"
+  ],
+  "steps": 5,
+  "trap_pattern": "partially correct option bait",
+  "target_tier": 4,
+  "benchmark": "2016-P2-Q33",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C2.3",
+    "book": "KV2",
+    "printed": "428-429",
+    "pdf": "442-443",
+    "section": "7.15 Numerical 5",
+    "used_for": "reaction, temperature, pressure, density and molar mass"
+   }
+  ]
+ },
+ "A08": {
+  "qno": 8,
+  "answer": "0.20",
+  "accept_range": [
+   0.19,
+   0.21
+  ],
+  "solution": "<i>K</i><sub>c</sub> = 1/([Pb<sup>2+</sup>][I<sup>−</sup>]<sup>2</sup>), so at equilibrium [Pb<sup>2+</sup>] = 1/(7.14 × 10<sup>7</sup> × 1.00 × 10<sup>−7</sup>) = 0.14 M.<br>After dilution to 500 mL, [Pb<sup>2+</sup>] before any reaction = 0.30 × 300/500 = 0.18 M.<br>Pb<sup>2+</sup> precipitated = 0.18 − 0.14 = 0.04 M, which removes 0.08 M I<sup>−</sup>. The I<sup>−</sup> left in solution (3 × 10<sup>−4</sup> M) is negligible beside this.<br>[KI] before mixing = 0.08 × 500/200 = 0.20 M.",
+  "intent": "Work back from the equilibrium concentration of one ion to the composition of a solution that was mixed.",
+  "confusion": [
+   {
+    "point": "Mixing dilutes every species",
+    "from": "2019-P1-Q15, 2019/2021/2025",
+    "wrong_answer": "0.32 (no dilution of either solution)"
+   },
+   {
+    "point": "Precipitation consumes ions first",
+    "from": "2019-P1-Q15, 2019/2021/2025",
+    "wrong_answer": "0.08 (the value in the mixture is reported)"
+   },
+   {
+    "point": "K for precipitation is the reciprocal of the solubility product",
+    "from": "2019-P1-Q15, 2019",
+    "wrong_answer": "an impossible [Pb2+]"
+   }
+  ],
+  "distractors": {
+   "0.32": "0.30 − 0.14 = 0.16 M taken as Pb<sup>2+</sup> consumed, dilution ignored",
+   "0.10": "1 : 1 stoichiometry used",
+   "0.08": "concentration of I<sup>−</sup> in the mixture, not in the original solution"
+  },
+  "concepts": [
+   "heterogeneous K",
+   "dilution",
+   "stoichiometry of precipitation"
+  ],
+  "steps": 5,
+  "trap_pattern": "limiting reagent trap",
+  "target_tier": 4,
+  "benchmark": "2019-P1-Q15",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "C3.7",
+    "book": "ATK",
+    "printed": "229",
+    "pdf": "261",
+    "section": "Exercise E6A.14(b)",
+    "used_for": "PbI2 equilibrium at 25 °C, K = 1.4 × 10^−8 for dissolution (reciprocal used); concentrations and volumes are ours"
+   }
+  ]
+ },
+ "A09": {
+  "qno": 9,
+  "answer": "A, B, C",
+  "accept_range": null,
+  "solution": "<i>K</i> = (0.67/2)<sup>2</sup> = 0.112. With NH<sub>3</sub> already present: (0.36 + <i>x</i>)<i>x</i> = 0.112, so <i>x</i> = 0.20 bar.<br>(A) Total = 0.56 + 0.20 = 0.76 bar. True.<br>(B) Dissociated = 0.20/24.8 = 0.0081 mol = 8.1 %; in a vacuum it is 0.335/24.8 = 0.0135 mol = 13.5 %. True.<br>(C) 0.0081 mol must dissociate to reach equilibrium. With 0.005 mol all the solid disappears. True.<br>(D) After halving the volume, (1.12 − <i>y</i>)(0.40 − <i>y</i>) = 0.112 gives <i>y</i> = 0.27, so <i>p</i>(H<sub>2</sub>S) = 0.13 bar, not 0.20 bar. Only the product of the two pressures is fixed. False.",
+  "intent": "Heterogeneous equilibrium with a product already present; amount of solid needed; compression.",
+  "confusion": [
+   {
+    "point": "Pressures from mass balance when a product is present",
+    "from": "2023-P1-Q12, 2023",
+    "wrong_answer": "omitting A (total taken as 0.67 or 1.03 bar)"
+   },
+   {
+    "point": "Check that the proposed extent is possible",
+    "from": "2016-P2-Q34, 2016",
+    "wrong_answer": "omitting C"
+   },
+   {
+    "point": "K fixes a product, not each pressure",
+    "from": "New confusion point",
+    "wrong_answer": "D"
+   }
+  ],
+  "distractors": {
+   "D": "assumes that each partial pressure is fixed by <i>K</i>, as for a solid giving one gas"
+  },
+  "concepts": [
+   "heterogeneous K",
+   "common product",
+   "limiting solid"
+  ],
+  "steps": 5,
+  "trap_pattern": "hidden second step",
+  "target_tier": 5,
+  "benchmark": "2019-P1-Q15",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C3.1",
+    "book": "KV2",
+    "printed": "432-433 (also 380)",
+    "pdf": "446-447 (also 394)",
+    "section": "7.15 Numerical 9; Example 7.4.1",
+    "used_for": "reaction, dissociation pressure 66.87 kPa (0.67 bar) at 298 K, 0.1 mol solid in 1 dm3; NH3 pressure is ours"
+   }
+  ]
+ },
+ "A10": {
+  "qno": 10,
+  "answer": "0.72",
+  "accept_range": [
+   0.71,
+   0.73
+  ],
+  "solution": "When the last solid just disappears, <i>p</i>(I<sub>2</sub>) is still 0.10 bar, so <i>n</i>(I<sub>2</sub>, g) = 0.10 × 26/26.0 = 0.10 mol.<br>I<sub>2</sub> converted = 0.50 − 0.10 = 0.40 mol, giving HI = 0.80 mol and using 0.40 mol H<sub>2</sub>.<br>Δ<i>n</i> = 0, so amounts may be used in <i>K</i>: 20.0 = (0.80)<sup>2</sup>/(<i>n</i>(H<sub>2</sub>) × 0.10), so <i>n</i>(H<sub>2</sub>) = 0.32 mol must also be left.<br>H<sub>2</sub> needed = 0.40 + 0.32 = 0.72 mol.",
+  "intent": "Threshold for the disappearance of a solid: vapour pressure, stoichiometry and K together.",
+  "confusion": [
+   {
+    "point": "H2 supplied = H2 reacted + H2 left at equilibrium",
+    "from": "2023-P1-Q12, 2023",
+    "wrong_answer": "0.40 (only the reacted H2)"
+   },
+   {
+    "point": "HI formed is twice the iodine used",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "0.48 (HI taken as 0.40 mol)"
+   }
+  ],
+  "distractors": {
+   "0.40": "assumes complete reaction",
+   "0.48": "HI = 0.40 mol used in <i>K</i>"
+  },
+  "concepts": [
+   "heterogeneous equilibrium",
+   "vapour pressure",
+   "equilibrium composition"
+  ],
+  "steps": 5,
+  "trap_pattern": "hidden second step",
+  "target_tier": 4,
+  "benchmark": "2019-P1-Q15",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C3.3",
+    "book": "LAI",
+    "printed": "179",
+    "pdf": "201",
+    "section": "Problem 4.11",
+    "used_for": "K = 20.0 at 40.0 °C and vapour pressure 0.10 bar; amount and volume are ours"
+   }
+  ]
+ },
+ "A11": {
+  "qno": 11,
+  "answer": "B",
+  "accept_range": null,
+  "solution": "Δ<i>n</i> = 0, so amounts can be used. <i>Q</i> = 8.0<sup>2</sup>/(2.0 × 0.50) = 64 > 54.8, so HI decomposes.<br>For <i>Q</i> = <i>K</i>: <i>n</i>(H<sub>2</sub>) = 64/(0.50 × 54.8) = 2.34 mol.<br>Extra H<sub>2</sub> = 2.34 − 2.00 = 0.34 mol.",
+  "intent": "Q close to K, so the power on [HI] decides the direction.",
+  "confusion": [
+   {
+    "point": "Coefficients become powers in Q",
+    "from": "2018-P2-Q14, 2018",
+    "wrong_answer": "A"
+   },
+   {
+    "point": "Compare the actual mixture with K",
+    "from": "2016-P2-Q34, 2016",
+    "wrong_answer": "C"
+   }
+  ],
+  "distractors": {
+   "A": "uses <i>Q</i> = 8.0/(2.0 × 0.50) = 8 < 54.8",
+   "C": "gives the total H<sub>2</sub>, not the extra amount",
+   "D": "uses <i>Q</i>/<i>K</i> − 1 = 0.17 as an amount, forgetting that 2.0 mol are present"
+  },
+  "concepts": [
+   "reaction quotient",
+   "direction of change"
+  ],
+  "steps": 3,
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "target_tier": 3,
+  "benchmark": "chapter profile (topic never asked): avg 2.62 concepts, 3.57 steps",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C4.2",
+    "book": "KV2",
+    "printed": "454",
+    "pdf": "468",
+    "section": "Numerical Problem 7.7",
+    "used_for": "K = 54.8 at 417 °C and mixture (a)"
+   }
+  ]
+ },
+ "A12": {
+  "qno": 12,
+  "answer": "A, B, C, D",
+  "accept_range": null,
+  "solution": "Each species is diluted three times: [A] = 0.020 M, [B] = [C] = 0.0010 M.<br>(A) <i>Q</i> = (0.0010)<sup>2</sup>/0.020 = 5.0 × 10<sup>−5</sup> M. True.<br>(B) <i>Q</i> < <i>K</i><sub>c</sub>, so ΔG < 0 for the forward reaction, although <i>K</i><sub>c</sub> < 1 means Δ<sub>r</sub>G° > 0. True.<br>(C) Doubling the volume halves each concentration, and <i>Q</i> also halves (two solutes form from one): 2.5 × 10<sup>−5</sup> M, further from <i>K</i><sub>c</sub>. True.<br>(D) (0.0010 + <i>x</i>)<sup>2</sup> = 8.9 × 10<sup>−5</sup>(0.020 − <i>x</i>) gives <i>x</i> = 3.2 × 10<sup>−4</sup>, [B] = 1.3 × 10<sup>−3</sup> M. True.",
+  "intent": "Effect of dilution on Q when Δn is not zero; direction from Q, not from ΔG°.",
+  "confusion": [
+   {
+    "point": "Mixing dilutes every species",
+    "from": "2019-P1-Q15, 2019/2021/2025",
+    "wrong_answer": "rejecting A and B (Q = 1.5 × 10^−4 without dilution, wrong direction)"
+   },
+   {
+    "point": "ΔG° does not decide the direction",
+    "from": "2016-P2-Q34, 2016/2017/2018/2021",
+    "wrong_answer": "rejecting B"
+   }
+  ],
+  "distractors": {
+   "A": "true; rejected if dilution is ignored",
+   "B": "true; rejected if Δ<sub>r</sub>G° > 0 is taken to forbid the change",
+   "C": "true; rejected if dilution is thought to cancel in <i>Q</i>",
+   "D": "true; rejected if the direction is wrong"
+  },
+  "concepts": [
+   "reaction quotient",
+   "dilution",
+   "ΔG and ΔG°"
+  ],
+  "steps": 5,
+  "trap_pattern": "standard vs non-standard condition confused",
+  "target_tier": 4,
+  "benchmark": "chapter profile (topic never asked): avg 2.62 concepts, 3.57 steps",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C4.5",
+    "book": "LAI",
+    "printed": "165-166",
+    "pdf": "187-188",
+    "section": "Example 4.3",
+    "used_for": "K = 8.9 × 10^−5 M at 25 °C for an A ⇌ B + C reaction; concentrations are ours"
+   }
+  ]
+ },
+ "A13": {
+  "qno": 13,
+  "answer": "2.28",
+  "accept_range": [
+   2.26,
+   2.29
+  ],
+  "solution": "C formed = 0.90 mol, so the extent is 0.30 mol: A = 0.40, B = 1.70, C = 0.90, D = 1.60 mol; total 4.60 mol.<br><i>K</i> = [(0.90)<sup>3</sup>(1.60)<sup>2</sup>/((0.40)<sup>2</sup>(1.70))] × (1.00/4.60)<sup>2</sup> = 6.86/21.16 = 0.324.<br>Second mixture: every partial pressure is <i>P</i>/4, so <i>Q</i> = (<i>P</i>/4)<sup>5</sup>/(<i>P</i>/4)<sup>3</sup> = <i>P</i><sup>2</sup>/16.<br><i>Q</i> = <i>K</i>: <i>P</i><sup>2</sup> = 16 × 0.324 = 5.19, <i>P</i> = 2.28 bar.",
+  "intent": "K from one product amount, then the pressure at which a given mixture has Q = K.",
+  "confusion": [
+   {
+    "point": "The extent is the product formed divided by its coefficient",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "negative amount of A if the extent is taken as 0.90"
+   },
+   {
+    "point": "Partial pressure = mole fraction × total pressure",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "10.5 (total moles not used in K)"
+   },
+   {
+    "point": "Coefficients become powers in Q",
+    "from": "2018-P2-Q14, 2018",
+    "wrong_answer": "5.19 (square root not taken)"
+   }
+  ],
+  "distractors": {
+   "10.5": "mole numbers used as pressures: <i>K</i> = 6.86",
+   "5.19": "<i>P</i> taken instead of <i>P</i><sup>2</sup>"
+  },
+  "concepts": [
+   "extent of reaction",
+   "Kp",
+   "Q = K condition"
+  ],
+  "steps": 5,
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "target_tier": 4,
+  "benchmark": "chapter profile (topic never asked): avg 2.62 concepts, 3.57 steps",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C4.6",
+    "book": "ATK",
+    "printed": "229",
+    "pdf": "261",
+    "section": "Exercise E6A.11(a)",
+    "used_for": "reaction, starting amounts, 0.90 mol C, 25 °C, 1.00 bar; the second mixture is ours"
+   }
+  ]
+ },
+ "A14": {
+  "qno": 14,
+  "answer": "A, D",
+  "accept_range": null,
+  "solution": "At constant <i>P</i>, <i>K</i> ∝ <i>n</i>(NH<sub>3</sub>)<sup>2</sup><i>N</i><sup>2</sup>/[<i>n</i>(N<sub>2</sub>)<i>n</i>(H<sub>2</sub>)<sup>3</sup>], where <i>N</i> is the total amount of gas. Compare <i>Q</i> with <i>K</i> just after each addition.<br>(A) <i>Q</i>/<i>K</i> = (14/10)<sup>2</sup> × (6/10) = 1.18 > 1, so NH<sub>3</sub> decomposes. True.<br>(B) <i>Q</i>/<i>K</i> = (14/10)<sup>2</sup> × (2/6)<sup>3</sup> = 0.073 < 1, so NH<sub>3</sub> is formed. False.<br>(C) <i>Q</i>/<i>K</i> = (14/10)<sup>2</sup> = 1.96 > 1, so NH<sub>3</sub> decomposes. False.<br>(D) At constant volume the other partial pressures do not change: <i>Q</i>/<i>K</i> = 6/10 < 1, so NH<sub>3</sub> is formed. True.",
+  "intent": "At constant pressure an added reactant also dilutes the others; only Q versus K decides.",
+  "confusion": [
+   {
+    "point": "Adding a reactant at constant pressure can shift the equilibrium backward when its mole fraction exceeds 0.5",
+    "from": "New confusion point",
+    "wrong_answer": "rejecting A"
+   },
+   {
+    "point": "Partial pressure = mole fraction × total pressure",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "C (inert gas at constant pressure thought to have no effect)"
+   }
+  ],
+  "distractors": {
+   "B": "over-extends the result for N<sub>2</sub> to H<sub>2</sub>, whose pressure enters as a cube",
+   "C": "uses the constant-volume result"
+  },
+  "concepts": [
+   "Q versus K",
+   "constant P and constant V addition",
+   "inert gas"
+  ],
+  "steps": 5,
+  "trap_pattern": "partially correct option bait",
+  "target_tier": 5,
+  "benchmark": "chapter profile (topic never asked): avg 2.62 concepts, 3.57 steps",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C5.3",
+    "book": "LAI",
+    "printed": "179",
+    "pdf": "201",
+    "section": "Problem 4.6",
+    "used_for": "reaction and the constant-pressure addition of N2 and H2; amounts are ours"
+   }
+  ]
+ },
+ "A15": {
+  "qno": 15,
+  "answer": "D",
+  "accept_range": null,
+  "solution": "<i>K</i><sub>p</sub> = [<i>n</i>(SO<sub>3</sub>)/(<i>n</i>(SO<sub>2</sub>)<i>n</i>(O<sub>2</sub>)<sup>½</sup>)] × (<i>RT</i>/<i>V</i>)<sup>−½</sup>, so <i>r</i> = <i>K</i><sub>p</sub>(<i>RT</i>/<i>V</i>)<sup>½</sup>.<br>(P) <i>V</i> halved at constant <i>T</i>: <i>K</i><sub>p</sub> is the same, <i>r</i> becomes √2 times.<br>(Q) <i>V</i> and <i>T</i> fixed: neither <i>K</i><sub>p</sub> nor <i>r</i> changes.<br>(R) <i>V</i> doubled: <i>r</i> becomes 1/√2 times.<br>(S) The reaction is exothermic, so <i>K</i><sub>p</sub> falls on heating. It falls much more than (<i>RT</i>)<sup>½</sup> rises, so <i>r</i> falls.",
+  "intent": "Separate change of K from change of composition for compression, inert gas and heating.",
+  "confusion": [
+   {
+    "point": "Inert gas at constant pressure acts through the volume (total pressure in Kp)",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "B"
+   },
+   {
+    "point": "Only temperature changes K, and the sign of ΔH° fixes the direction",
+    "from": "2017-P2-Q27, 2017",
+    "wrong_answer": "A"
+   }
+  ],
+  "distractors": {
+   "A": "takes <i>K</i> to rise on heating although the reaction is exothermic",
+   "B": "exchanges the constant-volume and constant-pressure results for argon",
+   "C": "takes the shift in the wrong direction for volume changes"
+  },
+  "concepts": [
+   "Le Chatelier",
+   "inert gas",
+   "K and temperature"
+  ],
+  "steps": 4,
+  "trap_pattern": "partially correct option bait",
+  "target_tier": 3,
+  "benchmark": "chapter profile (topic never asked): avg 2.62 concepts, 3.57 steps",
+  "nature": "Conceptual Synthesis",
+  "sources": [
+   {
+    "item": "C5.5",
+    "book": "KV2",
+    "printed": "397-400",
+    "pdf": "411-414",
+    "section": "7.11, Eq. 7.11.6 and Problem 7.11.1",
+    "used_for": "reaction and the relation between the mole ratio, p/n(total) and Kp; the three cases"
+   },
+   {
+    "item": "C6.5",
+    "book": "KV2",
+    "printed": "453",
+    "pdf": "467",
+    "section": "Try-yourself 7.5",
+    "used_for": "SO3 yield greater at 25 °C than at 250 °C: sign of ΔH°"
+   }
+  ]
+ },
+ "A16": {
+  "qno": 16,
+  "answer": "4.44",
+  "accept_range": [
+   4.4,
+   4.5
+  ],
+  "solution": "<i>K</i><sub>p</sub> = 4α<sup>2</sup><i>p</i>/(1 − α<sup>2</sup>). At the marked state: <i>K</i><sub>p</sub> = 4 × 0.25 × 7.5/0.75 = 10.<br>1 mol A gives (1 + α) mol of mixture of the same mass, so 1/(1 + α) = 0.625 and α = 0.60.<br><i>p</i> = <i>K</i><sub>p</sub>(1 − α<sup>2</sup>)/(4α<sup>2</sup>) = 10 × 0.64/(4 × 0.36) = 4.44 bar.",
+  "intent": "Take K from one point of an α–p curve and use the average molar mass to fix a new state.",
+  "confusion": [
+   {
+    "point": "Use the stated total pressure in Kp",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "0.59 (p at the marked state taken as 1 bar)"
+   },
+   {
+    "point": "Read the correct quantity from the graph",
+    "from": "2015-P1-Q37 and 2018-P2-Q6, 2015/2018/2020",
+    "wrong_answer": "15.3 (α misread as 0.375 from the molar mass)"
+   },
+   {
+    "point": "Amount of B is 2α, total is 1 + α",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "4.17 (Kp taken as proportional to α²p/(1 − α))"
+   }
+  ],
+  "distractors": {
+   "4.17": "uses α<sup>2</sup><i>p</i>/(1 − α) = constant",
+   "5.21": "uses α<sup>2</sup><i>p</i> = constant",
+   "15.3": "takes α = 1 − 0.625 = 0.375"
+  },
+  "concepts": [
+   "Kp and α",
+   "graph reading",
+   "average molar mass"
+  ],
+  "steps": 4,
+  "trap_pattern": "graph reading / axis trap",
+  "target_tier": 3,
+  "benchmark": "chapter profile (topic never asked): avg 2.62 concepts, 3.57 steps",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "C5.6",
+    "book": "ATK",
+    "printed": "213",
+    "pdf": "245",
+    "section": "Eq. 6B.1 and Fig. 6B.2",
+    "used_for": "relation between α, p and Kp; the K = 10 curve of the figure, recalculated; the marked point is a calculated point on it"
+   }
+  ]
+ },
+ "A17": {
+  "qno": 17,
+  "answer": "A, B, D",
+  "accept_range": null,
+  "solution": "Δ<i>S</i>°(surroundings) = −Δ<sub>r</sub>H°/<i>T</i>, and <i>R</i> ln <i>K</i> = Δ<i>S</i>°(system) + Δ<i>S</i>°(surroundings).<br>(A) At 298 K: 92200/298 − 198.8 = 309.4 − 198.8 = +110.6 J K<sup>−1</sup> mol<sup>−1</sup>. True.<br>(B) At 500 K: 92200/500 = 184.4 < 198.8, so the total is negative and <i>K</i> < 1. True.<br>(C) <i>K</i> does fall, but Δ<i>S</i>°(system) is constant here; the favourable Δ<i>S</i>°(surroundings) becomes smaller. False.<br>(D) The two terms cancel at <i>T</i> = 92200/198.8 = 464 K. Then <i>K</i> = 1, and with every gas at 1 bar <i>Q</i> = 1 = <i>K</i>. True.",
+  "intent": "Explain the fall of K with T through the entropy of the surroundings, with numbers.",
+  "confusion": [
+   {
+    "point": "The trend of K comes from ΔS of the surroundings",
+    "from": "2017-P2-Q27, 2017",
+    "wrong_answer": "C (right trend, wrong reason)"
+   },
+   {
+    "point": "ΔH in kJ and ΔS in J",
+    "from": "2021-P1-Q8, 2021",
+    "wrong_answer": "rejecting A, B or D"
+   }
+  ],
+  "distractors": {
+   "C": "correct trend, wrong reason"
+  },
+  "concepts": [
+   "entropy of surroundings",
+   "K and temperature",
+   "Q = K"
+  ],
+  "steps": 4,
+  "trap_pattern": "partially correct option bait",
+  "target_tier": 3,
+  "benchmark": "2017-P2-Q27",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "C6.2",
+    "book": "ATK",
+    "printed": "210, 213-214",
+    "pdf": "242, 245-246",
+    "section": "Brief illustration 6A.6; 6B.2(a)",
+    "used_for": "ΔH°, ΔS° and the entropy reading of K"
+   }
+  ]
+ },
+ "A18": {
+  "qno": 18,
+  "answer": "C",
+  "accept_range": null,
+  "solution": "The initial slope shows the rate and the plateau shows the equilibrium yield.<br>(P) A catalyst makes the approach faster but leaves <i>K</i> and the plateau unchanged: curve 2.<br>(Q) <i>K</i> falls from 500 K to 700 K, so the reaction is exothermic. At 900 K the start is faster and the plateau is lower: curve 5.<br>(R) At lower pressure collisions are fewer and the side with more gas molecules is favoured: slower and lower, curve 4.<br>(S) Argon at constant volume does not change the partial pressures of SO<sub>2</sub> and O<sub>2</sub>: curve 3 itself.<br>(Curve 1, slower with a higher plateau, fits a lower temperature.)",
+  "intent": "Separate rate (initial slope) from equilibrium yield (plateau) for four kinds of change.",
+  "confusion": [
+   {
+    "point": "Yield is read from the plateau, rate from the initial slope",
+    "from": "2015-P1-Q37 and 2018-P2-Q6, 2015/2018/2020",
+    "wrong_answer": "A (900 K matched with the highest plateau)"
+   },
+   {
+    "point": "Inert gas changes total pressure but not the partial pressures at constant V",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "D"
+   }
+  ],
+  "distractors": {
+   "A": "takes <i>K</i> to increase with temperature and also expects slower reaction",
+   "B": "gives the catalyst a higher final yield",
+   "D": "treats added argon as a change in reactant pressure"
+  },
+  "concepts": [
+   "rate versus equilibrium",
+   "K and temperature",
+   "pressure and inert gas",
+   "catalyst"
+  ],
+  "steps": 5,
+  "trap_pattern": "graph reading / axis trap",
+  "target_tier": 3,
+  "benchmark": "2015-P1-Q37",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "C6.3",
+    "book": "ATK",
+    "printed": "215",
+    "pdf": "247",
+    "section": "Self-test 6B.1",
+    "used_for": "reaction and K at 500 K and 700 K"
+   },
+   {
+    "item": "C6.5",
+    "book": "KV2",
+    "printed": "420, 453",
+    "pdf": "434, 467",
+    "section": "7.14; Try-yourself 7.5",
+    "used_for": "rate, yield and catalyst argument"
+   },
+   {
+    "item": "C5.5",
+    "book": "KV2",
+    "printed": "397-400",
+    "pdf": "411-414",
+    "section": "7.11",
+    "used_for": "argon at constant volume"
+   }
+  ]
+ },
+ "A19": {
+  "qno": 19,
+  "answer": "A, B",
+  "accept_range": null,
+  "solution": "<i>K</i><sub>p</sub> = 4α<sup>2</sup><i>p</i>/(1 − α<sup>2</sup>).<br>(A) α is the same, so <i>K</i><sub>p</sub>(I)/<i>K</i><sub>p</sub>(II) = 1/0.0667 = 15. True.<br>(B) <i>x</i>(NO<sub>2</sub>) = 2α/(1 + α) = 1.20/1.60 = 0.75 in both. True.<br>(C) In II the temperature is still 298 K, so <i>K</i><sub>p</sub> is the same as at the start: 2.25 × 0.0667 = 0.150 = 4(0.19)<sup>2</sup>/(1 − 0.19<sup>2</sup>). False.<br>(D) Density = <i>pM</i><sub>av</sub>/(<i>RT</i>); <i>M</i><sub>av</sub> is the same but <i>p</i>/<i>T</i> differs: ratio I/II = 15 × 298/338 = 13. False.",
+  "intent": "The same extent reached by temperature or by pressure: only temperature changes K.",
+  "confusion": [
+   {
+    "point": "Extent is not a measure of K; check against Kp at the stated pressure",
+    "from": "2016-P2-Q34, 2016",
+    "wrong_answer": "C"
+   },
+   {
+    "point": "Use the stated total pressure in Kp",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "rejecting A"
+   }
+  ],
+  "distractors": {
+   "C": "takes a larger α to mean a larger <i>K</i>",
+   "D": "takes equal composition to mean equal density"
+  },
+  "concepts": [
+   "Kp and α",
+   "temperature versus pressure",
+   "gas density"
+  ],
+  "steps": 4,
+  "trap_pattern": "temperature dependence ignored",
+  "target_tier": 3,
+  "benchmark": "2017-P2-Q27",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "C6.4",
+    "book": "KV2",
+    "printed": "405, 407-409",
+    "pdf": "419, 421-423",
+    "section": "7.12, Tables 7.12.1-7.12.2, Figs 7.12.2-7.12.3",
+    "used_for": "extents 0.19 at 298 K and 1 bar, 0.60 at 338 K and 1 bar; 0.0667 bar calculated from K = 0.150 at 298 K, p. 407"
+   }
+  ]
+ },
+ "A20": {
+  "qno": 20,
+  "answer": "19.9",
+  "accept_range": [
+   19.7,
+   20.0
+  ],
+  "solution": "Slope of −ln <i>K</i> against 10<sup>3</sup>/<i>T</i> = [7.83 − (−0.39)]/(2.86 − 2.00) = 9.56.<br>The axis is 10<sup>3</sup>/<i>T</i>, so d(−ln <i>K</i>)/d(1/<i>T</i>) = 9.56 × 10<sup>3</sup> K = +Δ<sub>r</sub>H°/<i>R</i>.<br>Δ<sub>r</sub>H° = 9.56 × 10<sup>3</sup> × 8.314 = 7.95 × 10<sup>4</sup> J mol<sup>−1</sup> = +79.5 kJ mol<sup>−1</sup>.<br><i>n</i> = 69/276 = 0.25 mol, so the heat absorbed = 0.25 × 79.5 = 19.9 kJ.",
+  "intent": "Read an enthalpy from a plot with a reversed vertical axis and a scaled horizontal axis, then scale it to a sample.",
+  "confusion": [
+   {
+    "point": "Rescale the slope when the axis is 10^n/T",
+    "from": "2021-P1-Q7, 2021",
+    "wrong_answer": "0.0199"
+   },
+   {
+    "point": "Sign of the slope and sign of ΔH°",
+    "from": "2021-P1-Q7, 2021",
+    "wrong_answer": "−19.9 (positive slope read as exothermic, although −ln K is plotted)"
+   }
+  ],
+  "distractors": {
+   "79.5": "value for 1 mol, not for 0.25 mol",
+   "−19.9": "the vertical axis is −ln <i>K</i>, not ln <i>K</i>",
+   "0.0199": "factor 10<sup>3</sup> left out"
+  },
+  "concepts": [
+   "van ’t Hoff relation",
+   "graph reading",
+   "heat of reaction"
+  ],
+  "steps": 4,
+  "trap_pattern": "graph reading / axis trap",
+  "target_tier": 3,
+  "benchmark": "2021-P1-Q7",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "C7.1",
+    "book": "ATK",
+    "printed": "214-215",
+    "pdf": "246-247",
+    "section": "Example 6B.1",
+    "used_for": "reaction and the tabulated values of −ln K against 10^3 K/T at 350 K and 500 K; line redrawn from the table; the sample mass is ours"
+   }
+  ]
+ },
+ "A21": {
+  "qno": 21,
+  "answer": "A",
+  "accept_range": null,
+  "solution": "Decomposition is just prevented when <i>Q</i> = <i>p</i>(CO<sub>2</sub>) = 0.10 bar = <i>K</i>, so −ln <i>K</i> = 2.303.<br>On the line: 2.303 = −0.39 + 9.56(10<sup>3</sup>/<i>T</i> − 2.00), so 10<sup>3</sup>/<i>T</i> = 2.282 and <i>T</i> = 438 K.",
+  "intent": "Turn a mole % into a threshold value of K and use the line.",
+  "confusion": [
+   {
+    "point": "Partial pressure = mole fraction × total pressure",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "C (K = 1 used)"
+   },
+   {
+    "point": "ΔG°, or K compared with 1, does not decide decomposition at other pressures",
+    "from": "2016-P2-Q34, 2016/2017/2018/2021",
+    "wrong_answer": "C"
+   },
+   {
+    "point": "Sign on a −ln K axis",
+    "from": "2021-P1-Q8, 2021",
+    "wrong_answer": "D"
+   }
+  ],
+  "distractors": {
+   "B": "uses −ln <i>K</i> = 1 (log in place of ln)",
+   "C": "uses <i>K</i> = 1, that is <i>p</i>(CO<sub>2</sub>) = 1 bar",
+   "D": "uses −ln <i>K</i> = −2.303"
+  },
+  "concepts": [
+   "Q = K threshold",
+   "van ’t Hoff line",
+   "partial pressure"
+  ],
+  "steps": 4,
+  "trap_pattern": "standard vs non-standard condition confused",
+  "target_tier": 3,
+  "benchmark": "2021-P1-Q7",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "C7.1",
+    "book": "ATK",
+    "printed": "214-215",
+    "pdf": "246-247",
+    "section": "Example 6B.1",
+    "used_for": "reaction and the tabulated values of −ln K against 10^3 K/T at 350 K and 500 K; line redrawn from the table; 10 mole % CO2 is ours"
+   }
+  ]
+ },
+ "A22": {
+  "qno": 22,
+  "answer": "747",
+  "accept_range": [
+   746,
+   749
+  ],
+  "solution": "Δ<sub>r</sub>G° = 0 means <i>K</i> = 1, not a total pressure of 1 bar.<br>From pure HgO, <i>p</i>(Hg) = 2<i>P</i>/3 and <i>p</i>(O<sub>2</sub>) = <i>P</i>/3, so <i>K</i> = (2<i>P</i>/3)(<i>P</i>/3)<sup>½</sup> = 2(<i>P</i>/3)<sup>3/2</sup>.<br>At 723 K: ln <i>K</i> = 0.693 + 1.5(0.077 − 1.099) = −0.840.<br>Δ<sub>r</sub>H°/<i>R</i> = 1.5 × 0.740/(5.99 × 10<sup>−5</sup>) = 1.853 × 10<sup>4</sup> K.<br>For <i>K</i> = 1: 0 − (−0.840) = 1.853 × 10<sup>4</sup>(1/723 − 1/<i>T</i>), so 1/<i>T</i> = 1.3831 × 10<sup>−3</sup> − 4.53 × 10<sup>−5</sup> = 1.3378 × 10<sup>−3</sup> and <i>T</i> = 747 K.",
+  "intent": "Build K from total pressures (power 3/2), extrapolate ln K, and use K = 1 for ΔG° = 0.",
+  "confusion": [
+   {
+    "point": "Partial pressures from the total pressure, and powers in K",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "720 (K taken as 1 when the total pressure is 1 bar)"
+   },
+   {
+    "point": "Slope of ln K against 1/T: ln P is not ln K",
+    "from": "2021-P1-Q7, 2021",
+    "wrong_answer": "760 (ln P ratio used without the factor 3/2)"
+   },
+   {
+    "point": "Negative ln K means positive ΔG°, so T must be above 723 K",
+    "from": "2021-P1-Q8, 2021",
+    "wrong_answer": "700 (sign of ln K lost)"
+   }
+  ],
+  "distractors": {
+   "720": "uses <i>P</i>(total) = 1 bar as the condition Δ<sub>r</sub>G° = 0",
+   "760": "Δ<sub>r</sub>H° found from ln(<i>P</i><sub>2</sub>/<i>P</i><sub>1</sub>) without the factor 3/2",
+   "700": "uses ln <i>K</i> = +0.840 at 723 K"
+  },
+  "concepts": [
+   "dissociation pressure and K",
+   "van ’t Hoff relation",
+   "ΔG° = 0 and K = 1"
+  ],
+  "steps": 6,
+  "trap_pattern": "hidden second step",
+  "target_tier": 4,
+  "benchmark": "2021-P1-Q7",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C7.3",
+    "book": "KV2",
+    "printed": "434-435",
+    "pdf": "448-449",
+    "section": "7.15 Numerical 11",
+    "used_for": "reaction, both temperatures and dissociation pressures (kPa changed to bar); the unknown is ours"
+   }
+  ]
+ },
+ "A23": {
+  "qno": 23,
+  "answer": "D",
+  "accept_range": null,
+  "solution": "ln(<i>K</i><sub>2</sub>/<i>K</i><sub>1</sub>) = −0.693 = (Δ<sub>r</sub>H°/<i>R</i>) × 1.09 × 10<sup>−4</sup>, so Δ<sub>r</sub>H° = −52.9 kJ mol<sup>−1</sup>.<br><i>k</i><sub>b</sub> = <i>k</i><sub>f</sub>/<i>K</i> becomes 2/(½) = 4 times. So <i>E</i><sub>a</sub>(b) = <i>R</i> × 2(0.693)/(1.09 × 10<sup>−4</sup>) = 105.7 kJ mol<sup>−1</sup>.<br>Check: <i>E</i><sub>a</sub>(f) = 52.9 and <i>E</i><sub>a</sub>(b) = <i>E</i><sub>a</sub>(f) − Δ<sub>r</sub>H° = 52.9 + 52.9 = 105.8 kJ mol<sup>−1</sup>.",
+  "intent": "Join van ’t Hoff and Arrhenius through K = kf/kb.",
+  "confusion": [
+   {
+    "point": "Ea of the backward reaction differs from Ea of the forward reaction by ΔH°",
+    "from": "2023-P1-Q10 and 2018-P2-Q13, 2018/2023",
+    "wrong_answer": "A or C"
+   },
+   {
+    "point": "K falling with T means exothermic",
+    "from": "2021-P1-Q7, 2021",
+    "wrong_answer": "B"
+   }
+  ],
+  "distractors": {
+   "A": "gives <i>E</i><sub>a</sub> of the forward reaction",
+   "B": "wrong sign of Δ<sub>r</sub>H°",
+   "C": "adds Δ<sub>r</sub>H° instead of subtracting it"
+  },
+  "concepts": [
+   "van ’t Hoff relation",
+   "Arrhenius equation",
+   "K = kf/kb"
+  ],
+  "steps": 4,
+  "trap_pattern": "sign convention trap",
+  "target_tier": 3,
+  "benchmark": "2021-P1-Q7",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C7.7",
+    "book": "ATK",
+    "printed": "230",
+    "pdf": "262",
+    "section": "Exercise E6B.7(a)(ii)",
+    "used_for": "K halved for a 10 K rise at 298 K; the doubling of kf is our added condition"
+   }
+  ]
+ },
+ "A24": {
+  "qno": 24,
+  "answer": "B",
+  "accept_range": null,
+  "solution": "ΔG = ΔG° + 2.303<i>RT</i> log <i>Q</i>. The slope 2.303<i>RT</i> depends only on <i>T</i>, so it is the same for both equations.<br>Halving the equation halves ΔG°: the intercept at log <i>Q</i> = 0 is −16.45 kJ mol<sup>−1</sup>.<br>ΔG = 0 at log <i>Q</i> = log <i>K</i>; the new <i>K</i> is the square root of the old one, so log <i>K</i> = 5.77/2 = 2.88.<br>Line II has this slope and both intercepts.",
+  "intent": "Meaning of slope and intercepts of ΔG against log Q, and their change when the equation is halved.",
+  "confusion": [
+   {
+    "point": "Coefficients act as powers in Q and K",
+    "from": "2018-P2-Q14, 2018",
+    "wrong_answer": "A (K kept the same)"
+   },
+   {
+    "point": "ΔG and ΔG° are different: ΔG° is the value at Q = 1",
+    "from": "2016-P2-Q34, 2016/2017/2018/2021",
+    "wrong_answer": "C"
+   }
+  ],
+  "distractors": {
+   "A": "halves ΔG° but keeps <i>K</i> unchanged, which would need slope ½(2.303<i>RT</i>)",
+   "C": "halves log <i>K</i> but keeps ΔG° unchanged",
+   "D": "fits the doubled equation 2N<sub>2</sub> + 6H<sub>2</sub> ⇌ 4NH<sub>3</sub>"
+  },
+  "concepts": [
+   "ΔG = ΔG° + RT ln Q",
+   "scaling an equation",
+   "graph reading"
+  ],
+  "steps": 4,
+  "trap_pattern": "graph reading / axis trap",
+  "target_tier": 3,
+  "benchmark": "2016-P2-Q34",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "C8.1",
+    "book": "ATK",
+    "printed": "229",
+    "pdf": "261",
+    "section": "Exercise E6A.8(a)",
+    "used_for": "reaction, ΔG° = −32.9 kJ mol^−1 at 298 K and ΔG at several Q"
+   },
+   {
+    "item": "C4.3",
+    "book": "ATK",
+    "printed": "229",
+    "pdf": "261",
+    "section": "Exercise E6A.13(a)",
+    "used_for": "the same reaction written per mole of NH3"
+   }
+  ]
+ },
+ "A25": {
+  "qno": 25,
+  "answer": "C, D",
+  "accept_range": null,
+  "solution": "ΔG = Δ<sub>r</sub>G° + <i>RT</i> ln <i>Q</i>, with ln <i>Q</i> = −[<i>n</i> ln <i>p</i>(H<sub>2</sub>O) + ln <i>p</i>(HNO<sub>3</sub>)]; the solids are not in <i>Q</i>.<br>Ice: −23.6 + 1.58(15.9) = +1.5 kJ mol<sup>−1</sup>.<br>Monohydrate: −57.2 + 1.58(15.9 + 21.6) = +2.1 kJ mol<sup>−1</sup>.<br>Dihydrate: −85.6 + 1.58(31.8 + 21.6) = −1.2 kJ mol<sup>−1</sup>.<br>Trihydrate: −112.8 + 1.58(47.7 + 21.6) = −3.3 kJ mol<sup>−1</sup>.<br>Only the dihydrate and the trihydrate can form.",
+  "intent": "All ΔG° values are negative, but the actual pressures decide which solids form.",
+  "confusion": [
+   {
+    "point": "ΔG° does not decide spontaneity at actual pressures",
+    "from": "2016-P2-Q34, 2016/2017/2018/2021",
+    "wrong_answer": "A, B, C, D (all four)"
+   }
+  ],
+  "distractors": {
+   "A": "Δ<sub>r</sub>G° < 0, but ΔG = +1.5 kJ mol<sup>−1</sup>",
+   "B": "Δ<sub>r</sub>G° < 0, but ΔG = +2.1 kJ mol<sup>−1</sup>"
+  },
+  "concepts": [
+   "ΔG = ΔG° + RT ln Q",
+   "heterogeneous Q"
+  ],
+  "steps": 4,
+  "trap_pattern": "standard vs non-standard condition confused",
+  "target_tier": 3,
+  "benchmark": "2016-P2-Q34",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C8.4",
+    "book": "ATK",
+    "printed": "230",
+    "pdf": "262",
+    "section": "Problem P6A.4",
+    "used_for": "the four ΔG° values, 190 K and both partial pressures"
+   }
+  ]
+ },
+ "A26": {
+  "qno": 26,
+  "answer": "−17.2",
+  "accept_range": [
+   -17.3,
+   -17.1
+  ],
+  "solution": "Subtract the third reaction from the fourth; HNO<sub>3</sub>(g) cancels:<br>HNO<sub>3</sub>·2H<sub>2</sub>O(s) + H<sub>2</sub>O(g) → HNO<sub>3</sub>·3H<sub>2</sub>O(s); Δ<sub>r</sub>G° = −112.8 + 85.6 = −27.2 kJ mol<sup>−1</sup>.<br>At equilibrium ΔG = 0: Δ<sub>r</sub>G° = −<i>RT</i> ln <i>K</i> = <i>RT</i> ln[<i>p</i>(H<sub>2</sub>O)/<i>p</i>°], because <i>K</i> = <i>p</i>°/<i>p</i>(H<sub>2</sub>O).<br>ln[<i>p</i>(H<sub>2</sub>O)/<i>p</i>°] = −27.2/1.58 = −17.2.",
+  "intent": "Subtract ΔG° values so that one gas cancels, then use a reciprocal K.",
+  "confusion": [
+   {
+    "point": "Combine ΔG° values in the right direction",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "−125.6 (values added)"
+   },
+   {
+    "point": "K has the gas in the denominator, so watch the sign",
+    "from": "2019-P1-Q15, 2019",
+    "wrong_answer": "+17.2"
+   }
+  ],
+  "distractors": {
+   "+17.2": "<i>K</i> taken as <i>p</i>(H<sub>2</sub>O)",
+   "−23.8": "uses −112.8/(3 × 1.58), ignoring the dihydrate and HNO<sub>3</sub>"
+  },
+  "concepts": [
+   "Hess’s law for ΔG°",
+   "heterogeneous equilibrium",
+   "ΔG = 0"
+  ],
+  "steps": 4,
+  "trap_pattern": "sign convention trap",
+  "target_tier": 3,
+  "benchmark": "2016-P2-Q34",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C8.4",
+    "book": "ATK",
+    "printed": "230",
+    "pdf": "262",
+    "section": "Problem P6A.4",
+    "used_for": "the four ΔG° values, 190 K and both partial pressures"
+   }
+  ]
+ },
+ "A27": {
+  "qno": 27,
+  "answer": "1.62",
+  "accept_range": [
+   1.61,
+   1.62
+  ],
+  "solution": "Each gas has half the total pressure, so <i>K</i> = (<i>P</i>/2)<sup>2</sup>: <i>K</i> = (3.04)<sup>2</sup> at 700 K and (5.575)<sup>2</sup> at 732 K.<br>Δ<sub>r</sub>G° = −<i>RT</i> ln <i>K</i> = −2<i>RT</i> ln(<i>P</i>/2).<br>Ratio = (732 × 1.718)/(700 × 1.112) = 1.62.",
+  "intent": "K from a dissociation pressure at two temperatures; T multiplies ln K.",
+  "confusion": [
+   {
+    "point": "T multiplies ln K in ΔG° = −RT ln K",
+    "from": "2020-P1-Q14 and 2023-P1-Q12, 2020/2023",
+    "wrong_answer": "1.54 (ratio of ln K only)"
+   },
+   {
+    "point": "Partial pressure is half the total pressure",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "1.40 (total pressure used in ln K)"
+   }
+  ],
+  "distractors": {
+   "1.54": "temperatures left out",
+   "1.40": "uses ln 11.15/ln 6.08"
+  },
+  "concepts": [
+   "dissociation pressure",
+   "ΔG° = −RT ln K"
+  ],
+  "steps": 3,
+  "trap_pattern": "temperature dependence ignored",
+  "target_tier": 3,
+  "benchmark": "2020-P1-Q14",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C9.3",
+    "book": "ATK",
+    "printed": "231",
+    "pdf": "263",
+    "section": "Exercise E6B.9(b)",
+    "used_for": "reaction, 608 kPa at 427 °C (700 K), 1115 kPa at 459 °C (732 K)"
+   }
+  ]
+ },
+ "A28": {
+  "qno": 28,
+  "answer": "D",
+  "accept_range": null,
+  "solution": "Formation of 1 mol UH<sub>3</sub>: U(s) + ³⁄₂H<sub>2</sub>(g) ⇌ UH<sub>3</sub>(s), so <i>K</i> = 1/[<i>p</i>(H<sub>2</sub>)/<i>p</i>°]<sup>3/2</sup>.<br>ln <i>K</i> = −1.5 ln(1.39 × 10<sup>−3</sup>) = +9.87.<br>Δ<sub>f</sub>G° = −<i>RT</i> ln <i>K</i> = −8.314 × 500 × 9.87 = −4.10 × 10<sup>4</sup> J mol<sup>−1</sup> = −41.0 kJ mol<sup>−1</sup>.",
+  "intent": "Formation reaction direction, power 3/2 and sign of ln K.",
+  "confusion": [
+   {
+    "point": "Sign of ln K and sign of ΔG°",
+    "from": "2021-P1-Q8, 2021",
+    "wrong_answer": "A"
+   },
+   {
+    "point": "K for a reaction that consumes a gas is a reciprocal",
+    "from": "2019-P1-Q15, 2019",
+    "wrong_answer": "A"
+   },
+   {
+    "point": "Coefficients become powers in K",
+    "from": "2018-P2-Q14, 2018",
+    "wrong_answer": "C"
+   }
+  ],
+  "distractors": {
+   "A": "<i>K</i> written for the decomposition of UH<sub>3</sub>",
+   "B": "uses the reaction 2U + 3H<sub>2</sub> ⇌ 2UH<sub>3</sub> without halving",
+   "C": "power 3/2 left out"
+  },
+  "concepts": [
+   "ΔG° = −RT ln K",
+   "heterogeneous K",
+   "formation reaction"
+  ],
+  "steps": 4,
+  "trap_pattern": "sign convention trap",
+  "target_tier": 3,
+  "benchmark": "2023-P1-Q12",
+  "nature": "Exact Textbook Problem",
+  "sources": [
+   {
+    "item": "C9.5",
+    "book": "ATK",
+    "printed": "229",
+    "pdf": "261",
+    "section": "Exercise E6A.12(b)",
+    "used_for": "H2 pressure 139 Pa over U + UH3 at 500 K"
+   }
+  ]
+ },
+ "A29": {
+  "qno": 29,
+  "answer": "B, C",
+  "accept_range": null,
+  "solution": "Two moles of Cl form, so Δ<sub>r</sub>G° = 2Δ<sub>f</sub>G°: +124.38 kJ mol<sup>−1</sup> at 1000 K and −112.86 kJ mol<sup>−1</sup> at 3000 K.<br>(A) In pure Cl<sub>2</sub>, <i>Q</i> = 0 and ΔG < 0, so some dissociation must occur. <i>K</i> is small but not zero. False.<br>(B) Δ<sub>r</sub>S° = −(−112.86 − 124.38) × 10<sup>3</sup>/2000 = +118.6 J K<sup>−1</sup> mol<sup>−1</sup>. True.<br>(C) ln <i>K</i> = 112860/(8.314 × 3000) = 4.52, <i>K</i> = 92 = 4α<sup>2</sup>/(1 − α<sup>2</sup>) at 1 bar; α<sup>2</sup> = 92/96, α = 0.98. True.<br>(D) ln <i>K</i> = −Δ<sub>r</sub>G°/(<i>RT</i>): ratio = (−112.86/3000)/(124.38/1000) = −0.30. False.",
+  "intent": "Doubling a formation value, using T with ln K, and the meaning of positive ΔG° for a pure reactant.",
+  "confusion": [
+   {
+    "point": "T multiplies ln K in ΔG° = −RT ln K",
+    "from": "2020-P1-Q14 and 2023-P1-Q12, 2020/2023",
+    "wrong_answer": "D (−0.91 is the ratio of ΔG° values)"
+   },
+   {
+    "point": "Positive ΔG° does not forbid reaction from pure reactant",
+    "from": "2016-P2-Q34, 2016/2017/2018/2021",
+    "wrong_answer": "A"
+   },
+   {
+    "point": "Formation values must be multiplied by the coefficient",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "rejecting B or C"
+   }
+  ],
+  "distractors": {
+   "A": "takes Δ<sub>r</sub>G° > 0 to mean no reaction at all",
+   "D": "ratio of Δ<sub>r</sub>G° values used as ratio of ln <i>K</i>"
+  },
+  "concepts": [
+   "ΔG° = −RT ln K",
+   "ΔS° from ΔG°(T)",
+   "degree of dissociation"
+  ],
+  "steps": 5,
+  "trap_pattern": "temperature dependence ignored",
+  "target_tier": 4,
+  "benchmark": "2023-P1-Q12",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C9.2",
+    "book": "KV2",
+    "printed": "456",
+    "pdf": "470",
+    "section": "Numerical Problem 7.16",
+    "used_for": "ΔfG° of Cl(g) at 1000 K and 3000 K"
+   }
+  ]
+ },
+ "A30": {
+  "qno": 30,
+  "answer": "B",
+  "accept_range": null,
+  "solution": "<i>K</i> = 1 when Δ<sub>r</sub>G° = 0, that is <i>T</i> = Δ<sub>r</sub>H°/Δ<sub>r</sub>S°.<br>(P) <i>T</i> = 85200/170.2 = 501 K. Exothermic, so <i>K</i> > 1 below this temperature: 3.<br>(Q) Δ<sub>r</sub>S° = 40000/300 + 8.314(−9.54) = 133.3 − 79.3 = +54.0 J K<sup>−1</sup> mol<sup>−1</sup>; <i>T</i> = 40000/54.0 = 740 K. Endothermic, so <i>K</i> > 1 above it: 2.<br>(R) Δ<sub>r</sub>S° = −40200/300 + 8.314(10.7) = −134.0 + 89.0 = −45.0 J K<sup>−1</sup> mol<sup>−1</sup>; <i>T</i> = 893 K ≈ 895 K. Exothermic, so below it: 1.<br>(S) Δ<sub>r</sub>S° = 55900/298 + 8.314(−32.2) = 187.6 − 268.0 = −80 J K<sup>−1</sup> mol<sup>−1</sup>. With Δ<sub>r</sub>H° > 0 and Δ<sub>r</sub>S° < 0, Δ<sub>r</sub>G° > 0 at every temperature: 4.",
+  "intent": "Find ΔS° from one K and ΔH°, then decide where K > 1.",
+  "confusion": [
+   {
+    "point": "Sign of ΔS° has to be extracted from ln K and ΔH°",
+    "from": "2018-P2-Q6, 2018",
+    "wrong_answer": "A (ionic dissociation assumed to have ΔS° > 0)"
+   },
+   {
+    "point": "Negative ln K gives positive ΔG°, but only at that temperature",
+    "from": "2021-P1-Q8, 2021",
+    "wrong_answer": "D"
+   },
+   {
+    "point": "ΔH = TΔS only at the temperature where ΔG° = 0; kJ to J",
+    "from": "2023-P2-Q15, 2023; 2020-P2-Q17, 2020",
+    "wrong_answer": "a wrong limiting temperature (0.5 K, or none of the listed ranges)"
+   }
+  ],
+  "distractors": {
+   "A": "takes S as favourable at all temperatures",
+   "C": "exchanges the two exothermic reactions",
+   "D": "takes <i>K</i> < 1 at 300 K to mean <i>K</i> < 1 at every temperature for Q"
+  },
+  "concepts": [
+   "ΔH° and ΔS° from K",
+   "sign analysis",
+   "temperature for K = 1"
+  ],
+  "steps": 6,
+  "trap_pattern": "hidden second step",
+  "target_tier": 4,
+  "benchmark": "2018-P2-Q6",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C10.5",
+    "book": "LAI",
+    "printed": "182",
+    "pdf": "204",
+    "section": "Problems 4.41, 4.43, 4.44",
+    "used_for": "ΔH°, ΔS° and K values of P, Q and R"
+   },
+   {
+    "item": "C10.4",
+    "book": "LAI",
+    "printed": "181, 991",
+    "pdf": "203, 1013",
+    "section": "Problem 4.32 and its printed answer",
+    "used_for": "K = 1.00 × 10^−14 at 25 °C (p. 181) and ΔH° = 55.9 kJ mol^−1 (p. 991) for S"
+   }
+  ]
+ },
+ "A31": {
+  "qno": 31,
+  "answer": "B, D",
+  "accept_range": null,
+  "solution": "Doubling the equation doubles log <i>K</i>: log <i>K</i>′ = 554.8/<i>T</i> + 0.7622 = −Δ<sub>r</sub>H°/(2.303<i>RT</i>) + Δ<sub>r</sub>S°/(2.303<i>R</i>).<br>(A) Δ<sub>r</sub>H° = −554.8 × 19.15 = −10.6 kJ mol<sup>−1</sup>. False.<br>(B) Δ<sub>r</sub>S° = 0.7622 × 19.15 = +14.6 J K<sup>−1</sup> mol<sup>−1</sup>. True.<br>(C) Δ<sub>r</sub>H° < 0 and Δ<sub>r</sub>S° > 0, so log <i>K</i>′ > 0.7622 at every temperature and <i>K</i>′ never falls below 1. False.<br>(D) With log <i>K</i>′ = <i>a</i>/<i>T</i> + <i>b</i> (<i>a</i>, <i>b</i> > 0): <i>T</i><sub>1</sub> log <i>K</i><sub>1</sub>′ = <i>a</i> + <i>bT</i><sub>1</sub> < <i>a</i> + <i>bT</i><sub>2</sub> = <i>T</i><sub>2</sub> log <i>K</i><sub>2</sub>′. So ln <i>K</i><sub>1</sub>′/ln <i>K</i><sub>2</sub>′ < <i>T</i><sub>2</sub>/<i>T</i><sub>1</sub>. True.",
+  "intent": "Read ΔH° and ΔS° from log K, rescale them, and connect the sign of ΔS° with an inequality.",
+  "confusion": [
+   {
+    "point": "The sign of ΔS° decides how the ratio of ln K compares with T2/T1",
+    "from": "2018-P2-Q6, 2018",
+    "wrong_answer": "rejecting D"
+   },
+   {
+    "point": "K falling with T does not mean K must fall below 1",
+    "from": "2021-P1-Q8, 2021",
+    "wrong_answer": "C"
+   },
+   {
+    "point": "Scaling the equation scales ΔH°, ΔS° and ln K",
+    "from": "2018-P2-Q14, 2018",
+    "wrong_answer": "A"
+   }
+  ],
+  "distractors": {
+   "A": "value for the half equation",
+   "C": "assumes every exothermic reaction has <i>K</i> < 1 at high temperature"
+  },
+  "concepts": [
+   "ΔH° and ΔS° from log K",
+   "scaling an equation",
+   "inequality"
+  ],
+  "steps": 5,
+  "trap_pattern": "sign convention trap",
+  "target_tier": 4,
+  "benchmark": "2018-P2-Q6",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C10.6",
+    "book": "KV2",
+    "printed": "394",
+    "pdf": "408",
+    "section": "Example 7.9.3",
+    "used_for": "reaction and log K = 277.4/T + 0.3811"
+   }
+  ]
+ },
+ "A32": {
+  "qno": 32,
+  "answer": "561",
+  "accept_range": [
+   559,
+   563
+  ],
+  "solution": "Let <i>x</i> be the mole fraction of O<sub>2</sub>. Then <i>x</i>(CO) = 2<i>x</i> and <i>x</i>(CO<sub>2</sub>) ≈ 1, so <i>K</i> = (2<i>x</i>)<sup>2</sup><i>x</i> = 4<i>x</i><sup>3</sup>.<br><i>x</i> = 2.05 × 10<sup>−7</sup> at 1000 K and 1.27 × 10<sup>−4</sup> at 1400 K.<br>ln(<i>K</i><sub>2</sub>/<i>K</i><sub>1</sub>) = 3(−8.97 + 15.40) = 19.29.<br>Δ<sub>r</sub>H° = 8.314 × 19.29/(2.857 × 10<sup>−4</sup>) = 5.61 × 10<sup>5</sup> J mol<sup>−1</sup> = 561 kJ mol<sup>−1</sup>.",
+  "intent": "K depends on the cube of the measured mole fraction.",
+  "confusion": [
+   {
+    "point": "CO formed is twice O2; powers in K",
+    "from": "2016-P2-Q33, 2016",
+    "wrong_answer": "187 (ratio of mole fractions used as ratio of K)"
+   },
+   {
+    "point": "Sign from the change of K with T",
+    "from": "2021-P1-Q7, 2021",
+    "wrong_answer": "−561"
+   }
+  ],
+  "distractors": {
+   "187": "cube left out",
+   "374": "<i>K</i> taken as proportional to <i>x</i><sup>2</sup>"
+  },
+  "concepts": [
+   "Kp from mole fraction",
+   "van ’t Hoff relation"
+  ],
+  "steps": 4,
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "target_tier": 3,
+  "benchmark": "2021-P1-Q8",
+  "nature": "Exact Textbook Problem",
+  "sources": [
+   {
+    "item": "C10.1",
+    "book": "KV2",
+    "printed": "439-440",
+    "pdf": "453-454",
+    "section": "7.15 Numerical 15",
+    "used_for": "reaction, both temperatures and O2 percentages; total pressure rounded from 101.325 kPa to 1 bar; K recomputed because of an arithmetic slip in the book"
+   }
+  ]
+ },
+ "A33": {
+  "qno": 33,
+  "answer": "184",
+  "accept_range": [
+   182,
+   186
+  ],
+  "solution": "At 1000 K, ln <i>K</i> = ln 4 + 3 ln(2.05 × 10<sup>−7</sup>) = 1.386 − 46.20 = −44.81.<br>Δ<sub>r</sub>G°(1000 K) = −<i>RT</i> ln <i>K</i> = +8.314 × 1000 × 44.81 = +372.6 kJ mol<sup>−1</sup>.<br>From ln(<i>K</i><sub>2</sub>/<i>K</i><sub>1</sub>) = 3(15.40 − 8.97) = 19.29, Δ<sub>r</sub>H° = 8.314 × 19.29/(2.857 × 10<sup>−4</sup>) = 561.3 kJ mol<sup>−1</sup>.<br>Δ<sub>r</sub>S° = (561.3 − 372.6) × 10<sup>3</sup>/1000 = 188.7 J K<sup>−1</sup> mol<sup>−1</sup>.<br>Δ<sub>r</sub>G°(2000 K) = 561.3 − 2000 × 0.1887 = 184 kJ mol<sup>−1</sup>.",
+  "intent": "Get ΔH° and ΔS° from mole percentages at two temperatures and predict ΔG° at a third.",
+  "confusion": [
+   {
+    "point": "T multiplies ln K, and K itself changes with T",
+    "from": "2020-P1-Q14 and 2023-P1-Q12, 2020/2023",
+    "wrong_answer": "745 (ln K at 1000 K used at 2000 K)"
+   },
+   {
+    "point": "Negative ln K gives positive ΔG°",
+    "from": "2021-P1-Q8, 2021",
+    "wrong_answer": "−1307 (ΔG° at 1000 K taken as −372.6)"
+   },
+   {
+    "point": "Entropy in J, enthalpy in kJ",
+    "from": "2021-P1-Q8, 2021",
+    "wrong_answer": "−376839 (188.7 not divided by 1000)"
+   }
+  ],
+  "distractors": {
+   "745": "keeps <i>K</i> at its 1000 K value",
+   "−1307": "sign error in Δ<sub>r</sub>G°(1000 K)",
+   "207": "factor 4 left out of <i>K</i>",
+   "558": "Δ<sub>r</sub>H° found without the factor 3 (187 kJ mol<sup>−1</sup>)"
+  },
+  "concepts": [
+   "ΔG° = −RT ln K",
+   "ΔH° and ΔS° from K(T)",
+   "Kp from mole fraction"
+  ],
+  "steps": 6,
+  "trap_pattern": "hidden second step",
+  "target_tier": 4,
+  "benchmark": "2018-P2-Q6",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C10.1",
+    "book": "KV2",
+    "printed": "439-440",
+    "pdf": "453-454",
+    "section": "7.15 Numerical 15",
+    "used_for": "reaction, both temperatures and O2 percentages; total pressure rounded from 101.325 kPa to 1 bar; K recomputed because of an arithmetic slip in the book; ΔG° at 2000 K is our unknown"
+   }
+  ]
+ },
+ "A34": {
+  "qno": 34,
+  "answer": "1.2",
+  "accept_range": [
+   1.18,
+   1.25
+  ],
+  "solution": "Liquid water is present throughout, so use CO(g) + H<sub>2</sub>O(l) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g).<br>Δ<sub>r</sub>G° = −394.36 + 137.17 + 237.13 = −20.06 kJ mol<sup>−1</sup>.<br>ln <i>K</i> = 20060/(8.314 × 298) = 8.1, so <i>K</i> = 3.3 × 10<sup>3</sup> = <i>p</i>(CO<sub>2</sub>)<i>p</i>(H<sub>2</sub>)/<i>p</i>(CO).<br><i>K</i> is large, so nearly all CO reacts: <i>p</i>(CO<sub>2</sub>) = <i>p</i>(H<sub>2</sub>) = 1.00 + 1.00 = 2.00 bar.<br><i>p</i>(CO) = 2.00 × 2.00/(3.3 × 10<sup>3</sup>) = 1.2 × 10<sup>−3</sup> bar.<br>(With H<sub>2</sub>O(g), <i>K</i> = 1.04 × 10<sup>5</sup> and <i>p</i>(H<sub>2</sub>O) = 0.032 bar, which gives the same result.)",
+  "intent": "Choose the right water phase in the ΔG° sum, then find a small residual pressure from a large K.",
+  "confusion": [
+   {
+    "point": "Combine ΔG° values for the correct equation",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "0.038 (ΔfG° of H2O(g) used with p(H2O) = 1 bar)"
+   },
+   {
+    "point": "Product pressures after near-complete reaction",
+    "from": "2023-P1-Q12, 2023",
+    "wrong_answer": "0.30 (products left at 1.00 bar)"
+   }
+  ],
+  "distractors": {
+   "0.038": "treats water vapour as being at 1 bar",
+   "0.30": "the 1.00 bar of each product formed is not added"
+  },
+  "concepts": [
+   "ΔG° from formation values",
+   "heterogeneous equilibrium",
+   "near-complete reaction"
+  ],
+  "steps": 5,
+  "trap_pattern": "hidden second step",
+  "target_tier": 4,
+  "benchmark": "2018-P2-Q12",
+  "nature": "Exact Textbook Problem",
+  "sources": [
+   {
+    "item": "C3.2",
+    "book": "KV2",
+    "printed": "442-443",
+    "pdf": "456-457",
+    "section": "7.15 Numerical 19",
+    "used_for": "reaction, ΔfG° values, excess liquid water at constant volume; pressures rounded from 101.325 kPa to 1.00 bar"
+   }
+  ]
+ },
+ "A35": {
+  "qno": 35,
+  "answer": "C",
+  "accept_range": null,
+  "solution": "Δ<sub>r</sub>G°(440 K) = 32384 + 17.32(440)(2.6435) − 116.48(440) = +1.28 × 10<sup>3</sup> J mol<sup>−1</sup>.<br>ln <i>K</i> = −1279/(8.314 × 440) = −0.35, so <i>K</i> = 0.705.<br><i>K</i> = [<i>p</i>(O<sub>2</sub>)/<i>p</i>°]<sup>½</sup>, so the equilibrium <i>p</i>(O<sub>2</sub>) = (0.705)<sup>2</sup> = 0.50 bar.<br>Ag<sub>2</sub>O decomposes only where <i>p</i>(O<sub>2</sub>) < 0.50 bar. The pressures are 1.00, 0.60 and 0.21 bar, so only stream III.",
+  "intent": "Threshold O2 pressure with a half power, for a reaction with slightly positive ΔG°.",
+  "confusion": [
+   {
+    "point": "ΔG° does not decide decomposition at other pressures",
+    "from": "2016-P2-Q34, 2016/2017/2018/2021",
+    "wrong_answer": "A"
+   },
+   {
+    "point": "Partial pressure = mole fraction × total pressure",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "A"
+   },
+   {
+    "point": "Coefficient ½ becomes a power in K",
+    "from": "2018-P2-Q14, 2018",
+    "wrong_answer": "B"
+   },
+   {
+    "point": "Sign of ln K",
+    "from": "2021-P1-Q8, 2021",
+    "wrong_answer": "D"
+   }
+  ],
+  "distractors": {
+   "A": "takes Δ<sub>r</sub>G° > 0 to mean no decomposition in any stream",
+   "B": "forgets the power ½ and takes <i>p</i>(O<sub>2</sub>) = <i>K</i>",
+   "D": "sign error: ln <i>K</i> = +0.35"
+  },
+  "concepts": [
+   "ΔG° and K",
+   "heterogeneous K",
+   "threshold pressure"
+  ],
+  "steps": 5,
+  "trap_pattern": "standard vs non-standard condition confused",
+  "target_tier": 4,
+  "benchmark": "2018-P2-Q12",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C11.7",
+    "book": "KV2",
+    "printed": "455",
+    "pdf": "469",
+    "section": "Numerical Problem 7.15",
+    "used_for": "reaction and ΔG°(T) expression; 440 K and the gas streams are ours"
+   }
+  ]
+ },
+ "A36": {
+  "qno": 36,
+  "answer": "A, C, D",
+  "accept_range": null,
+  "solution": "(A) <i>T</i> for Δ<sub>r</sub>G° = 0: reaction 1, 528600/158.2 = 3341 K; reaction 3, 303100/203.8 = 1487 K. True.<br>(B) At 298 K, reaction 3 has Δ<sub>r</sub>G° = 303.1 − 298(0.2038) = +242 kJ mol<sup>−1</sup>. A negative sum does not make each step favourable on its own. False.<br>(C) Reaction 2 + reaction 3: Δ<sub>r</sub>H° = −575.9 kJ mol<sup>−1</sup>, Δ<sub>r</sub>S° = +56.9 J K<sup>−1</sup> mol<sup>−1</sup>, so Δ<sub>r</sub>G° < 0 at all temperatures. True.<br>(D) At 1400 K: Δ<sub>r</sub>G° = 303.1 − 285.3 = +17.8 kJ mol<sup>−1</sup>; <i>RT</i> ln 0.10 = −26.8 kJ mol<sup>−1</sup>; ΔG = −9.0 kJ mol<sup>−1</sup> < 0. True.",
+  "intent": "Compare reduction temperatures, add reactions, and lower a threshold temperature by removing CO2.",
+  "confusion": [
+   {
+    "point": "Add equations and their ΔG°, ΔH°, ΔS° correctly",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "rejecting C"
+   },
+   {
+    "point": "ΔG° > 0 does not forbid reaction at low product pressure",
+    "from": "2016-P2-Q34, 2016/2017/2018/2021",
+    "wrong_answer": "rejecting D"
+   },
+   {
+    "point": "Convert kJ to J before T = ΔH/ΔS",
+    "from": "2020-P2-Q17, 2020",
+    "wrong_answer": "rejecting A"
+   }
+  ],
+  "distractors": {
+   "B": "confuses the overall reaction with one of its steps"
+  },
+  "concepts": [
+   "Hess’s law for ΔG°",
+   "T = ΔH°/ΔS°",
+   "ΔG = ΔG° + RT ln Q"
+  ],
+  "steps": 5,
+  "trap_pattern": "standard vs non-standard condition confused",
+  "target_tier": 4,
+  "benchmark": "2018-P2-Q12",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C11.1",
+    "book": "KV2",
+    "printed": "271",
+    "pdf": "285",
+    "section": "5.3, Example 5.3.5",
+    "used_for": "ΔH and ΔS values of the three reactions (Zn coefficient corrected to 2); 1400 K and 0.10 bar are ours"
+   }
+  ]
+ },
+ "A37": {
+  "qno": 37,
+  "answer": "327",
+  "accept_range": [
+   326,
+   328
+  ],
+  "solution": "Δ<sub>r</sub>H° = −771.36 + 5(−241.82) − (−2279.7) = +299.24 kJ mol<sup>−1</sup>.<br>Δ<sub>r</sub>S° = 109 + 5(188.83) − 300.4 = +752.75 J K<sup>−1</sup> mol<sup>−1</sup>.<br><i>Q</i> = [<i>p</i>(H<sub>2</sub>O)]<sup>5</sup> = (0.020)<sup>5</sup>. At the threshold ΔG = Δ<sub>r</sub>H° − <i>T</i>Δ<sub>r</sub>S° + 5<i>RT</i> ln 0.020 = 0.<br><i>T</i> = 299240/(752.75 + 5 × 8.314 × 3.91) = 299240/(752.75 + 162.5) = 327 K.",
+  "intent": "Threshold temperature with a fifth power of a small partial pressure.",
+  "confusion": [
+   {
+    "point": "Partial pressure = mole fraction × total pressure",
+    "from": "2018-P2-Q12, 2018",
+    "wrong_answer": "398 (water vapour taken as 1 bar)"
+   },
+   {
+    "point": "Coefficient 5 becomes a power in Q",
+    "from": "2018-P2-Q14, 2018",
+    "wrong_answer": "381 (power 1 used)"
+   },
+   {
+    "point": "kJ to J before division",
+    "from": "2020-P2-Q17, 2020",
+    "wrong_answer": "0.327"
+   }
+  ],
+  "distractors": {
+   "398": "standard condition, <i>K</i> = 1",
+   "381": "<i>Q</i> taken as 0.020",
+   "507": "sign error in <i>RT</i> ln <i>Q</i>"
+  },
+  "concepts": [
+   "ΔH° and ΔS° from data",
+   "ΔG = ΔG° + RT ln Q",
+   "threshold temperature"
+  ],
+  "steps": 5,
+  "trap_pattern": "standard vs non-standard condition confused",
+  "target_tier": 4,
+  "benchmark": "2018-P2-Q12",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "C11.8",
+    "book": "ATK",
+    "printed": "231, 873-874",
+    "pdf": "263, 905-906",
+    "section": "Exercise E6B.8(b) with Table 2C.7",
+    "used_for": "reaction, ΔfH° and S° values; 2.0 mole % water vapour is ours"
+   }
+  ]
+ },
+ "B01": {
+  "qno": 38,
+  "answer": "B",
+  "accept_range": null,
+  "solution": "<p>Write the two ionisations of the cation:</p><p>H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH ⇌ H<sup>+</sup> + H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COO<sup>−</sup>; <i>K</i><sub>a</sub> = 4.0 × 10<sup>−3</sup></p><p>H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH ⇌ H<sup>+</sup> + H<sub>2</sub>NCH<sub>2</sub>COOH; <i>K</i><sub>a</sub> = 1.5 × 10<sup>−10</sup></p><p>(B) Second minus first: H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COO<sup>−</sup> ⇌ H<sub>2</sub>NCH<sub>2</sub>COOH, <i>K</i> = <span class=\"frac\"><span>1.5 × 10<sup>−10</sup></span><span>4.0 × 10<sup>−3</sup></span></span> = 3.75 × 10<sup>−8</sup>. H<sup>+</sup> cancels, so the ratio of these two forms is the same at every pH. Correct.</p><p>(A) −COOH is the stronger acid, so −COO<sup>−</sup> is the weaker base: <i>K</i><sub>b</sub> = <i>K</i><sub>w</sub>/<i>K</i><sub>a</sub> is 2.5 × 10<sup>−12</sup> for −COO<sup>−</sup> and 6.7 × 10<sup>−5</sup> for −NH<sub>2</sub>. Wrong.</p><p>(C) At pH 3.0, <span class=\"frac\"><span>[H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COO<sup>−</sup>]</span><span>[H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH]</span></span> = <span class=\"frac\"><span>4.0 × 10<sup>−3</sup></span><span>1.0 × 10<sup>−3</sup></span></span> = 4. The zwitterion is the main form. Wrong.</p><p>(D) The cation gives the −COOH proton and the anion takes it at −NH<sub>2</sub>. <i>K</i> = <span class=\"frac\"><span>4.0 × 10<sup>−3</sup></span><span>1.5 × 10<sup>−10</sup></span></span> = 2.7 × 10<sup>7</sup>. The product of the two constants, 6.0 × 10<sup>−13</sup>, is not the value for this reaction. Wrong.</p>",
+  "intent": "Combine two group constants to compare four forms of one molecule.",
+  "confusion": [
+   {
+    "point": "Conjugate order inversion: stronger acid has the weaker conjugate base",
+    "from": "2025-P1-Q7-C2, 2025",
+    "wrong_answer": "A"
+   }
+  ],
+  "distractors": {
+   "A": "gives the stronger acid the stronger conjugate base",
+   "C": "inverts [base]/[acid] = Ka/[H+]",
+   "D": "multiplies the constants instead of dividing"
+  },
+  "concepts": [
+   "conjugate acid-base pairs",
+   "combining K",
+   "species ratio at a given pH"
+  ],
+  "steps": 5,
+  "trap_pattern": "partially correct option bait",
+  "target_tier": 3,
+  "benchmark": "2018-P1-Q13",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I12.6",
+    "book": "LAI",
+    "printed": "318",
+    "pdf": "340",
+    "section": "Problem 7.42",
+    "used_for": "both group constants and the zwitterion/neutral form equilibrium; other forms and pH values added"
+   }
+  ]
+ },
+ "B02": {
+  "qno": 39,
+  "answer": "7.03",
+  "accept_range": [
+   7.02,
+   7.04
+  ],
+  "solution": "<p>CN<sup>−</sup> + CH<sub>3</sub>COOH ⇌ HCN + CH<sub>3</sub>COO<sup>−</sup>; <i>K</i> = <span class=\"frac\"><span>1.8 × 10<sup>−5</sup></span><span>4.9 × 10<sup>−10</sup></span></span> = 3.7 × 10<sup>4</sup>, so the transfer is nearly complete, but a little CN<sup>−</sup> and CH<sub>3</sub>COOH remain.</p><p>Equal moles were taken, so [HCN] = [CH<sub>3</sub>COO<sup>−</sup>] and [CN<sup>−</sup>] = [CH<sub>3</sub>COOH].</p><p>Multiply the two <i>K</i><sub>a</sub> expressions: <i>K</i><sub>a</sub>(CH<sub>3</sub>COOH) × <i>K</i><sub>a</sub>(HCN) = [H<sup>+</sup>]<sup>2</sup> × <span class=\"frac\"><span>[CH<sub>3</sub>COO<sup>−</sup>][CN<sup>−</sup>]</span><span>[CH<sub>3</sub>COOH][HCN]</span></span> = [H<sup>+</sup>]<sup>2</sup>.</p><p>[H<sup>+</sup>]<sup>2</sup> = 88.2 × 10<sup>−16</sup>. log 88.2 = log(2 × 3<sup>2</sup> × 7<sup>2</sup>/10) = 0.301 + 0.954 + 1.690 − 1 = 1.945.</p><p>pH = ½(16 − 1.945) = 7.03.</p>",
+  "intent": "Neutralisation first, then both weak pairs share one [H+].",
+  "confusion": [
+   {
+    "point": "Do the proton-transfer bookkeeping before choosing the acid-base pair",
+    "from": "2015-P2-Q40-C2, 2015; 2018-P2-Q18-C3, 2018; 2022-P1-Q3-C1, 2022 (recurring)",
+    "wrong_answer": "4.74 (acetate buffer) or 9.31 (cyanide buffer)"
+   },
+   {
+    "point": "pKa includes the log of the mantissa",
+    "from": "2015-P2-Q40-C1, 2015",
+    "wrong_answer": "7.50 (from pKa taken as 5 and 10)"
+   }
+  ],
+  "distractors": {
+   "4.74": "pH = pKa of acetic acid",
+   "9.31": "pH = pKa of HCN",
+   "7.00": "assumes complete neutralisation to a neutral solution"
+  },
+  "concepts": [
+   "K from two Ka values",
+   "amount balance",
+   "pH of a weak acid with the anion of a weaker acid"
+  ],
+  "steps": 4,
+  "trap_pattern": "hidden second step",
+  "target_tier": 4,
+  "benchmark": "2022-P1-Q3",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I12.2",
+    "book": "KV1",
+    "printed": "282",
+    "pdf": "296",
+    "section": "Example 4.15.2",
+    "used_for": "reaction CN− + CH3COOH and both Ka values"
+   }
+  ]
+ },
+ "B03": {
+  "qno": 40,
+  "answer": "A",
+  "accept_range": null,
+  "solution": "<p>(P) SeOCl<sub>2</sub> loses Cl<sup>−</sup> to BCl<sub>3</sub>. BCl<sub>3</sub> is the electron-pair acceptor, and SeOCl<sub>2</sub> supplies the pair with its chloride. P → 4.</p><p>(Q) Si has 4 bond pairs (8 electrons) in SiF<sub>4</sub> and 6 bond pairs (12 electrons) in SiF<sub>6</sub><sup>2−</sup>. Q → 2.</p><p>(R) S in SO<sub>2</sub> already has an octet. When OH<sup>−</sup> attacks S, the S=O π pair moves to oxygen, so S still has 8 electrons. R → 1.</p><p>(S) Sn in SnCl<sub>2</sub> has 2 bond pairs and 1 lone pair (6 electrons). It accepts two pairs and keeps the lone pair, giving 10 electrons. S → 3.</p><p>No species here loses H<sup>+</sup>, so 5 is not used.</p>",
+  "intent": "Identify Lewis acid/base role from electron count, including species with a lone pair or an octet.",
+  "confusion": [
+   {
+    "point": "A Lewis acid need not have an incomplete octet, and may itself carry a lone pair",
+    "from": "New confusion point",
+    "wrong_answer": "C or D"
+   }
+  ],
+  "distractors": {
+   "B": "exchanges the electron counts of Si and Sn",
+   "C": "takes SnCl2 as the donor because it has a lone pair, and SeOCl2 as the acceptor",
+   "D": "thinks that S in SO2 expands its electron count and that Sn in SnCl2 keeps 8 electrons"
+  },
+  "concepts": [
+   "Lewis acid and base",
+   "electron counting",
+   "expanded octet",
+   "chloride transfer"
+  ],
+  "steps": 5,
+  "trap_pattern": "partially correct option bait",
+  "target_tier": 3,
+  "benchmark": "2018-P2-Q18",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "I12.5",
+    "book": "KV1",
+    "printed": "384-385",
+    "pdf": "398-399",
+    "section": "Sec 4.35, The Lewis Concept",
+    "used_for": "the four reactions and the classes of Lewis acids"
+   }
+  ]
+ },
+ "B04": {
+  "qno": 41,
+  "answer": "A, C, D",
+  "accept_range": null,
+  "solution": "<p>H bonded to P is not ionisable. The structures are H<sub>2</sub>P(O)(OH), HP(O)(OH)<sub>2</sub> and P(O)(OH)<sub>3</sub>.</p><p>(A) Each has one O not bonded to H (<i>n</i> = 1). Their strengths are therefore similar, although P is +1, +3 and +5. Correct.</p><p>(B) H<sub>3</sub>PO<sub>3</sub> has <i>n</i> = 1, not 0. It is not very weak like B(OH)<sub>3</sub>. Wrong.</p><p>(C) The numbers of OH groups are 1, 2 and 3, so the NaOH needed is in the ratio 1 : 2 : 3. Correct.</p><p>(D) HOCl (<i>n</i> = 0) is the weakest acid of the series, so ClO<sup>−</sup> is the strongest base and its solution has the highest pH. Correct.</p>",
+  "intent": "Use structure, not formula or oxidation number, to decide strength and basicity.",
+  "confusion": [
+   {
+    "point": "Strongest acid has the lowest pKa and the weakest conjugate base",
+    "from": "2025-P1-Q7-C2, 2025",
+    "wrong_answer": "D rejected"
+   }
+  ],
+  "distractors": {
+   "B": "reads (HO)3Z from the formula and ignores the P–H bond; neither the formula nor the oxidation number of P sets the strength"
+  },
+  "concepts": [
+   "oxoacid structure",
+   "basicity",
+   "conjugate base strength",
+   "salt hydrolysis"
+  ],
+  "steps": 5,
+  "trap_pattern": "partially correct option bait",
+  "target_tier": 3,
+  "benchmark": "2018-P2-Q18",
+  "nature": "Conceptual Synthesis",
+  "sources": [
+   {
+    "item": "I12.4",
+    "book": "KV1",
+    "printed": "389-390",
+    "pdf": "403-404",
+    "section": "Sec 4.36, Acid Strength of Oxoacids",
+    "used_for": "the (HO)mZOn rule, structures of H3PO2/H3PO3/H3PO4 and the chlorine series"
+   }
+  ]
+ },
+ "B05": {
+  "qno": 42,
+  "answer": "200",
+  "accept_range": null,
+  "solution": "<p>Let the concentration of HCN be <i>C</i>. Charge balance: [H<sup>+</sup>] = [CN<sup>−</sup>] + [OH<sup>−</sup>].</p><p>HCN is very little ionised, so [CN<sup>−</sup>] = <span class=\"frac\"><span><i>K</i><sub>a</sub><i>C</i></span><span>[H<sup>+</sup>]</span></span>. Also [OH<sup>−</sup>] = <span class=\"frac\"><span><i>K</i><sub>w</sub></span><span>[H<sup>+</sup>]</span></span>.</p><p>So [H<sup>+</sup>]<sup>2</sup> = <i>K</i><sub>a</sub><i>C</i> + <i>K</i><sub>w</sub>, or <i>K</i><sub>a</sub><i>C</i> = [H<sup>+</sup>]<sup>2</sup> − <i>K</i><sub>w</sub>.</p><p>Initially [H<sup>+</sup>] = 4[OH<sup>−</sup>], so [H<sup>+</sup>]<sup>2</sup> = 4<i>K</i><sub>w</sub> and <i>K</i><sub>a</sub><i>C</i><sub>1</sub> = 3<i>K</i><sub>w</sub> (<i>C</i><sub>1</sub> = 6.0 × 10<sup>−5</sup> M).</p><p>Finally [H<sup>+</sup>] = 2[OH<sup>−</sup>], so [H<sup>+</sup>]<sup>2</sup> = 2<i>K</i><sub>w</sub> and <i>K</i><sub>a</sub><i>C</i><sub>2</sub> = <i>K</i><sub>w</sub> (<i>C</i><sub>2</sub> = 2.0 × 10<sup>−5</sup> M).</p><p>The solution must be diluted 3 times, to 300 mL. Water added = 200 mL.</p><p>If water is ignored, [H<sup>+</sup>]<sup>2</sup> = <i>K</i><sub>a</sub><i>C</i> gives a 2-fold dilution and the wrong answer 100 mL.</p>",
+  "intent": "Dilution of a very weak acid when water supplies a large part of [H+].",
+  "confusion": [
+   {
+    "point": "Water autoionisation matters when KaC approaches Kw",
+    "from": "2025-P1-Q9-C1, 2025",
+    "wrong_answer": "100 ([H+] = √(KaC))"
+   },
+   {
+    "point": "Water's H+ is not simply added to the acid's",
+    "from": "2025-P1-Q9-C2, 2025",
+    "wrong_answer": "483 ([H+] = √(KaC) + 10−7)"
+   }
+  ],
+  "distractors": {
+   "100": "water ignored",
+   "483": "10^-7 M simply added to √(KaC)",
+   "300": "final volume, not water added"
+  },
+  "concepts": [
+   "autoionisation of water",
+   "charge balance",
+   "ionisation of a weak acid on dilution"
+  ],
+  "steps": 5,
+  "trap_pattern": "log/approximation trap",
+  "target_tier": 4,
+  "benchmark": "2025-P1-Q9",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I13.1",
+    "book": "KV1",
+    "printed": "401",
+    "pdf": "415",
+    "section": "Numerical Problem 4.6",
+    "used_for": "very dilute HCN solution and its Ka; the [H+]/[OH−] conditions and the dilution are new"
+   }
+  ]
+ },
+ "B06": {
+  "qno": 43,
+  "answer": "A, B, D",
+  "accept_range": null,
+  "solution": "<p>Let water give <i>x</i> M of H<sup>+</sup> and OH<sup>−</sup>. Then <i>x</i>(1.5 × 10<sup>−7</sup> + <i>x</i>) = 1.0 × 10<sup>−14</sup>, so <i>x</i> = 0.5 × 10<sup>−7</sup> M.</p><p>(A) [OH<sup>−</sup>] = 2.0 × 10<sup>−7</sup> M, pOH = 6.70, pH = 7.30. Correct.</p><p>(B) <i>x</i> = 5.0 × 10<sup>−8</sup> M, half of the 1.0 × 10<sup>−7</sup> M in pure water. Correct.</p><p>(C) After dilution, <i>x</i>(0.75 × 10<sup>−7</sup> + <i>x</i>) = 1.0 × 10<sup>−14</sup> gives [OH<sup>−</sup>] = 1.44 × 10<sup>−7</sup> M, not 1.0 × 10<sup>−7</sup> M. Water supplies more when the solution is diluted. Wrong.</p><p>(D) At 50 °C, let [OH<sup>−</sup>] = <i>y</i> × 10<sup>−7</sup> M: <i>y</i>(<i>y</i> − 1.5) = 5.474, so <i>y</i> = 3.2 and [H<sup>+</sup>] = 1.7 × 10<sup>−7</sup> M. The pH is below 7, but [OH<sup>−</sup>] &gt; [H<sup>+</sup>], so the solution is basic. Correct.</p>",
+  "intent": "Water contribution in a very dilute base and the changing neutral point.",
+  "confusion": [
+   {
+    "point": "Water's ions are not simply added to those of the solute",
+    "from": "2025-P1-Q9-C2, 2025",
+    "wrong_answer": "[OH−] = 2.5 × 10−7 M, so A and B rejected"
+   },
+   {
+    "point": "Neutral pH is 7 only at 25 °C",
+    "from": "New confusion point",
+    "wrong_answer": "D rejected"
+   }
+  ],
+  "distractors": {
+   "C": "treats very dilute base as if water contributed nothing"
+  },
+  "concepts": [
+   "autoionisation of water",
+   "common ion effect on water",
+   "temperature dependence of Kw"
+  ],
+  "steps": 5,
+  "trap_pattern": "temperature dependence ignored",
+  "target_tier": 3,
+  "benchmark": "2025-P1-Q9",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I13.2",
+    "book": "KV1",
+    "printed": "401",
+    "pdf": "415",
+    "section": "Numerical Problem 4.10(ii)",
+    "used_for": "1.5 × 10^-7 M NaOH"
+   },
+   {
+    "item": "I13.3",
+    "book": "KV1",
+    "printed": "240; 401",
+    "pdf": "254; 415",
+    "section": "Example 4.6.1; Numerical Problem 4.3",
+    "used_for": "Kw at 50 °C"
+   }
+  ]
+ },
+ "B07": {
+  "qno": 44,
+  "answer": "450",
+  "accept_range": null,
+  "solution": "<p>Let [H<sub>3</sub>O<sup>+</sup>] = <i>h</i>. The total acid is <i>C</i> = [F<sup>−</sup>] + [HF] = <i>h</i> + <span class=\"frac\"><span><i>h</i><sup>2</sup></span><span><i>K</i><sub>a</sub></span></span>.</p><p>Initially <i>h</i> = 4<i>K</i><sub>a</sub>: <i>C</i><sub>1</sub> = 4<i>K</i><sub>a</sub> + 16<i>K</i><sub>a</sub> = 20<i>K</i><sub>a</sub> (α = 0.20).</p><p>Finally <i>h</i> = <i>K</i><sub>a</sub>: <i>C</i><sub>2</sub> = <i>K</i><sub>a</sub> + <i>K</i><sub>a</sub> = 2<i>K</i><sub>a</sub> (α = 0.50).</p><p>The solution must be diluted 20/2 = 10 times, to 500 mL. Water added = 500 − 50 = 450 mL.</p><p>The relation [H<sub>3</sub>O<sup>+</sup>] = <span class=\"sqrt\"><i>K</i><sub>a</sub><i>C</i></span> would need a 16-fold dilution (750 mL of water). It fails here because α is not small.</p>",
+  "intent": "Spot that [H+] is a simple multiple of Ka and keep (1 − α).",
+  "confusion": [
+   {
+    "point": "Small-α approximation fails when α changes substantially",
+    "from": "2021-P2-Q7-C1, 2021",
+    "wrong_answer": "750"
+   },
+   {
+    "point": "Concentration enters α through Ostwald dilution",
+    "from": "2015-P2-Q26-C1, 2015",
+    "wrong_answer": "150 ([H3O+] taken as proportional to C)"
+   }
+  ],
+  "distractors": {
+   "750": "√(KaC) law",
+   "150": "simple proportion",
+   "500": "final volume, not water added"
+  },
+  "concepts": [
+   "Ostwald dilution law",
+   "total acid from equilibrium [H+]",
+   "dilution"
+  ],
+  "steps": 4,
+  "trap_pattern": "log/approximation trap",
+  "target_tier": 4,
+  "benchmark": "2025-P1-Q9",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I13.7",
+    "book": "KV1",
+    "printed": "401",
+    "pdf": "415",
+    "section": "Numerical Problem 4.7",
+    "used_for": "50.0 cm3 of HF solution, Ka(HF) and the idea of cutting [H3O+] by dilution"
+   }
+  ]
+ },
+ "B08": {
+  "qno": 45,
+  "answer": "8.0",
+  "accept_range": [
+   8.0,
+   8.1
+  ],
+  "solution": "<p>After mixing (400 mL): [CH<sub>3</sub>COOH] = 0.50 M and [HCN] = 0.60 M.</p><p><i>K</i><sub>a</sub><i>C</i> is 9.0 × 10<sup>−6</sup> for CH<sub>3</sub>COOH and only 2.4 × 10<sup>−10</sup> for HCN, so CH<sub>3</sub>COOH alone fixes [H<sup>+</sup>].</p><p>[H<sup>+</sup>] = <span class=\"sqrt\">9.0 × 10<sup>−6</sup></span> = 3.0 × 10<sup>−3</sup> M.</p><p>This H<sup>+</sup> suppresses the ionisation of HCN: [CN<sup>−</sup>] = <span class=\"frac\"><span>4.0 × 10<sup>−10</sup> × 0.60</span><span>3.0 × 10<sup>−3</sup></span></span> = 8.0 × 10<sup>−8</sup> M.</p>",
+  "intent": "Stronger acid sets [H+]; the weaker acid sees it as a common ion.",
+  "confusion": [
+   {
+    "point": "Mixing dilutes every species",
+    "from": "2019-P1-Q15-C1, 2019; 2025-P2-Q10-C2, 2025 (recurring)",
+    "wrong_answer": "5.3 (2.0 M and 0.80 M used undiluted)"
+   },
+   {
+    "point": "Each H+ source suppresses the other",
+    "from": "2025-P1-Q9-C2, 2025",
+    "wrong_answer": "1549 (HCN treated alone)"
+   }
+  ],
+  "distractors": {
+   "5.3": "no dilution",
+   "1549": "[CN−] = √(KaC) for HCN alone"
+  },
+  "concepts": [
+   "dilution on mixing",
+   "common ion effect on ionisation",
+   "mixture of weak acids"
+  ],
+  "steps": 3,
+  "trap_pattern": "common-ion trap",
+  "target_tier": 3,
+  "benchmark": "2025-P1-Q9",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I14.2",
+    "book": "KV1",
+    "printed": "401",
+    "pdf": "415",
+    "section": "Numerical Problem 4.9",
+    "used_for": "acid pair and both Ka values; volumes and concentrations changed"
+   }
+  ]
+ },
+ "B09": {
+  "qno": 46,
+  "answer": "A, D",
+  "accept_range": null,
+  "solution": "<p>Solution I: the first step gives [H<sup>+</sup>] ≈ [HS<sup>−</sup>] = <span class=\"sqrt\">1.1 × 10<sup>−8</sup></span> = 1.05 × 10<sup>−4</sup> M. The second step is negligible for [H<sup>+</sup>].</p><p>(A) <i>K</i><sub>2</sub> = [H<sup>+</sup>][S<sup>2−</sup>]/[HS<sup>−</sup>] and [H<sup>+</sup>] ≈ [HS<sup>−</sup>], so [S<sup>2−</sup>] = <i>K</i><sub>2</sub> = 1.0 × 10<sup>−14</sup> M. The concentration of H<sub>2</sub>S cancels. Correct.</p><p>(B) Nearly all the H<sup>+</sup> comes with HS<sup>−</sup>, not with S<sup>2−</sup>. [H<sup>+</sup>] is about 10<sup>10</sup> times [S<sup>2−</sup>]. Wrong.</p><p>Solution II: [H<sup>+</sup>] = 0.10 M.</p><p>(C) [HS<sup>−</sup>] = 1.1 × 10<sup>−7</sup> M, a fall of about 10<sup>3</sup> times. [S<sup>2−</sup>] = 1.1 × 10<sup>−21</sup> × 0.10/(0.10)<sup>2</sup> = 1.1 × 10<sup>−20</sup> M, a fall of about 10<sup>6</sup> times. Wrong.</p><p>(D) [S<sup>2−</sup>] = 1.1 × 10<sup>−20</sup> M. Correct.</p>",
+  "intent": "Stepwise ionisation and the square dependence of [S2−] on [H+].",
+  "confusion": [
+   {
+    "point": "Overall H2S constant contains [H+] squared",
+    "from": "2020-P2-Q18-C1, 2020",
+    "wrong_answer": "C chosen; [S2−] = 1.1 × 10−21 M in solution II"
+   },
+   {
+    "point": "Second dissociation is suppressed by the H+ already present",
+    "from": "2022-P2-Q1-C2, 2022",
+    "wrong_answer": "B chosen"
+   }
+  ],
+  "distractors": {
+   "B": "uses the formula H2S → 2H+ + S2−",
+   "C": "ignores that S2− depends on [H+]^2"
+  },
+  "concepts": [
+   "stepwise ionisation constants",
+   "common ion effect",
+   "combining K1 and K2"
+  ],
+  "steps": 5,
+  "trap_pattern": "common-ion trap",
+  "target_tier": 3,
+  "benchmark": "2020-P2-Q18",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I14.4",
+    "book": "KV1",
+    "printed": "260-261",
+    "pdf": "274-275",
+    "section": "Example 4.10.2",
+    "used_for": "0.1 M H2S with K1 and K2; HCl solution added"
+   }
+  ]
+ },
+ "B10": {
+  "qno": 47,
+  "answer": "6.0",
+  "accept_range": [
+   6.0,
+   6.0
+  ],
+  "solution": "<p>At the crossing point, the fraction of HA<sup>−</sup> = 1 − 2/12 = 10/12. So <span class=\"frac\"><span>[HA<sup>−</sup>]</span><span>[H<sub>2</sub>A]</span></span> = <span class=\"frac\"><span>[HA<sup>−</sup>]</span><span>[A<sup>2−</sup>]</span></span> = 10.</p><p><i>K</i><sub>a1</sub> = 10<sup>−5</sup> × 10 = 10<sup>−4</sup>, so p<i>K</i><sub>a1</sub> = 4.0.</p><p><i>K</i><sub>a2</sub> = 10<sup>−5</sup>/10 = 10<sup>−6</sup>, so p<i>K</i><sub>a2</sub> = 6.0.</p><p>NaOH: 0.10 mol changes all H<sub>2</sub>A to HA<sup>−</sup>. The other 0.05 mol changes half of it to A<sup>2−</sup>.</p><p>[HA<sup>−</sup>] = [A<sup>2−</sup>] = 0.05 M, so pH = p<i>K</i><sub>a2</sub> = 6.0.</p>",
+  "intent": "Get both pKa values from one crossing point, then do the neutralisation count.",
+  "confusion": [
+   {
+    "point": "Neutralisation bookkeeping first to find the buffer pair",
+    "from": "2015-P2-Q40-C2, 2015; 2018-P2-Q18-C3, 2018; 2022-P1-Q3-C1, 2022 (recurring)",
+    "wrong_answer": "5.0 or 4.0"
+   },
+   {
+    "point": "Take the dominant form from pH versus pKa",
+    "from": "2020-P2-Q5-C2, 2020",
+    "wrong_answer": "5.0 (crossing pH read as a pKa)"
+   }
+  ],
+  "distractors": {
+   "5.0": "crossing point taken as pKa",
+   "4.0": "uses pKa1"
+  },
+  "concepts": [
+   "species fractions",
+   "stepwise Ka",
+   "buffer at half-neutralisation of the second step"
+  ],
+  "steps": 5,
+  "trap_pattern": "graph reading / axis trap",
+  "target_tier": 4,
+  "benchmark": "2022-P1-Q3",
+  "nature": "Conceptual Synthesis",
+  "sources": [
+   {
+    "item": "I14.7",
+    "book": "KV1",
+    "printed": "334-335",
+    "pdf": "348-349",
+    "section": "Sec 4.29, Eq. 4.29.4, Table 4.29.1 (Ka2/Ka1 = 10^-2, maximum fraction 0.83)",
+    "used_for": "ratio of constants and peak fraction of HA−; the pH scale position is chosen"
+   }
+  ]
+ },
+ "B11": {
+  "qno": 48,
+  "answer": "D",
+  "accept_range": null,
+  "solution": "<p>The two main species are the pair whose p<i>K</i> is nearest to the pH. For this pair, [base]/[acid] = 10<sup>pH − p<i>K</i></sup>.</p><p>(P) pH = 1.0, nearest p<i>K</i><sub>1</sub>: [H<sub>2</sub>PO<sub>4</sub><sup>−</sup>]/[H<sub>3</sub>PO<sub>4</sub>] = 10<sup>−1.1</sup> = 0.08. P → 2.</p><p>(Q) pH = 3 − 0.3 = 2.7, nearest p<i>K</i><sub>1</sub>: [H<sub>2</sub>PO<sub>4</sub><sup>−</sup>]/[H<sub>3</sub>PO<sub>4</sub>] = 10<sup>0.6</sup> = 4. Q → 1.</p><p>(R) pOH = 2.7, so pH = 11.3, nearest p<i>K</i><sub>3</sub>: [PO<sub>4</sub><sup>3−</sup>]/[HPO<sub>4</sub><sup>2−</sup>] = 10<sup>−1.0</sup> = 0.10. R → 4.</p><p>(S) pOH = 0, so pH = 14, nearest p<i>K</i><sub>3</sub>: [PO<sub>4</sub><sup>3−</sup>]/[HPO<sub>4</sub><sup>2−</sup>] = 10<sup>1.7</sup> = 100/2 = 50. S → 3.</p>",
+  "intent": "Find the pair that matters at each pH, then its ratio, with [OH−] data mixed in.",
+  "confusion": [
+   {
+    "point": "Take the dominant form from pH versus pKa",
+    "from": "2020-P2-Q5-C2, 2020",
+    "wrong_answer": "A or C"
+   },
+   {
+    "point": "Henderson ratio is base over acid",
+    "from": "2022-P1-Q3-C2, 2022",
+    "wrong_answer": "B"
+   }
+  ],
+  "distractors": {
+   "A": "Reads [OH−] = 2 × 10^−3 M in R as [H+], so pH is taken as 2.7 and the ratio as 4.",
+   "B": "ratio inverted for S",
+   "C": "Takes the ratio [conjugate base]/[acid] to rise with [H+]."
+  },
+  "concepts": [
+   "stepwise pK",
+   "pH from [OH−]",
+   "ratio of conjugate forms"
+  ],
+  "steps": 5,
+  "trap_pattern": "log/approximation trap",
+  "target_tier": 3,
+  "benchmark": "2018-P2-Q18",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I14.8",
+    "book": "LAI",
+    "printed": "311; 318",
+    "pdf": "333; 340",
+    "section": "Sec 7.12 pK values; Problem 7.43",
+    "used_for": "pK values of H3PO4 and the solution conditions a, b, d, e; ratios are asked instead of the main species"
+   }
+  ]
+ },
+ "B12": {
+  "qno": 49,
+  "answer": "64.3",
+  "accept_range": [
+   64.2,
+   64.4
+  ],
+  "solution": "<p>pH = 9.0 means [OH<sup>−</sup>] = 1.0 × 10<sup>−5</sup> M.</p><p><i>K</i><sub>b</sub> = <span class=\"frac\"><span>[NH<sub>4</sub><sup>+</sup>][OH<sup>−</sup>]</span><span>[NH<sub>3</sub>]</span></span>, so <span class=\"frac\"><span>[NH<sub>4</sub><sup>+</sup>]</span><span>[NH<sub>3</sub>]</span></span> = 1.8.</p><p>HCl makes NH<sub>4</sub><sup>+</sup> and uses up NH<sub>3</sub>. If <i>x</i> mmol of HCl is added to 10 mmol of NH<sub>3</sub>: <span class=\"frac\"><span><i>x</i></span><span>10 − <i>x</i></span></span> = 1.8, so <i>x</i> = 6.43 mmol.</p><p>Volume = 6.43/0.10 = 64.3 mL. The total volume cancels in the ratio.</p>",
+  "intent": "Basic buffer made by partial neutralisation, not by adding the salt.",
+  "confusion": [
+   {
+    "point": "Neutralisation bookkeeping: HCl removes NH3 as it forms NH4+",
+    "from": "2015-P2-Q40-C2, 2015; 2018-P2-Q18-C3, 2018; 2022-P1-Q3-C1, 2022 (recurring)",
+    "wrong_answer": "180"
+   },
+   {
+    "point": "Henderson ratio inverted",
+    "from": "2022-P1-Q3-C2, 2022",
+    "wrong_answer": "35.7"
+   }
+  ],
+  "distractors": {
+   "180": "x/10 = 1.8, NH3 consumption forgotten",
+   "35.7": "ratio inverted"
+  },
+  "concepts": [
+   "basic buffer",
+   "limiting reagent",
+   "Kb expression"
+  ],
+  "steps": 3,
+  "trap_pattern": "limiting reagent trap",
+  "target_tier": 3,
+  "benchmark": "2022-P1-Q3",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I15.5",
+    "book": "KV1",
+    "printed": "403",
+    "pdf": "417",
+    "section": "Numerical Problem 4.34(a)",
+    "used_for": "100 cm3 of 0.1 M NH3 and target pH 9.0; salt replaced by HCl"
+   },
+   {
+    "item": "I17.2",
+    "book": "KV1",
+    "printed": "402",
+    "pdf": "416",
+    "section": "Numerical Problem 4.22",
+    "used_for": "Kb of NH3"
+   }
+  ]
+ },
+ "B13": {
+  "qno": 50,
+  "answer": "C",
+  "accept_range": null,
+  "solution": "<p>10 mmol H<sub>3</sub>PO<sub>4</sub> (strongest acid) meets 15 mmol PO<sub>4</sub><sup>3−</sup> (strongest base).</p><p>Step 1: H<sub>3</sub>PO<sub>4</sub> + PO<sub>4</sub><sup>3−</sup> → H<sub>2</sub>PO<sub>4</sub><sup>−</sup> + HPO<sub>4</sub><sup>2−</sup>. This leaves 5 mmol PO<sub>4</sub><sup>3−</sup> and gives 10 mmol H<sub>2</sub>PO<sub>4</sub><sup>−</sup> and 10 mmol HPO<sub>4</sub><sup>2−</sup>.</p><p>Step 2: H<sub>2</sub>PO<sub>4</sub><sup>−</sup> and PO<sub>4</sub><sup>3−</sup> cannot stay together. H<sub>2</sub>PO<sub>4</sub><sup>−</sup> + PO<sub>4</sub><sup>3−</sup> → 2HPO<sub>4</sub><sup>2−</sup> (<i>K</i> = <i>K</i><sub>a2</sub>/<i>K</i><sub>a3</sub> = 6.2 × 10<sup>4</sup>). The 5 mmol PO<sub>4</sub><sup>3−</sup> is used up.</p><p>Final: 5 mmol H<sub>2</sub>PO<sub>4</sub><sup>−</sup> and 20 mmol HPO<sub>4</sub><sup>2−</sup>.</p><p>pH = p<i>K</i><sub>a2</sub> + log(20/5) = 7.21 + 0.60 = 7.81.</p>",
+  "intent": "Two successive proton transfers before a buffer pair can be named.",
+  "confusion": [
+   {
+    "point": "Neutralisation bookkeeping first",
+    "from": "2015-P2-Q40-C2, 2015; 2018-P2-Q18-C3, 2018; 2022-P1-Q3-C1, 2022 (recurring)",
+    "wrong_answer": "D or B (only one transfer counted)"
+   },
+   {
+    "point": "Henderson ratio is base over acid",
+    "from": "2022-P1-Q3-C2, 2022",
+    "wrong_answer": "A"
+   }
+  ],
+  "distractors": {
+   "A": "ratio inverted",
+   "B": "stops after step 1 and takes H2PO4− : HPO4 2− = 1 : 1",
+   "D": "stops after step 1 and uses HPO4 2− : PO4 3− = 10 : 5 with pKa3"
+  },
+  "concepts": [
+   "proton transfer between phosphate species",
+   "limiting reagent",
+   "Henderson equation"
+  ],
+  "steps": 4,
+  "trap_pattern": "hidden second step",
+  "target_tier": 4,
+  "benchmark": "2022-P1-Q3",
+  "nature": "Adapted from Textbook Reaction/Data",
+  "sources": [
+   {
+    "item": "I15.7",
+    "book": "KV1",
+    "printed": "284-285",
+    "pdf": "298-299",
+    "section": "Example 4.16.1",
+    "used_for": "the three ionisation constants of H3PO4; mixture is new"
+   }
+  ]
+ },
+ "B14": {
+  "qno": 51,
+  "answer": "B, C",
+  "accept_range": null,
+  "solution": "<p>Both buffers start at pH = p<i>K</i><sub>a</sub> = 4.74.</p><p>(A) 0.010 mol HCl converts all the CH<sub>3</sub>COO<sup>−</sup> in A into CH<sub>3</sub>COOH. No free strong acid is left; the solution is 0.020 M CH<sub>3</sub>COOH. [H<sup>+</sup>] = <span class=\"sqrt\">1.8 × 10<sup>−5</sup> × 0.020</span> = 6.0 × 10<sup>−4</sup> M, pH = 3.22. Wrong.</p><p>(B) A with 0.0010 mol HCl: ratio CH<sub>3</sub>COO<sup>−</sup>/CH<sub>3</sub>COOH = 0.009/0.011. B with 0.010 mol HCl: ratio 0.09/0.11. The ratios are equal, so the pH falls by log(11/9) in both. Correct.</p><p>(C) NaOH changes 0.010 mol CH<sub>3</sub>COOH back to CH<sub>3</sub>COO<sup>−</sup>. The solution is again 0.010 M in each, with some NaCl. pH = 4.74. Correct.</p><p>(D) 0.0010 mol HCl gives log(11/9) = 0.09 in A but only log(101/99) = 0.009 in B. Equal pH does not mean equal capacity. Wrong.</p>",
+  "intent": "Buffer exhaustion, ratio scaling and capacity.",
+  "confusion": [
+   {
+    "point": "Neutralisation bookkeeping: HCl is limiting or equal to acetate",
+    "from": "2015-P2-Q40-C2, 2015; 2018-P2-Q18-C3, 2018; 2022-P1-Q3-C1, 2022 (recurring)",
+    "wrong_answer": "A chosen"
+   },
+   {
+    "point": "Buffers of equal pH do not resist acid equally",
+    "from": "New confusion point",
+    "wrong_answer": "D chosen"
+   }
+  ],
+  "distractors": {
+   "A": "takes the added HCl as free acid",
+   "D": "confuses pH with capacity"
+  },
+  "concepts": [
+   "buffer action",
+   "limiting reagent",
+   "pH of a weak acid",
+   "buffer capacity"
+  ],
+  "steps": 5,
+  "trap_pattern": "limiting reagent trap",
+  "target_tier": 4,
+  "benchmark": "2015-P2-Q40",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I15.1",
+    "book": "KV1",
+    "printed": "312",
+    "pdf": "326",
+    "section": "Examples 4.23.2 and 4.23.3",
+    "used_for": "buffers A and B and the HCl additions"
+   },
+   {
+    "item": "I15.2",
+    "book": "KV1",
+    "printed": "403",
+    "pdf": "417",
+    "section": "Numerical Problem 4.31",
+    "used_for": "Ka of acetic acid"
+   }
+  ]
+ },
+ "B15": {
+  "qno": 52,
+  "answer": "22.5",
+  "accept_range": [
+   22.5,
+   22.5
+  ],
+  "solution": "<p>First end point: CO<sub>3</sub><sup>2−</sup> = 10.0 × 0.10 = 1.0 mmol.</p><p>From the first to the second end point: 25.0 mL = 2.5 mmol HCO<sub>3</sub><sup>−</sup>. Of this, 1.0 mmol came from CO<sub>3</sub><sup>2−</sup> and 1.5 mmol was in the sample.</p><p>pH = p<i>K</i><sub>a1</sub> when [HCO<sub>3</sub><sup>−</sup>] = [CO<sub>2</sub>(aq)], that is, when half of the 2.5 mmol HCO<sub>3</sub><sup>−</sup> has reacted.</p><p>Volume = 10.0 + 25.0/2 = 22.5 mL.</p>",
+  "intent": "Half-equivalence of the second step counted from the first end point.",
+  "confusion": [
+   {
+    "point": "Read pK at half-equivalence of the right step",
+    "from": "2020-P2-Q13-C2, 2020",
+    "wrong_answer": "17.5 (half of 35.0) or 12.5 (10.0 mL not added)"
+   },
+   {
+    "point": "Bookkeeping before choosing the buffer pair",
+    "from": "2015-P2-Q40-C2, 2015; 2018-P2-Q18-C3, 2018; 2022-P1-Q3-C1, 2022 (recurring)",
+    "wrong_answer": "27.5 (10.0 + 10.0 + 7.5 mL: HCO3− formed from CO3 2− assumed to react first, then half of the original NaHCO3)"
+   }
+  ],
+  "distractors": {
+   "17.5": "half of the total volume",
+   "12.5": "measured from the first end point"
+  },
+  "concepts": [
+   "two-stage titration",
+   "half-equivalence point",
+   "buffer pair"
+  ],
+  "steps": 4,
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "target_tier": 3,
+  "benchmark": "2020-P2-Q13",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I16.2",
+    "book": "KV1",
+    "printed": "341-345",
+    "pdf": "355-359",
+    "section": "Sec 4.31, titration of Na2CO3 with HCl",
+    "used_for": "K1 = 4.47 × 10^-7 and Ka2 = 4.68 × 10^-11 (as pK values), 50.0 cm3 sample, 0.1 M HCl and the roles of the two indicators; sample composition is new"
+   }
+  ]
+ },
+ "B16": {
+  "qno": 53,
+  "answer": "B",
+  "accept_range": null,
+  "solution": "<p>The sample has 1.0 mmol CO<sub>3</sub><sup>2−</sup> (10.0 mL of HCl).</p><p>The second stage used 25.0 mL (2.5 mmol HCO<sub>3</sub><sup>−</sup>), and 1.0 mmol of this was formed from CO<sub>3</sub><sup>2−</sup>. So the sample had 1.5 mmol HCO<sub>3</sub><sup>−</sup>.</p><p>pH = p<i>K</i><sub>a2</sub> + log(1.0/1.5) = 10.33 + 0.30 − 0.48 = 10.15.</p>",
+  "intent": "Original composition from two end points, then Henderson with pKa2.",
+  "confusion": [
+   {
+    "point": "Henderson ratio is base over acid",
+    "from": "2022-P1-Q3-C2, 2022",
+    "wrong_answer": "A"
+   },
+   {
+    "point": "Bookkeeping: HCO3− formed in stage 1 is titrated again in stage 2",
+    "from": "2015-P2-Q40-C2, 2015; 2018-P2-Q18-C3, 2018; 2022-P1-Q3-C1, 2022 (recurring)",
+    "wrong_answer": "C"
+   }
+  ],
+  "distractors": {
+   "A": "ratio inverted",
+   "C": "takes 2.5 mmol HCO3− in the sample",
+   "D": "average of the two pKa values"
+  },
+  "concepts": [
+   "double-indicator titration",
+   "Henderson equation",
+   "choice of pKa"
+  ],
+  "steps": 4,
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "target_tier": 3,
+  "benchmark": "2022-P1-Q3",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I16.2",
+    "book": "KV1",
+    "printed": "341-345",
+    "pdf": "355-359",
+    "section": "Sec 4.31, titration of Na2CO3 with HCl",
+    "used_for": "K1 = 4.47 × 10^-7 and Ka2 = 4.68 × 10^-11 (as pK values), 50.0 cm3 sample, 0.1 M HCl and the roles of the two indicators; sample composition is new"
+   }
+  ]
+ },
+ "B17": {
+  "qno": 54,
+  "answer": "7.06",
+  "accept_range": [
+   7.04,
+   7.07
+  ],
+  "solution": "<p>Let the equivalence volume be <i>V</i>. In the buffer region, pH = p<i>K</i><sub>a</sub> + log <span class=\"frac\"><span><i>v</i></span><span><i>V</i> − <i>v</i></span></span>.</p><p>Subtract the two readings: 0.6 = log [<span class=\"frac\"><span>20</span><span><i>V</i> − 20</span></span> × <span class=\"frac\"><span><i>V</i> − 10</span><span>10</span></span>]. Since 0.6 = log 4, 2(<i>V</i> − 10) = 4(<i>V</i> − 20) and <i>V</i> = 30.0 mL.</p><p>5.8 = p<i>K</i><sub>a</sub> + log(10/20), so p<i>K</i><sub>a</sub> = 6.1.</p><p>At 27.0 mL: pH = 6.1 + log(27/3) = 6.1 + 2 × 0.48 = 7.06.</p>",
+  "intent": "Two unknowns (V and pKa) from two readings, then a prediction.",
+  "confusion": [
+   {
+    "point": "Henderson ratio is base over acid",
+    "from": "2022-P1-Q3-C2, 2022",
+    "wrong_answer": "5.14"
+   },
+   {
+    "point": "pK from the half-equivalence region, not by simple reading of the pH scale",
+    "from": "2020-P2-Q13-C2, 2020",
+    "wrong_answer": "6.82 (straight-line extrapolation of pH)"
+   }
+  ],
+  "distractors": {
+   "6.82": "linear extrapolation",
+   "5.14": "ratio inverted"
+  },
+  "concepts": [
+   "Henderson equation",
+   "equivalence volume from buffer data",
+   "logarithms"
+  ],
+  "steps": 4,
+  "trap_pattern": "log/approximation trap",
+  "target_tier": 4,
+  "benchmark": "2020-P2-Q13",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I16.1",
+    "book": "KV1",
+    "printed": "318-319",
+    "pdf": "332-333",
+    "section": "Example 4.24.3",
+    "used_for": "the two pH readings at 10.0 and 20.0 cm3; a third volume is asked"
+   }
+  ]
+ },
+ "B18": {
+  "qno": 55,
+  "answer": "C, D",
+  "accept_range": null,
+  "solution": "<p>p<i>K</i><sub>a</sub>(HIn) = 9 − 0.96 = 8.04.</p><p>Yellow limit: pH = 8.04 − log 30 = 8.04 − 1.48 = 6.56. Red limit: pH = 8.04 + log 2 = 8.34.</p><p>(A) The range is 6.56 to 8.34, not p<i>K</i> ± 1 (7.04 to 9.04). The two colours are not seen equally easily. Wrong.</p><p>(B) In titration II, the solution starts red. At pH 8.34, pOH = 5.66 and [NH<sub>4</sub><sup>+</sup>]/[NH<sub>3</sub>] = <i>K</i><sub>b</sub>/[OH<sup>−</sup>] ≈ 8, so 8/9 of the NH<sub>3</sub> is neutralised. The red colour is lost from about 22 mL, not after 24 mL. Wrong.</p><p>(C) In titration I, the pH rises from below 6.6 to above 8.34 within the last 0.4 mL or so before 25.0 mL. The solution turns red practically at the equivalence point (pH 8.7). Correct.</p><p>(D) The equivalence point of II is a solution of NH<sub>4</sub><sup>+</sup>Cl, pH 5.3, which is below 6.56. There the indicator is fully yellow. Correct.</p>",
+  "intent": "Indicator range with unequal visibility limits, tested on two titration curves.",
+  "confusion": [
+   {
+    "point": "Indicator range is not always pK ± 1",
+    "from": "New confusion point",
+    "wrong_answer": "A chosen"
+   },
+   {
+    "point": "Buffer region of a weak base: use pOH with pKb",
+    "from": "2020-P2-Q13-C1, 2020",
+    "wrong_answer": "B chosen"
+   }
+  ],
+  "distractors": {
+   "A": "uses pK ± 1",
+   "B": "assumes the colour change sits on the steep part of curve II"
+  },
+  "concepts": [
+   "indicator equilibrium",
+   "titration curves",
+   "pH at equivalence"
+  ],
+  "steps": 6,
+  "trap_pattern": "graph reading / axis trap",
+  "target_tier": 4,
+  "benchmark": "2020-P2-Q13",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I16.5",
+    "book": "KV1",
+    "printed": "404",
+    "pdf": "418",
+    "section": "Numerical Problem 4.38",
+    "used_for": "indicator constant and colour-visibility ratios"
+   },
+   {
+    "item": "I16.3",
+    "book": "KV1",
+    "printed": "324",
+    "pdf": "338",
+    "section": "Sec 4.26, Illustration",
+    "used_for": "25.0 cm3 of 0.1 M acetic acid with 0.1 M NaOH, Ka"
+   },
+   {
+    "item": "I16.4",
+    "book": "KV1",
+    "printed": "327-328",
+    "pdf": "341-342",
+    "section": "Sec 4.27, Illustration",
+    "used_for": "25.0 cm3 of 0.1 M ammonia with 0.1 M HCl, Kb (curve recomputed)"
+   }
+  ]
+ },
+ "B19": {
+  "qno": 56,
+  "answer": "A, B, C",
+  "accept_range": null,
+  "solution": "<p>Solution II: CH<sub>3</sub>COO<sup>−</sup> + NH<sub>4</sub><sup>+</sup> ⇌ CH<sub>3</sub>COOH + NH<sub>3</sub>, <i>K</i><sub>h</sub> = <span class=\"frac\"><span><i>K</i><sub>w</sub></span><span><i>K</i><sub>a</sub><i>K</i><sub>b</sub></span></span> = 3.1 × 10<sup>−5</sup>. <span class=\"frac\"><span><i>h</i><sup>2</sup></span><span>(1 − <i>h</i>)<sup>2</sup></span></span> = <i>K</i><sub>h</sub> has no concentration term, so <i>h</i> = 0.55% before and after dilution. (A) is correct.</p><p>Solution I: CH<sub>3</sub>COO<sup>−</sup> + H<sub>2</sub>O ⇌ CH<sub>3</sub>COOH + OH<sup>−</sup>, <i>K</i><sub>h</sub> = <i>Ch</i><sup>2</sup> for small <i>h</i>. <i>h</i> varies as 1/<span class=\"sqrt\"><i>C</i></span>, so it becomes 10 times larger. (B) is correct.</p><p>[OH<sup>−</sup>] = <i>Ch</i> becomes 1/10 of its value. Since [H<sup>+</sup>] = <i>K</i><sub>w</sub>/[OH<sup>−</sup>], [H<sup>+</sup>] becomes 10 times larger. (C) is correct.</p><p>(D) pH is 7 because <i>K</i><sub>a</sub> = <i>K</i><sub>b</sub>: both ions are hydrolysed to the same extent. In fact CH<sub>3</sub>COO<sup>−</sup> is hydrolysed far more in II (0.55%) than in 1.0 M CH<sub>3</sub>COONa (2.4 × 10<sup>−3</sup>%). Wrong.</p>",
+  "intent": "Compare hydrolysis of the same anion with and without a hydrolysing cation.",
+  "confusion": [
+   {
+    "point": "Diluting a basic salt raises [H+]",
+    "from": "2018-P2-Q18-C1, 2018",
+    "wrong_answer": "C rejected"
+   },
+   {
+    "point": "pH 7 does not mean absence of hydrolysis",
+    "from": "New confusion point",
+    "wrong_answer": "D chosen"
+   }
+  ],
+  "distractors": {
+   "D": "equates a neutral solution with no hydrolysis"
+  },
+  "concepts": [
+   "salt hydrolysis",
+   "effect of dilution",
+   "weak acid–weak base salt"
+  ],
+  "steps": 5,
+  "trap_pattern": "sign convention trap",
+  "target_tier": 3,
+  "benchmark": "2018-P2-Q18",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I17.3",
+    "book": "KV1",
+    "printed": "402; 280-281",
+    "pdf": "416; 294-295",
+    "section": "Numerical Problem 4.24; Example 4.15.1(i)",
+    "used_for": "1.0 M salts, Ka, Kb and the two degrees of hydrolysis; dilution added"
+   }
+  ]
+ },
+ "B20": {
+  "qno": 57,
+  "answer": "45.9",
+  "accept_range": [
+   45.8,
+   46.0
+  ],
+  "solution": "<p>Reaction: C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub> + CH<sub>3</sub>COOH ⇌ C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub><sup>+</sup> + CH<sub>3</sub>COO<sup>−</sup>.</p><p><i>K</i> = <span class=\"frac\"><span><i>K</i><sub>a</sub><i>K</i><sub>b</sub></span><span><i>K</i><sub>w</sub></span></span> = <span class=\"frac\"><span>(1.8 × 10<sup>−5</sup>)(4.0 × 10<sup>−10</sup>)</span><span>1.0 × 10<sup>−14</sup></span></span> = 0.72.</p><p><i>K</i> is less than 1, so the neutralisation is far from complete.</p><p>If a fraction <i>x</i> reacts, <span class=\"frac\"><span><i>x</i><sup>2</sup></span><span>(1 − <i>x</i>)<sup>2</sup></span></span> = 0.72. The common concentration cancels.</p><p><span class=\"frac\"><span><i>x</i></span><span>1 − <i>x</i></span></span> = <span class=\"sqrt\">0.72</span> = 0.6<span class=\"sqrt\">2</span> = 0.848, so <i>x</i> = 0.848/1.848 = 0.459, i.e. 45.9%.</p>",
+  "intent": "Neutralisation of a very weak base by a weak acid is itself an equilibrium.",
+  "confusion": [
+   {
+    "point": "Small-x approximation fails when the change is large",
+    "from": "2021-P2-Q7-C1, 2021",
+    "wrong_answer": "84.8 (x = √K)"
+   },
+   {
+    "point": "Neutralisation is assumed complete before checking K",
+    "from": "2015-P2-Q40-C2, 2015; 2018-P2-Q18-C3, 2018; 2022-P1-Q3-C1, 2022 (recurring)",
+    "wrong_answer": "100"
+   }
+  ],
+  "distractors": {
+   "84.8": "drops 1 − x",
+   "54.1": "gives the hydrolysed part",
+   "100": "complete neutralisation"
+  },
+  "concepts": [
+   "K from Ka, Kb and Kw",
+   "equilibrium composition",
+   "hydrolysis in reverse"
+  ],
+  "steps": 4,
+  "trap_pattern": "log/approximation trap",
+  "target_tier": 4,
+  "benchmark": "2018-P2-Q18",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I17.4",
+    "book": "KV1",
+    "printed": "402",
+    "pdf": "416",
+    "section": "Numerical Problem 4.25(b)",
+    "used_for": "Ka and Kb and the final 0.05 M concentration of the salt; approached from acid + base"
+   }
+  ]
+ },
+ "B21": {
+  "qno": 58,
+  "answer": "D",
+  "accept_range": null,
+  "solution": "<p>For a salt of a weak acid, [OH<sup>−</sup>]<sup>2</sup> = <span class=\"frac\"><span><i>K</i><sub>w</sub></span><span><i>K</i><sub>a</sub></span></span><i>C</i>.</p><p>NaY: [OH<sup>−</sup>] = 10<sup>−5</sup> M, so <i>K</i><sub>a</sub>(HY) = 10<sup>−14</sup> × 0.10/10<sup>−10</sup> = 10<sup>−5</sup>.</p><p>NaZ: [OH<sup>−</sup>] = 10<sup>−3</sup> M, so <i>K</i><sub>a</sub>(HZ) = 10<sup>−14</sup> × 0.10/10<sup>−6</sup> = 10<sup>−9</sup>.</p><p>On mixing, HY + Z<sup>−</sup> → Y<sup>−</sup> + HZ with <i>K</i> = 10<sup>−5</sup>/10<sup>−9</sup> = 10<sup>4</sup>. The 5 mmol HY reacts almost completely with 5 of the 10 mmol Z<sup>−</sup>.</p><p>This leaves 5 mmol Z<sup>−</sup> and 5 mmol HZ, a 1 : 1 buffer. pH = p<i>K</i><sub>a</sub>(HZ) = 9.0.</p>",
+  "intent": "Hidden Ka values from salt pH, then proton transfer and a buffer.",
+  "confusion": [
+   {
+    "point": "Bookkeeping first: a weak acid and the salt of a weaker acid react",
+    "from": "2015-P2-Q40-C2, 2015; 2018-P2-Q18-C3, 2018; 2022-P1-Q3-C1, 2022 (recurring)",
+    "wrong_answer": "A or B"
+   },
+   {
+    "point": "Higher pH of the salt means a weaker conjugate acid",
+    "from": "2025-P1-Q7-C2, 2025",
+    "wrong_answer": "A"
+   }
+  ],
+  "distractors": {
+   "A": "takes HY/Y− as the buffer pair",
+   "B": "averages the two pKa values as for a 1 : 1 mixture of HY and NaZ",
+   "C": "takes all the Z− as HZ: 9 + log(5/10)"
+  },
+  "concepts": [
+   "hydrolysis constant",
+   "direction of proton transfer",
+   "buffer pair"
+  ],
+  "steps": 5,
+  "trap_pattern": "hidden second step",
+  "target_tier": 4,
+  "benchmark": "2018-P2-Q18",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I17.1",
+    "book": "KV1",
+    "printed": "273",
+    "pdf": "287",
+    "section": "Example 4.13.2",
+    "used_for": "pH values of 0.1 M NaY and NaZ; the mixture is new"
+   }
+  ]
+ },
+ "B22": {
+  "qno": 59,
+  "answer": "22.5",
+  "accept_range": [
+   22.4,
+   22.6
+  ],
+  "solution": "<p>First solution: [Ba<sup>2+</sup>] = <span class=\"sqrt\">1.5 × 10<sup>−9</sup></span>.</p><p>Second solution: both salts give SO<sub>4</sub><sup>2−</sup>, so [Sr<sup>2+</sup>] + [Ba<sup>2+</sup>] = [SO<sub>4</sub><sup>2−</sup>].</p><p>Multiply by [SO<sub>4</sub><sup>2−</sup>]: [SO<sub>4</sub><sup>2−</sup>]<sup>2</sup> = 7.6 × 10<sup>−7</sup> + 1.5 × 10<sup>−9</sup> = 7.615 × 10<sup>−7</sup>.</p><p>[Ba<sup>2+</sup>] = <span class=\"frac\"><span>1.5 × 10<sup>−9</sup></span><span><span class=\"sqrt\">7.615 × 10<sup>−7</sup></span></span></span>.</p><p>Ratio = <span class=\"frac\"><span><span class=\"sqrt\">1.5 × 10<sup>−9</sup></span> × <span class=\"sqrt\">7.615 × 10<sup>−7</sup></span></span><span>1.5 × 10<sup>−9</sup></span></span> = <span class=\"sqrt\">(7.615 × 10<sup>−7</sup>)/(1.5 × 10<sup>−9</sup>)</span> = <span class=\"sqrt\">507.7</span> = 22.5.</p>",
+  "intent": "Simultaneous solubility with a shared anion.",
+  "confusion": [
+   {
+    "point": "Contributions from two sources of one ion suppress each other and are not simply added",
+    "from": "2025-P1-Q9-C2, 2025",
+    "wrong_answer": "23.5 (sulphate taken as the sum of the two separate solubilities)"
+   },
+   {
+    "point": "Mixture with excess solids stays saturated in both salts",
+    "from": "2018-P2-Q18-C2, 2018",
+    "wrong_answer": "1.0"
+   }
+  ],
+  "distractors": {
+   "23.5": "[SO4 2−] = √Ksp1 + √Ksp2",
+   "507": "ratio of the Ksp values"
+  },
+  "concepts": [
+   "Ksp",
+   "common ion effect",
+   "charge balance"
+  ],
+  "steps": 4,
+  "trap_pattern": "common-ion trap",
+  "target_tier": 4,
+  "benchmark": "2025-P2-Q10",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I18.1",
+    "book": "KV1",
+    "printed": "347",
+    "pdf": "361",
+    "section": "Example 4.32.4",
+    "used_for": "both Ksp values and the mixed-solids experiment"
+   }
+  ]
+ },
+ "B23": {
+  "qno": 60,
+  "answer": "A, B, C, D",
+  "accept_range": null,
+  "solution": "<p>1.0 mol Ag<sup>+</sup> needs 1.0 mol Cl<sup>−</sup> and 1.0 mol Hg<sub>2</sub><sup>2+</sup> needs 2.0 mol Cl<sup>−</sup>. The 3.0 mol Cl<sup>−</sup> is exactly used, so both solids are present and the ions left come only from their slight dissolution.</p><p>Hg<sub>2</sub>Cl<sub>2</sub>(s) ⇌ Hg<sub>2</sub><sup>2+</sup> + 2Cl<sup>−</sup>; <i>K</i><sub>sp</sub> = [Hg<sub>2</sub><sup>2+</sup>][Cl<sup>−</sup>]<sup>2</sup>.</p><p>[Cl<sup>−</sup>] = [Ag<sup>+</sup>] + 2[Hg<sub>2</sub><sup>2+</sup>]. The mercury term is negligible, so [Cl<sup>−</sup>] ≈ [Ag<sup>+</sup>] = <span class=\"sqrt\">1.6 × 10<sup>−10</sup></span> = 1.3 × 10<sup>−5</sup> M. (A) is correct.</p><p>[Hg<sub>2</sub><sup>2+</sup>] = 2.0 × 10<sup>−18</sup>/1.6 × 10<sup>−10</sup> = 1.25 × 10<sup>−8</sup> M. (B) is correct.</p><p>[Ag<sup>+</sup>]/[Hg<sub>2</sub><sup>2+</sup>] = 1.265 × 10<sup>−5</sup>/1.25 × 10<sup>−8</sup> = 1.0 × 10<sup>3</sup>. (C) is correct.</p><p>(D) If [Ag<sup>+</sup>] is halved, [Cl<sup>−</sup>] has doubled. [Hg<sub>2</sub><sup>2+</sup>] varies as 1/[Cl<sup>−</sup>]<sup>2</sup>, so it becomes one-fourth. Correct.</p>",
+  "intent": "Exact consumption of the common ion by two cations, then two Ksp expressions with one [Cl−].",
+  "confusion": [
+   {
+    "point": "Precipitation on mixing consumes ions before the equilibrium step",
+    "from": "2019-P1-Q15-C2, 2019; 2025-P2-Q10-C1, 2025 (recurring)",
+    "wrong_answer": "A rejected (3.0 M Cl− used)"
+   },
+   {
+    "point": "Solid in excess fixes the ion concentrations",
+    "from": "2018-P2-Q18-C2, 2018",
+    "wrong_answer": "A rejected ([Cl−] taken as zero)"
+   }
+  ],
+  "distractors": {},
+  "concepts": [
+   "stoichiometry of precipitation",
+   "Ksp of 1:1 and 1:2 salts",
+   "common ion effect"
+  ],
+  "steps": 5,
+  "trap_pattern": "limiting reagent trap",
+  "target_tier": 4,
+  "benchmark": "2025-P2-Q10",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I18.2",
+    "book": "KV1",
+    "printed": "404",
+    "pdf": "418",
+    "section": "Numerical Problem 4.47",
+    "used_for": "amounts and both Ksp values; charge of Hg2 2+ corrected"
+   }
+  ]
+ },
+ "B24": {
+  "qno": 61,
+  "answer": "B",
+  "accept_range": null,
+  "solution": "<p>(A) In water, <i>s</i>(CaC<sub>2</sub>O<sub>4</sub>) = <span class=\"sqrt\">1.3 × 10<sup>−9</sup></span> = 3.6 × 10<sup>−5</sup> M. <i>s</i>(Ag<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = (1.1 × 10<sup>−11</sup>/4)<sup>1/3</sup> = 1.4 × 10<sup>−4</sup> M. The silver salt is more soluble although its <i>K</i><sub>sp</sub> is smaller. Wrong.</p><p>(B) C<sub>2</sub>O<sub>4</sub><sup>2−</sup> needed: for Ag<sup>+</sup>, 1.1 × 10<sup>−11</sup>/(0.10)<sup>2</sup> = 1.1 × 10<sup>−9</sup> M; for Ca<sup>2+</sup>, 1.3 × 10<sup>−9</sup>/0.10 = 1.3 × 10<sup>−8</sup> M. Ag<sub>2</sub>C<sub>2</sub>O<sub>4</sub> starts first. Correct.</p><p>(C) In 0.10 M C<sub>2</sub>O<sub>4</sub><sup>2−</sup>: <i>s</i>(CaC<sub>2</sub>O<sub>4</sub>) = 1.3 × 10<sup>−8</sup> M; <i>s</i>(Ag<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = ½<span class=\"sqrt\">1.1 × 10<sup>−10</sup></span> = 5.2 × 10<sup>−6</sup> M. Wrong.</p><p>(D) In 0.10 M Ag<sup>+</sup>: <i>s</i> = 1.1 × 10<sup>−9</sup> M. In 0.10 M C<sub>2</sub>O<sub>4</sub><sup>2−</sup>: 5.2 × 10<sup>−6</sup> M. [Ag<sup>+</sup>] is squared in <i>K</i><sub>sp</sub>, so excess Ag<sup>+</sup> lowers the solubility much more. Wrong.</p>",
+  "intent": "Ksp versus solubility for 2:1 and 1:1 salts under three conditions.",
+  "confusion": [
+   {
+    "point": "Ksp values of different salt types cannot be compared directly",
+    "from": "New confusion point",
+    "wrong_answer": "A chosen"
+   }
+  ],
+  "distractors": {
+   "A": "compares Ksp values directly",
+   "B": "if rejected: assumes that the salt less soluble in water precipitates first, whereas the order is set by the ion product in the actual solution",
+   "C": "compares Ksp values directly",
+   "D": "treats both common ions alike"
+  },
+  "concepts": [
+   "Ksp and solubility",
+   "common ion effect",
+   "order of precipitation"
+  ],
+  "steps": 6,
+  "trap_pattern": "common-ion trap",
+  "target_tier": 3,
+  "benchmark": "2025-P2-Q10",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I18.5",
+    "book": "KV1",
+    "printed": "404",
+    "pdf": "418",
+    "section": "Numerical Problem 4.42",
+    "used_for": "both Ksp values"
+   }
+  ]
+ },
+ "B25": {
+  "qno": 62,
+  "answer": "2.7",
+  "accept_range": [
+   2.7,
+   2.7
+  ],
+  "solution": "<p>Conductivity due to CaF<sub>2</sub> = 3.86 × 10<sup>−5</sup> − 0.15 × 10<sup>−5</sup> = 3.71 × 10<sup>−5</sup> S cm<sup>−1</sup>.</p><p>One mole of CaF<sub>2</sub> contains two moles of ½Ca<sup>2+</sup> and two moles of F<sup>−</sup>: Λ<sub>m</sub> = 2(51.1 + 47.0) = 196.2 S cm<sup>2</sup> mol<sup>−1</sup>.</p><p><i>s</i> = <span class=\"frac\"><span>1000 × 3.71 × 10<sup>−5</sup></span><span>196.2</span></span> = 1.89 × 10<sup>−4</sup> mol L<sup>−1</sup>.</p><p><i>K</i><sub>sp</sub> = 4<i>s</i><sup>3</sup> = 4 × 6.75 × 10<sup>−12</sup> = 2.7 × 10<sup>−11</sup>.</p><p>Mixing equal volumes halves the NaF concentration: [F<sup>−</sup>] = 0.010 M. NaCl has no common ion.</p><p><i>s</i>′ = <span class=\"frac\"><span>2.7 × 10<sup>−11</sup></span><span>(0.010)<sup>2</sup></span></span> = 2.7 × 10<sup>−7</sup> mol L<sup>−1</sup>.</p>",
+  "intent": "Conductivity to solubility to Ksp to common-ion solubility.",
+  "confusion": [
+   {
+    "point": "Mixing dilutes every species before equilibrium is applied",
+    "from": "2019-P1-Q15-C1, 2019; 2025-P2-Q10-C2, 2025 (recurring)",
+    "wrong_answer": "0.7 (0.020 M F− used)"
+   }
+  ],
+  "distractors": {
+   "0.7": "dilution on mixing ignored",
+   "21.6": "uses 98.1 as the molar conductivity of CaF2 (mole of ½Ca2+ versus mole of CaF2)",
+   "3.0": "conductivity of water not subtracted"
+  },
+  "concepts": [
+   "Kohlrausch law",
+   "Ksp of a 1:2 salt",
+   "common ion effect"
+  ],
+  "steps": 6,
+  "trap_pattern": "unit or conversion trap",
+  "target_tier": 4,
+  "benchmark": "2025-P2-Q10",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I18.6",
+    "book": "LAI",
+    "printed": "317",
+    "pdf": "339",
+    "section": "Problem 7.31",
+    "used_for": "conductivities and ionic conductivities"
+   },
+   {
+    "item": "I18.6",
+    "book": "LAI",
+    "printed": "317",
+    "pdf": "339",
+    "section": "Problem 7.33",
+    "used_for": "0.01 M NaF as the common-ion medium, here obtained by mixing"
+   }
+  ]
+ },
+ "B26": {
+  "qno": 63,
+  "answer": "C",
+  "accept_range": null,
+  "solution": "<p>In both solutions the dissolved PbSO<sub>4</sub> is negligible, so <i>s</i> = <i>K</i><sub>sp</sub>/[SO<sub>4</sub><sup>2−</sup>].</p><p>0.15 M NaHSO<sub>4</sub>: <span class=\"frac\"><span><i>x</i><sup>2</sup></span><span>0.15 − <i>x</i></span></span> = 0.0126, so <i>x</i> = ½(−0.0126 + 0.0879) = 0.0376 M.</p><p>0.15 M H<sub>2</sub>SO<sub>4</sub>: <span class=\"frac\"><span>(0.15 + <i>x</i>)<i>x</i></span><span>0.15 − <i>x</i></span></span> = 0.0126. <i>x</i><sup>2</sup> + 0.1626<i>x</i> − 0.00189 = 0, so <i>x</i> = ½(−0.1626 + 0.1844) = 0.0109 M.</p><p>Ratio of solubilities = 0.0376/0.0109 = 3.5. The H<sup>+</sup> from the first ionisation of H<sub>2</sub>SO<sub>4</sub> holds back SO<sub>4</sub><sup>2−</sup>, so PbSO<sub>4</sub> is more soluble in the acid.</p>",
+  "intent": "Free sulphate, not total sulphate, decides the common-ion effect.",
+  "confusion": [
+   {
+    "point": "Second dissociation of H2SO4 is suppressed",
+    "from": "2022-P2-Q1-C2, 2022",
+    "wrong_answer": "B or A"
+   },
+   {
+    "point": "Weak-acid anion protonated in acid lowers its free concentration",
+    "from": "2018-P1-Q13-C1, 2018; 2022-P2-Q1-C1, 2022 (recurring)",
+    "wrong_answer": "A"
+   }
+  ],
+  "distractors": {
+   "A": "ratio inverted: assumes more sulphate in H2SO4",
+   "B": "assumes 0.15 M SO4 2− in both",
+   "D": "takes 0.15 M SO4 2− in NaHSO4 and Ka2 in H2SO4"
+  },
+  "concepts": [
+   "ionisation of HSO4−",
+   "common ion effect",
+   "Ksp"
+  ],
+  "steps": 5,
+  "trap_pattern": "common-ion trap",
+  "target_tier": 4,
+  "benchmark": "2022-P2-Q1",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I19.7",
+    "book": "KV1",
+    "printed": "405",
+    "pdf": "419",
+    "section": "Numerical Problem 4.48",
+    "used_for": "Ksp of PbSO4 and Ag2SO4"
+   },
+   {
+    "item": "I19.7",
+    "book": "KV1",
+    "printed": "402",
+    "pdf": "416",
+    "section": "Numerical Problems 4.13 and 4.14",
+    "used_for": "Ka2 of HSO4− and the 0.15 M solutions of H2SO4 and NaHSO4"
+   }
+  ]
+ },
+ "B27": {
+  "qno": 64,
+  "answer": "0.088",
+  "accept_range": [
+   0.088,
+   0.088
+  ],
+  "solution": "<p>In acid, <i>s</i> = [SO<sub>4</sub><sup>2−</sup>] + [HSO<sub>4</sub><sup>−</sup>] = [SO<sub>4</sub><sup>2−</sup>](1 + [H<sup>+</sup>]/<i>K</i><sub>a2</sub>), and [Ag<sup>+</sup>] = 2<i>s</i>.</p><p><i>K</i><sub>sp</sub> = [Ag<sup>+</sup>]<sup>2</sup>[SO<sub>4</sub><sup>2−</sup>] = <span class=\"frac\"><span>4<i>s</i><sup>3</sup></span><span>1 + [H<sup>+</sup>]/<i>K</i><sub>a2</sub></span></span>.</p><p>In water, <i>K</i><sub>sp</sub> = 4<i>s</i><sub>0</sub><sup>3</sup>. So (<span class=\"frac\"><span><i>s</i></span><span><i>s</i><sub>0</sub></span></span>)<sup>3</sup> = 1 + <span class=\"frac\"><span>[H<sup>+</sup>]</span><span><i>K</i><sub>a2</sub></span></span>.</p><p>2<sup>3</sup> = 8 = 1 + [H<sup>+</sup>]/<i>K</i><sub>a2</sub>, so [H<sup>+</sup>] = 7 × 0.0126 = 0.088 M.</p>",
+  "intent": "Solubility–pH relation for a 2:1 salt has a cube, not a square.",
+  "confusion": [
+   {
+    "point": "Solubility does not scale linearly with (1 + [H+]/Ka)",
+    "from": "2023-P1-Q6-C1, 2023",
+    "wrong_answer": "0.013 (linear) or 0.038 (square law of a 1:1 salt)"
+   }
+  ],
+  "distractors": {
+   "0.013": "linear dependence",
+   "0.038": "square-root dependence used for Ag2SO4"
+  },
+  "concepts": [
+   "protonation of sulphate",
+   "Ksp of a 2:1 salt",
+   "mass balance"
+  ],
+  "steps": 4,
+  "trap_pattern": "log/approximation trap",
+  "target_tier": 3,
+  "benchmark": "2023-P1-Q6",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I19.7",
+    "book": "KV1",
+    "printed": "405",
+    "pdf": "419",
+    "section": "Numerical Problem 4.48",
+    "used_for": "Ksp of PbSO4 and Ag2SO4"
+   },
+   {
+    "item": "I19.7",
+    "book": "KV1",
+    "printed": "402",
+    "pdf": "416",
+    "section": "Numerical Problems 4.13 and 4.14",
+    "used_for": "Ka2 of HSO4− and the 0.15 M solutions of H2SO4 and NaHSO4"
+   }
+  ]
+ },
+ "B28": {
+  "qno": 65,
+  "answer": "4.7",
+  "accept_range": [
+   4.6,
+   4.8
+  ],
+  "solution": "<p>[Ca<sup>2+</sup>] = <i>s</i> and [F<sup>−</sup>] + [HF] = 2<i>s</i>, so [F<sup>−</sup>] = <span class=\"frac\"><span>2<i>s</i></span><span>1 + [H<sup>+</sup>]/<i>K</i><sub>a</sub></span></span>.</p><p><i>K</i><sub>sp</sub> = <span class=\"frac\"><span>4<i>s</i><sup>3</sup></span><span>(1 + [H<sup>+</sup>]/<i>K</i><sub>a</sub>)<sup>2</sup></span></span>, so <i>s</i><sup>3/2</sup> = ½<span class=\"sqrt\"><i>K</i><sub>sp</sub></span> (1 + [H<sup>+</sup>]/<i>K</i><sub>a</sub>). This is the straight line.</p><p>Intercept/slope = <i>K</i><sub>a</sub>. Slope = <span class=\"frac\"><span>(12.1 − 3.04) × 10<sup>−6</sup></span><span>2.0 × 10<sup>−3</sup></span></span> = 4.53 × 10<sup>−3</sup>, so <i>K</i><sub>a</sub> = <span class=\"frac\"><span>3.04 × 10<sup>−6</sup></span><span>4.53 × 10<sup>−3</sup></span></span> = 6.7 × 10<sup>−4</sup>.</p><p>For <i>s</i> = 4<i>s</i><sub>0</sub>: (4)<sup>3/2</sup> = 8 = 1 + [H<sup>+</sup>]/<i>K</i><sub>a</sub>.</p><p>[H<sup>+</sup>] = 7 × 6.7 × 10<sup>−4</sup> = 4.7 × 10<sup>−3</sup> M.</p>",
+  "intent": "Linearise the solubility–acidity relation of a 1:2 salt and use intercept/slope.",
+  "confusion": [
+   {
+    "point": "Power law between s and (1 + [H+]/Ka)",
+    "from": "2023-P1-Q6-C1, 2023",
+    "wrong_answer": "2.0 (bracket = 4) or 10 (bracket = 16)"
+   }
+  ],
+  "distractors": {
+   "2.0": "s taken as proportional to the bracket",
+   "10": "square law of a 1:1 salt"
+  },
+  "concepts": [
+   "protonation of F−",
+   "Ksp of a 1:2 salt",
+   "straight-line graph"
+  ],
+  "steps": 5,
+  "trap_pattern": "graph reading / axis trap",
+  "target_tier": 4,
+  "benchmark": "2018-P1-Q13",
+  "nature": "Conceptual Synthesis",
+  "sources": [
+   {
+    "item": "I19.1",
+    "book": "KV1",
+    "printed": "404",
+    "pdf": "418",
+    "section": "Numerical Problem 4.45",
+    "used_for": "Ksp of CaF2 (3.7 × 10^-11), Ka of HF (6.7 × 10^-4) and the hint relation, used to compute the line"
+   }
+  ]
+ },
+ "B29": {
+  "qno": 66,
+  "answer": "A, B, C",
+  "accept_range": null,
+  "solution": "<p>[HC<sub>2</sub>O<sub>4</sub><sup>−</sup>]/[C<sub>2</sub>O<sub>4</sub><sup>2−</sup>] = [H<sup>+</sup>]/<i>K</i><sub>a2</sub> and [H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>]/[C<sub>2</sub>O<sub>4</sub><sup>2−</sup>] = [H<sup>+</sup>]<sup>2</sup>/(<i>K</i><sub>a1</sub><i>K</i><sub>a2</sub>).</p><p>At pH 2.0 these ratios are 196 and 36. So C<sub>2</sub>O<sub>4</sub><sup>2−</sup> : HC<sub>2</sub>O<sub>4</sub><sup>−</sup> : H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> = 1 : 196 : 36. (A) is correct.</p><p><i>s</i> = [Ca<sup>2+</sup>] = [C<sub>2</sub>O<sub>4</sub><sup>2−</sup>] × (1 + 196 + 36), so <i>s</i><sup>2</sup> = <i>K</i><sub>sp</sub> × 233. Without protonation <i>s</i><sub>0</sub><sup>2</sup> = <i>K</i><sub>sp</sub>. The ratio is <span class=\"sqrt\">233</span> ≈ 15. (B) is correct.</p><p>At pH 1.0 the ratios become 1.96 × 10<sup>3</sup> and 3.6 × 10<sup>3</sup>, because the H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> term varies as [H<sup>+</sup>]<sup>2</sup>. In short, [H<sup>+</sup>] = 0.10 M is greater than <i>K</i><sub>a1</sub>. (C) is correct.</p><p>(D) [Ca<sup>2+</sup>] equals the sum of the three oxalate species, 233 times [C<sub>2</sub>O<sub>4</sub><sup>2−</sup>]. Wrong.</p>",
+  "intent": "Diprotic anion: two protonation terms with different powers of [H+].",
+  "confusion": [
+   {
+    "point": "Weak-acid anion protonated in acid lowers its free concentration",
+    "from": "2018-P1-Q13-C1, 2018; 2022-P2-Q1-C1, 2022 (recurring)",
+    "wrong_answer": "D chosen"
+   },
+   {
+    "point": "Solubility scales as the square root of the protonation factor",
+    "from": "2023-P1-Q6-C1, 2023",
+    "wrong_answer": "B rejected (factor 233 expected)"
+   },
+   {
+    "point": "Overall diprotic constant contains [H+] squared",
+    "from": "2020-P2-Q18-C1, 2020",
+    "wrong_answer": "C rejected"
+   }
+  ],
+  "distractors": {
+   "D": "ignores protonated oxalate in the mass balance"
+  },
+  "concepts": [
+   "stepwise protonation",
+   "mass balance",
+   "Ksp"
+  ],
+  "steps": 5,
+  "trap_pattern": "competing pathway ignored",
+  "target_tier": 4,
+  "benchmark": "2018-P1-Q13",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I19.3",
+    "book": "KV1",
+    "printed": "404",
+    "pdf": "418",
+    "section": "Numerical Problem 4.43",
+    "used_for": "Ksp, Ka1, Ka2 and pH 2.0; pH 1.0 added"
+   }
+  ]
+ },
+ "B30": {
+  "qno": 67,
+  "answer": "1.07",
+  "accept_range": [
+   1.06,
+   1.08
+  ],
+  "solution": "<p>In the saturated solution, [H<sup>+</sup>]<sup>2</sup>[S<sup>2−</sup>] = 1.1 × 10<sup>−21</sup> × 0.10 = 1.1 × 10<sup>−22</sup>.</p><p>ZnS does not form if [S<sup>2−</sup>] ≤ 2.5 × 10<sup>−22</sup>/0.10 = 2.5 × 10<sup>−21</sup> M. So the minimum [H<sup>+</sup>] = <span class=\"sqrt\">(1.1 × 10<sup>−22</sup>)/(2.5 × 10<sup>−21</sup>)</span> = <span class=\"sqrt\">0.044</span> = 0.21 M.</p><p>Pb<sup>2+</sup> + H<sub>2</sub>S → PbS + 2H<sup>+</sup>. Nearly all the 0.10 M Pb<sup>2+</sup> precipitates and releases 0.20 M H<sup>+</sup>.</p><p>Final [H<sup>+</sup>] = 0.21 + 0.20 = 0.41 M. ZnS still does not form, since [S<sup>2−</sup>] has fallen.</p><p>[S<sup>2−</sup>] = <span class=\"frac\"><span>1.1 × 10<sup>−22</sup></span><span>(0.41)<sup>2</sup></span></span> = 6.54 × 10<sup>−22</sup> M.</p><p>[Pb<sup>2+</sup>] = <span class=\"frac\"><span>7.0 × 10<sup>−29</sup></span><span>6.54 × 10<sup>−22</sup></span></span> = 1.07 × 10<sup>−7</sup> M.</p>",
+  "intent": "Acidity released by the first precipitation changes [S2−] for the final step.",
+  "confusion": [
+   {
+    "point": "Precipitation changes the solution before the equilibrium step",
+    "from": "2019-P1-Q15-C2, 2019; 2025-P2-Q10-C1, 2025 (recurring)",
+    "wrong_answer": "0.28 ([H+] kept at 0.21 M)"
+   },
+   {
+    "point": "Overall H2S constant contains [H+] squared",
+    "from": "2020-P2-Q18-C1, 2020",
+    "wrong_answer": "minimum [H+] = 0.044 M, X = 0.38"
+   },
+   {
+    "point": "Include [H2S] in the overall expression",
+    "from": "2020-P2-Q18-C2, 2020",
+    "wrong_answer": "minimum [H+] = 0.66 M, X = 0.47"
+   }
+  ],
+  "distractors": {
+   "0.28": "released H+ ignored",
+   "0.38": "square root forgotten",
+   "0.47": "[H2S] omitted"
+  },
+  "concepts": [
+   "Qsp versus Ksp",
+   "overall ionisation of H2S",
+   "stoichiometric release of H+"
+  ],
+  "steps": 6,
+  "trap_pattern": "hidden second step",
+  "target_tier": 5,
+  "benchmark": "2020-P2-Q18",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I20.5",
+    "book": "KV1",
+    "printed": "405",
+    "pdf": "419",
+    "section": "Numerical Problem 4.50",
+    "used_for": "Ksp of PbS and ZnS and the separation idea; ion concentrations changed to 0.10 M"
+   },
+   {
+    "item": "I20.4",
+    "book": "KV1",
+    "printed": "361",
+    "pdf": "375",
+    "section": "Example 4.32.16",
+    "used_for": "K1K2 = 1.1 × 10^-21 and [H2S] = 0.10 M"
+   }
+  ]
+ },
+ "B31": {
+  "qno": 68,
+  "answer": "A",
+  "accept_range": null,
+  "solution": "<p>All three salts are of the 1 : 1 type and the halides have equal concentrations, so they precipitate in the order AgI, AgBr, AgCl. Each needs 0.10 mol Ag<sup>+</sup>.</p><p>(P) 0.050 mol: 0.050 M I<sup>−</sup> is left. [Ag<sup>+</sup>] = 8.5 × 10<sup>−17</sup>/0.050 = 1.7 × 10<sup>−15</sup> M. AgBr needs 5.0 × 10<sup>−12</sup> M, so it has not formed. P → 2.</p><p>(Q) 0.10 mol: this is just enough for all the I<sup>−</sup>. A saturated AgI solution alone would give [Ag<sup>+</sup>] = <span class=\"sqrt\">8.5 × 10<sup>−17</sup></span> = 9.2 × 10<sup>−9</sup> M. But then [Ag<sup>+</sup>][Br<sup>−</sup>] would exceed <i>K</i><sub>sp</sub>(AgBr). So a very little AgBr forms and fixes [Ag<sup>+</sup>] = 5.0 × 10<sup>−13</sup>/0.10 = 5.0 × 10<sup>−12</sup> M. Q → 1.</p><p>(R) 0.15 mol: all the I<sup>−</sup> and half of the Br<sup>−</sup> have precipitated. [Ag<sup>+</sup>] = 5.0 × 10<sup>−13</sup>/0.050 = 1.0 × 10<sup>−11</sup> M. R → 5.</p><p>(S) 0.25 mol: 0.050 M Cl<sup>−</sup> is left. [Ag<sup>+</sup>] = 1.7 × 10<sup>−10</sup>/0.050 = 3.4 × 10<sup>−9</sup> M. S → 4.</p>",
+  "intent": "Find which solid controls [Ag+] after each amount of AgNO3.",
+  "confusion": [
+   {
+    "point": "Precipitation consumes ions before the equilibrium step",
+    "from": "2019-P1-Q15-C2, 2019; 2025-P2-Q10-C1, 2025 (recurring)",
+    "wrong_answer": "C (Br− kept at 0.10 M after half of it has precipitated)"
+   }
+  ],
+  "distractors": {
+   "B": "takes AgI alone as the source of Ag+ at 0.10 mol",
+   "C": "same error as B, and keeps Br− at 0.10 M at 0.15 mol",
+   "D": "takes the salt with the largest Ksp to precipitate first"
+  },
+  "concepts": [
+   "fractional precipitation",
+   "limiting reagent",
+   "ion product test for the next salt"
+  ],
+  "steps": 6,
+  "trap_pattern": "limiting reagent trap",
+  "target_tier": 4,
+  "benchmark": "2025-P2-Q10",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I20.2",
+    "book": "KV1",
+    "printed": "356-357",
+    "pdf": "370-371",
+    "section": "Example 4.32.11",
+    "used_for": "concentrations and the three Ksp values; the amounts of AgNO3 and the quantity asked are new"
+   }
+  ]
+ },
+ "B32": {
+  "qno": 69,
+  "answer": "B, D",
+  "accept_range": null,
+  "solution": "<p>AgCl: log[Ag<sup>+</sup>] = log <i>K</i><sub>sp</sub> − log[Cl<sup>−</sup>], slope −1. Ag<sub>2</sub>CrO<sub>4</sub>: log[Ag<sup>+</sup>] = ½log <i>K</i><sub>sp</sub> − ½log[CrO<sub>4</sub><sup>2−</sup>], slope −½.</p><p>(A) Line I is the steeper one (slope −1), so it is AgCl. Wrong.</p><p>(B) At the crossing point both conditions are met by the same [Ag<sup>+</sup>] and the same anion concentration. A solution with [Cl<sup>−</sup>] = [CrO<sub>4</sub><sup>2−</sup>] at this value is just saturated with both salts. Correct.</p><p>(C) At [X] = 0.10 M line I lies lower: AgCl needs 1.7 × 10<sup>−9</sup> M Ag<sup>+</sup> and Ag<sub>2</sub>CrO<sub>4</sub> needs 4.4 × 10<sup>−6</sup> M. AgCl precipitates first although its <i>K</i><sub>sp</sub> is larger. Wrong.</p><p>(D) Ag<sub>2</sub>CrO<sub>4</sub> begins when [Ag<sup>+</sup>] = <span class=\"sqrt\">1.9 × 10<sup>−12</sup>/1.0 × 10<sup>−3</sup></span> = 4.36 × 10<sup>−5</sup> M. Then [Cl<sup>−</sup>] = 1.7 × 10<sup>−10</sup>/4.36 × 10<sup>−5</sup> = 3.9 × 10<sup>−6</sup> M. Correct.</p>",
+  "intent": "Slopes of log–log precipitation lines and order of precipitation.",
+  "confusion": [
+   {
+    "point": "A lower Ksp does not mean earlier precipitation for different salt types",
+    "from": "New confusion point",
+    "wrong_answer": "C chosen"
+   },
+   {
+    "point": "AgCl precipitation has consumed Cl− by the time Ag2CrO4 starts",
+    "from": "2019-P1-Q15-C2, 2019; 2025-P2-Q10-C1, 2025 (recurring)",
+    "wrong_answer": "D rejected ([Cl−] taken as 0.10 M)"
+   }
+  ],
+  "distractors": {
+   "A": "assigns the steeper line to the salt with two Ag+",
+   "C": "compares Ksp values directly"
+  },
+  "concepts": [
+   "Qsp versus Ksp",
+   "logarithmic graph",
+   "fractional precipitation"
+  ],
+  "steps": 5,
+  "trap_pattern": "graph reading / axis trap",
+  "target_tier": 3,
+  "benchmark": "2020-P2-Q18",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I20.1",
+    "book": "KV1",
+    "printed": "357-358",
+    "pdf": "371-372",
+    "section": "Examples 4.32.12 and 4.32.13",
+    "used_for": "both Ksp values, 0.1 M Cl− and 0.001 M CrO4 2−; graph computed from the Ksp values"
+   }
+  ]
+ },
+ "B33": {
+  "qno": 70,
+  "answer": "9.63",
+  "accept_range": [
+   9.6,
+   9.66
+  ],
+  "solution": "<p>After mixing (1.0 L): [Mg<sup>2+</sup>] = 0.089 M and [NH<sub>3</sub>] = 0.10 M.</p><p>No precipitate forms if [Mg<sup>2+</sup>][OH<sup>−</sup>]<sup>2</sup> ≤ 8.9 × 10<sup>−12</sup>. So [OH<sup>−</sup>] ≤ <span class=\"sqrt\">1.0 × 10<sup>−10</sup></span> = 1.0 × 10<sup>−5</sup> M.</p><p><i>K</i><sub>b</sub> = <span class=\"frac\"><span>[NH<sub>4</sub><sup>+</sup>][OH<sup>−</sup>]</span><span>[NH<sub>3</sub>]</span></span>, so [NH<sub>4</sub><sup>+</sup>] ≥ <span class=\"frac\"><span>1.8 × 10<sup>−5</sup> × 0.10</span><span>1.0 × 10<sup>−5</sup></span></span> = 0.18 M.</p><p>NH<sub>4</sub>Cl needed = 0.18 mol in 1.0 L = 0.18 × 53.5 = 9.63 g.</p>",
+  "intent": "NH4Cl holds [OH−] below the Mg(OH)2 limit; everything after dilution.",
+  "confusion": [
+   {
+    "point": "Mixing dilutes every species",
+    "from": "2019-P1-Q15-C1, 2019; 2025-P2-Q10-C2, 2025 (recurring)",
+    "wrong_answer": "13.6 (0.178 M and 0.20 M used for the 500 mL solutions)"
+   },
+   {
+    "point": "Mg2+ stays in solution in NH4OH/NH4Cl because NH4Cl suppresses OH−",
+    "from": "2025-P1-Q14-C1, 2025",
+    "wrong_answer": "0 (assumes a weak base never precipitates Mg(OH)2)"
+   }
+  ],
+  "distractors": {
+   "13.6": "no dilution on mixing, amount for 500 mL",
+   "4.8": "mass for 500 mL only"
+  },
+  "concepts": [
+   "Qsp versus Ksp",
+   "common ion effect on a weak base",
+   "dilution on mixing"
+  ],
+  "steps": 5,
+  "trap_pattern": "common-ion trap",
+  "target_tier": 4,
+  "benchmark": "2020-P2-Q18",
+  "nature": "Adapted from Textbook Problem",
+  "sources": [
+   {
+    "item": "I20.7",
+    "book": "KV1",
+    "printed": "352-354",
+    "pdf": "366-368",
+    "section": "Example 4.32.8",
+    "used_for": "Ksp of Mg(OH)2, Kb of NH3 and the NH4Cl/NH3 buffer"
+   },
+   {
+    "item": "I20.7",
+    "book": "KV1",
+    "printed": "354-355",
+    "pdf": "368-369",
+    "section": "Example 4.32.10",
+    "used_for": "Mg(NO3)2 solution and precipitation condition"
+   }
+  ]
+ }
+}

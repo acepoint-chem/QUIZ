@@ -1,0 +1,254 @@
+[
+ {
+  "no": 1,
+  "answer": "22.6",
+  "tolerance": "22.5 to 22.7",
+  "solution_html": "Speed: <i>v</i> ∝ <i>Z</i>/<i>n</i>, with no mass in it, so <i>Z</i>/<i>n</i> = 0.12.<br>Radius: <i>r</i> = <span class=\"frac\"><span><i>n</i><sup>2</sup><i>a</i><sub>0</sub></span><span>208<i>Z</i></span></span> ≈ <i>a</i><sub>0</sub>, so <i>n</i><sup>2</sup> ≈ 208<i>Z</i>.<br>Hence <i>n</i> ≈ 208 × 0.12 ≈ 25 and <i>Z</i> = 3.<br>Energy ∝ mass × <i>Z</i><sup>2</sup>/<i>n</i><sup>2</sup>: Δ<i>E</i> = 13.6 × 208 × 9 × (1 − <span class=\"frac\"><span>1</span><span>9</span></span>) = 22630 eV = 22.6 keV."
+ },
+ {
+  "no": 2,
+  "answer": "ABCD",
+  "tolerance": null,
+  "solution_html": "λ = 2π<i>r</i>/<i>n</i> ∝ <i>n</i>/<i>Z</i>, so <i>n</i><sub>P</sub>/2 = <i>n</i><sub>Q</sub>/3. The smallest whole numbers are <i>n</i><sub>P</sub> = 2 and <i>n</i><sub>Q</sub> = 3.<br>Radii: 4<i>a</i><sub>0</sub>/2 = 2<i>a</i><sub>0</sub> and 9<i>a</i><sub>0</sub>/3 = 3<i>a</i><sub>0</sub>.<br>(A) Force ∝ <i>Z</i>/<i>r</i><sup>2</sup>: 2/4 and 3/9, i.e. 3 : 2. Correct.<br>(B) Number of waves = <i>n</i>: 2 and 3. Correct.<br>(C) Speeds are equal, so time ∝ <i>r</i>: 2 : 3. Correct.<br>(D) P → <i>n</i> = 3: 13.6 × 4(1/4 − 1/9) = 7.6 eV; Q → <i>n</i> = 4: 13.6 × 9(1/9 − 1/16) = 6.0 eV. Correct."
+ },
+ {
+  "no": 3,
+  "answer": "B",
+  "tolerance": null,
+  "solution_html": "Speed in X = 0.0292 × 3.0 × 10<sup>8</sup> = 8.76 × 10<sup>6</sup> m s<sup>−1</sup> = 4 times that in H. With <i>n</i> = 1, <i>v</i> ∝ <i>Z</i>, so <i>Z</i> = 4.<br>Time for one revolution = 2π<i>r</i>/<i>v</i> ∝ <i>n</i><sup>3</sup>/<i>Z</i><sup>2</sup>. Eight times means <i>n</i> = 2.<br>Radius ∝ <i>n</i><sup>2</sup>/<i>Z</i> = 4/4 = 1 (P → 3).<br>Speed ∝ <i>Z</i>/<i>n</i> = 2 (Q → 4).<br>Time ∝ <i>n</i><sup>3</sup>/<i>Z</i><sup>2</sup> = 8/16 = 1/2 (R → 2).<br>Kinetic energy ∝ <i>Z</i><sup>2</sup>/<i>n</i><sup>2</sup> = 4 (S → 1)."
+ },
+ {
+  "no": 4,
+  "answer": "BC",
+  "tolerance": null,
+  "solution_html": "μ = <i>m</i><sub>e</sub>/2, so distances are doubled and energies are halved.<br>Separation = 2 × 52.9 = 105.8 pm: (A) is incorrect. Each particle is at half of this, 52.9 pm, from the centre of mass: (B) is correct.<br>Every Δ<i>E</i> is halved, so every λ is doubled: (C) is correct.<br>The factor cancels in a ratio of two lines: (D) is incorrect."
+ },
+ {
+  "no": 5,
+  "answer": "952",
+  "tolerance": "951 to 953",
+  "solution_html": "λ = 1.227 nm means the electron has 1.00 eV of kinetic energy. The positron has the same mass and an equal and opposite momentum, so it also has 1.00 eV.<br>Energy used to separate the particles = 2.76 − 2.00 = 0.76 eV.<br>Ground state of positronium: −13.6/2 = −6.8 eV. 6.8/<i>n</i><sup>2</sup> = 0.76 gives <i>n</i> = 3.<br>μ = <i>m</i><sub>e</sub>/2, so distance = <i>n</i><sup>2</sup> × 2 × 52.9 = 9 × 105.8 = 952 pm."
+ },
+ {
+  "no": 6,
+  "answer": "AD",
+  "tolerance": null,
+  "solution_html": "On this scale a level is at 54.36(1 − 1/<i>n</i><sup>2</sup>) eV, and a free electron at rest is at 54.36 eV.<br>(A) Kinetic energy = 60.36 − 54.36 = 6.00 eV; λ = 1.227/<span class=\"sqrt\">6.00</span> = 0.50 nm. Correct.<br>(B) +40.77 eV is <i>n</i> = 2. Kinetic energy = 54.36/4 = 13.59 eV. Incorrect.<br>(C) <i>n</i> = 2 is at 40.77 eV and <i>n</i> = 3 at 48.32 eV; there is no level at 45.0 eV. Incorrect.<br>(D) 1 − 1/<i>n</i><sup>2</sup> = 48.32/54.36 = 8/9, <i>n</i> = 3, angular momentum = 3<i>h</i>/2π. Correct."
+ },
+ {
+  "no": 7,
+  "answer": "15.0",
+  "tolerance": "14.9 to 15.1",
+  "solution_html": "Energy needed to remove both electrons = 2 × 1.3120(<i>Z</i> − σ)<sup>2</sup>.<br>He: 2.3723 + 5.2504 = 7.6227 = 2.6240(2 − σ)<sup>2</sup>, so 2 − σ = 1.704 and σ = 0.296.<br>Be<sup>2+</sup> → Be<sup>4+</sup>: 2.6240 × (4 − 0.296)<sup>2</sup> = 36.0 MJ mol<sup>−1</sup>.<br>This is the sum of the third and fourth ionization energies. Be<sup>3+</sup> has one electron and no shielding: fourth ionization energy = 1.3120 × 4<sup>2</sup> = 20.99.<br>Third ionization energy = 36.01 − 20.99 = 15.0 MJ mol<sup>−1</sup>."
+ },
+ {
+  "no": 8,
+  "answer": "4",
+  "tolerance": null,
+  "solution_html": "The longest wavelength comes from <i>N</i> → <i>N</i> − 1. Let <i>m</i> = <i>N</i> − 1; the series limit gives <span class=\"frac\"><span>1</span><span>3281.4 nm</span></span> = <span class=\"frac\"><span><i>R</i></span><span><i>m</i><sup>2</sup></span></span>.<br>3281.4/12368 = 0.2653 = 1 − <span class=\"frac\"><span><i>m</i><sup>2</sup></span><span>(<i>m</i> + 1)<sup>2</sup></span></span>, so <i>m</i> = 6 and <i>N</i> = 7.<br>λ &gt; 3281.4 nm needs <span class=\"frac\"><span>1</span><span><i>n</i><sub>1</sub><sup>2</sup></span></span> − <span class=\"frac\"><span>1</span><span><i>n</i><sub>2</sub><sup>2</sup></span></span> &lt; <span class=\"frac\"><span>1</span><span>36</span></span> = 0.0278, with <i>n</i><sub>2</sub> ≤ 7.<br>7 → 6: 0.0074; 6 → 5: 0.0122; 7 → 5: 0.0196; 5 → 4: 0.0225. All are smaller.<br>6 → 4: 0.0347; 4 → 3: 0.0486; the rest are larger still.<br>Number of lines = 4."
+ },
+ {
+  "no": 9,
+  "answer": "BCD",
+  "tolerance": null,
+  "solution_html": "For lines from <i>n</i>, <i>n</i> + 1 and <i>n</i> + 2 to <i>n</i><sub>1</sub>: ratio of the first two = 740747/877924 = 0.844 = 27/32 = <span class=\"frac\"><span>1 − 1/4</span><span>1 − 1/9</span></span>. So <i>n</i><sub>1</sub> = 1 and the lines start from 2, 3 and 4 (check: 740747/925933 = 0.800 = <span class=\"frac\"><span>1 − 1/4</span><span>1 − 1/16</span></span>). (A) is incorrect.<br>740747 = 109737 × <i>Z</i><sup>2</sup> × 3/4 gives <i>Z</i> = 3 and <i>q</i> = 2. (B) is correct.<br>(4 → 1) − (2 → 1) = (4 → 2): 925933 − 740747 = 185186 cm<sup>−1</sup>. (C) is correct.<br>Series limit = 740747 × 4/3 = 987663 cm<sup>−1</sup>. (D) is correct."
+ },
+ {
+  "no": 10,
+  "answer": "0.18",
+  "tolerance": "0.17 to 0.19",
+  "solution_html": "Every wavenumber is proportional to <i>C</i>, so all lines of <sup>2</sup>H are higher in wavenumber by the same fraction:<br>22.4/(8.23 × 10<sup>4</sup>) = 2.72 × 10<sup>−4</sup>.<br>λ = 1/(wavenumber), so for such a small change λ is lower by the same fraction.<br>Difference = 656 × 2.72 × 10<sup>−4</sup> = 0.18 nm."
+ },
+ {
+  "no": 11,
+  "answer": "AC",
+  "tolerance": null,
+  "solution_html": "<i>C</i> = <span class=\"frac\"><span><i>n</i><sub>1</sub><sup>2</sup></span><span><i>RZ</i><sup>2</sup></span></span>; for H with <i>n</i><sub>1</sub> = 2, <i>C</i> = 4/<i>R</i> = 364.56 nm.<br>He<sup>+</sup>, <i>n</i><sub>1</sub> = 4: 16/(4<i>R</i>) = 4/<i>R</i>. (A) is correct.<br>He<sup>+</sup>, <i>n</i><sub>1</sub> = 2: 4/(4<i>R</i>) = 1/<i>R</i> = 91.14 nm. (B) is incorrect.<br>Li<sup>2+</sup>, <i>n</i><sub>1</sub> = 6: 36/(9<i>R</i>) = 4/<i>R</i>. (C) is correct.<br>A He<sup>+</sup> line <i>n</i><sub>2</sub> → 4 has the wavelength of the H line <i>n</i><sub>2</sub>/2 → 2, which exists only for even <i>n</i><sub>2</sub>; for example, 5 → 4 of He<sup>+</sup> has no partner. (D) is incorrect."
+ },
+ {
+  "no": 12,
+  "answer": "C",
+  "tolerance": null,
+  "solution_html": "For the electron λ = <span class=\"frac\"><span><i>h</i></span><span><span class=\"sqrt\">2<i>mE</i></span></span></span>; for the photon λ = <span class=\"frac\"><span><i>hc</i></span><span><i>E</i></span></span>. Ratio ∝ 1/<span class=\"sqrt\"><i>E</i></span>.<br>Ratio is halved, so <i>E</i> becomes four times: 4 × 150.6 = 602.4 eV. (C) is correct.<br>Electron: λ = 0.100/2 = 0.050 nm. (A) is incorrect.<br>Photon: λ = 8.23/4 = 2.06 nm. (B) is incorrect.<br>Photon momentum = <i>h</i>/λ becomes four times. (D) is incorrect."
+ },
+ {
+  "no": 13,
+  "answer": "45.7",
+  "tolerance": "45.6 to 45.8",
+  "solution_html": "The figure has five complete waves, so <i>n</i> = 5.<br>2π<i>r</i> = <i>n</i>λ and <i>r</i> = <i>n</i><sup>2</sup><i>a</i><sub>0</sub>/<i>Z</i>, so λ = 2π<i>n</i><i>a</i><sub>0</sub>/<i>Z</i>.<br><i>Z</i> = (2 × 3.14 × 5 × 52.9)/415.5 = 4.<br>In the same ion λ ∝ <i>n</i>: final <i>n</i> = 5 × 166.2/415.5 = 2.<br>Energy = 13.6 × 4<sup>2</sup> × (1/4 − 1/25) = 45.7 eV."
+ },
+ {
+  "no": 14,
+  "answer": "1.50",
+  "tolerance": "1.50",
+  "solution_html": "Momentum of one photon = <i>h</i>/600 (with λ in nm).<br>Initial momentum of the atom = <i>h</i>/0.500 = 1200 × (<i>h</i>/600), i.e. equal to that of 1200 photons.<br>After 800 head-on absorptions, <i>p</i> = (1200 − 800) × (<i>h</i>/600) = <i>h</i>/1.50.<br>λ = 1.50 nm."
+ },
+ {
+  "no": 15,
+  "answer": "194",
+  "tolerance": "193 to 195",
+  "solution_html": "Δ<i>p</i> = <span class=\"frac\"><span><i>h</i></span><span>4πΔ<i>x</i></span></span>, so the same Δ<i>x</i> means the same Δ<i>p</i> for both particles.<br>1.0 × 10<sup>−4</sup> <i>p</i>(proton) = 1.0 × 10<sup>−2</sup> <i>p</i>(electron), so <i>p</i>(electron) = <i>p</i>(proton)/100.<br>Speed of the electron = 1836 × 4.5 × 10<sup>5</sup>/100 = 8.26 × 10<sup>6</sup> m s<sup>−1</sup>.<br><i>eV</i> = ½<i>mv</i><sup>2</sup>: <i>V</i> = <span class=\"frac\"><span>9.11 × 10<sup>−31</sup> × (8.26 × 10<sup>6</sup>)<sup>2</sup></span><span>2 × 1.602 × 10<sup>−19</sup></span></span> = 194."
+ },
+ {
+  "no": 16,
+  "answer": "C",
+  "tolerance": null,
+  "solution_html": "Let Δ<i>p</i> = <i>fp</i>. At the minimum, Δ<i>x</i> = <span class=\"frac\"><span><i>h</i></span><span>4π<i>fp</i></span></span> = <span class=\"frac\"><span>λ</span><span>4π<i>f</i></span></span>, so <span class=\"frac\"><span>Δ<i>x</i></span><span>λ</span></span> = <span class=\"frac\"><span>1</span><span>4π<i>f</i></span></span>.<br>At first <i>f</i> = 1.0 × 10<sup>−5</sup>, so the ratio is 8.0 × 10<sup>3</sup>.<br>Four times the kinetic energy means 2<i>p</i> and λ/2. Δ<i>x</i> is the same, so Δ<i>p</i> is the same.<br>New <i>f</i> = 0.0010%/2 = 0.00050%; new ratio = 2 × 8.0 × 10<sup>3</sup> = 1.6 × 10<sup>4</sup>."
+ },
+ {
+  "no": 17,
+  "answer": "ABCD",
+  "tolerance": null,
+  "solution_html": "Δ<i>p</i> = <span class=\"frac\"><span><i>h</i></span><span>4πΔ<i>x</i></span></span> = 5.27 × 10<sup>−25</sup> kg m s<sup>−1</sup>; <i>K</i> = 1.53 × 10<sup>−19</sup> J = 0.95 eV. (A) is correct.<br>For a proton Δ<i>p</i> is the same but <i>m</i> is larger, so <i>K</i> is smaller. (B) is correct.<br><i>K</i> ∝ 1/(Δ<i>x</i>)<sup>2</sup>: Δ<i>x</i> = 100 × <span class=\"sqrt\">0.95/13.6</span> = 26.5 pm. (C) is correct.<br>λ = <i>h</i>/Δ<i>p</i> = 4πΔ<i>x</i> = 1257 pm. (D) is correct."
+ },
+ {
+  "no": 18,
+  "answer": "D",
+  "tolerance": null,
+  "solution_html": "<i>E</i> = <i>E</i><sub>1</sub><i>Z</i><sup>2</sup>/<i>n</i><sup>2</sup>; radial nodes = <i>n</i> − <i>l</i> − 1; angular nodes = <i>l</i>. Δ = <i>n</i> − <span class=\"sqrt\"><i>l</i>(<i>l</i> + 1)</span>.<br>P: <i>n</i> = 3, <i>l</i> = 2: 3 − <span class=\"sqrt\">6</span> (→ 2).<br>Q: 4/<i>n</i><sup>2</sup> = 1/4, <i>n</i> = 4; <i>l</i> = 4 − 1 − 1 = 2: 4 − <span class=\"sqrt\">6</span> (→ 4).<br>R: <i>n</i> = 3; <i>n</i> − <i>l</i> − 1 = <i>l</i>, <i>l</i> = 1: 3 − <span class=\"sqrt\">2</span> (→ 5).<br>S: <i>n</i> = 4; 3 − <i>l</i> = 2<i>l</i>, <i>l</i> = 1: 4 − <span class=\"sqrt\">2</span> (→ 1)."
+ },
+ {
+  "no": 19,
+  "answer": "D",
+  "tolerance": null,
+  "solution_html": "s (<i>l</i> = 0): <i>m</i> = 0, ±1, so 3 orbitals and 6 electrons. p (<i>l</i> = 1): <i>m</i> = 0, ±1, ±2, so 5 orbitals and 10 electrons.<br><i>x</i>: 1s<sup>6</sup>2s<sup>6</sup>2p<sup>10</sup> = 22.<br><i>Z</i> = 20: 1s<sup>6</sup>2s<sup>6</sup>2p<sup>8</sup>. Eight electrons in five 2p orbitals give three pairs and 2 unpaired electrons, <i>y</i> = 2."
+ },
+ {
+  "no": 20,
+  "answer": "7",
+  "tolerance": null,
+  "solution_html": "[Ar] has 9 electrons of each spin, so 6 more with spin +½ are needed in 3d, 4s and 4p.<br>4s can give one and 3d five: all five 3d orbitals must have a +½ electron and 4s must have one, with no 4p electron.<br>Sc, Ti, V: 9 + 1 + (1, 2, 3) = 11, 12, 13. Not suitable.<br>Cr (3d<sup>5</sup>4s<sup>1</sup>), Mn, Fe, Co, Ni, Cu (3d<sup>10</sup>4s<sup>1</sup>) and Zn: 9 + 5 + 1 = 15.<br>From Ga onwards 4p adds more: 16 or more.<br>Number of elements = 7."
+ },
+ {
+  "no": 21,
+  "answer": "A",
+  "tolerance": null,
+  "solution_html": "<i>E</i> = −<i>AZ</i><sup>2</sup>/<i>n</i><sup>2</sup> gives <i>n</i>; all values of <i>l</i> from 0 to <i>n</i> − 1 have this energy.<br>P: <i>n</i> = 8; <i>n</i> − <i>l</i> − 1 = 2, <i>l</i> = 5, 2<i>l</i> + 1 = 11 orbitals (→ 5).<br>Q: <i>n</i> = 5; 4 − <i>l</i> ≥ 2, <i>l</i> = 0, 1, 2: 1 + 3 + 5 = 9 (→ 4).<br>R: <i>n</i> = 3; <i>l</i> = 1, 2: 3 + 5 = 8 (→ 3).<br>S: <i>n</i> = 8; <i>m</i> = +2 needs <i>l</i> = 2, 3, 4, 5, 6 or 7: 6 orbitals (→ 2)."
+ },
+ {
+  "no": 22,
+  "answer": "1.99",
+  "tolerance": "1.98 to 2.00",
+  "solution_html": "Photon energies: 1240/610.36 = 2.0316 eV; 1240/460.29 = 2.6940 eV; 1240/670.78 = 1.8486 eV.<br>Both 3d and 4d fall to 2p, so 4d − 3d = 0.6624 eV = <i>C</i>(1/9 − 1/16); <i>C</i> = 13.63 eV.<br>3d is at −13.63/9 = −1.514 eV; 2p is at −1.514 − 2.032 = −3.546 eV; 2s is at −3.546 − 1.849 = −5.394 eV.<br>−<i>C</i>/4 = −3.407 eV.<br>Difference = 5.394 − 3.407 = 1.99 eV."
+ },
+ {
+  "no": 23,
+  "answer": "BD",
+  "tolerance": null,
+  "solution_html": "C<sup>5+</sup> has one electron, so there is no shielding: 2s and 2p both feel 6<i>e</i> and have the same energy, −13.6 × 36/4 eV. (A) and (C) are incorrect.<br>In the C atom, 2s feels the larger effective charge and has the lower energy although its average distance is larger. (B) is correct.<br>This is because the 2s electron has a greater chance of being found very close to the nucleus, inside the 1s shell (penetration). (D) is correct."
+ },
+ {
+  "no": 24,
+  "answer": "AD",
+  "tolerance": null,
+  "solution_html": "At <i>Z</i> = 1 energy depends only on <i>n</i>. P and R start together, so they are the <i>n</i> = 3 orbitals and Q is 4s. R goes down (greater penetration) long before P, so R is 3s and P is 3d.<br>(A) 3d: 3 − 2 − 1 = 0 radial nodes. Correct.<br>(B) A lower position on the graph means a more negative <i>E</i>. At <i>Z</i> = 19, Q is lower, so 4s has the lower energy. Incorrect.<br>(C) At <i>Z</i> = 30, P is lower on the graph, so 3d has the lower energy. Incorrect.<br>(D) With one electron, <span class=\"sqrt\">−<i>E</i>/eV</span> = <span class=\"sqrt\">13.6</span> × 19/<i>n</i>: 23.4 for 3s and 3d and 17.5 for 4s. Correct."
+ },
+ {
+  "no": 25,
+  "answer": "BCD",
+  "tolerance": null,
+  "solution_html": "Y is large at <i>r</i> = 0 with no node: 1s. W is non-zero at <i>r</i> = 0 with a node at 2<i>a</i><sub>0</sub>: 2s. X is zero at <i>r</i> = 0: 2p.<br>(A) Li<sup>2+</sup> in W (<i>n</i> = 2): −13.6 × 9/4 = −30.6 eV; H in Y (<i>n</i> = 1): −13.6 eV. Incorrect.<br>(B) <i>r</i><sup>2</sup><i>R</i><sup>2</sup>: at <i>a</i><sub>0</sub>, 1 × 1.91<sup>2</sup> = 3.65; at 0.50<i>a</i><sub>0</sub>, 0.25 × 3.15<sup>2</sup> = 2.48. <i>R</i><sup>2</sup> itself is lower at <i>a</i><sub>0</sub>. Correct.<br>(C) For X, <i>R</i>(0) = 0. Correct.<br>(D) For He<sup>+</sup> in W, <i>R</i><sup>2</sup>(0) = 2<sup>3</sup> × 1.84<sup>2</sup> = 27.1; for H in Y, 5.20<sup>2</sup> = 27.0. Equal; exactly, 2<sup>3</sup>/2<sup>3</sup> = 1. Correct."
+ },
+ {
+  "no": 26,
+  "answer": "3.2",
+  "tolerance": "3.1 to 3.3",
+  "solution_html": "For <i>Z</i> = 2, <i>R</i><sub><i>Z</i></sub>(<i>r</i>) ∝ <i>R</i><sub>H</sub>(2<i>r</i>). So <i>r</i> = 2.0<i>a</i><sub>0</sub> needs the entry at 4.0<i>a</i><sub>0</sub> (−0.25), and <i>r</i> = 0.50<i>a</i><sub>0</sub> needs the entry at 1.00<i>a</i><sub>0</sub> (0.56).<br>Shell probability ∝ <i>r</i><sup>2</sup><i>R</i><sup>2</sup>.<br>Ratio = <span class=\"frac\"><span>(2.0)<sup>2</sup> × (−0.25)<sup>2</sup></span><span>(0.50)<sup>2</sup> × (0.56)<sup>2</sup></span></span> = 16 × 0.199 = 3.2."
+ },
+ {
+  "no": 27,
+  "answer": "30.6",
+  "tolerance": "30.5 to 30.7",
+  "solution_html": "Roots: <i>x</i> = 3 ± <span class=\"sqrt\">5</span>; difference = 2<span class=\"sqrt\">5</span> = 4.472.<br>Separation = 4.472<i>a</i><sub>0</sub>/<i>Z</i> = 78.9 pm, so <i>Z</i> = 4.472 × 52.9/78.9 = 3.<br>For <i>n</i> = 2: energy needed = 13.6 × 3<sup>2</sup>/2<sup>2</sup> = 30.6 eV."
+ },
+ {
+  "no": 28,
+  "answer": "C",
+  "tolerance": null,
+  "solution_html": "Maxima at <i>r</i> = <i>k</i>/<i>c</i>:<br><i>R</i>(2p): <i>k</i> = 1, <i>c</i> = 1/2<i>a</i><sub>0</sub>: 2<i>a</i><sub>0</sub>. <i>R</i>(3d): <i>k</i> = 2, <i>c</i> = 1/3<i>a</i><sub>0</sub>: 6<i>a</i><sub>0</sub>.<br><i>r</i><sup>2</sup><i>R</i><sup>2</sup>(1s): <i>k</i> = 2, <i>c</i> = 2/<i>a</i><sub>0</sub>: <i>a</i><sub>0</sub>. <i>r</i><sup>2</sup><i>R</i><sup>2</sup>(2p): <i>k</i> = 4, <i>c</i> = 1/<i>a</i><sub>0</sub>: 4<i>a</i><sub>0</sub>. <i>r</i><sup>2</sup><i>R</i><sup>2</sup>(3d): <i>k</i> = 6, <i>c</i> = 2/3<i>a</i><sub>0</sub>: 9<i>a</i><sub>0</sub>.<br>The maxima in the plots are at 6 (P), 1 (Q), 4 (R) and 2 (S): P → 2, Q → 3, R → 4, S → 1."
+ },
+ {
+  "no": 29,
+  "answer": "5",
+  "tolerance": null,
+  "solution_html": "<i>Z</i><sup>2</sup>(1/4 − 1/16) = 1 − 1/4, so <i>Z</i><sup>2</sup> = 4, <i>Z</i> = 2 and ρ = <i>r</i>/<i>a</i><sub>0</sub>.<br>Nodes: 20 − 10ρ + ρ<sup>2</sup> = 0.<br>Nodes: ρ = 5 ± <span class=\"sqrt\">5</span>, i.e. <i>r</i> = 2.76<i>a</i><sub>0</sub> and 7.24<i>a</i><sub>0</sub>.<br>The function is negative only between the nodes: <i>r</i>/<i>a</i><sub>0</sub> = 3, 4, 5, 6, 7. Number of values = 5."
+ },
+ {
+  "no": 30,
+  "answer": "ACD",
+  "tolerance": null,
+  "solution_html": "3s nodes: 2<i>x</i><sup>2</sup> − 18<i>x</i> + 27 = 0, <i>x</i> = <span class=\"frac\"><span>9 ± 3<span class=\"sqrt\">3</span></span><span>2</span></span> = 1.90 and 7.10. With <i>Z</i> = 3, <i>r</i> = 0.63<i>a</i><sub>0</sub> and 2.37<i>a</i><sub>0</sub>; separation = 3<span class=\"sqrt\">3</span><i>a</i><sub>0</sub>/3 = <span class=\"sqrt\">3</span><i>a</i><sub>0</sub>. (A) is correct.<br>3s: 2 radial + 0 angular = 2 nodes; 3d: 0 radial + 2 angular = 2 nodes. (B) is incorrect.<br>3p node: <i>x</i> = 6, <i>r</i> = 2<i>a</i><sub>0</sub>, which lies between 0.63<i>a</i><sub>0</sub> and 2.37<i>a</i><sub>0</sub>. (C) is correct.<br>At <i>r</i> = 2<i>a</i><sub>0</sub>, <i>x</i> = 6 and 27 − 108 + 72 = −9, negative; at <i>r</i> = 0 it is +27. (D) is correct."
+ },
+ {
+  "no": 31,
+  "answer": "B",
+  "tolerance": null,
+  "solution_html": "The spherical node is at ρ = 6, so <i>r</i> = 6<i>a</i><sub>0</sub>/<i>Z</i> = 52.9 pm, <i>Z</i> = 6 and <i>q</i> = 5. (A) is incorrect.<br>ψ changes sign at the dashed sphere and at the <i>xy</i> plane. If ψ is + at 1, it is − at 2, − at 3 and + at 4. (B) is correct.<br>Electron density is ψ<sup>2</sup>, positive at both points. (C) is incorrect.<br>Along the <i>z</i> axis ψ changes sign at −52.9 pm, 0 and +52.9 pm, three times. (D) is incorrect."
+ },
+ {
+  "no": 32,
+  "answer": "C",
+  "tolerance": null,
+  "solution_html": "Nodes of 3p<sub><i>z</i></sub>: the <i>xy</i> plane and the sphere <i>x</i> = 6, i.e. <i>r</i> = 6<i>a</i><sub>0</sub>/2 = 3<i>a</i><sub>0</sub>.<br>Node of 3d<sub><i>z</i><sup>2</sup></sub>: cos<sup>2</sup>θ = 1/3, two cones with their tips at the nucleus. They meet the <i>xy</i> plane only at the nucleus.<br>They meet the sphere in two circles, one above and one below the <i>xy</i> plane.<br>sin<sup>2</sup>θ = 2/3; radius = <i>r</i> sinθ = 3<i>a</i><sub>0</sub><span class=\"sqrt\">2/3</span> = <span class=\"sqrt\">6</span><i>a</i><sub>0</sub>."
+ },
+ {
+  "no": 33,
+  "answer": "A",
+  "tolerance": null,
+  "solution_html": "Energy ∝ <i>Z</i><sup>2</sup>/<i>n</i><sup>2</sup>: <i>Z</i><sup>2</sup>/4 = 4, so <i>Z</i> = 4 and <i>q</i> = 3.<br>ψ<sup>2</sup> ∝ <i>r</i><sup>2</sup>cos<sup>2</sup>θ e<sup>−<i>Z</i><i>r</i>/<i>a</i><sub>0</sub></sup>, maximum on the <i>z</i> axis at <i>r</i> = 2<i>a</i><sub>0</sub>/<i>Z</i> = 26.45 pm. This is not the most probable distance.<br><i>r</i><sup>2</sup><i>R</i><sup>2</sup> ∝ <i>r</i><sup>4</sup>e<sup>−<i>Z</i><i>r</i>/<i>a</i><sub>0</sub></sup>, maximum at <i>r</i> = 4<i>a</i><sub>0</sub>/<i>Z</i> = 52.9 pm.<br>At the same <i>r</i>, density ∝ cos<sup>2</sup>θ: <i>D</i> = 1/cos<sup>2</sup>60° = 4."
+ },
+ {
+  "no": 34,
+  "answer": "D",
+  "tolerance": null,
+  "solution_html": "P: zero when <i>z</i> = 0: p<sub><i>z</i></sub>, d<sub><i>xz</i></sub>, d<sub><i>yz</i></sub>. Number = 3 (→ 1). d<sub><i>z</i><sup>2</sup></sub> is not zero there.<br>Q: zero when <i>x</i> = <i>y</i> = 0: p<sub><i>x</i></sub>, p<sub><i>y</i></sub>, d<sub><i>xy</i></sub>, d<sub><i>xz</i></sub>, d<sub><i>yz</i></sub>, d<sub><i>x</i><sup>2</sup>−<i>y</i><sup>2</sup></sub>. Number = 6 (→ 3).<br>R: s, p<sub><i>x</i></sub>, d<sub><i>x</i><sup>2</sup>−<i>y</i><sup>2</sup></sub> and d<sub><i>z</i><sup>2</sup></sub>, which has a ring of density in the <i>xy</i> plane. Number = 4 (→ 2).<br>S: three p orbitals and four d orbitals; 3s has only spherical nodes and d<sub><i>z</i><sup>2</sup></sub> only conical ones. Number = 7 (→ 4)."
+ },
+ {
+  "no": 35,
+  "answer": "D",
+  "tolerance": null,
+  "solution_html": "(A) 3cos<sup>2</sup>θ − 1 = 2 on the <i>z</i> axis and −1 on the <i>x</i> axis; densities are in the ratio 4 : 1. Correct.<br>(B) The sum of the densities ∝ (<i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> + <i>z</i><sup>2</sup>)/<i>r</i><sup>2</sup> = 1, the same in all directions. Correct.<br>(C) p<sub><i>x</i></sub> ∝ <i>x</i> and d<sub><i>xz</i></sub> ∝ <i>xz</i> are both zero in the <i>yz</i> plane. Correct.<br>(D) d<sub><i>xy</i></sub>: <i>xz</i> and <i>yz</i> planes; d<sub><i>x</i><sup>2</sup>−<i>y</i><sup>2</sup></sub>: planes <i>x</i> = ±<i>y</i>. No common plane. Incorrect statement."
+ },
+ {
+  "no": 36,
+  "answer": "9",
+  "tolerance": null,
+  "solution_html": "<i>n</i> − <i>l</i>: 1s = 1, 2p = 1, 3d = 1; all other subshells with <i>n</i> ≤ 3 have 2 or 3. Order: 1s, 2p, 3d. These hold 2 + 6 + 10 = 18 electrons.<br>The electron lost comes from the subshell being filled. The number of unpaired electrons increases only if that electron was paired, i.e. if the subshell is more than half filled.<br>1s<sup>2</sup>: <i>Z</i> = 2 (1 element).<br>2p<sup>4</sup> to 2p<sup>6</sup>: <i>Z</i> = 6, 7, 8 (3 elements).<br>3d<sup>6</sup> to 3d<sup>10</sup>: <i>Z</i> = 14 to 18 (5 elements).<br>Total = 9."
+ },
+ {
+  "no": 37,
+  "answer": "ACD",
+  "tolerance": null,
+  "solution_html": "(<i>n</i> − <i>l</i>) is 3 for 3s and 1 or 2 for the others with <i>n</i> ≤ 3. (A) is correct.<br><i>Z</i> = 10: 1s<sup>2</sup>2p<sup>6</sup>3d<sup>2</sup>, 3d is partly filled. (B) is incorrect.<br><i>Z</i> = 11: 1s<sup>2</sup>2p<sup>6</sup>3d<sup>3</sup>, 3 unpaired electrons. (C) is correct.<br><i>Z</i> = 19: 1s, 2p and 3d hold 2 + 6 + 10 = 18 electrons. For 4f, (<i>n</i> − <i>l</i>) = 1, lower than for 2s, where it is 2. The 19th electron enters 4f. (D) is correct."
+ },
+ {
+  "no": 38,
+  "answer": "ABD",
+  "tolerance": null,
+  "solution_html": "Ti<sup>3+</sup> (19 e): 3d<sup>1</sup>, 1 unpaired; K: 4s<sup>1</sup>, 1 unpaired.<br>V<sup>2+</sup> (21 e): 3d<sup>3</sup>, 3 unpaired; Sc: 3d<sup>1</sup>4s<sup>2</sup>, 1 unpaired.<br>Mn<sup>2+</sup> (23 e): 3d<sup>5</sup>, 5 unpaired; V: 3d<sup>3</sup>4s<sup>2</sup>, 3 unpaired.<br>Cu<sup>2+</sup> (27 e): 3d<sup>9</sup>, 1 unpaired; Co: 3d<sup>7</sup>4s<sup>2</sup>, 3 unpaired.<br>(A), (B) and (D) are correct. (C) is incorrect because Cu<sup>2+</sup> has fewer than Co."
+ },
+ {
+  "no": 39,
+  "answer": "12",
+  "tolerance": null,
+  "solution_html": "Atoms, actual: Sc 1, Ti 2, V 3, Cr 6, Mn 5, Fe 4, Co 3, Ni 2, Cu 1, Zn 0.<br>Atoms, supposed: Sc 3d<sup>3</sup> 3, Ti 3d<sup>4</sup> 4, V 3d<sup>5</sup> 5, Cr 3d<sup>6</sup> 4, Mn 3d<sup>7</sup> 3, Fe 3d<sup>8</sup> 2, Co 3d<sup>9</sup> 1, Ni 3d<sup>10</sup> 0, Cu 3d<sup>10</sup>4s<sup>1</sup> 1, Zn 3d<sup>10</sup>4s<sup>2</sup> 0. Same for Cu and Zn: <i>x</i> = 2.<br>M<sup>2+</sup> ions, actual: 4s is empty, 3d<sup>1</sup> (Sc) to 3d<sup>10</sup> (Zn).<br>M<sup>2+</sup> ions, supposed: the same number of electrons, all in 3d, again 3d<sup>1</sup> to 3d<sup>10</sup> (Cu loses 4s<sup>1</sup> and one 3d electron, 3d<sup>9</sup>). Same for all ten: <i>y</i> = 10.<br><i>x</i> + <i>y</i> = 12."
+ },
+ {
+  "no": 40,
+  "answer": "BC",
+  "tolerance": null,
+  "solution_html": "For <i>N</i> electrons of one spin, number of pairs = <i>N</i>(<i>N</i> − 1)/2.<br>Cr 3d<sup>4</sup>4s<sup>2</sup>: 5↑, 1↓, <i>P</i> = 10. Cr 3d<sup>5</sup>4s<sup>1</sup>: 6↑, <i>P</i> = 15. Increase of 5; (A) is incorrect.<br>Cu 3d<sup>9</sup>4s<sup>2</sup>: 6↑, 5↓, <i>P</i> = 15 + 10 = 25. Cu 3d<sup>10</sup>4s<sup>1</sup>: 6↑, 5↓, <i>P</i> = 25. No change; (B) is correct.<br><i>P</i><sub>d</sub>: Cr 6 to 10; Cu 10 + 6 = 16 to 10 + 10 = 20. Increase of 4 in both; (C) is correct.<br>Doubly occupied orbitals: Cr 1 to 0; Cu 5 to 5. (D) is incorrect."
+ },
+ {
+  "no": 41,
+  "answer": "B",
+  "tolerance": null,
+  "solution_html": "Each orbital can hold 3 electrons, so s holds 3 and p holds 9.<br><i>Z</i> = 22: 1s<sup>3</sup>2s<sup>3</sup>2p<sup>9</sup>3s<sup>3</sup>3p<sup>4</sup>.<br>P: <i>l</i> = 1: 9 + 4 = 13 (→ 4).<br>Q: full orbitals: 1s, 2s, three 2p, 3s = 6 (→ 2).<br>R: <i>l</i> = 0: 3 + 3 + 3 = 9 (→ 3).<br>S: 3p<sup>4</sup> is arranged as 2, 1, 1, so 2 orbitals have one electron each (→ 1)."
+ },
+ {
+  "no": 42,
+  "answer": "A",
+  "tolerance": null,
+  "solution_html": "By Hund’s rule, all unpaired electrons have the same spin, either all ↑ or all ↓.<br>3d<sup>1</sup> to 3d<sup>5</sup>: <i>w</i> = 2 × (ways of choosing the occupied orbitals) = 10, 20, 20, 10, 2.<br>3d<sup>6</sup> to 3d<sup>9</sup>: <i>w</i> = 2 × (ways of choosing the orbitals with a pair) = 10, 20, 20, 10. For 3d<sup>10</sup>, <i>w</i> = 1.<br>M<sup>2+</sup> has <i>w</i> = 10: 3d<sup>1</sup>, 3d<sup>4</sup>, 3d<sup>6</sup> or 3d<sup>9</sup>. M<sup>3+</sup> has one 3d electron less: 3d<sup>0</sup>, 3d<sup>3</sup>, 3d<sup>5</sup> or 3d<sup>8</sup>, with <i>w</i> = 1, 20, 2, 20.<br>So M<sup>2+</sup> is 3d<sup>4</sup> or 3d<sup>9</sup>.<br>Unpaired electrons: 3d<sup>4</sup> to 3d<sup>3</sup>, 4 to 3 (fewer); 3d<sup>9</sup> to 3d<sup>8</sup>, 1 to 2 (more). So M<sup>2+</sup> is 3d<sup>4</sup> and M is Cr (<i>Z</i> = 24).<br>Cr atom: [Ar]3d<sup>5</sup>4s<sup>1</sup>, 6 unpaired electrons."
+ }
+]

@@ -1,0 +1,2022 @@
+[
+ {
+  "no": 1,
+  "answer": "A",
+  "solution": "1. 2NaClO<sub>3</sub> + 2(COOH)<sub>2</sub> → 2ClO<sub>2</sub> + 2CO<sub>2</sub> + (COONa)<sub>2</sub> + 2H<sub>2</sub>O: 1 mol of CO<sub>2</sub> per mole of chlorate. Only half of the oxalic acid is oxidised.<br>2. 2ClO<sub>2</sub> + 2O<sub>3</sub> → Cl<sub>2</sub>O<sub>6</sub> + 2O<sub>2</sub>: 1 mol of O<sub>3</sub> per mole of ClO<sub>2</sub>.<br>3. Cl<sub>2</sub>O<sub>6</sub> + 2NaOH → NaClO<sub>3</sub> + NaClO<sub>4</sub> + H<sub>2</sub>O: Cl(+6) disproportionates, so half of the chlorine returns as chlorate.<br>4. The chlorate entering successive rounds is 1, 1/2, 1/4, ... mol; the sum is 2 mol.<br>5. So O<sub>3</sub> = 2 × 1 = 2 mol and CO<sub>2</sub> = 2 × 1 = 2 mol.",
+  "traps": "Taking the oxide as Cl<sub>2</sub>O<sub>7</sub> (three O<sub>3</sub> for two ClO<sub>2</sub>, only perchlorate formed) gives 1.5 and 1. Assuming that both oxalic acid molecules are oxidised gives 2 and 4. Stopping after one round gives 1 and 1.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "530",
+    "pdf_page": 562,
+    "section": "10.62 Chlorine dioxide",
+    "gives": "NaClO3 + oxalic acid at 90 °C; ClO2 + O3 → Cl2O6",
+    "full": false,
+    "note": "The repeated recycling of chlorate is the writer's arrangement of the printed steps."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "531",
+    "pdf_page": 563,
+    "section": "10.62 Dichlorine hexoxide",
+    "gives": "Cl2O6, dark red liquid; Cl2O6 + 2NaOH → NaClO3 + NaClO4 + H2O",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 5,
+  "benchmark": "2021-P2-Q19",
+  "confusion": [
+   "2021-P2-Q19-C1",
+   "2022-P2-Q16-C2"
+  ],
+  "concepts": [
+   "ClO2 to Cl2O6",
+   "disproportionation of Cl(+6)",
+   "partial oxidation of oxalic acid",
+   "recycle sum"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 2,
+  "answer": "B",
+  "solution": "1. 2Mn<sup>2+</sup> + 5S<sub>2</sub>O<sub>8</sub><sup>2−</sup> + 8H<sub>2</sub>O → 2MnO<sub>4</sub><sup>−</sup> + 10SO<sub>4</sub><sup>2−</sup> + 16H<sup>+</sup>, so 0.020 mol of Mn<sup>2+</sup> needs 0.050 mol of S<sub>2</sub>O<sub>8</sub><sup>2−</sup>.<br>2. Total sulphate = 0.020 (from MnSO<sub>4</sub>) + 0.100 (from S<sub>2</sub>O<sub>8</sub><sup>2−</sup>) = 0.120 mol. Ba<sup>2+</sup> + SO<sub>4</sub><sup>2−</sup> → BaSO<sub>4</sub>. The solid is 0.120 mol of BaSO<sub>4</sub>, pink because it holds a little MnO<sub>4</sub><sup>−</sup>.<br>3. The first reaction releases H<sup>+</sup>, so the filtrate is acidic and MnO<sub>4</sub><sup>−</sup> goes to Mn<sup>2+</sup>: 2MnO<sub>4</sub><sup>−</sup> + 5H<sub>2</sub>O<sub>2</sub> + 6H<sup>+</sup> → 2Mn<sup>2+</sup> + 5O<sub>2</sub> + 8H<sub>2</sub>O.<br>4. O<sub>2</sub> = 0.020 × 5/2 = 0.050 mol.",
+  "traps": "Leaving out the sulphate of MnSO<sub>4</sub> gives 0.100 mol. Taking the filtrate as neutral (MnO<sub>2</sub> formed, 1.5 mol of O<sub>2</sub> per MnO<sub>4</sub><sup>−</sup>) gives 0.030 mol. The pink colour tempts one to write Ba(MnO<sub>4</sub>)<sub>2</sub>.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "315",
+    "pdf_page": 347,
+    "section": "Salt analysis Passage 5, Q13-15",
+    "gives": "MnSO4 + (NH4)2S2O8, BaCl2, then H2O2: the full observation sequence",
+    "full": false,
+    "note": "The amount 0.020 mol, the filtration and \"until it just becomes colourless\" are the writer's; in the book H2O2 is added with the solid still present."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "286",
+    "pdf_page": 318,
+    "section": "7.9 Tests for sulphate, item 5",
+    "gives": "pink BaSO4 with adsorbed permanganate",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "307",
+    "pdf_page": 339,
+    "section": "7.17 item 6",
+    "gives": "Mn2+ + S2O8 2− equation",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "506",
+    "pdf_page": 538,
+    "section": "10.54 H2O2 as reducing agent",
+    "gives": "2KMnO4 + 5H2O2 + 3H2SO4 → 5O2",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 5,
+  "benchmark": "2023-P1-Q4",
+  "confusion": [
+   "2023-P1-Q4-C1",
+   "2016-P1-Q34-C1"
+  ],
+  "concepts": [
+   "Mn2+ to MnO4−",
+   "sulphate book-keeping",
+   "medium from the H+ released",
+   "O2 from H2O2"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 3,
+  "answer": "C",
+  "solution": "1. Roasting: 2PbS + 3O<sub>2</sub> → 2PbO + 2SO<sub>2</sub> and PbS + 2O<sub>2</sub> → PbSO<sub>4</sub>. Let 2<i>y</i> mol of PbO and <i>y</i> mol of PbSO<sub>4</sub> be formed.<br>2. Without air: PbS + 2PbO → 3Pb + SO<sub>2</sub> needs <i>y</i> mol of PbS and PbS + PbSO<sub>4</sub> → 2Pb + 2SO<sub>2</sub> needs another <i>y</i> mol.<br>3. Total PbS = 2<i>y</i> + <i>y</i> + 2<i>y</i> = 5<i>y</i> = 10, so <i>y</i> = 2 and the PbS left unroasted is 4 mol, that is 40%.<br>4. SO<sub>2</sub> without air = <i>y</i> + 2<i>y</i> = 6 mol. Check: total SO<sub>2</sub> = 4 (roasting) + 6 = 10 mol, equal to the S taken.",
+  "traps": "In PbS + PbSO<sub>4</sub> both S(−2) and S(+6) end as SO<sub>2</sub>; counting only the S of PbS gives 4 mol. Ignoring the PbS needed by PbSO<sub>4</sub> gives 2.5 mol out of 10, that is 25%. Treating all the roasted solid as PbO gives 33.3%.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "246",
+    "pdf_page": 278,
+    "section": "6.15 Extraction of lead, self reduction",
+    "gives": "PbS → PbO, PbSO4; PbS + 2PbO → 3Pb + SO2; PbS + PbSO4 → 2Pb + 2SO2",
+    "full": false,
+    "note": "The 2 : 1 ratio and the 10 mol amount are chosen."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "224",
+    "pdf_page": 256,
+    "section": "6.5 Self reduction",
+    "gives": "air stopped after partial roasting",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2018-P2-Q8",
+  "confusion": [
+   "2018-P2-Q8-C1",
+   "2021-P1-Q15-C2"
+  ],
+  "concepts": [
+   "two roasting products",
+   "self-reduction",
+   "sulphur oxidised and reduced to +4"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 4,
+  "answer": "C",
+  "solution": "1. (I) 2FeCl<sub>3</sub> + SO<sub>2</sub> + 2H<sub>2</sub>O → 2FeCl<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub> + 2HCl: S(+4) to S(+6), SO<sub>2</sub> loses 2 e<sup>−</sup>; SO<sub>2</sub> per Fe = 1/2.<br>2. (II) SO<sub>2</sub> + 4FeCl<sub>2</sub> + 4HCl → 4FeCl<sub>3</sub> + S + 2H<sub>2</sub>O: S(+4) to S(0), SO<sub>2</sub> gains 4 e<sup>−</sup>; SO<sub>2</sub> per Fe = 1/4.<br>3. (III) The sulphide is SnS<sub>2</sub>, with S(−2), so SO<sub>2</sub> gains 6 e<sup>−</sup> while each Sn(II) loses 2: 2SO<sub>2</sub> + 6SnCl<sub>2</sub> + 8HCl → 5SnCl<sub>4</sub> + SnS<sub>2</sub> + 4H<sub>2</sub>O; SO<sub>2</sub> per Sn = 1/3.<br>4. Ratio = 1/2 : 1/4 : 1/3 = 6 : 3 : 4.",
+  "traps": "Assuming that SO<sub>2</sub> is reduced to S by SnCl<sub>2</sub> also gives 1/2 : 1/4 : 1/2 = 2 : 1 : 2. Using electrons per SO<sub>2</sub> without inverting gives 1 : 2 : 3. Treating Sn(II) as a one-electron donor gives 1/2 : 1/4 : 1/6 = 6 : 3 : 2.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "314",
+    "pdf_page": 346,
+    "section": "Salt analysis Passage 2, Q4-5",
+    "gives": "FeCl3 with SO2, then conc. HCl and SO2: colour changes",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "266",
+    "pdf_page": 298,
+    "section": "7.2 item d",
+    "gives": "SO2 with FeCl3 solution → FeCl2 + SO4 2− + H+ (yellow to light green), printed without coefficients",
+    "full": false,
+    "note": "The balanced FeCl3 equation is completed by the writer. The FeCl2 and SnCl2 reactions are on p. 492."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "492",
+    "pdf_page": 524,
+    "section": "10.51 SO2",
+    "gives": "SO2 with FeCl2 and with SnCl2 at very low pH",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "554",
+    "pdf_page": 586,
+    "section": "Misc. Q7",
+    "gives": "oxidation state of S in the precipitate from SnCl2 and SO2",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2015-P2-Q33",
+  "confusion": [
+   "2019-P1-Q5-C1",
+   "2015-P2-Q33-C1"
+  ],
+  "concepts": [
+   "SO2 as reductant and oxidant",
+   "electron balance per metal ion",
+   "Sn(IV) sulphide"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 5,
+  "answer": "B",
+  "solution": "1. Step 1: 2M<sup>3+</sup> + H<sub>2</sub>O<sub>2</sub> → 2M<sup>2+</sup> + O<sub>2</sub> + 2H<sup>+</sup> needs <i>E</i>°(M<sup>3+</sup>/M<sup>2+</sup>) > 0.68 V. Mn, Fe and Co satisfy this; Cr (−0.41 V) does not.<br>2. Step 2: 2M<sup>2+</sup> + H<sub>2</sub>O<sub>2</sub> + 2H<sup>+</sup> → 2M<sup>3+</sup> + 2H<sub>2</sub>O needs <i>E</i>°(M<sup>3+</sup>/M<sup>2+</sup>) < 1.78 V. Cr, Mn and Fe satisfy this; Co (1.97 V) does not.<br>3. Both steps are possible only when 0.68 < <i>E</i>° < 1.78 V: Mn (1.57 V) and Fe (0.77 V).<br>4. Adding the two steps removes M: 2H<sub>2</sub>O<sub>2</sub> → 2H<sub>2</sub>O + O<sub>2</sub>.",
+  "traps": "Checking only step 1 lets in Co (option D). Checking only step 2 lets in Cr (option C). Remembering only the iron case leads to option A.",
+  "sources": [
+   {
+    "book": "NCERT Chemistry Class XII, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "94",
+    "pdf_page": 6,
+    "section": "Table 4.2",
+    "gives": "E°(M3+/M2+) for Cr, Mn, Fe, Co",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "NCERT Chemistry Class XI Part II, Unit 7",
+    "edition": "Reprint 2026-27",
+    "printed_page": "251",
+    "pdf_page": 17,
+    "section": "Table 7.1",
+    "gives": "E° of H2O2/H2O and O2/H2O2",
+    "full": true,
+    "note": "This table gives +1.81 V for Co3+/Co2+; the stem uses +1.97 V from Class XII Table 4.2. Both are above 1.78 V, so the answer is the same."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "505",
+    "pdf_page": 537,
+    "section": "10.54 Hydrogen peroxide",
+    "gives": "metal ions, among them Fe2+ and Fe3+, catalyse the decomposition of H2O2",
+    "full": false,
+    "note": "The page also lists Co2+ and Ni2+ as catalysts. The question therefore asks only for the couples that fit the stated two-step test with the given E° values; that test for Cr, Mn and Co is worked out, not printed."
+   }
+  ],
+  "tier": 3,
+  "benchmark": "2022-P1-Q2",
+  "confusion": [
+   "2015-P1-Q36-C1",
+   "2015-P1-Q34-C2"
+  ],
+  "concepts": [
+   "E° as a feasibility test",
+   "H2O2 as oxidant and reductant",
+   "catalytic cycle"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 6,
+  "answer": "D",
+  "solution": "1. 2Pb(NO<sub>3</sub>)<sub>2</sub> → 2PbO + 4NO<sub>2</sub> + O<sub>2</sub>: per mole, 2 mol of NO<sub>2</sub> and 0.5 mol of O<sub>2</sub>.<br>2. 2AgNO<sub>3</sub> → 2Ag + 2NO<sub>2</sub> + O<sub>2</sub>: per mole, 1 mol of NO<sub>2</sub> and 0.5 mol of O<sub>2</sub>; Ag(+1) is also reduced.<br>3. With <i>a</i> mol of Pb(NO<sub>3</sub>)<sub>2</sub> and <i>b</i> mol of AgNO<sub>3</sub>: (2<i>a</i> + <i>b</i>) = 3 × 0.5(<i>a</i> + <i>b</i>), so <i>a</i> = <i>b</i> = 0.30.<br>4. The residue is 0.30 mol of PbO and 0.30 mol of Ag. PbO + 2HNO<sub>3</sub> → Pb(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub>O is not a redox reaction and gives no NO.<br>5. 3Ag + 4HNO<sub>3</sub> → 3AgNO<sub>3</sub> + NO + 2H<sub>2</sub>O: NO = 0.30/3 = 0.10 mol.",
+  "traps": "Taking Pb metal as well as Ag in the residue gives 0.20 + 0.10 = 0.30 mol. Taking Pb as the only metal gives 0.20 mol. Treating HNO<sub>3</sub> to NO as a two-electron change gives 0.15 mol.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "308",
+    "pdf_page": 340,
+    "section": "Heating effect on nitrates",
+    "gives": "decomposition of Pb(NO3)2 as 2M(NO3)2 → 2MO + 4NO2 + O2; 2AgNO3 → 2Ag + 2NO2 + O2",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "572",
+    "pdf_page": 604,
+    "section": "11.15 AgNO3",
+    "gives": "2AgNO3 → 2Ag + 2NO2 + O2",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "472",
+    "pdf_page": 504,
+    "section": "Table 10.20",
+    "gives": "20% HNO3 with Ag gives AgNO3 + NO + H2O",
+    "full": false,
+    "note": "The balanced Ag/HNO3 equation is completed from the products in the table; 0.60 mol and 3 : 1 are chosen."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "427",
+    "pdf_page": 459,
+    "section": "10.25 PbO",
+    "gives": "PbO + 2HNO3 → Pb(NO3)2 + H2O",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2019-P2-Q3",
+  "confusion": [
+   "2017-P2-Q22-C1",
+   "2022-P1-Q12-C1"
+  ],
+  "concepts": [
+   "nitrate decomposition",
+   "metal or oxide residue",
+   "HNO3 as acid and as oxidant",
+   "simultaneous equations"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 7,
+  "answer": "B, C, D",
+  "solution": "1. X is hypophosphoric acid, (HO)<sub>2</sub>OP-PO(OH)<sub>2</sub>, with a P–P bond; each P is +4. Y is isohypophosphoric acid, H(HO)OP-O-PO(OH)<sub>2</sub>, with one P–H bond, a P–O–P link and three P–OH groups; its P atoms are +3 and +5. (A) is wrong and (D) is correct.<br>2. X: H<sub>4</sub>P<sub>2</sub>O<sub>6</sub> + H<sub>2</sub>O → H<sub>3</sub>PO<sub>3</sub> + H<sub>3</sub>PO<sub>4</sub>; P(+4) goes to +3 and +5, a disproportionation. Y already has P(+3) and P(+5), so there is no change in oxidation state. (B) is correct.<br>3. The products from 1 mol of X contain 1 mol of H<sub>3</sub>PO<sub>3</sub>.<br>4. 4H<sub>3</sub>PO<sub>3</sub> → 3H<sub>3</sub>PO<sub>4</sub> + PH<sub>3</sub> at 200 °C, so 1 mol of H<sub>3</sub>PO<sub>3</sub> gives 0.25 mol of PH<sub>3</sub>. (C) is correct.",
+  "traps": "The average oxidation number, +4, is the same for X and Y, so (A) looks right and (B) looks impossible because the same products form from both. The states must be found from the structures.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "477",
+    "pdf_page": 509,
+    "section": "Note on H4P2O6",
+    "gives": "the two structures and basicities",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "168",
+    "pdf_page": 200,
+    "section": "Hydrolysis Passage 2, Q4-6",
+    "gives": "hydrolysis of hypophosphoric and isohypophosphoric acids",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "170",
+    "pdf_page": 202,
+    "section": "Answers to Passage 2",
+    "gives": "keys for Q4-6",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "310",
+    "pdf_page": 342,
+    "section": "Heating effect on acids",
+    "gives": "4H3PO3 → 3H3PO4 + PH3 at 200 °C",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2023-P2-Q10",
+  "confusion": [
+   "2017-P2-Q23-C1",
+   "2023-P2-Q10-C1"
+  ],
+  "concepts": [
+   "structure-based oxidation state",
+   "redox or not in hydrolysis",
+   "basicity",
+   "disproportionation of H3PO3"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 8,
+  "answer": "A, C",
+  "solution": "1. Pb<sub>3</sub>O<sub>4</sub> + 4HNO<sub>3</sub> → 2Pb(NO<sub>3</sub>)<sub>2</sub> + PbO<sub>2</sub> + 2H<sub>2</sub>O and Pb<sub>2</sub>O<sub>3</sub> + 2HNO<sub>3</sub> → Pb(NO<sub>3</sub>)<sub>2</sub> + PbO<sub>2</sub> + H<sub>2</sub>O. The oxides are 2PbO.PbO<sub>2</sub> and PbO.PbO<sub>2</sub>; only the PbO part dissolves.<br>2. Pb(+2) and Pb(+4) are present from the start, so no Pb atom changes its state. (A) is correct.<br>3. With <i>a</i> mol of Pb<sub>3</sub>O<sub>4</sub> and <i>b</i> mol of Pb<sub>2</sub>O<sub>3</sub>: <i>a</i> + <i>b</i> = 0.010 and 2<i>a</i> + <i>b</i> = 0.016, so <i>a</i> = 0.006 and <i>b</i> = 0.004. The ratio is 3 : 2, so (B) is wrong.<br>4. With H<sub>2</sub>O<sub>2</sub> in HNO<sub>3</sub> the brown solid also dissolves: PbO<sub>2</sub> + H<sub>2</sub>O<sub>2</sub> + 2HNO<sub>3</sub> → Pb(NO<sub>3</sub>)<sub>2</sub> + 2H<sub>2</sub>O + O<sub>2</sub>; 0.010 mol of PbO<sub>2</sub> gives 0.010 mol of O<sub>2</sub>. (C) is correct.<br>5. Total Pb = 0.026 mol, of which 0.010 mol is Pb(+4): the fraction is 5/13. (D) is wrong.",
+  "traps": "A product with Pb(+4) next to Pb<sup>2+</sup> looks like a disproportionation, which leads to rejecting (A). Dividing 0.010 by the 0.016 mol in the filtrate instead of by the total lead gives 5/8, as in (D).",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "427",
+    "pdf_page": 459,
+    "section": "10.25 Oxides of lead",
+    "gives": "Pb3O4 and Pb2O3 with HNO3; \"only PbO part dissolves\"",
+    "full": false,
+    "note": "The amounts 0.010 and 0.016 mol are chosen."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "426",
+    "pdf_page": 458,
+    "section": "10.25 Oxides of lead",
+    "gives": "Pb2O3 = PbO.PbO2, Pb3O4 = 2PbO.PbO2",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "506",
+    "pdf_page": 538,
+    "section": "10.54 H2O2 as reducing agent, item 5",
+    "gives": "items 4 and 5: PbO2 + H2O2 → PbO + H2O + O2; Pb3O4 + H2O2 + 6HNO3 → 3Pb(NO3)2 + 4H2O + O2",
+    "full": false,
+    "note": "The PbO2 + H2O2 + 2HNO3 form is the sum of item 4 and PbO + 2HNO3 (p. 427)."
+   }
+  ],
+  "tier": 3,
+  "benchmark": "2020-P2-Q10",
+  "confusion": [
+   "2020-P2-Q10-C1"
+  ],
+  "concepts": [
+   "mixed oxides",
+   "redox or not",
+   "two-equation mole balance",
+   "H2O2 as reductant"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 9,
+  "answer": "A, C, D",
+  "solution": "1. In this medium MnO<sub>4</sub><sup>−</sup> goes to MnO<sub>2</sub> (3 e<sup>−</sup>), so 2 mol of KMnO<sub>4</sub> accepts 6 mol of electrons in each case.<br>2. 2MnO<sub>4</sub><sup>−</sup> + I<sup>−</sup> + H<sub>2</sub>O → 2MnO<sub>2</sub> + IO<sub>3</sub><sup>−</sup> + 2OH<sup>−</sup>: iodide loses 6 e<sup>−</sup>, so 1 mol of KI is needed. (B) is wrong.<br>3. 8MnO<sub>4</sub><sup>−</sup> + 3S<sub>2</sub>O<sub>3</sub><sup>2−</sup> + H<sub>2</sub>O → 8MnO<sub>2</sub> + 6SO<sub>4</sub><sup>2−</sup> + 2OH<sup>−</sup>: 2 mol of MnO<sub>4</sub><sup>−</sup> gives 1.5 mol of SO<sub>4</sub><sup>2−</sup>. (C) is correct.<br>4. 2MnO<sub>4</sub><sup>−</sup> + 3H<sub>2</sub>O<sub>2</sub> → 2MnO<sub>2</sub> + 2OH<sup>−</sup> + 2H<sub>2</sub>O + 3O<sub>2</sub>: the solution stays alkaline.<br>5. 2MnO<sub>4</sub><sup>−</sup> + 3Mn<sup>2+</sup> + 2H<sub>2</sub>O → 5MnO<sub>2</sub> + 4H<sup>+</sup>: Mn<sup>2+</sup> is also converted into MnO<sub>2</sub>, so 5 mol of MnO<sub>2</sub> forms and H<sup>+</sup> is released. (A) and (D) are correct.",
+  "traps": "Taking I<sub>2</sub> as the product, as in acid, gives 6 mol of KI and makes (B) look right. Counting only the Mn of permanganate gives 2 mol of MnO<sub>2</sub> everywhere and leads to rejecting (A).",
+  "sources": [
+   {
+    "book": "NCERT Chemistry Class XII, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "108",
+    "pdf_page": 20,
+    "section": "KMnO4 in neutral or faintly alkaline solutions",
+    "gives": "equations with I−, S2O3 2− and Mn2+",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "571",
+    "pdf_page": 603,
+    "section": "11.14 Properties of KMnO4",
+    "gives": "2KMnO4 + 3H2O2 → 2KOH + 2MnO2 + 2H2O + 3O2; KI → KIO3",
+    "full": false,
+    "note": "This page also prints a thiosulphate equation (8KMnO4 + 3Na2S2O3) for weakly acidic medium with 3S as a product; it is unbalanced (K2SO4 is missing) and is not used. Statement C rests on the balanced NCERT equation for neutral or faintly alkaline medium."
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2016-P1-Q34",
+  "confusion": [
+   "2016-P1-Q34-C1",
+   "2025-P1-Q3-C1",
+   "2016-P1-Q34-C3"
+  ],
+  "concepts": [
+   "medium decides the Mn product",
+   "iodide to iodate",
+   "thiosulphate to sulphate",
+   "comproportionation of Mn"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 10,
+  "answer": "A, B, C, D",
+  "solution": "1. H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2NaOH → Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2H<sub>2</sub>O: H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> = 1.20/2 = 0.60 mmol in 10.0 mL. Sodium oxalate does not react.<br>2. 2MnO<sub>4</sub><sup>−</sup> + 5C<sub>2</sub>O<sub>4</sub><sup>2−</sup> + 16H<sup>+</sup> → 2Mn<sup>2+</sup> + 10CO<sub>2</sub> + 8H<sub>2</sub>O: total oxalate = 0.40 × 5/2 = 1.00 mmol. Sodium oxalate = 0.40 mmol and the ratio is 3 : 2. (A) is correct.<br>3. Neutralisation only turns the acid into its salt; the total oxalate is still 1.00 mmol, so the titre is again 20.0 mL. (B) is correct.<br>4. HCl is itself oxidised: 2KMnO<sub>4</sub> + 16HCl → 2KCl + 2MnCl<sub>2</sub> + 5Cl<sub>2</sub> + 8H<sub>2</sub>O. Extra KMnO<sub>4</sub> is used and the titre rises. (C) is correct.<br>5. If Mn stops at MnO<sub>2</sub>, each MnO<sub>4</sub><sup>−</sup> takes 3 e<sup>−</sup> instead of 5, and the volume is 20.0 × 5/3 = 33.3 mL. (D) is correct.",
+  "traps": "Using H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> : NaOH = 1 : 1 gives 1.20 mmol of acid, more than the total oxalate. Thinking that the neutralised portion has lost its oxalic acid leads to rejecting (B); taking 20.0 × 3/5 = 12.0 mL leads to rejecting (D).",
+  "sources": [
+   {
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 6",
+    "edition": "year not printed in the supplied file",
+    "printed_page": "40",
+    "pdf_page": 1,
+    "section": "Experiment 6.1",
+    "gives": "HCl is avoided because it reacts with KMnO4: 2KMnO4 + 16HCl → 2KCl + 2MnCl2 + 5Cl2 + 8H2O",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 6",
+    "edition": "year not printed in the supplied file",
+    "printed_page": "41",
+    "pdf_page": 2,
+    "section": "Experiment 6.1",
+    "gives": "MnO4− + C2O4 2− equation; oxalic acid with KMnO4 in H2SO4",
+    "full": false,
+    "note": "No titre is printed; all volumes and concentrations are chosen. The neutralisation of H2C2O4 with 2NaOH is standard stoichiometry, not printed."
+   },
+   {
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 6",
+    "edition": "year not printed in the supplied file",
+    "printed_page": "42",
+    "pdf_page": 3,
+    "section": "Experiment 6.1",
+    "gives": "heating to 50-60 °C; dil. H2SO4 is added to prevent formation of MnO2 during the titration",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "310",
+    "pdf_page": 342,
+    "section": "Heating effect on oxalates",
+    "gives": "names Na2C2O4",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "335",
+    "pdf_page": 367,
+    "section": "8.10 Hydrogen bonding, Figure 8.13",
+    "gives": "oxalic acid ionises in two steps (Ka1 and Ka2)",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2018-P2-Q9",
+  "confusion": [
+   "2021-P2-Q11-C2",
+   "New confusion point: neutralising the acid does not lower the total oxalate"
+  ],
+  "concepts": [
+   "acid-base and redox equivalents of oxalate",
+   "n-factor and medium",
+   "side reaction of HCl"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 11,
+  "answer": "C",
+  "solution": "1. Ag<sub>2</sub>S<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>O → Ag<sub>2</sub>S + H<sub>2</sub>SO<sub>4</sub>: the black solid is Ag<sub>2</sub>S. S(−2) and S(+6) of thiosulphate only separate; Ag stays +1. (A) is wrong.<br>2. The violet complex breaks up as 2Fe<sup>3+</sup> + 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 2Fe<sup>2+</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup>. The product is tetrathionate, not sulphate. (B) is wrong.<br>3. 2Cu<sup>2+</sup> + 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 2Cu<sup>+</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup>: 1 mol of S<sub>2</sub>O<sub>3</sub><sup>2−</sup> per mole of Cu<sup>2+</sup>. Then Cu<sub>2</sub>S<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>O → Cu<sub>2</sub>S + H<sub>2</sub>SO<sub>4</sub> on heating. (C) is correct.<br>4. S<sub>2</sub>O<sub>3</sub><sup>2−</sup> + 4Cl<sub>2</sub> + 5H<sub>2</sub>O → 2SO<sub>4</sub><sup>2−</sup> + 8Cl<sup>−</sup> + 10H<sup>+</sup>: 8 mol of electrons but only 4 mol of Cl<sub>2</sub>. (D) is wrong.",
+  "traps": "The black solid from AgNO<sub>3</sub> is easily taken as metallic silver, as in (A). In (D) the 8 electrons lost by one thiosulphate are confused with 8 mol of Cl<sub>2</sub>, though each Cl<sub>2</sub> takes 2 electrons.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "274",
+    "pdf_page": 306,
+    "section": "7.4 items 4-7",
+    "gives": "Cu2+, Fe3+ and Ag+ with thiosulphate: colours and equations",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "499",
+    "pdf_page": 531,
+    "section": "10.52 Thiosulphates",
+    "gives": "Na2S2O3 + 4Cl2 + 5H2O → 2NaHSO4 + 8HCl",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 3,
+  "benchmark": "2016-P2-Q21",
+  "confusion": [
+   "2016-P2-Q21-C1",
+   "2016-P1-Q34-C2"
+  ],
+  "concepts": [
+   "oxidation states in thiosulphate",
+   "redox against precipitation",
+   "tetrathionate or sulphate",
+   "electron count for Cl2"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 12,
+  "answer": "A, B",
+  "solution": "1. 2Cu<sup>2+</sup> + 4CN<sup>−</sup> → 2CuCN + (CN)<sub>2</sub>, then CuCN + 3CN<sup>−</sup> → [Cu(CN)<sub>4</sub>]<sup>3−</sup>. Overall 2Cu<sup>2+</sup> + 10CN<sup>−</sup> → 2[Cu(CN)<sub>4</sub>]<sup>3−</sup> + (CN)<sub>2</sub>: 5 mol of CN<sup>−</sup> and 0.5 mol of (CN)<sub>2</sub> per mole of Cu<sup>2+</sup>. (A) is correct.<br>2. Fe<sup>2+</sup> + [Fe(CN)<sub>6</sub>]<sup>3−</sup> → Fe<sup>3+</sup> + [Fe(CN)<sub>6</sub>]<sup>4−</sup>; the Fe<sup>3+</sup> and [Fe(CN)<sub>6</sub>]<sup>4−</sup> formed then precipitate as Prussian blue. (B) is correct.<br>3. Brown Fe[Fe(CN)<sub>6</sub>] contains only Fe(III). To give Prussian blue, some [Fe(CN)<sub>6</sub>]<sup>3−</sup> must be reduced to [Fe(CN)<sub>6</sub>]<sup>4−</sup>, so SnCl<sub>2</sub> and H<sub>2</sub>O<sub>2</sub> are both reducing agents here. (C) is wrong.<br>4. The white solid is K<sub>2</sub>Fe[Fe(CN)<sub>6</sub>], in which both Fe atoms are +2. Air oxidises some Fe(II) to Fe(III) and the solid turns blue. (D) is wrong.",
+  "traps": "In (C), H<sub>2</sub>O<sub>2</sub> is taken as an oxidant from habit. In (D), the blue colour is wrongly linked to iron(III) already present in the white solid. In (A), missing the redox step gives 4 CN<sup>−</sup> per Cu<sup>2+</sup>.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "302",
+    "pdf_page": 334,
+    "section": "7.16 item 8, reactions with KCN",
+    "gives": "Cu2+ → CuCN + (CN)2 → [Cu(CN)4]3−",
+    "full": false,
+    "note": "The overall 2Cu2+ + 10CN− equation is the sum of the printed steps."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "303",
+    "pdf_page": 335,
+    "section": "7.16 item 9, ferro- and ferricyanide",
+    "gives": "Fe2+ and Fe3+ with [Fe(CN)6]4− and [Fe(CN)6]3−; action of SnCl2 and H2O2 on Fe[Fe(CN)6]",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 3,
+  "benchmark": "2021-P2-Q15",
+  "confusion": [
+   "2021-P2-Q15-C1",
+   "2015-P1-Q36-C1"
+  ],
+  "concepts": [
+   "Cu(II) oxidises cyanide",
+   "electron transfer before precipitation",
+   "H2O2 as reductant",
+   "air oxidation of Fe(II)"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 13,
+  "answer": "B, D",
+  "solution": "1. With iodide: 2HNO<sub>2</sub> + 2I<sup>−</sup> + 2H<sup>+</sup> → 2NO + I<sub>2</sub> + 2H<sub>2</sub>O, so 1 mol of HNO<sub>2</sub> gains 1 mol of e<sup>−</sup>. With permanganate it goes to NO<sub>3</sub><sup>−</sup>: 5HNO<sub>2</sub> + 2MnO<sub>4</sub><sup>−</sup> + H<sup>+</sup> → 5NO<sub>3</sub><sup>−</sup> + 2Mn<sup>2+</sup> + 3H<sub>2</sub>O, so 1 mol loses 2 mol of e<sup>−</sup>. (A) is wrong.<br>2. NO<sub>2</sub><sup>−</sup> + NH<sub>4</sub><sup>+</sup> → N<sub>2</sub> + 2H<sub>2</sub>O: N(+3) gains 3 e<sup>−</sup> and N(−3) loses 3 e<sup>−</sup>, so 3 mol of e<sup>−</sup> is transferred per mole of N<sub>2</sub>. (B) is correct.<br>3. CO(NH<sub>2</sub>)<sub>2</sub> + 2HNO<sub>2</sub> → 2N<sub>2</sub> + CO<sub>2</sub> + 3H<sub>2</sub>O: 2 mol of N<sub>2</sub> per mole of urea. (C) is wrong.<br>4. Alkaline: 3NH<sub>2</sub>OH → N<sub>2</sub> + NH<sub>3</sub> + 3H<sub>2</sub>O; N(−1) goes to 0 for 2 atoms out of 3. Acidic: 4NH<sub>3</sub>OH<sup>+</sup> → N<sub>2</sub>O + 2NH<sub>4</sub><sup>+</sup> + 2H<sup>+</sup> + 3H<sub>2</sub>O; N(−1) goes to +1 for 2 atoms out of 4. (D) is correct.",
+  "traps": "In (A), HNO<sub>2</sub> is wrongly taken to give up or accept the same number of electrons in both roles. In (C), all the N<sub>2</sub> is taken to come from urea alone. In (D), assuming the same split in acid and in alkali leads to rejection.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "276",
+    "pdf_page": 308,
+    "section": "7.5 Tests for nitrite",
+    "gives": "NO2− with iodide in acid; NO2− + NH4+; urea + 2HNO2; NO2− + MnO4− + H+",
+    "full": false,
+    "note": "The MnO4− equation is printed without coefficients and is balanced by the writer."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "456",
+    "pdf_page": 488,
+    "section": "10.36 Hydroxylamine",
+    "gives": "disproportionation in acid (N2O) and in alkali (N2)",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 3,
+  "benchmark": "2024-P1-Q2",
+  "confusion": [
+   "2024-P1-Q2-C2",
+   "New confusion point: the same species exchanges different numbers of electrons as oxidant and as reductant"
+  ],
+  "concepts": [
+   "dual role of HNO2",
+   "comproportionation to N2",
+   "medium-dependent disproportionation"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 14,
+  "answer": "A, B, C, D",
+  "solution": "1. (I) 2F<sub>2</sub> + 2NaOH → 2NaF + OF<sub>2</sub> + H<sub>2</sub>O; (II) 2F<sub>2</sub> + 2H<sub>2</sub>O → 4HF + O<sub>2</sub>; (III) 3F<sub>2</sub> + 3H<sub>2</sub>O → 6HF + O<sub>3</sub>; (IV) F<sub>2</sub> + H<sub>2</sub>O → HOF + HF.<br>2. F is always −1 in the products, so each F<sub>2</sub> gains 2 e<sup>−</sup> in all four reactions, and the electrons come from O(−2). (A) is correct.<br>3. O is +2 in OF<sub>2</sub>, and 0 in O<sub>2</sub>, O<sub>3</sub> and HOF (H +1, F −1). (B) is correct.<br>4. Moles of oxygen product: 1/2, 1/2, 1/3 and 1. (C) is correct.<br>5. Cl<sub>2</sub> + 2NaOH → NaCl + NaOCl + H<sub>2</sub>O: Cl goes from 0 to −1 and +1. In (I) no F is oxidised; O is. (D) is correct.",
+  "traps": "Treating HOF like HOCl puts F at +1 and O at −2; then (IV) looks like a disproportionation of F<sub>2</sub> and both (A) and (B) are rejected.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "521",
+    "pdf_page": 553,
+    "section": "10.58 Reaction with water",
+    "gives": "oxidation of water by F2",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "528",
+    "pdf_page": 560,
+    "section": "OF2",
+    "gives": "2F2 + 2NaOH (2%) → 2NaF + H2O + OF2",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "485",
+    "pdf_page": 517,
+    "section": "10.47 Ozone",
+    "gives": "3F2 + 3H2O → 6HF + O3 and 2F2 + 2H2O → 4HF + O2",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "532",
+    "pdf_page": 564,
+    "section": "10.63 HOF and hypohalites",
+    "gives": "F2 + ice at −40 °C; O is zero in HOF; X2 + 2NaOH → NaX + NaOX + H2O",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2020-P1-Q11",
+  "confusion": [
+   "2025-P2-Q2-C1",
+   "2017-P1-Q21-C2"
+  ],
+  "concepts": [
+   "oxidation state of O in HOF and OF2",
+   "electron count per F2",
+   "contrast of F2 and Cl2 with alkali"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 15,
+  "answer": "B, D",
+  "solution": "1. (I) 4Zn + 10HNO<sub>3</sub> → 4Zn(NO<sub>3</sub>)<sub>2</sub> + NH<sub>4</sub>NO<sub>3</sub> + 3H<sub>2</sub>O; (II) 4Zn + 10HNO<sub>3</sub> → 4Zn(NO<sub>3</sub>)<sub>2</sub> + N<sub>2</sub>O + 5H<sub>2</sub>O; (III) Zn + 4HNO<sub>3</sub> → Zn(NO<sub>3</sub>)<sub>2</sub> + 2NO<sub>2</sub> + 2H<sub>2</sub>O.<br>2. For 4 mol of Zn, (I) and (II) both use 10 mol of HNO<sub>3</sub> and (III) uses 16 mol. (A) is wrong.<br>3. N atoms reduced: (I) 1 out of 10, (II) 2 out of 10, (III) 8 out of 16. (B) is correct.<br>4. Copper with 20% HNO<sub>3</sub> gives NO: 3Cu + 8HNO<sub>3</sub> → 3Cu(NO<sub>3</sub>)<sub>2</sub> + 2NO + 4H<sub>2</sub>O. (C) is wrong.<br>5. (I) contains 1 mol of NH<sub>4</sub><sup>+</sup>: NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup> → NH<sub>3</sub> + H<sub>2</sub>O, so 1 mol of NH<sub>3</sub> is given off. (D) is correct.",
+  "traps": "In (I) the NO<sub>3</sub><sup>−</sup> of NH<sub>4</sub>NO<sub>3</sub> is not reduced; counting both of its N atoms gives 1/5 instead of 1/10. Expecting the more dilute acid to be used in larger amount leads to (A).",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "472",
+    "pdf_page": 504,
+    "section": "10.43 item 5 and Table 10.20",
+    "gives": "Zn with 6%, 20% and 70% HNO3; Cu with 20% HNO3",
+    "full": false,
+    "note": "The balanced equation for the NH4NO3 case is completed by the writer; the table prints products only."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "581",
+    "pdf_page": 613,
+    "section": "d-block Passage 5",
+    "gives": "passage in which an orange solid (an ammonium salt) with hot NaOH evolves a gas, F",
+    "full": false,
+    "note": "The page does not name the gas; that ammonium salts give NH3 with NaOH is stated on p. 452."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "452",
+    "pdf_page": 484,
+    "section": "10.36 Ammonium salts",
+    "gives": "ammonium salts all react with NaOH, liberating NH3",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2019-P2-Q3",
+  "confusion": [
+   "2017-P2-Q22-C1",
+   "2019-P2-Q2-C1"
+  ],
+  "concepts": [
+   "HNO3 strength and product",
+   "acid and oxidant roles of HNO3",
+   "reactivity of Cu against Zn"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 16,
+  "answer": "A, C, D",
+  "solution": "1. NH<sub>4</sub>NO<sub>3</sub> → N<sub>2</sub>O + 2H<sub>2</sub>O: N(−3) and N(+5) both become N(+1). (A) is correct.<br>2. NH<sub>4</sub>NO<sub>2</sub> → N<sub>2</sub> + 2H<sub>2</sub>O: 3 mol of e<sup>−</sup> per mole of N<sub>2</sub>, because one N comes from NO<sub>2</sub><sup>−</sup>. (NH<sub>4</sub>)<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> → N<sub>2</sub> + Cr<sub>2</sub>O<sub>3</sub> + 4H<sub>2</sub>O: both N atoms come from NH<sub>4</sub><sup>+</sup>, 6 mol of e<sup>−</sup> per mole of N<sub>2</sub>. (B) is wrong.<br>3. 2NH<sub>4</sub>ClO<sub>4</sub> → N<sub>2</sub> + Cl<sub>2</sub> + 2O<sub>2</sub> + 4H<sub>2</sub>O: 8 mol of gas from 2 mol, so 4 mol per mole. (C) is correct.<br>4. CaC<sub>2</sub> + N<sub>2</sub> → CaCN<sub>2</sub> + C and CaCN<sub>2</sub> + 3H<sub>2</sub>O → CaCO<sub>3</sub> + 2NH<sub>3</sub>: 1 mol of N<sub>2</sub> gives 2 mol of NH<sub>3</sub>. (D) is correct.",
+  "traps": "The same formula, N<sub>2</sub>, and the same amount from NH<sub>4</sub>NO<sub>2</sub> and (NH<sub>4</sub>)<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> make (B) look right. Taking N<sub>2</sub> as the product from NH<sub>4</sub>NO<sub>3</sub> at 280 °C leads to rejecting (A).",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "308",
+    "pdf_page": 340,
+    "section": "Heating effect on ammonium salts",
+    "gives": "decomposition of NH4NO2, (NH4)2Cr2O7, NH4ClO4",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "452",
+    "pdf_page": 484,
+    "section": "10.36 Ammonium salts",
+    "gives": "NH4NO3 → N2O at 280 °C, N2 + O2 above 300 °C",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "581",
+    "pdf_page": 613,
+    "section": "d-block Passage 5, Q13-16",
+    "gives": "orange solid → gas; gas + CaC2 → product → NH3",
+    "full": false,
+    "note": "The passage gives letters only; the reactions themselves are on pp. 308, 377 and 452."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "377",
+    "pdf_page": 409,
+    "section": "Calcium carbide and cyanamide (page also starts section 9.34)",
+    "gives": "CaC2 + N2 → CaNCN + C",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "452",
+    "pdf_page": 484,
+    "section": "10.36 Ammonia",
+    "gives": "hydrolysis of calcium cyanamide to NH3",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 3,
+  "benchmark": "2018-P1-Q1",
+  "confusion": [
+   "2018-P1-Q1-C1",
+   "2025-P1-Q1-C1",
+   "2025-P1-Q1-C2"
+  ],
+  "concepts": [
+   "internal redox",
+   "electrons per N2",
+   "gas count",
+   "cyanamide route to NH3"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 17,
+  "answer": "B, C, D",
+  "solution": "1. Add <i>n</i><i>E</i>°, not <i>E</i>°. MnO<sub>4</sub><sup>−</sup> to MnO<sub>2</sub>: (1 × 0.56 + 2 × 2.26)/3 = 5.08/3 = 1.69 V. (A) is wrong.<br>2. 3MnO<sub>4</sub><sup>2−</sup> + 4H<sup>+</sup> → 2MnO<sub>4</sub><sup>−</sup> + MnO<sub>2</sub> + 2H<sub>2</sub>O: 2.26 − 0.56 = +1.70 V, spontaneous. (B) is correct.<br>3. MnO<sub>2</sub> to Mn<sup>2+</sup>: (5 × 1.52 − 5.08)/2 = 2.52/2 = 1.26 V. (C) is correct.<br>4. MnO<sub>2</sub> to Mn<sup>3+</sup>: 2 × 1.26 − 1.57 = 0.95 V. For 2Mn<sup>3+</sup> + 2H<sub>2</sub>O → Mn<sup>2+</sup> + MnO<sub>2</sub> + 4H<sup>+</sup>: 1.57 − 0.95 = +0.62 V, spontaneous. (D) is correct.",
+  "traps": "Averaging the two potentials gives (0.56 + 2.26)/2 = 1.41 V, as in (A). Subtracting <i>E</i>° values without the electron numbers (1.52 − 1.69 = −0.17 V) makes (C) and (D) look wrong.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "579",
+    "pdf_page": 611,
+    "section": "d-block Single Correct Q8",
+    "gives": "E°(MnO4 2−/MnO2) 2.26 V and E°(MnO4−/MnO4 2−) 0.56 V; disproportionation of manganate",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "NCERT Chemistry Class XII, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "107",
+    "pdf_page": 19,
+    "section": "KMnO4 half-reactions",
+    "gives": "E°(MnO4−/Mn2+) 1.52 V and E°(MnO4−/MnO2) 1.69 V",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "NCERT Chemistry Class XII, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "94",
+    "pdf_page": 6,
+    "section": "Table 4.2",
+    "gives": "E°(Mn3+/Mn2+) 1.57 V",
+    "full": false,
+    "note": "The 1.26 V and 0.95 V values are calculated, not printed."
+   }
+  ],
+  "tier": 5,
+  "benchmark": "2022-P1-Q2",
+  "confusion": [
+   "2022-P1-Q2-C1",
+   "2022-P1-Q2-C2"
+  ],
+  "concepts": [
+   "nE° additivity",
+   "electron numbers of couples",
+   "disproportionation test"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 18,
+  "answer": "B, C",
+  "solution": "1. Ag<sub>2</sub>S + 4CN<sup>−</sup> → 2[Ag(CN)<sub>2</sub>]<sup>−</sup> + S<sup>2−</sup>: Ag stays +1. It uses 4 mol of NaCN. (A) is wrong, because O<sub>2</sub> oxidises sulphide here, not silver.<br>2. 4Ag + 8CN<sup>−</sup> + O<sub>2</sub> + 2H<sub>2</sub>O → 4[Ag(CN)<sub>2</sub>]<sup>−</sup> + 4OH<sup>−</sup>: 2 mol of Ag uses 4 mol of NaCN and 0.5 mol of O<sub>2</sub>. Total NaCN = 8 mol. (B) is correct.<br>3. 4Na<sub>2</sub>S + 5O<sub>2</sub> + 2H<sub>2</sub>O → 2Na<sub>2</sub>SO<sub>4</sub> + 2S + 4NaOH: 1 mol of S<sup>2−</sup> uses 1.25 mol of O<sub>2</sub>. Total O<sub>2</sub> = 0.5 + 1.25 = 1.75 mol. (C) is correct.<br>4. 2[Ag(CN)<sub>2</sub>]<sup>−</sup> + Zn → [Zn(CN)<sub>4</sub>]<sup>2−</sup> + 2Ag: 4 mol of Ag(+1) needs 2 mol of Zn. (D) is wrong.",
+  "traps": "Air is used with both forms of silver, so it seems to oxidise silver in both, as in (A). Using one Zn per Ag gives 4 mol, as in (D). Leaving out the oxidation of sulphide gives only 0.5 mol of O<sub>2</sub>.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "234",
+    "pdf_page": 266,
+    "section": "6.10 Cyanide process",
+    "gives": "Ag2S + NaCN; 4Na2S + 5O2 + 2H2O; gold with NaCN and O2 (pp. 234-235)",
+    "full": false,
+    "note": "The amounts are chosen. \"Equal moles\" states the ratio in the printed equation."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "571",
+    "pdf_page": 603,
+    "section": "Reactions of silver",
+    "gives": "4Ag + 8KCN + 2H2O + O2 → 4K[Ag(CN)2] + 4KOH",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "235",
+    "pdf_page": 267,
+    "section": "6.11 Recovery with zinc",
+    "gives": "2[M(CN)2]− + Zn → [Zn(CN)4]2− + 2M",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2023-P1-Q1",
+  "confusion": [
+   "2019-P2-Q1-C1",
+   "2023-P1-Q1-C3"
+  ],
+  "concepts": [
+   "complex formation against redox",
+   "role of O2",
+   "oxidation of sulphide",
+   "zinc displacement"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 19,
+  "answer": "A",
+  "solution": "1. 2CuFeS<sub>2</sub> + 4O<sub>2</sub> → Cu<sub>2</sub>S + 2FeO + 3SO<sub>2</sub>, then FeO + SiO<sub>2</sub> → FeSiO<sub>3</sub> (not redox).<br>2. Two-thirds of the Cu<sub>2</sub>S: 2Cu<sub>2</sub>S + 3O<sub>2</sub> → 2Cu<sub>2</sub>O + 2SO<sub>2</sub>; the rest: Cu<sub>2</sub>S + 2Cu<sub>2</sub>O → 6Cu + SO<sub>2</sub>.<br>3. For 6 mol of CuFeS<sub>2</sub>: O<sub>2</sub> = 12 + 3 = 15 mol and SO<sub>2</sub> = 9 + 2 + 1 = 12 mol, for 6 mol of Cu.<br>4. Per mole of Cu: O<sub>2</sub> = 2.5 mol, so (A) is correct; SO<sub>2</sub> = 2 mol, so (B) is wrong.<br>5. In the last step S(−2) of Cu<sub>2</sub>S loses 6 e<sup>−</sup> and becomes SO<sub>2</sub>, so Cu<sub>2</sub>S contains the reducing agent, and Cu(+1) of both compounds is reduced. (C) is wrong.<br>6. Blister copper is made the anode. Ag and Au are less easily oxidised than Cu; they do not dissolve and collect as anode mud. (D) is wrong.",
+  "traps": "Counting only the SO<sub>2</sub> from roasting (3 for 2 Cu) gives 1.5, as in (B). Stopping the O<sub>2</sub> count at roasting gives 2.0 mol and leads to rejecting (A).",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "247",
+    "pdf_page": 279,
+    "section": "6.16 Extraction of copper",
+    "gives": "Cu2S.Fe2S3 + 4O2 → Cu2S + 2FeO + 3SO2; slag formation",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "248",
+    "pdf_page": 280,
+    "section": "6.16 Bessemer converter, self reduction and electrorefining",
+    "gives": "2Cu2S + 3O2; Cu2S + 2Cu2O → 6Cu + SO2; anode mud",
+    "full": false,
+    "note": "Totals per mole of copper are calculated from the printed equations."
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2021-P1-Q15",
+  "confusion": [
+   "2018-P2-Q8-C1",
+   "2021-P1-Q15-C2",
+   "2015-P1-Q35-C1"
+  ],
+  "concepts": [
+   "electron and oxygen book-keeping over three steps",
+   "self-reduction",
+   "anode mud"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 20,
+  "answer": "13",
+  "solution": "1. A is K<sub>2</sub>S<sub>2</sub>O<sub>8</sub>. Only the two peroxo O atoms (−1) are reduced, so each S<sub>2</sub>O<sub>8</sub><sup>2−</sup> takes 2 e<sup>−</sup>: S<sub>2</sub>O<sub>8</sub><sup>2−</sup> + 2e<sup>−</sup> → 2SO<sub>4</sub><sup>2−</sup>.<br>2. 2Cr<sup>3+</sup> + 3S<sub>2</sub>O<sub>8</sub><sup>2−</sup> + 8H<sub>2</sub>O → 2CrO<sub>4</sub><sup>2−</sup> + 6SO<sub>4</sub><sup>2−</sup> + 16H<sup>+</sup>: 3 mol of A.<br>3. 2Mn<sup>2+</sup> + 5S<sub>2</sub>O<sub>8</sub><sup>2−</sup> + 8H<sub>2</sub>O → 2MnO<sub>4</sub><sup>−</sup> + 10SO<sub>4</sub><sup>2−</sup> + 16H<sup>+</sup>: 5 mol of A. So x = 8.<br>4. S<sub>2</sub>O<sub>8</sub><sup>2−</sup> + 2Ag<sup>+</sup> + 2H<sub>2</sub>O → 2AgO + 2SO<sub>4</sub><sup>2−</sup> + 4H<sup>+</sup>: y = 2.<br>5. Ag(II) would be d<sup>9</sup> and paramagnetic. The solid is diamagnetic, so it is Ag(I)[Ag(III)O<sub>2</sub>] and z = 3. The sum is 8 + 2 + 3 = 13.",
+  "traps": "Reading AgO as silver(II) oxide gives z = 2 and a total of 12. Taking manganate in place of permanganate gives 4 mol of A for Mn<sup>2+</sup> and a total of 12.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "573",
+    "pdf_page": 605,
+    "section": "11.15 AgNO3, items 4-5",
+    "gives": "K2S2O8 + AgNO3 → AgO; AgO is diamagnetic, Ag(I)[Ag(III)O2]",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "581",
+    "pdf_page": 613,
+    "section": "d-block Passage 3, Q7-9",
+    "gives": "peroxodisulphate with AgNO3, Cr3+ and Mn2+",
+    "full": false,
+    "note": "The passage gives letters and observations only; the equations are on pp. 307 and 573."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "307",
+    "pdf_page": 339,
+    "section": "7.17 Tests for Mn2+ and Cr3+",
+    "gives": "oxidation of Mn2+ by S2O8 2−",
+    "full": false,
+    "note": "The Cr3+ equation is balanced by the writer."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "495",
+    "pdf_page": 527,
+    "section": "10.52 Oxoacids of sulphur",
+    "gives": "H2S2O8 with S(+VI)",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2023-P2-Q10",
+  "confusion": [
+   "2024-P2-Q7-C2",
+   "2023-P2-Q10-C1"
+  ],
+  "concepts": [
+   "peroxo link and S(+6)",
+   "electron count per S2O8 2−",
+   "magnetism and mixed-valence AgO",
+   "Mn2+ to MnO4−"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 21,
+  "answer": "30",
+  "solution": "1. IO<sub>3</sub><sup>−</sup> + 3HSO<sub>3</sub><sup>−</sup> → I<sup>−</sup> + 3SO<sub>4</sub><sup>2−</sup> + 3H<sup>+</sup>.<br>2. 5I<sup>−</sup> + IO<sub>3</sub><sup>−</sup> + 6H<sup>+</sup> → 3I<sub>2</sub> + 3H<sub>2</sub>O. For no iodate or iodide to be left, 5 mol of the 6 mol must be reduced.<br>3. x = 5 × 3 = 15.<br>4. H<sup>+</sup> formed = 15 mol and H<sup>+</sup> used = 6 mol, so y = 9.<br>5. I<sub>2</sub> = 3 mol, and I<sub>2</sub> + 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 2I<sup>−</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup> gives z = 6. The sum is 15 + 9 + 6 = 30.",
+  "traps": "Dividing the solution into equal halves gives x = 9. Leaving out the H<sup>+</sup> used in the second step gives y = 15 and a total of 36. Taking 1 : 1 for I<sub>2</sub> and thiosulphate gives z = 3 and a total of 27.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "517",
+    "pdf_page": 549,
+    "section": "10.56 Iodine from Chile saltpetre",
+    "gives": "both equations and the division of the iodate liquor into two parts",
+    "full": false,
+    "note": "The 6 mol amount is chosen."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "499",
+    "pdf_page": 531,
+    "section": "10.52 Thiosulphates",
+    "gives": "2Na2S2O3 + I2 → Na2S4O6 + 2NaI",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2022-P1-Q4",
+  "confusion": [
+   "2022-P1-Q4-C2",
+   "2020-P1-Q16-C1"
+  ],
+  "concepts": [
+   "two-stage reduction of iodate",
+   "splitting for exact reaction",
+   "H+ balance",
+   "iodine-thiosulphate titration"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 22,
+  "answer": "14",
+  "solution": "1. Heating: 2KMnO<sub>4</sub> → K<sub>2</sub>MnO<sub>4</sub> + MnO<sub>2</sub> + O<sub>2</sub>. 9 mol gives 4.5 mol each of K<sub>2</sub>MnO<sub>4</sub>, MnO<sub>2</sub> and O<sub>2</sub>.<br>2. Dilution: 3K<sub>2</sub>MnO<sub>4</sub> + 2H<sub>2</sub>O → 2KMnO<sub>4</sub> + MnO<sub>2</sub> + 4KOH. 4.5 mol gives 3 mol of KMnO<sub>4</sub> and 1.5 mol of MnO<sub>2</sub>. No O<sub>2</sub> is formed here.<br>3. First round: MnO<sub>2</sub> = 6 mol, O<sub>2</sub> = 4.5 mol, KMnO<sub>4</sub> recovered = 3 mol, that is one-third.<br>4. Second round, from 3 mol: MnO<sub>2</sub> = 2 mol, O<sub>2</sub> = 1.5 mol.<br>5. x = 8, y = 6, x + y = 14.",
+  "traps": "Missing the MnO<sub>2</sub> formed when manganate disproportionates gives x = 6 and a total of 12. Assuming that all the manganate returns as permanganate gives 4.5 mol for the second round and a total of 13.5.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "571",
+    "pdf_page": 603,
+    "section": "11.14 Effect of heat on KMnO4",
+    "gives": "2KMnO4 → K2MnO4 + MnO2 + O2 at 200 °C",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "570",
+    "pdf_page": 602,
+    "section": "11.14 Preparation of KMnO4",
+    "gives": "3K2MnO4 + 2H2O → 2KMnO4 + MnO2 + 4KOH; one-third of Mn lost as MnO2",
+    "full": false,
+    "note": "The two rounds and the 9 mol amount are chosen."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "291",
+    "pdf_page": 323,
+    "section": "7.13 items 3-4",
+    "gives": "green manganate turning purple on dilution",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2019-P1-Q6",
+  "confusion": [
+   "2016-P1-Q34-C1",
+   "New confusion point: manganate loses one-third of its Mn as MnO2 when it disproportionates"
+  ],
+  "concepts": [
+   "thermal decomposition of KMnO4",
+   "disproportionation of manganate",
+   "two-round mass balance"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 23,
+  "answer": "21",
+  "solution": "1. (I) P<sub>4</sub> + 3O<sub>2</sub> → P<sub>4</sub>O<sub>6</sub>; P<sub>4</sub>O<sub>6</sub> + 6H<sub>2</sub>O → 4H<sub>3</sub>PO<sub>3</sub>; 4H<sub>3</sub>PO<sub>3</sub> → 3H<sub>3</sub>PO<sub>4</sub> + PH<sub>3</sub>. PH<sub>3</sub> = 1 mol.<br>2. (II) P<sub>4</sub> + 3NaOH + 3H<sub>2</sub>O → 3NaH<sub>2</sub>PO<sub>2</sub> + PH<sub>3</sub>. PH<sub>3</sub> = 1 mol.<br>3. 2NaH<sub>2</sub>PO<sub>2</sub> → Na<sub>2</sub>HPO<sub>4</sub> + PH<sub>3</sub>. 3 mol of NaH<sub>2</sub>PO<sub>2</sub> gives 1.5 mol of PH<sub>3</sub>.<br>4. Total PH<sub>3</sub> = 1 + 1 + 1.5 = 3.5 mol.<br>5. PH<sub>3</sub> + 6AgNO<sub>3</sub> + 3H<sub>2</sub>O → 6Ag + H<sub>3</sub>PO<sub>3</sub> + 6HNO<sub>3</sub>: P goes from −3 to +3. Ag = 3.5 × 6 = 21 mol.",
+  "traps": "Leaving out the PH<sub>3</sub> from heating the hypophosphite gives 12. Treating the AgNO<sub>3</sub> reaction like that of CuSO<sub>4</sub>, as phosphide formation (3 Ag per P), gives 10.5.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "480",
+    "pdf_page": 512,
+    "section": "Group 15 Passage 3, Q7-9",
+    "gives": "P4O6 → H3PO3 → PH3 + H3PO4 sequence",
+    "full": false,
+    "note": "Letters only; the equations are on pp. 473 and 310."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "472",
+    "pdf_page": 504,
+    "section": "10.44 Trioxides",
+    "gives": "P4 + 3O2 → P4O6 in a limited supply of air",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "473",
+    "pdf_page": 505,
+    "section": "10.44 Phosphorus trioxide",
+    "gives": "P4O6 + 6H2O → 4H3PO3",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "310",
+    "pdf_page": 342,
+    "section": "Heating effect on acids",
+    "gives": "4H3PO3 → 3H3PO4 + PH3; 2NaH2PO2 → Na2HPO4 + PH3",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "452",
+    "pdf_page": 484,
+    "section": "10.36 Phosphine",
+    "gives": "P4 + 3NaOH + 3H2O → 3NaH2PO2 + PH3",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "453",
+    "pdf_page": 485,
+    "section": "10.36 Reactions of PH3",
+    "gives": "PH3 with AgNO3 giving black Ag",
+    "full": false,
+    "note": "The printed second step shows 3Ag; it balances only with 6Ag, which is used."
+   }
+  ],
+  "tier": 5,
+  "benchmark": "2022-P1-Q5",
+  "confusion": [
+   "2022-P1-Q5-C1",
+   "2022-P1-Q5-C2"
+  ],
+  "concepts": [
+   "disproportionation of P4",
+   "disproportionation of H3PO3 and H2PO2−",
+   "PH3 as reductant with Ag+"
+  ],
+  "steps": 6
+ },
+ {
+  "no": 24,
+  "answer": "18",
+  "solution": "1. Hydrolysis: 6XeF<sub>4</sub> + 12H<sub>2</sub>O → 4Xe + 2XeO<sub>3</sub> + 24HF + 3O<sub>2</sub>. The Xe(IV) atoms gain 32 e<sup>−</sup> and lose 8 e<sup>−</sup> for 12 mol of XeF<sub>4</sub>; the other 24 e<sup>−</sup> come from O(−2), giving 6 mol of O<sub>2</sub>.<br>2. 12 mol of XeF<sub>4</sub> gives 8 mol of Xe, 4 mol of XeO<sub>3</sub> and 6 mol of O<sub>2</sub>.<br>3. XeO<sub>3</sub> + OH<sup>−</sup> → HXeO<sub>4</sub><sup>−</sup>, then 2HXeO<sub>4</sub><sup>−</sup> + 2OH<sup>−</sup> → XeO<sub>6</sub><sup>4−</sup> + Xe + O<sub>2</sub> + 2H<sub>2</sub>O. Here Xe(VI) to Xe(0) needs 6 e<sup>−</sup>: 2 from the other Xe(VI) and 4 from O(−2).<br>4. 4 mol of XeO<sub>3</sub> gives 2 mol of Xe and 2 mol of O<sub>2</sub>.<br>5. Total gas = 8 + 6 + 2 + 2 = 18 mol.",
+  "traps": "Writing the second step as a simple disproportionation (3 Xe(+8) for each Xe, no O<sub>2</sub>) gives 1 mol of Xe only and a total of 15. Leaving out the O<sub>2</sub> of the first step gives 12.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "546",
+    "pdf_page": 578,
+    "section": "10.72 Xenon hydrolysis, xenates and perxenates",
+    "gives": "3XeF4 + 6H2O → 2Xe + XeO3 + 12HF + 1.5O2; XeO3 + NaOH; 2HXeO4− + 2OH− → XeO6 4− + Xe + O2 + 2H2O",
+    "full": false,
+    "note": "The 12 mol amount is chosen."
+   }
+  ],
+  "tier": 5,
+  "benchmark": "2022-P2-Q4",
+  "confusion": [
+   "New confusion point: water, not only xenon, supplies electrons in xenon disproportionation"
+  ],
+  "concepts": [
+   "disproportionation of Xe(IV) and Xe(VI)",
+   "oxidation of O(−2)",
+   "electron balance"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 25,
+  "answer": "31",
+  "solution": "1. In FeCr<sub>2</sub>O<sub>4</sub>, Fe is +2 and Cr is +3. Each formula unit loses 1 + 2 × 3 = 7 e<sup>−</sup>.<br>2. 4FeCr<sub>2</sub>O<sub>4</sub> + 8Na<sub>2</sub>CO<sub>3</sub> + 7O<sub>2</sub> → 8Na<sub>2</sub>CrO<sub>4</sub> + 2Fe<sub>2</sub>O<sub>3</sub> + 8CO<sub>2</sub>, so x = 7.<br>3. 2CrO<sub>4</sub><sup>2−</sup> + 2H<sup>+</sup> → Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + H<sub>2</sub>O: not redox. 8 mol of chromate gives 4 mol of dichromate.<br>4. Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 6Fe<sup>2+</sup> + 14H<sup>+</sup> → 2Cr<sup>3+</sup> + 6Fe<sup>3+</sup> + 7H<sub>2</sub>O, so y = 4 × 6 = 24.<br>5. x + y = 31.",
+  "traps": "Leaving out the oxidation of Fe(II) gives x = 6 and a total of 30. Using 6 electrons for each chromate ion, instead of for each dichromate ion, gives y = 48 and a total of 55.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "569",
+    "pdf_page": 601,
+    "section": "11.13 Chromate and dichromate",
+    "gives": "4FeCr2O4 + 8Na2CO3 + 7O2 equation; acidification to dichromate",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "NCERT Chemistry Class XII, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "106",
+    "pdf_page": 18,
+    "section": "K2Cr2O7, oxidising reactions",
+    "gives": "Cr2O7 2− + 14H+ + 6Fe2+ (pp. 106-107)",
+    "full": false,
+    "note": "The 4 mol amount is chosen."
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2015-P2-Q28",
+  "confusion": [
+   "2025-P1-Q8-C1",
+   "2015-P2-Q28-C1"
+  ],
+  "concepts": [
+   "two metals oxidised together",
+   "non-redox chromate-dichromate step",
+   "electrons per Cr"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 26,
+  "answer": "42",
+  "solution": "1. Cr(OH)<sub>3</sub> + OH<sup>−</sup> → [Cr(OH)<sub>4</sub>]<sup>−</sup> (green solution).<br>2. 2[Cr(OH)<sub>4</sub>]<sup>−</sup> + 3H<sub>2</sub>O<sub>2</sub> + 2OH<sup>−</sup> → 2CrO<sub>4</sub><sup>2−</sup> + 8H<sub>2</sub>O: H<sub>2</sub>O<sub>2</sub> is the oxidant; 8 mol of Cr uses 12 mol.<br>3. CrO<sub>4</sub><sup>2−</sup> + 2H<sup>+</sup> + 2H<sub>2</sub>O<sub>2</sub> → CrO<sub>5</sub> + 3H<sub>2</sub>O: Cr stays +6 and the O–O groups go into CrO<sub>5</sub>, so this is not redox; 8 mol of Cr uses 16 mol. x = 28.<br>4. 4CrO<sub>5</sub> + 12H<sup>+</sup> → 4Cr<sup>3+</sup> + 7O<sub>2</sub> + 6H<sub>2</sub>O: 8 mol of CrO<sub>5</sub> gives y = 14.<br>5. x + y = 42.",
+  "traps": "Using one H<sub>2</sub>O<sub>2</sub> per Cr in making the blue compound gives x = 20 and a total of 34. Taking Cr as +10 in CrO<sub>5</sub> gives 10 electrons per Cr and the wrong amount of O<sub>2</sub>.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "581",
+    "pdf_page": 613,
+    "section": "d-block Passage 4, Q10-12",
+    "gives": "CrCl3 → green ppt → green solution → yellow → deep blue → gas and Cr3+",
+    "full": false,
+    "note": "The 8 mol amount is chosen."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "506",
+    "pdf_page": 538,
+    "section": "10.54 H2O2 as oxidising agent, items 9-10",
+    "gives": "[Cr(OH)4]− + H2O2; CrO4 2− + 2H+ + 2H2O2 → CrO5 + 3H2O",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "289",
+    "pdf_page": 321,
+    "section": "7.12 item 4",
+    "gives": "CrO4 2− with acidified H2O2 gives a blue solution (CrO5) that turns green on standing",
+    "full": false,
+    "note": "The page prints 1 H2O2 in the CrO5 equation (misprint); the balanced form with 2 H2O2 is on p. 506."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "290",
+    "pdf_page": 322,
+    "section": "7.12 item 4 (continued)",
+    "gives": "4CrO5 + 12H+ → 4Cr3+ + 7O2 + 6H2O; green solution",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2020-P2-Q4",
+  "confusion": [
+   "2020-P2-Q4-C1",
+   "2015-P1-Q36-C1"
+  ],
+  "concepts": [
+   "H2O2 as oxidant",
+   "peroxo transfer without redox",
+   "internal redox of CrO5"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 27,
+  "answer": "3.81",
+  "solution": "1. 2Cu<sup>2+</sup> + 4I<sup>−</sup> → 2CuI + I<sub>2</sub>; 2Fe<sup>3+</sup> + 2I<sup>−</sup> → 2Fe<sup>2+</sup> + I<sub>2</sub>; I<sub>2</sub> + 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 2I<sup>−</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup>. So <i>n</i>(S<sub>2</sub>O<sub>3</sub><sup>2−</sup>) = <i>n</i>(Cu<sup>2+</sup>) + <i>n</i>(Fe<sup>3+</sup>) = 3.0 mmol. Cd<sup>2+</sup> does not take part.<br>2. The solid is CuI (190.5 g mol<sup>−1</sup>): 0.381/190.5 = 2.0 mmol. So in 25.0 mL, Cu<sup>2+</sup> = 2.0 mmol and Fe<sup>3+</sup> = 1.0 mmol.<br>3. In 225 mL (9 times as much): Cu<sup>2+</sup> = 18 mmol, Fe<sup>3+</sup> = 9 mmol, Cd<sup>2+</sup> = 13.5 mmol.<br>4. In dilute HCl: Cu<sup>2+</sup> + H<sub>2</sub>S → CuS + 2H<sup>+</sup>, Cd<sup>2+</sup> + H<sub>2</sub>S → CdS + 2H<sup>+</sup> and 2Fe<sup>3+</sup> + H<sub>2</sub>S → 2Fe<sup>2+</sup> + S + 2H<sup>+</sup>. FeS does not form in acid.<br>5. Mass = 0.018 × 95.5 + 0.0135 × 144 + 0.0045 × 32 = 1.719 + 1.944 + 0.144 = 3.807 g, that is 3.81 g.",
+  "traps": "Overlooking the sulphur formed from Fe<sup>3+</sup> gives 3.66. Adding FeS for the iron as well gives 4.60. Working with the full 250 mL gives 4.23.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "580",
+    "pdf_page": 612,
+    "section": "d-block Passage 1, Q1-3",
+    "gives": "CuSO4, CdSO4 and FeCl3 with excess KI, then Na2S2O3",
+    "full": false,
+    "note": "All amounts are chosen."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "283",
+    "pdf_page": 315,
+    "section": "7.7 Tests for iodide",
+    "gives": "Cu2+ and Fe3+ with iodide; iodine with thiosulphate",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "299",
+    "pdf_page": 331,
+    "section": "7.16 item 4, H2S",
+    "gives": "Group II sulphides with dil. HCl + H2S; Fe3+ + H2S gives white S",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "300",
+    "pdf_page": 332,
+    "section": "7.16 item 4",
+    "gives": "Fe2+ + H2S in dil. HCl: no precipitate",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 5,
+  "benchmark": "2022-P1-Q4",
+  "confusion": [
+   "2022-P1-Q4-C2",
+   "2015-P2-Q33-C1",
+   "2022-P1-Q4-C1"
+  ],
+  "concepts": [
+   "iodometry of a mixture",
+   "gravimetric CuI",
+   "selective H2S precipitation",
+   "Fe3+ oxidises H2S"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 28,
+  "answer": "1.68",
+  "solution": "1. Oxalic acid taken = 5.00 mmol.<br>2. 2MnO<sub>4</sub><sup>−</sup> + 5C<sub>2</sub>O<sub>4</sub><sup>2−</sup> + 16H<sup>+</sup> → 2Mn<sup>2+</sup> + 10CO<sub>2</sub> + 8H<sub>2</sub>O: in 20.0 mL, oxalic acid left = 0.16 × 5/2 = 0.40 mmol; in 100 mL, 2.00 mmol.<br>3. Oxalic acid used by the ore = 3.00 mmol. MnO<sub>2</sub> + C<sub>2</sub>O<sub>4</sub><sup>2−</sup> + 4H<sup>+</sup> → Mn<sup>2+</sup> + 2CO<sub>2</sub> + 2H<sub>2</sub>O, so MnO<sub>2</sub> = 3.00 mmol in 0.400 g.<br>4. In 10.0 g, MnO<sub>2</sub> = 3.00 × 25 = 75.0 mmol.<br>5. MnO<sub>2</sub> + 4HCl → MnCl<sub>2</sub> + Cl<sub>2</sub> + 2H<sub>2</sub>O: Cl<sub>2</sub> = 0.0750 mol = 1.68 L.",
+  "traps": "Not scaling the 20.0 mL portion to 100 mL leaves 0.40 mmol as the excess and gives 2.58. Taking MnO<sub>4</sub><sup>−</sup> : oxalic acid as 1 : 1 gives 0.80 mmol of excess and 2.35.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "277",
+    "pdf_page": 309,
+    "section": "7.6 Tests for oxalate",
+    "gives": "C2O4 2− + MnO2 + H+ → Mn2+ + CO2 + H2O in dil. H2SO4 (balanced by the writer)",
+    "full": false,
+    "note": "The equation is printed without coefficients and is balanced by the writer. Sample mass, volumes and concentrations are chosen."
+   },
+   {
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 6",
+    "edition": "year not printed in the supplied file",
+    "printed_page": "41",
+    "pdf_page": 2,
+    "section": "Experiment 6.1",
+    "gives": "MnO4− + C2O4 2− equation",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "515",
+    "pdf_page": 547,
+    "section": "10.56 Preparation of chlorine",
+    "gives": "4HCl + MnO2 → MnCl2 + 2H2O + Cl2",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "K.L. Kapoor, A Textbook of Physical Chemistry, Vol. 1",
+    "edition": "4th ed. 2011",
+    "printed_page": "502",
+    "pdf_page": 516,
+    "section": "Table of constants",
+    "gives": "molar volume of an ideal gas at 0 °C and 1 atm, 22.4 L/mol",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2018-P2-Q9",
+  "confusion": [
+   "2021-P2-Q11-C1",
+   "2023-P1-Q4-C2"
+  ],
+  "concepts": [
+   "redox back titration",
+   "aliquot scaling",
+   "MnO2 with two reductants"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 29,
+  "answer": "1.01",
+  "solution": "1. 2KO<sub>2</sub> + 2H<sub>2</sub>O → 2KOH + H<sub>2</sub>O<sub>2</sub> + O<sub>2</sub>; Na<sub>2</sub>O<sub>2</sub> + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub>O<sub>2</sub> (no O<sub>2</sub>). O<sub>2</sub> = 0.448/22.4 = 0.020 mol, so KO<sub>2</sub> = 0.040 mol, which also gives 0.020 mol of H<sub>2</sub>O<sub>2</sub>.<br>2. 2MnO<sub>4</sub><sup>−</sup> + 5H<sub>2</sub>O<sub>2</sub> + 6H<sup>+</sup> → 2Mn<sup>2+</sup> + 5O<sub>2</sub> + 8H<sub>2</sub>O: total H<sub>2</sub>O<sub>2</sub> = 0.020 × 5/2 = 0.050 mol.<br>3. H<sub>2</sub>O<sub>2</sub> from Na<sub>2</sub>O<sub>2</sub> = 0.050 − 0.020 = 0.030 mol, so Na<sub>2</sub>O<sub>2</sub> = 0.030 mol.<br>4. 4KO<sub>2</sub> + 2CO<sub>2</sub> → 2K<sub>2</sub>CO<sub>3</sub> + 3O<sub>2</sub> gives 0.030 mol; 2Na<sub>2</sub>O<sub>2</sub> + 2CO<sub>2</sub> → 2Na<sub>2</sub>CO<sub>3</sub> + O<sub>2</sub> gives 0.015 mol.<br>5. O<sub>2</sub> = 0.045 mol = 1.008 L, that is 1.01 L.",
+  "traps": "Assigning all the H<sub>2</sub>O<sub>2</sub> to Na<sub>2</sub>O<sub>2</sub> (forgetting that KO<sub>2</sub> also gives H<sub>2</sub>O<sub>2</sub>) makes Na<sub>2</sub>O<sub>2</sub> = 0.050 mol and the answer 1.23.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "352",
+    "pdf_page": 384,
+    "section": "9.6 Peroxides",
+    "gives": "Na2O2 + 2H2O → 2NaOH + H2O2",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "353",
+    "pdf_page": 385,
+    "section": "9.6 Superoxides",
+    "gives": "superoxides give both H2O2 and O2 with water; 4KO2 + 2CO2 → 2K2CO3 + 3O2; Na2O2 + CO2",
+    "full": false,
+    "note": "The printed KO2 + H2O and Na2O2 + CO2 equations have wrong coefficients; the balanced forms are used (Na2O2 + CO2 is balanced on p. 505). Amounts are chosen."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "505",
+    "pdf_page": 537,
+    "section": "10.54 Hydrogen peroxide",
+    "gives": "2Na2O2 + 2CO2 → 2Na2CO3 + O2; Na2O2 with water gives H2O2",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "506",
+    "pdf_page": 538,
+    "section": "10.54 H2O2 as reducing agent",
+    "gives": "2KMnO4 + 5H2O2 + 3H2SO4",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "K.L. Kapoor, A Textbook of Physical Chemistry, Vol. 1",
+    "edition": "4th ed. 2011",
+    "printed_page": "502",
+    "pdf_page": 516,
+    "section": "Table of constants",
+    "gives": "molar volume of an ideal gas at 0 °C and 1 atm, 22.4 L/mol",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 5,
+  "benchmark": "2015-P1-Q36",
+  "confusion": [
+   "2015-P1-Q36-C2",
+   "2020-P1-Q2-C1"
+  ],
+  "concepts": [
+   "superoxide against peroxide with water",
+   "permanganate titration of H2O2",
+   "O2 from CO2 absorption"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 30,
+  "answer": "25.42",
+  "solution": "1. SnCl<sub>2</sub> = 19.0/190 = 0.100 mol.<br>2. SnCl<sub>2</sub> + 2HgCl<sub>2</sub> → SnCl<sub>4</sub> + Hg<sub>2</sub>Cl<sub>2</sub>: 0.120 mol of HgCl<sub>2</sub> uses 0.060 mol of SnCl<sub>2</sub> and gives 0.060 mol of Hg<sub>2</sub>Cl<sub>2</sub>.<br>3. SnCl<sub>2</sub> left = 0.040 mol: SnCl<sub>2</sub> + Hg<sub>2</sub>Cl<sub>2</sub> → SnCl<sub>4</sub> + 2Hg. This uses 0.040 mol of Hg<sub>2</sub>Cl<sub>2</sub> and gives 0.080 mol of Hg.<br>4. Hg<sub>2</sub>Cl<sub>2</sub> left = 0.020 mol. Tin stays in solution as Sn(IV).<br>5. Mass = 0.080 × 200 + 0.020 × 471 = 16.00 + 9.42 = 25.42 g.",
+  "traps": "Stopping at the first step (all Hg<sub>2</sub>Cl<sub>2</sub>) gives 28.26. Assuming that everything is reduced to Hg gives 24.00.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "426",
+    "pdf_page": 458,
+    "section": "10.25 Reducing action of Sn(II), item d",
+    "gives": "SnCl2 + 2HgCl2 → SnCl4 + Hg2Cl2; SnCl2 + Hg2Cl2 → SnCl4 + 2Hg",
+    "full": false,
+    "note": "The amounts are chosen; Hg2Cl2 and Hg are taken as completely insoluble."
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2021-P2-Q9",
+  "confusion": [
+   "2021-P2-Q9-C2",
+   "2019-P1-Q5-C1"
+  ],
+  "concepts": [
+   "two-step reduction of Hg(II)",
+   "limiting reagent",
+   "mixed precipitate"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 31,
+  "answer": "11.04",
+  "solution": "1. H<sub>2</sub>O<sub>2</sub> + 2I<sup>−</sup> + 2H<sup>+</sup> → I<sub>2</sub> + 2H<sub>2</sub>O and I<sub>2</sub> + 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 2I<sup>−</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup>: H<sub>2</sub>O<sub>2</sub> in 25.0 mL = 0.80/2 = 0.40 mmol.<br>2. In 250 mL, and so in 5.0 mL of the stored solution, H<sub>2</sub>O<sub>2</sub> = 4.0 mmol. Molarity = 4.0/5.0 = 0.80 M.<br>3. 2H<sub>2</sub>O<sub>2</sub> → 2H<sub>2</sub>O + O<sub>2</sub>: volume strength = 0.80 × 22.4/2 = 8.96.<br>4. O<sub>2</sub> lost per litre = 20.0 − 8.96 = 11.04 L.",
+  "traps": "Using 1 mol of O<sub>2</sub> per mole of H<sub>2</sub>O<sub>2</sub>, as in its reaction with KMnO<sub>4</sub>, gives a strength of 17.92 and a loss of 2.08 L. Taking 1 mol of thiosulphate per mole of H<sub>2</sub>O<sub>2</sub> (instead of 2) also doubles the strength and gives 2.08.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "505",
+    "pdf_page": 537,
+    "section": "10.54 Hydrogen peroxide",
+    "gives": "2H2O2 → 2H2O + O2; 2KI + H2O2 → 2KOH + I2",
+    "full": false,
+    "note": "The definition of volume strength is standard and not printed in the supplied books; it is given in the stem. The acidic form of the iodide equation is the sum of half-reactions in NCERT XI Table 7.1. All amounts are chosen."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "498",
+    "pdf_page": 530,
+    "section": "10.52 Thiosulphates",
+    "gives": "2Na2S2O3 + I2 → Na2S4O6 + 2NaI",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "K.L. Kapoor, A Textbook of Physical Chemistry, Vol. 1",
+    "edition": "4th ed. 2011",
+    "printed_page": "502",
+    "pdf_page": 516,
+    "section": "Table of constants",
+    "gives": "molar volume of an ideal gas at 0 °C and 1 atm, 22.4 L/mol",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2018-P2-Q9",
+  "confusion": [
+   "2021-P2-Q11-C1",
+   "New confusion point: 2 mol of H2O2 gives 1 mol of O2 on decomposition"
+  ],
+  "concepts": [
+   "volume strength",
+   "iodometry of H2O2",
+   "dilution and aliquot",
+   "decomposition during storage"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 32,
+  "answer": "1.57",
+  "solution": "1. C is +3 in oxalate. With 2 CO<sub>2</sub> : 3 CO, the balanced equation is 7Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> → 7Na<sub>2</sub>CO<sub>3</sub> + 2CO<sub>2</sub> + 3CO + 2C. Check: C(+3) to C(+4), 9 atoms, 9 e<sup>−</sup> lost; to C(+2), 3 atoms, 3 e<sup>−</sup>; to C(0), 2 atoms, 6 e<sup>−</sup> gained.<br>2. Carbon = 0.24/12 = 0.020 mol, so gas from Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> = 0.020 × 5/2 = 0.050 mol.<br>3. FeO + 2H<sup>+</sup> → Fe<sup>2+</sup> + H<sub>2</sub>O; MnO<sub>4</sub><sup>−</sup> + 5Fe<sup>2+</sup> + 8H<sup>+</sup> → Mn<sup>2+</sup> + 5Fe<sup>3+</sup> + 4H<sub>2</sub>O: Fe<sup>2+</sup> = 5 × 2.0 = 10 mmol = 0.010 mol.<br>4. FeC<sub>2</sub>O<sub>4</sub> → FeO + CO + CO<sub>2</sub>: gas = 0.020 mol.<br>5. Total gas = 0.070 mol = 0.070 × 22.4 = 1.568 L, that is 1.57 L.",
+  "traps": "Assuming that sodium oxalate gives only CO besides the carbonate leaves the carbon unexplained. Using 3 electrons per iron, as for FeC<sub>2</sub>O<sub>4</sub> itself, although the oxalate has already gone, gives 0.0033 mol of iron and 1.27 L.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "310",
+    "pdf_page": 342,
+    "section": "Heating effect on oxalate salts (item 12)",
+    "gives": "7Na2C2O4 → 7Na2CO3 + 2CO2 + 3CO + 2C; FeC2O4 → FeO + CO + CO2",
+    "full": false,
+    "note": "Amounts are chosen. The dissolving of FeO and Na2CO3 in dilute H2SO4 is standard and not printed on the cited pages."
+   },
+   {
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 6",
+    "edition": "year not printed in the supplied file",
+    "printed_page": "45",
+    "pdf_page": 6,
+    "section": "Experiment 6.2",
+    "gives": "MnO4− + 5Fe2+ + 8H+",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "K.L. Kapoor, A Textbook of Physical Chemistry, Vol. 1",
+    "edition": "4th ed. 2011",
+    "printed_page": "502",
+    "pdf_page": 516,
+    "section": "Table of constants",
+    "gives": "molar volume of an ideal gas at 0 °C and 1 atm, 22.4 L/mol",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2015-P2-Q28",
+  "confusion": [
+   "2015-P2-Q28-C1",
+   "2023-P2-Q10-C1"
+  ],
+  "concepts": [
+   "carbon in three product states",
+   "balancing with a given ratio",
+   "permanganate titration of Fe2+"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 33,
+  "answer": "A",
+  "solution": "1. MnO<sub>4</sub><sup>−</sup> + 5Fe<sup>2+</sup> + 8H<sup>+</sup> → Mn<sup>2+</sup> + 5Fe<sup>3+</sup> + 4H<sub>2</sub>O: 8 H<sup>+</sup> used, 4 H<sub>2</sub>O formed. P → 3.<br>2. 2MnO<sub>4</sub><sup>−</sup> + 5SO<sub>2</sub> + 2H<sub>2</sub>O → 2Mn<sup>2+</sup> + 5SO<sub>4</sub><sup>2−</sup> + 4H<sup>+</sup>: per MnO<sub>4</sub><sup>−</sup>, 2 H<sup>+</sup> formed and 1 H<sub>2</sub>O used. Q → 2.<br>3. 2MnO<sub>4</sub><sup>−</sup> + 5NO<sub>2</sub><sup>−</sup> + 6H<sup>+</sup> → 2Mn<sup>2+</sup> + 5NO<sub>3</sub><sup>−</sup> + 3H<sub>2</sub>O: 3 H<sup>+</sup> used, 1.5 H<sub>2</sub>O formed. R → 1.<br>4. 2MnO<sub>4</sub><sup>−</sup> + 5H<sub>2</sub>S + 6H<sup>+</sup> → 2Mn<sup>2+</sup> + 5S + 8H<sub>2</sub>O: 3 H<sup>+</sup> used, 4 H<sub>2</sub>O formed. S → 4.",
+  "traps": "The half-reaction MnO<sub>4</sub><sup>−</sup> + 8H<sup>+</sup> + 5e<sup>−</sup> → Mn<sup>2+</sup> + 4H<sub>2</sub>O suggests 8 H<sup>+</sup> and 4 H<sub>2</sub>O for every reductant. SO<sub>2</sub>, NO<sub>2</sub><sup>−</sup> and H<sub>2</sub>S release H<sup>+</sup> when oxidised, and SO<sub>2</sub> and NO<sub>2</sub><sup>−</sup> also take up water. Taking H<sup>+</sup> as used up in the SO<sub>2</sub> reaction too leads to option B; interchanging NO<sub>2</sub><sup>−</sup> and H<sub>2</sub>S gives option C.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "266",
+    "pdf_page": 298,
+    "section": "7.2 item 3, SO2",
+    "gives": "MnO4− + SO2 (skeleton)",
+    "full": false,
+    "note": "Balanced by the writer; only the skeleton is printed."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "276",
+    "pdf_page": 308,
+    "section": "7.5 item 7, nitrite",
+    "gives": "NO2− + MnO4− + H+ → NO3− + Mn2+ + H2O (skeleton)",
+    "full": false,
+    "note": "Skeleton only; balanced on NCERT XII p. 108."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "290",
+    "pdf_page": 322,
+    "section": "7.13 item 2",
+    "gives": "MnO4− + H2S → Mn2+ + S (skeleton)",
+    "full": false,
+    "note": "Skeleton only; balanced by the writer (NCERT XII p. 108 has the S2− form)."
+   },
+   {
+    "book": "NCERT Chemistry Class XII, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "108",
+    "pdf_page": 20,
+    "section": "KMnO4 in acid solutions",
+    "gives": "balanced equation with NO2−; H2S gives S; sulphite gives sulphate. The Fe2+ equation is on p. 107",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2015-P2-Q28",
+  "confusion": [
+   "2023-P2-Q8-C1",
+   "2023-P2-Q8-C2",
+   "2015-P2-Q28-C2"
+  ],
+  "concepts": [
+   "ion-electron balancing",
+   "net H+ and H2O",
+   "product of each reductant"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 34,
+  "answer": "B",
+  "solution": "1. 2[Fe(CN)<sub>6</sub>]<sup>4−</sup> + H<sub>2</sub>O<sub>2</sub> + 2H<sup>+</sup> → 2[Fe(CN)<sub>6</sub>]<sup>3−</sup> + 2H<sub>2</sub>O: oxidant, 0.5 mol. P → 3.<br>2. 2[Fe(CN)<sub>6</sub>]<sup>3−</sup> + 2OH<sup>−</sup> + H<sub>2</sub>O<sub>2</sub> → 2[Fe(CN)<sub>6</sub>]<sup>4−</sup> + 2H<sub>2</sub>O + O<sub>2</sub>: reductant, 0.5 mol. Q → 1.<br>3. 2KMnO<sub>4</sub> + 3H<sub>2</sub>O<sub>2</sub> → 2MnO<sub>2</sub> + 2KOH + 2H<sub>2</sub>O + 3O<sub>2</sub>: Mn(+7) to Mn(+4); reductant, 1.5 mol. R → 5.<br>4. PbS + 4H<sub>2</sub>O<sub>2</sub> → PbSO<sub>4</sub> + 4H<sub>2</sub>O: S(−2) to S(+6), 8 e<sup>−</sup>; oxidant, 4 mol. S → 2.",
+  "traps": "Using the acid-medium change (Mn(+7) to Mn(+2)) for KMnO<sub>4</sub> gives 2.5 mol (List-II item 4). Taking H<sub>2</sub>O<sub>2</sub> as an oxidant in both cyanido systems interchanges or loses the matches for P and Q.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "506",
+    "pdf_page": 538,
+    "section": "10.54 H2O2 as oxidising and as reducing agent",
+    "gives": "K4[Fe(CN)6] in acid (oxidising item 8, misprint H2O for H2O2 corrected); 2KMnO4 + 3H2O2 → 2KOH + 2MnO2 (reducing item 7); 2[Fe(CN)6]3− + 2OH− + H2O2 (reducing item 8)",
+    "full": false,
+    "note": "Oxidising item 8 prints H2O in place of H2O2 (misprint); the balanced ionic form is used."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "505",
+    "pdf_page": 537,
+    "section": "10.54 H2O2 as oxidising agent",
+    "gives": "PbS + 4H2O2 → PbSO4 + 4H2O",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 3,
+  "benchmark": "2022-P1-Q16",
+  "confusion": [
+   "2015-P1-Q36-C1",
+   "2016-P1-Q34-C1"
+  ],
+  "concepts": [
+   "role of H2O2 and medium",
+   "permanganate in neutral medium",
+   "eight-electron oxidation of sulphide"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 35,
+  "answer": "D",
+  "solution": "1. 3H<sub>2</sub>SO<sub>3</sub> → 2H<sub>2</sub>SO<sub>4</sub> + S + H<sub>2</sub>O: S(+4) to +6 (2 atoms) and 0 (1 atom). Fraction 2/3; 4 e<sup>−</sup> for 3 acid molecules. P → 4.<br>2. 3HNO<sub>2</sub> → HNO<sub>3</sub> + 2NO + H<sub>2</sub>O: N(+3) to +5 (1 atom) and +2 (2 atoms). Fraction 1/3; 2 e<sup>−</sup> for 3 molecules. Q → 3.<br>3. 4H<sub>3</sub>PO<sub>3</sub> → 3H<sub>3</sub>PO<sub>4</sub> + PH<sub>3</sub>: P(+3) to +5 (3 atoms) and −3 (1 atom). Fraction 3/4; 6 e<sup>−</sup> for 4 molecules. R → 1.<br>4. 2H<sub>3</sub>PO<sub>2</sub> → H<sub>3</sub>PO<sub>4</sub> + PH<sub>3</sub>: P(+1) to +5 (1 atom) and −3 (1 atom). Fraction 1/2; 4 e<sup>−</sup> for 2 molecules. S → 2.",
+  "traps": "Reporting the fraction reduced instead of the fraction oxidised interchanges P and Q (option A). Counting only 2 e<sup>−</sup> for P(+1) to P(+5) gives option B. Interchanging the two phosphorus acids gives option C.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "310",
+    "pdf_page": 342,
+    "section": "Heating effect on acids (item 10)",
+    "gives": "disproportionation of H2SO3, HNO2, H3PO3 and H3PO2",
+    "full": false,
+    "note": "Fractions and electron counts are calculated from the printed equations."
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2024-P1-Q2",
+  "confusion": [
+   "2024-P1-Q2-C1",
+   "2024-P1-Q2-C2"
+  ],
+  "concepts": [
+   "products of disproportionation",
+   "fraction oxidised",
+   "electrons per mole"
+  ],
+  "steps": 4
+ },
+ {
+  "no": 36,
+  "answer": "A",
+  "solution": "1. MnO<sub>4</sub><sup>−</sup> + 5Fe<sup>2+</sup> + 8H<sup>+</sup> → Mn<sup>2+</sup> + 5Fe<sup>3+</sup> + 4H<sub>2</sub>O. The first titre measures Fe<sup>2+</sup>.<br>2. 2Fe<sup>3+</sup> + H<sub>2</sub>S → 2Fe<sup>2+</sup> + S + 2H<sup>+</sup>. After this, all the iron is Fe<sup>2+</sup>, so the second titre measures total iron.<br>3. Fe<sup>2+</sup> : total Fe = 20.5 : 23.5, so Fe<sup>3+</sup> : total Fe = 3.0 : 23.5.<br>4. Average charge on Fe = 2 + 3.0/23.5 = 2.1277.<br>5. Charge balance: 2.1277x = 2, so x = 0.94.",
+  "traps": "Taking the fraction of Fe<sup>2+</sup> itself as x gives 20.5/23.5 = 0.87. Comparing Fe<sup>3+</sup> with Fe<sup>2+</sup> instead of with total iron gives 2/(2 + 3.0/20.5) = 0.93. Dividing 2 by the total iron in mmol, 2/2.35, gives 0.85.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "568",
+    "pdf_page": 600,
+    "section": "11.11 Nonstoichiometry",
+    "gives": "iron(II) oxide of composition Fe0.94O",
+    "full": false,
+    "note": "Titres are calculated from this formula and chosen amounts. Dissolving the oxide in acid is standard and not printed there."
+   },
+   {
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 6",
+    "edition": "year not printed in the supplied file",
+    "printed_page": "45",
+    "pdf_page": 6,
+    "section": "Experiment 6.2",
+    "gives": "MnO4− + 5Fe2+ + 8H+; titration not heated",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "299",
+    "pdf_page": 331,
+    "section": "7.16 item 4a",
+    "gives": "2Fe3+ + H2S → 2Fe2+ + S + 2H+ in dilute acid",
+    "full": false,
+    "note": "Removal of excess H2S by boiling is standard lab practice, not on the page."
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2023-P2-Q10",
+  "confusion": [
+   "2024-P2-Q2-C1",
+   "2021-P2-Q11-C2"
+  ],
+  "concepts": [
+   "charge balance in a non-stoichiometric oxide",
+   "two-titre analysis",
+   "reduction of Fe3+ by H2S"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 37,
+  "answer": "C",
+  "solution": "1. In 25.0 mL: Fe<sup>2+</sup> = 5 × 20.5 × 0.020 = 2.05 mmol and total iron = 5 × 23.5 × 0.020 = 2.35 mmol, so Fe<sup>3+</sup> = 0.30 mmol.<br>2. In 200 mL (8 times as much): Fe<sup>3+</sup> = 2.40 mmol and total iron = 18.8 mmol.<br>3. 2Fe<sup>3+</sup> + H<sub>2</sub>S → 2Fe<sup>2+</sup> + S + 2H<sup>+</sup>: S = 1.20 mmol = 1.20 × 32 = 38.4 mg. All the iron is now Fe<sup>2+</sup>, 18.8 mmol.<br>4. Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 6Fe<sup>2+</sup> + 14H<sup>+</sup> → 2Cr<sup>3+</sup> + 6Fe<sup>3+</sup> + 7H<sub>2</sub>O: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> = 18.8/6 = 3.133 mmol.<br>5. Volume = 3.133/0.020 = 156.7 mL.",
+  "traps": "Forgetting that the Fe<sup>3+</sup> reduced by H<sub>2</sub>S is also titrated gives 136.7 mL (option A). Taking 1 mol of S per mole of Fe<sup>3+</sup> gives 76.8 mg (option B). Using 5 Fe<sup>2+</sup> per dichromate, as for permanganate, gives 188.0 mL (option D).",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "299",
+    "pdf_page": 331,
+    "section": "7.16 item 4a",
+    "gives": "2Fe3+ + H2S → 2Fe2+ + S + 2H+ in dilute acid",
+    "full": false,
+    "note": "Removal of excess H2S by boiling is standard lab practice, not on the page."
+   },
+   {
+    "book": "NCERT Chemistry Class XII, Unit 4",
+    "edition": "Reprint 2026-27",
+    "printed_page": "106",
+    "pdf_page": 18,
+    "section": "K2Cr2O7, oxidising reactions",
+    "gives": "Cr2O7 2− + 14H+ + 6Fe2+ (pp. 106-107)",
+    "full": false,
+    "note": "Volumes, concentrations and titres are chosen."
+   },
+   {
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 6",
+    "edition": "year not printed in the supplied file",
+    "printed_page": "45",
+    "pdf_page": 6,
+    "section": "Experiment 6.2",
+    "gives": "MnO4− + 5Fe2+ + 8H+",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "568",
+    "pdf_page": 600,
+    "section": "11.11 Nonstoichiometry",
+    "gives": "the oxide Fe0.94O",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2022-P1-Q4",
+  "confusion": [
+   "2015-P2-Q33-C1",
+   "2021-P2-Q11-C1",
+   "2021-P2-Q11-C2"
+  ],
+  "concepts": [
+   "oxidation of H2S by Fe3+",
+   "which iron is titrated",
+   "aliquot scaling",
+   "different n-factors of permanganate and dichromate"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 38,
+  "answer": "B",
+  "solution": "1. Ca(OCl)Cl + 2KI + 2CH<sub>3</sub>COOH → CaCl<sub>2</sub> + 2CH<sub>3</sub>COOK + H<sub>2</sub>O + I<sub>2</sub> and I<sub>2</sub> + 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 2I<sup>−</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup>.<br>2. S<sub>2</sub>O<sub>3</sub><sup>2−</sup> = 5.00 mmol, so Ca(OCl)Cl in 25.0 mL = 2.50 mmol and in 500 mL = 0.0500 mol.<br>3. Ca(OCl)Cl + 2HCl → CaCl<sub>2</sub> + H<sub>2</sub>O + Cl<sub>2</sub>: Cl<sub>2</sub> = 0.0500 mol = 3.55 g.<br>4. Mass of the solid = 12.70 − mass of O<sub>2</sub> = 12.70 − 0.010 × 32 = 12.38 g.<br>5. Available chlorine = 3.55 × 100/12.38 = 28.7%.",
+  "traps": "Taking 1 mol of thiosulphate per mole of I<sub>2</sub> doubles the result to 57.4%. Dividing by the original 12.70 g gives 28.0%. The fresh powder has 71 × 100/127 = 55.9%.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "530",
+    "pdf_page": 562,
+    "section": "10.62 Bleaching powder, items 6-7 and acids",
+    "gives": "Ca(OCl)Cl + 2KI + 2CH3COOH; Ca(OCl)Cl + 2HCl → CaCl2 + H2O + Cl2",
+    "full": false,
+    "note": "The definition of available chlorine is standard and not printed in the supplied books; it is given in the question. That chlorate does not react is stated in the passage, not printed. Amounts are chosen."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "529",
+    "pdf_page": 561,
+    "section": "10.62 Bleaching powder",
+    "gives": "storage reactions of Ca(OCl)Cl",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "499",
+    "pdf_page": 531,
+    "section": "10.52 Thiosulphates",
+    "gives": "2Na2S2O3 + I2 → Na2S4O6 + 2NaI",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "K.L. Kapoor, A Textbook of Physical Chemistry, Vol. 1",
+    "edition": "4th ed. 2011",
+    "printed_page": "502",
+    "pdf_page": 516,
+    "section": "Table of constants",
+    "gives": "molar volume of an ideal gas at 0 °C and 1 atm, 22.4 L/mol",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2022-P1-Q4",
+  "confusion": [
+   "2022-P1-Q4-C2",
+   "2021-P2-Q11-C1"
+  ],
+  "concepts": [
+   "available chlorine",
+   "iodometry",
+   "aliquot scaling",
+   "loss of mass as O2"
+  ],
+  "steps": 5
+ },
+ {
+  "no": 39,
+  "answer": "D",
+  "solution": "1. Ca(OCl)Cl taken = 12.70/127 = 0.100 mol. Left unchanged = 0.0500 mol (from the titration). So 0.0500 mol has changed.<br>2. 2Ca(OCl)Cl → 2CaCl<sub>2</sub> + O<sub>2</sub>: O<sub>2</sub> = 0.224/22.4 = 0.010 mol, so 0.020 mol changed in this way.<br>3. The other 0.030 mol changed as 6Ca(OCl)Cl → Ca(ClO<sub>3</sub>)<sub>2</sub> + 5CaCl<sub>2</sub>.<br>4. Ca(ClO<sub>3</sub>)<sub>2</sub> = 0.030/6 = 0.0050 mol; mass = 0.0050 × 207 = 1.04 g.",
+  "traps": "Overlooking the part that lost O<sub>2</sub> gives 0.0500/6 mol, that is 1.73 g. Taking 2 mol of Ca(OCl)Cl per mole of Ca(ClO<sub>3</sub>)<sub>2</sub> (counting only the Cl atoms that end in chlorate) gives 3.11 g. A 1 : 1 ratio gives 6.21 g.",
+  "sources": [
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "529",
+    "pdf_page": 561,
+    "section": "10.62 Bleaching powder",
+    "gives": "6Ca(OCl)Cl → Ca(ClO3)2 + 5CaCl2; 2Ca(OCl)Cl → 2CaCl2 + O2 (CoCl2 catalyst in the book)",
+    "full": false,
+    "note": "Amounts are chosen. The book gives the O2 reaction with CoCl2 as catalyst; the passage states it as a slow change on storage."
+   },
+   {
+    "book": "J.D. Lee, Concise Inorganic Chemistry for JEE (Main & Advanced), adapted by Sudarsan Guha",
+    "edition": "4th ed. 2017, reprint 2020 (Wiley India)",
+    "printed_page": "530",
+    "pdf_page": 562,
+    "section": "10.62 Bleaching powder",
+    "gives": "reaction with KI and acetic acid",
+    "full": true,
+    "note": ""
+   },
+   {
+    "book": "K.L. Kapoor, A Textbook of Physical Chemistry, Vol. 1",
+    "edition": "4th ed. 2011",
+    "printed_page": "502",
+    "pdf_page": 516,
+    "section": "Table of constants",
+    "gives": "molar volume of an ideal gas at 0 °C and 1 atm, 22.4 L/mol",
+    "full": true,
+    "note": ""
+   }
+  ],
+  "tier": 4,
+  "benchmark": "2020-P1-Q11",
+  "confusion": [
+   "2020-P1-Q11-C2",
+   "2020-P1-Q16-C1"
+  ],
+  "concepts": [
+   "two parallel decompositions",
+   "disproportionation of hypochlorite",
+   "mole balance"
+  ],
+  "steps": 4
+ }
+]

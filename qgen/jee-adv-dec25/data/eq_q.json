@@ -1,0 +1,1264 @@
+[
+ {
+  "qno": 1,
+  "id": "A01",
+  "topic": 1,
+  "format": "INT",
+  "group": null,
+  "stem": "At 1362 K the equilibrium constants (<i>p</i>° = 1 bar) are<br>H<sub>2</sub>(g) + ½S<sub>2</sub>(g) ⇌ H<sub>2</sub>S(g); <i>K</i><sub>1</sub> = 0.80<br>3H<sub>2</sub>(g) + SO<sub>2</sub>(g) ⇌ H<sub>2</sub>S(g) + 2H<sub>2</sub>O(g); <i>K</i><sub>2</sub> = 1.8 × 10<sup>4</sup><br>H<sub>2</sub>, H<sub>2</sub>O, SO<sub>2</sub>, S<sub>2</sub> and H<sub>2</sub>S are present together at equilibrium in a closed vessel at 1362 K. The partial pressures of SO<sub>2</sub> and S<sub>2</sub> are 0.20 bar and 0.0025 bar, respectively. The ratio <i>p</i>(H<sub>2</sub>O)/<i>p</i>(H<sub>2</sub>) in the vessel is ___.",
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Law of mass action and combining equilibrium constants"
+ },
+ {
+  "qno": 2,
+  "id": "A02",
+  "topic": 1,
+  "format": "NUM",
+  "group": null,
+  "stem": "At 723 K, 0.10 mol H<sub>2</sub> and 0.20 mol CO<sub>2</sub> are placed in an evacuated flask and the equilibrium<br>H<sub>2</sub>(g) + CO<sub>2</sub>(g) ⇌ H<sub>2</sub>O(g) + CO(g)<br>is established at a total pressure of 50.66 kPa; the gas mixture then contains 10 mole % H<sub>2</sub>O. An excess of CoO(s) mixed with some Co(s) is now added at the same temperature, and two more equilibria are set up:<br>CoO(s) + H<sub>2</sub>(g) ⇌ Co(s) + H<sub>2</sub>O(g)<br>CoO(s) + CO(g) ⇌ Co(s) + CO<sub>2</sub>(g)<br>The final gas mixture contains 30 mole % H<sub>2</sub>O. The amount of Co(s) formed after the addition of the solids is <i>x</i> × 10<sup>−2</sup> mol. The value of <i>x</i> is ___.",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to two decimal places.",
+  "topic_name": "Law of mass action and combining equilibrium constants"
+ },
+ {
+  "qno": 3,
+  "id": "A03",
+  "topic": 1,
+  "format": "MATCH",
+  "group": null,
+  "stem": "Each reaction in List-I is at equilibrium in a cylinder at constant temperature, with every solid or liquid shown also present. The change stated is then made suddenly. Match each case with the ratio <i>Q</i>/<i>K</i> (partial pressures in both) just after the change, before any reaction occurs. All gases are ideal; the volume of condensed phases is negligible; an entry of List-II may be used more than once.",
+  "options": {
+   "A": "P→4, Q→2, R→3, S→1",
+   "B": "P→1, Q→3, R→3, S→1",
+   "C": "P→4, Q→2, R→4, S→1",
+   "D": "P→4, Q→2, R→3, S→5"
+  },
+  "lists": {
+   "titles": [
+    "List-I",
+    "List-II"
+   ],
+   "I": {
+    "P": "P<sub>4</sub>(s) + 6H<sub>2</sub>(g) ⇌ 4PH<sub>3</sub>(g); the volume is doubled",
+    "Q": "CH<sub>4</sub>(g) + 3Cl<sub>2</sub>(g) ⇌ CHCl<sub>3</sub>(l) + 3HCl(g); the volume is halved",
+    "R": "2HN<sub>3</sub>(g) ⇌ 3N<sub>2</sub>(g) + H<sub>2</sub>(g); argon is added at constant volume until the total pressure is doubled",
+    "S": "4HNO<sub>3</sub>(g) ⇌ 4NO<sub>2</sub>(g) + 2H<sub>2</sub>O(g) + O<sub>2</sub>(g); the volume is halved"
+   },
+   "II": {
+    "1": "8",
+    "2": "1/2",
+    "3": "1",
+    "4": "4",
+    "5": "1/8"
+   }
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Law of mass action and combining equilibrium constants"
+ },
+ {
+  "qno": 4,
+  "id": "A04",
+  "topic": 1,
+  "format": "SCQ",
+  "group": null,
+  "stem": "For ½H<sub>2</sub>(g) + ½I<sub>2</sub>(g) ⇌ HI(g), the equilibrium constant is 8.32 at 873 K. Assume that at this temperature the reaction H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g) is elementary in both directions. At a certain instant in a closed vessel at 873 K, [H<sub>2</sub>] = [I<sub>2</sub>] and [HI] = 4[H<sub>2</sub>]. At this instant, the ratio (rate of the forward reaction)/(rate of the backward reaction) and the net change are, respectively,",
+  "options": {
+   "A": "0.52; HI is consumed",
+   "B": "2.08; HI is formed",
+   "C": "4.33; HI is formed",
+   "D": "0.23; HI is consumed"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Law of mass action and combining equilibrium constants"
+ },
+ {
+  "qno": 5,
+  "id": "A05",
+  "topic": 2,
+  "format": "NUM",
+  "group": null,
+  "stem": "For 2H<sub>2</sub>S(g) ⇌ 2H<sub>2</sub>(g) + S<sub>2</sub>(g), <i>K</i><sub>p</sub> = 0.0258 (<i>p</i>° = 1 bar) at 1125 °C. A mixture of 1.0 mol H<sub>2</sub>S and <i>n</i> mol N<sub>2</sub> is held at 1125 °C and a constant total pressure of 0.516 bar. At equilibrium, 50 % of the H<sub>2</sub>S has dissociated. The value of <i>n</i> is ___.",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to two decimal places.",
+  "topic_name": "Kp, Kc and extent of reaction"
+ },
+ {
+  "qno": 6,
+  "id": "A06",
+  "topic": 2,
+  "format": "NUM",
+  "group": null,
+  "stem": "At 298 K, Δ<sub>f</sub>G° of NO(g) and NOCl(g) are 86.688 and 66.358 kJ mol<sup>−1</sup>, respectively. NO and Cl<sub>2</sub> are mixed in the molar ratio 2 : 1 and the equilibrium<br>2NO(g) + Cl<sub>2</sub>(g) ⇌ 2NOCl(g)<br>is reached at 298 K and a constant total pressure of 9.6 bar. The mole fraction of NO at equilibrium is <i>y</i> × 10<sup>−3</sup>. The value of <i>y</i> is ___.<br>(Given: <i>RT</i> = 2.48 kJ mol<sup>−1</sup> at 298 K; e<sup>8.2</sup> = 3.65 × 10<sup>3</sup>)",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to one decimal place.",
+  "topic_name": "Kp, Kc and extent of reaction"
+ },
+ {
+  "qno": 7,
+  "id": "A07",
+  "topic": 2,
+  "format": "MSQ",
+  "group": null,
+  "stem": "COCl<sub>2</sub>(g) is partly dissociated according to COCl<sub>2</sub>(g) ⇌ CO(g) + Cl<sub>2</sub>(g). At 724 K and a total pressure of 1.013 bar, the equilibrium mixture obtained from pure COCl<sub>2</sub> has a density of 1.162 g dm<sup>−3</sup>. The correct statement(s) is (are)<br>(Given: molar mass of COCl<sub>2</sub> = 99 g mol<sup>−1</sup>; <i>R</i> = 0.0831 dm<sup>3</sup> bar K<sup>−1</sup> mol<sup>−1</sup>; <i>p</i>° = 1 bar; ideal gases)",
+  "options": {
+   "A": "COCl<sub>2</sub> makes up about 57 mole % of the mixture.",
+   "B": "<i>K</i><sub>p</sub> at 724 K is about 0.34.",
+   "C": "Δ<sub>r</sub>G° at 724 K is positive.",
+   "D": "If the mixture is compressed at 724 K to a total pressure of 4.052 bar and equilibrium is restored, its density becomes four times its earlier value."
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Kp, Kc and extent of reaction"
+ },
+ {
+  "qno": 8,
+  "id": "A08",
+  "topic": 3,
+  "format": "NUM",
+  "group": null,
+  "stem": "For the reaction Pb<sup>2+</sup>(aq) + 2I<sup>−</sup>(aq) ⇌ PbI<sub>2</sub>(s), <i>K</i><sub>c</sub> = 7.14 × 10<sup>7</sup> at 25 °C. A 300 mL portion of 0.30 M Pb(NO<sub>3</sub>)<sub>2</sub> solution is mixed with 200 mL of a KI solution at 25 °C. At equilibrium, [I<sup>−</sup>] = 3.16 × 10<sup>−4</sup> M. The concentration (in M) of the KI solution before mixing is ___.<br>(Given: (3.16)<sup>2</sup> = 10.0; volumes are additive; ignore any other reaction of the ions.)",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to two decimal places.",
+  "topic_name": "Equilibrium composition"
+ },
+ {
+  "qno": 9,
+  "id": "A09",
+  "topic": 3,
+  "format": "MSQ",
+  "group": null,
+  "stem": "For NH<sub>4</sub>HS(s) ⇌ NH<sub>3</sub>(g) + H<sub>2</sub>S(g), the dissociation pressure over the solid in an evacuated vessel is 0.67 bar at 298 K. In a separate experiment, 0.10 mol of NH<sub>4</sub>HS(s) is added at 298 K to a rigid 1.0 dm<sup>3</sup> vessel that already contains only NH<sub>3</sub>(g) at 0.36 bar. The correct statement(s) about this second experiment is (are)<br>(Given: <i>RT</i> = 24.8 dm<sup>3</sup> bar mol<sup>−1</sup> at 298 K; neglect the volume of the solid)",
+  "options": {
+   "A": "The total pressure at equilibrium is 0.76 bar.",
+   "B": "The percentage of the solid that dissociates is about 8 %, against about 13.5 % if the vessel had been evacuated.",
+   "C": "If only 0.005 mol of NH<sub>4</sub>HS(s) had been added, no solid would remain finally.",
+   "D": "If the volume is halved at 298 K after equilibrium is reached, <i>p</i>(H<sub>2</sub>S) returns to its earlier equilibrium value."
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Equilibrium composition"
+ },
+ {
+  "qno": 10,
+  "id": "A10",
+  "topic": 3,
+  "format": "NUM",
+  "group": null,
+  "stem": "Take the vapour pressure of solid iodine at 40 °C as 0.10 bar. At this temperature, <i>K</i> = 20.0 for H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g). An evacuated 26 dm<sup>3</sup> vessel at 40 °C is charged with 0.50 mol of I<sub>2</sub>(s). The minimum amount of H<sub>2</sub> (in mol) that must be introduced so that no solid iodine remains at equilibrium is ___.<br>(Given: <i>RT</i> = 26.0 dm<sup>3</sup> bar mol<sup>−1</sup> at 40 °C; neglect the volume of the solid)",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to two decimal places.",
+  "topic_name": "Equilibrium composition"
+ },
+ {
+  "qno": 11,
+  "id": "A11",
+  "topic": 4,
+  "format": "SCQ",
+  "group": null,
+  "stem": "For H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g), <i>K</i><sub>p</sub> = 54.8 at 417 °C. A rigid vessel at 417 °C contains 2.0 mol H<sub>2</sub>, 0.50 mol I<sub>2</sub> and 8.0 mol HI. Identify the net change that would occur in this mixture, and the amount of extra H<sub>2</sub> which, if added at the start, would prevent any net change.",
+  "options": {
+   "A": "HI is formed; no amount of added H<sub>2</sub> can prevent it",
+   "B": "HI decomposes; 0.34 mol",
+   "C": "HI decomposes; 2.34 mol",
+   "D": "HI decomposes; 0.17 mol"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Reaction quotient and direction of change"
+ },
+ {
+  "qno": 12,
+  "id": "A12",
+  "topic": 4,
+  "format": "MSQ",
+  "group": null,
+  "stem": "For the reaction A(aq) ⇌ B(aq) + C(aq), <i>K</i><sub>c</sub> = 8.9 × 10<sup>−5</sup> M at 25 °C. Equal volumes of three solutions, 0.060 M A, 0.0030 M B and 0.0030 M C, are mixed at 25 °C. The correct statement(s) is (are)<br>(Standard state: 1 M; volumes are additive; solutions are ideal)",
+  "options": {
+   "A": "Immediately after mixing, <i>Q</i><sub>c</sub> = 5.0 × 10<sup>−5</sup> M.",
+   "B": "The net reaction after mixing is A → B + C, even though Δ<sub>r</sub>G° is positive.",
+   "C": "If water equal in volume to the mixture is added immediately after mixing, <i>Q</i><sub>c</sub> moves further away from <i>K</i><sub>c</sub>.",
+   "D": "At equilibrium in the undiluted mixture, [B] lies between 1.0 × 10<sup>−3</sup> M and 1.4 × 10<sup>−3</sup> M."
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Reaction quotient and direction of change"
+ },
+ {
+  "qno": 13,
+  "id": "A13",
+  "topic": 4,
+  "format": "NUM",
+  "group": null,
+  "stem": "For the gas-phase reaction 2A + B ⇌ 3C + 2D, a mixture of 1.00 mol A, 2.00 mol B and 1.00 mol D was allowed to reach equilibrium at 25 °C and a total pressure of 1.00 bar. The equilibrium mixture contained 0.90 mol C. A second mixture, containing equal amounts of A, B, C and D, is prepared at 25 °C. The total pressure (in bar) at which this second mixture shows no net reaction is ___.",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to two decimal places.",
+  "topic_name": "Reaction quotient and direction of change"
+ },
+ {
+  "qno": 14,
+  "id": "A14",
+  "topic": 5,
+  "format": "MSQ",
+  "group": null,
+  "stem": "N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) is at equilibrium in a cylinder at temperature <i>T</i> and total pressure <i>P</i>. The mixture contains 6.0 mol N<sub>2</sub>, 2.0 mol H<sub>2</sub> and 2.0 mol NH<sub>3</sub>. Four separate changes are made to this equilibrium mixture at temperature <i>T</i>. The correct statement(s) is (are)",
+  "options": {
+   "A": "Adding 4.0 mol N<sub>2</sub> at constant <i>P</i> causes some NH<sub>3</sub> to decompose.",
+   "B": "Adding 4.0 mol H<sub>2</sub> at constant <i>P</i> causes some NH<sub>3</sub> to decompose.",
+   "C": "Adding 4.0 mol Ar at constant <i>P</i> causes no net reaction.",
+   "D": "Adding 4.0 mol N<sub>2</sub> at constant volume causes more NH<sub>3</sub> to form."
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Le Chatelier’s principle: concentration, pressure and inert gas"
+ },
+ {
+  "qno": 15,
+  "id": "A15",
+  "topic": 5,
+  "format": "MATCH",
+  "group": null,
+  "stem": "SO<sub>2</sub>(g) + ½O<sub>2</sub>(g) ⇌ SO<sub>3</sub>(g), Δ<sub>r</sub>H° < 0, is at equilibrium in a cylinder. Let <i>r</i> = <i>n</i>(SO<sub>3</sub>)/[<i>n</i>(SO<sub>2</sub>) <i>n</i>(O<sub>2</sub>)<sup>½</sup>], where <i>n</i> is the amount at equilibrium. Match each change in List-I, made separately, with its effect after equilibrium is re-established, given in List-II.",
+  "options": {
+   "A": "P→2, Q→1, R→3, S→5",
+   "B": "P→2, Q→3, R→1, S→4",
+   "C": "P→3, Q→1, R→2, S→4",
+   "D": "P→2, Q→1, R→3, S→4"
+  },
+  "lists": {
+   "titles": [
+    "List-I",
+    "List-II"
+   ],
+   "I": {
+    "P": "The volume is halved at constant <i>T</i>",
+    "Q": "Argon is added at constant <i>T</i> and constant volume",
+    "R": "Argon is added at constant <i>T</i> and constant total pressure until the volume is doubled",
+    "S": "The temperature is raised at constant volume"
+   },
+   "II": {
+    "1": "<i>K</i><sub>p</sub> unchanged; <i>r</i> unchanged",
+    "2": "<i>K</i><sub>p</sub> unchanged; <i>r</i> becomes √2 times",
+    "3": "<i>K</i><sub>p</sub> unchanged; <i>r</i> becomes 1/√2 times",
+    "4": "<i>K</i><sub>p</sub> decreases; <i>r</i> decreases",
+    "5": "<i>K</i><sub>p</sub> increases; <i>r</i> increases"
+   }
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Le Chatelier’s principle: concentration, pressure and inert gas"
+ },
+ {
+  "qno": 16,
+  "id": "A16",
+  "topic": 5,
+  "format": "NUM",
+  "group": null,
+  "stem": "The degree of dissociation α of A(g), for A(g) ⇌ 2B(g) at a fixed temperature, varies with the total equilibrium pressure <i>p</i> as shown. Starting from the marked state, the pressure is lowered at the same temperature until the average molar mass of the equilibrium mixture is 62.5 % of the molar mass of A. The total pressure (in bar) at this stage is ___.",
+  "table": null,
+  "figure": "Equilibrium_Q16_figure.svg",
+  "answer_format": "Give the answer to two decimal places.",
+  "topic_name": "Le Chatelier’s principle: concentration, pressure and inert gas"
+ },
+ {
+  "qno": 17,
+  "id": "A17",
+  "topic": 6,
+  "format": "MSQ",
+  "group": null,
+  "stem": "For N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), Δ<sub>r</sub>H° = −92.2 kJ mol<sup>−1</sup> and Δ<sub>r</sub>S° = −198.8 J K<sup>−1</sup> mol<sup>−1</sup>. Assume that both are independent of temperature. The correct statement(s) is (are)",
+  "options": {
+   "A": "At 298 K, the total standard entropy change of system and surroundings is about +111 J K<sup>−1</sup> mol<sup>−1</sup>.",
+   "B": "At 500 K, <i>K</i> < 1 because the entropy gain of the surroundings is smaller than the entropy loss of the system.",
+   "C": "On heating, <i>K</i> decreases because the entropy change of the system becomes more negative.",
+   "D": "At about 464 K, a mixture containing each gas at 1 bar shows no net reaction."
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Effect of temperature on yield and rate of approach"
+ },
+ {
+  "qno": 18,
+  "id": "A18",
+  "topic": 6,
+  "format": "MATCH",
+  "group": null,
+  "stem": "For 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g), <i>K</i> = 2.5 × 10<sup>10</sup> at 500 K and 3.0 × 10<sup>4</sup> at 700 K. SO<sub>2</sub> and O<sub>2</sub> in the molar ratio 2 : 1 are taken in a rigid vessel. The schematic curves show the % yield of SO<sub>3</sub> with time for five different runs. Curve 3 is the run at 700 K with a total initial pressure of 1 bar and no catalyst. List-I gives four runs, each differing from the run of curve 3 only as stated. Match each run with its curve.",
+  "options": {
+   "A": "P→2, Q→1, R→4, S→3",
+   "B": "P→1, Q→5, R→4, S→3",
+   "C": "P→2, Q→5, R→4, S→3",
+   "D": "P→2, Q→5, R→3, S→4"
+  },
+  "lists": {
+   "titles": [
+    "List-I",
+    "List-II"
+   ],
+   "I": {
+    "P": "A catalyst is used",
+    "Q": "The temperature is 900 K",
+    "R": "The total initial pressure is 0.1 bar",
+    "S": "Argon is also added until the total initial pressure is 2 bar"
+   },
+   "II": {
+    "1": "Curve 1",
+    "2": "Curve 2",
+    "3": "Curve 3",
+    "4": "Curve 4",
+    "5": "Curve 5"
+   }
+  },
+  "table": null,
+  "figure": "Equilibrium_Q18_figure.svg",
+  "answer_format": "",
+  "topic_name": "Effect of temperature on yield and rate of approach"
+ },
+ {
+  "qno": 19,
+  "id": "A19",
+  "topic": 6,
+  "format": "MSQ",
+  "group": null,
+  "stem": "Pure N<sub>2</sub>O<sub>4</sub>(g) is allowed to dissociate, N<sub>2</sub>O<sub>4</sub>(g) ⇌ 2NO<sub>2</sub>(g). At 298 K and 1 bar, 19 % of it is dissociated at equilibrium. The degree of dissociation can be raised to 0.60 in two ways:<br>I. heating to 338 K at a constant total pressure of 1 bar;<br>II. lowering the total pressure to 0.0667 bar at 298 K.<br>The correct statement(s) about the two final equilibrium states is (are)",
+  "options": {
+   "A": "<i>K</i><sub>p</sub> in state I is 15 times <i>K</i><sub>p</sub> in state II.",
+   "B": "The mole fraction of NO<sub>2</sub> is 0.75 in both states.",
+   "C": "<i>K</i><sub>p</sub> in state I and <i>K</i><sub>p</sub> in state II are both greater than <i>K</i><sub>p</sub> at 298 K and 1 bar.",
+   "D": "Both states have the same density because they have the same composition."
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Effect of temperature on yield and rate of approach"
+ },
+ {
+  "qno": 20,
+  "id": "A20",
+  "topic": 7,
+  "format": "NUM",
+  "group": "PA1",
+  "passage": "Ag<sub>2</sub>CO<sub>3</sub>(s) decomposes on heating: Ag<sub>2</sub>CO<sub>3</sub>(s) ⇌ Ag<sub>2</sub>O(s) + CO<sub>2</sub>(g). The equilibrium constant <i>K</i> (<i>p</i>° = 1 bar) was measured at several temperatures, and the straight line obtained by plotting −ln <i>K</i> against 10<sup>3</sup> K/<i>T</i> is shown below.<br>(Given: d(ln <i>K</i>)/d(1/<i>T</i>) = −Δ<sub>r</sub>H°/<i>R</i>; <i>R</i> = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>; ln 10 = 2.303)",
+  "stem": "The heat absorbed (in kJ) when 69 g of Ag<sub>2</sub>CO<sub>3</sub>(s) (molar mass 276 g mol<sup>−1</sup>) decomposes completely at constant pressure is ___.<br>(Take Δ<sub>r</sub>H° as constant.)",
+  "table": null,
+  "figure": "Equilibrium_Q20_figure.svg",
+  "answer_format": "Give the answer to one decimal place.",
+  "topic_name": "Variation of ln K with 1/T"
+ },
+ {
+  "qno": 21,
+  "id": "A21",
+  "topic": 7,
+  "format": "SCQ",
+  "group": "PA1",
+  "stem": "Ag<sub>2</sub>CO<sub>3</sub>(s) is dried by heating it in a stream of air that contains 10 mole % CO<sub>2</sub>, at a total pressure of 1 bar. The highest temperature at which the solid does not decompose is closest to",
+  "options": {
+   "A": "438 K",
+   "B": "466 K",
+   "C": "490 K",
+   "D": "556 K"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Variation of ln K with 1/T"
+ },
+ {
+  "qno": 22,
+  "id": "A22",
+  "topic": 7,
+  "format": "NUM",
+  "group": null,
+  "stem": "Solid HgO is heated in an evacuated closed vessel, where the equilibrium HgO(s) ⇌ Hg(g) + ½O<sub>2</sub>(g) is established. The total equilibrium pressure is 0.5156 bar at 693 K and 1.080 bar at 723 K. The temperature (in K) at which Δ<sub>r</sub>G° of this reaction is zero is ___.<br>(Given: d(ln <i>K</i>)/d(1/<i>T</i>) = −Δ<sub>r</sub>H°/<i>R</i>, with Δ<sub>r</sub>H° constant; <i>p</i>° = 1 bar; ln(1.080/0.5156) = 0.740; ln 1.080 = 0.077; ln 2 = 0.693; ln 3 = 1.099; 1/693 − 1/723 = 5.99 × 10<sup>−5</sup>; 1/723 = 1.3831 × 10<sup>−3</sup>)",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to the nearest integer.",
+  "topic_name": "Variation of ln K with 1/T"
+ },
+ {
+  "qno": 23,
+  "id": "A23",
+  "topic": 7,
+  "format": "SCQ",
+  "group": null,
+  "stem": "For a reaction that is elementary in both directions, the equilibrium constant is halved and the rate constant of the forward reaction is doubled when the temperature is raised from 298 K to 308 K. The values of Δ<sub>r</sub>H° and of the activation energy of the backward reaction, <i>E</i><sub>a</sub>(b), both in kJ mol<sup>−1</sup>, are closest to<br>(Given: d(ln <i>K</i>)/d(1/<i>T</i>) = −Δ<sub>r</sub>H°/<i>R</i>; <i>R</i> = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>; ln 2 = 0.693; 1/298 − 1/308 = 1.09 × 10<sup>−4</sup>; Δ<sub>r</sub>H° and activation energies are constant)",
+  "options": {
+   "A": "−52.9 and 52.9",
+   "B": "+52.9 and 105.7",
+   "C": "−52.9 and 0",
+   "D": "−52.9 and 105.7"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Variation of ln K with 1/T"
+ },
+ {
+  "qno": 24,
+  "id": "A24",
+  "topic": 8,
+  "format": "SCQ",
+  "group": null,
+  "stem": "The dashed line shows how ΔG of the reaction N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) varies with log <i>Q</i> at 298 K (Δ<sub>r</sub>G° = −32.9 kJ mol<sup>−1</sup>). The reaction is now written as ½N<sub>2</sub>(g) + ³⁄₂H<sub>2</sub>(g) ⇌ NH<sub>3</sub>(g), and its ΔG at 298 K is plotted against log of its own <i>Q</i>. The line obtained is",
+  "options": {
+   "A": "line I",
+   "B": "line II",
+   "C": "line III",
+   "D": "line IV"
+  },
+  "table": null,
+  "figure": "Equilibrium_Q24_figure.svg",
+  "answer_format": "",
+  "topic_name": "ΔG and ΔG°: spontaneity at a given Q"
+ },
+ {
+  "qno": 25,
+  "id": "A25",
+  "topic": 8,
+  "format": "MSQ",
+  "group": "PA2",
+  "passage": "In cold air at 190 K, water vapour and nitric acid vapour may deposit as solids. The standard Gibbs energies of reaction at 190 K (<i>p</i>° = 1 bar) are given below.<table><tr><th>Reaction</th><th>Δ<sub>r</sub>G° / kJ mol<sup>−1</sup></th></tr><tr><td>H<sub>2</sub>O(g) → H<sub>2</sub>O(s)</td><td>−23.6</td></tr><tr><td>H<sub>2</sub>O(g) + HNO<sub>3</sub>(g) → HNO<sub>3</sub>·H<sub>2</sub>O(s)</td><td>−57.2</td></tr><tr><td>2H<sub>2</sub>O(g) + HNO<sub>3</sub>(g) → HNO<sub>3</sub>·2H<sub>2</sub>O(s)</td><td>−85.6</td></tr><tr><td>3H<sub>2</sub>O(g) + HNO<sub>3</sub>(g) → HNO<sub>3</sub>·3H<sub>2</sub>O(s)</td><td>−112.8</td></tr></table>",
+  "stem": "In a sample of air at 190 K, <i>p</i>(H<sub>2</sub>O) = 1.3 × 10<sup>−7</sup> bar and <i>p</i>(HNO<sub>3</sub>) = 4.1 × 10<sup>−10</sup> bar. The solid(s) that can form spontaneously from this vapour is (are)<br>(Given: <i>RT</i> = 1.58 kJ mol<sup>−1</sup> at 190 K; ln(1.3 × 10<sup>−7</sup>) = −15.9; ln(4.1 × 10<sup>−10</sup>) = −21.6)",
+  "options": {
+   "A": "H<sub>2</sub>O(s)",
+   "B": "HNO<sub>3</sub>·H<sub>2</sub>O(s)",
+   "C": "HNO<sub>3</sub>·2H<sub>2</sub>O(s)",
+   "D": "HNO<sub>3</sub>·3H<sub>2</sub>O(s)"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "ΔG and ΔG°: spontaneity at a given Q"
+ },
+ {
+  "qno": 26,
+  "id": "A26",
+  "topic": 8,
+  "format": "NUM",
+  "group": "PA2",
+  "stem": "In another sample of air at 190 K, the solids HNO<sub>3</sub>·2H<sub>2</sub>O and HNO<sub>3</sub>·3H<sub>2</sub>O are in equilibrium with each other and with the vapour. The value of ln[<i>p</i>(H<sub>2</sub>O)/<i>p</i>°] in this air is ___.<br>(Given: <i>RT</i> = 1.58 kJ mol<sup>−1</sup> at 190 K)",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to one decimal place, with sign.",
+  "topic_name": "ΔG and ΔG°: spontaneity at a given Q"
+ },
+ {
+  "qno": 27,
+  "id": "A27",
+  "topic": 9,
+  "format": "NUM",
+  "group": null,
+  "stem": "Solid NH<sub>4</sub>Cl is heated in an evacuated closed vessel, where NH<sub>4</sub>Cl(s) ⇌ NH<sub>3</sub>(g) + HCl(g) reaches equilibrium. The total equilibrium pressure is 608 kPa at 700 K and 1115 kPa at 732 K. The ratio Δ<sub>r</sub>G°(732 K)/Δ<sub>r</sub>G°(700 K) is ___.<br>(Given: <i>p</i>° = 1 bar; ln 3.04 = 1.112; ln 5.575 = 1.718; ln 6.08 = 1.805; ln 11.15 = 2.411)",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to two decimal places.",
+  "topic_name": "ΔG° and the equilibrium constant"
+ },
+ {
+  "qno": 28,
+  "id": "A28",
+  "topic": 9,
+  "format": "SCQ",
+  "group": null,
+  "stem": "At 500 K, the equilibrium pressure of H<sub>2</sub>(g) over a mixture of solid uranium and solid uranium hydride, UH<sub>3</sub>, is 139 Pa. The standard Gibbs energy of formation of UH<sub>3</sub>(s) at 500 K (in kJ mol<sup>−1</sup>) is closest to<br>(Given: <i>R</i> = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>; <i>p</i>° = 1 bar; ln(1.39 × 10<sup>−3</sup>) = −6.58)",
+  "options": {
+   "A": "+41.0",
+   "B": "−82.1",
+   "C": "−27.4",
+   "D": "−41.0"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "ΔG° and the equilibrium constant"
+ },
+ {
+  "qno": 29,
+  "id": "A29",
+  "topic": 9,
+  "format": "MSQ",
+  "group": null,
+  "stem": "The standard Gibbs energy of formation of Cl(g) is +62.19 kJ mol<sup>−1</sup> at 1000 K and −56.43 kJ mol<sup>−1</sup> at 3000 K. Consider the reaction Cl<sub>2</sub>(g) ⇌ 2Cl(g). The correct statement(s) is (are)<br>(Given: <i>R</i> = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>; e<sup>4.52</sup> = 92; <i>p</i>° = 1 bar; Δ<sub>r</sub>H° and Δ<sub>r</sub>S° are independent of temperature)",
+  "options": {
+   "A": "Pure Cl<sub>2</sub>(g) kept at 1000 K and 1 bar does not dissociate at all, because Δ<sub>r</sub>G° is positive.",
+   "B": "Δ<sub>r</sub>S° is about +119 J K<sup>−1</sup> mol<sup>−1</sup>.",
+   "C": "At 3000 K and a total pressure of 1 bar, more than 95 % of the Cl<sub>2</sub> is dissociated at equilibrium.",
+   "D": "ln <i>K</i>(3000 K)/ln <i>K</i>(1000 K) is about −0.91."
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "ΔG° and the equilibrium constant"
+ },
+ {
+  "qno": 30,
+  "id": "A30",
+  "topic": 10,
+  "format": "MATCH",
+  "group": null,
+  "stem": "For each reaction in List-I, Δ<sub>r</sub>H° and Δ<sub>r</sub>S° may be taken as independent of temperature. Match each reaction with the temperature range in which its equilibrium constant <i>K</i> is greater than 1 (standard state 1 M; ln(7.2 × 10<sup>−5</sup>) = −9.54; ln(4.5 × 10<sup>4</sup>) = 10.7; ln 10 = 2.303; <i>R</i> = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>; ln <i>K</i> = −Δ<sub>r</sub>H°/(<i>RT</i>) + Δ<sub>r</sub>S°/<i>R</i>).",
+  "options": {
+   "A": "P→3, Q→2, R→1, S→5",
+   "B": "P→3, Q→2, R→1, S→4",
+   "C": "P→1, Q→2, R→3, S→4",
+   "D": "P→3, Q→4, R→1, S→4"
+  },
+  "lists": {
+   "titles": [
+    "List-I",
+    "List-II"
+   ],
+   "I": {
+    "P": "A ⇌ Z; Δ<sub>r</sub>H° = −85.2 kJ mol<sup>−1</sup>, Δ<sub>r</sub>S° = −170.2 J K<sup>−1</sup> mol<sup>−1</sup>",
+    "Q": "A<sub>2</sub> ⇌ 2A; Δ<sub>r</sub>H° = +40.0 kJ mol<sup>−1</sup>, <i>K</i> = 7.2 × 10<sup>−5</sup> at 300 K",
+    "R": "A + B ⇌ Z; Δ<sub>r</sub>H° = −40.2 kJ mol<sup>−1</sup>, <i>K</i> = 4.5 × 10<sup>4</sup> at 300 K",
+    "S": "H<sub>2</sub>O(l) ⇌ H<sup>+</sup>(aq) + OH<sup>−</sup>(aq); Δ<sub>r</sub>H° = +55.9 kJ mol<sup>−1</sup>, <i>K</i> = 1.0 × 10<sup>−14</sup> at 298 K"
+   },
+   "II": {
+    "1": "only below about 895 K",
+    "2": "only above about 740 K",
+    "3": "only below about 500 K",
+    "4": "at no temperature",
+    "5": "at all temperatures"
+   }
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "ΔH° and ΔS° from K at different temperatures"
+ },
+ {
+  "qno": 31,
+  "id": "A31",
+  "topic": 10,
+  "format": "MSQ",
+  "group": null,
+  "stem": "For ½I<sub>2</sub>(g) + ½Br<sub>2</sub>(g) ⇌ IBr(g), log <i>K</i> = 277.4/(<i>T</i>/K) + 0.3811. Consider the reaction I<sub>2</sub>(g) + Br<sub>2</sub>(g) ⇌ 2IBr(g), with equilibrium constants <i>K</i><sub>1</sub>′ and <i>K</i><sub>2</sub>′ at temperatures <i>T</i><sub>1</sub> and <i>T</i><sub>2</sub>, where <i>T</i><sub>2</sub> > <i>T</i><sub>1</sub>. The correct statement(s) is (are)<br>(Given: 2.303<i>R</i> = 19.15 J K<sup>−1</sup> mol<sup>−1</sup>)",
+  "options": {
+   "A": "Δ<sub>r</sub>H° = −5.31 kJ mol<sup>−1</sup>",
+   "B": "Δ<sub>r</sub>S° = +14.6 J K<sup>−1</sup> mol<sup>−1</sup>",
+   "C": "Since the reaction is exothermic, <i>K</i>′ becomes less than 1 at a sufficiently high temperature.",
+   "D": "ln <i>K</i><sub>1</sub>′/ln <i>K</i><sub>2</sub>′ is less than <i>T</i><sub>2</sub>/<i>T</i><sub>1</sub>."
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "ΔH° and ΔS° from K at different temperatures"
+ },
+ {
+  "qno": 32,
+  "id": "A32",
+  "topic": 10,
+  "format": "NUM",
+  "group": "PA3",
+  "passage": "Pure CO<sub>2</sub> is heated at a constant total pressure of 1 bar, where 2CO<sub>2</sub>(g) ⇌ 2CO(g) + O<sub>2</sub>(g) reaches equilibrium. The equilibrium mixture contains 2.05 × 10<sup>−5</sup> mole % O<sub>2</sub> at 1000 K and 1.27 × 10<sup>−2</sup> mole % O<sub>2</sub> at 1400 K. Assume that Δ<sub>r</sub>H° and Δ<sub>r</sub>S° do not vary with temperature.<br>(Given: d(ln <i>K</i>)/d(1/<i>T</i>) = −Δ<sub>r</sub>H°/<i>R</i>; <i>R</i> = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>; <i>p</i>° = 1 bar; 1/1000 − 1/1400 = 2.857 × 10<sup>−4</sup>; ln 2 = 0.693; ln(2.05 × 10<sup>−7</sup>) = −15.40; ln(1.27 × 10<sup>−4</sup>) = −8.97)",
+  "stem": "The value of Δ<sub>r</sub>H° (in kJ mol<sup>−1</sup>) for 2CO<sub>2</sub>(g) ⇌ 2CO(g) + O<sub>2</sub>(g) is ___.",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to the nearest integer.",
+  "topic_name": "ΔH° and ΔS° from K at different temperatures"
+ },
+ {
+  "qno": 33,
+  "id": "A33",
+  "topic": 10,
+  "format": "NUM",
+  "group": "PA3",
+  "stem": "The value of Δ<sub>r</sub>G° (in kJ mol<sup>−1</sup>) at 2000 K for 2CO<sub>2</sub>(g) ⇌ 2CO(g) + O<sub>2</sub>(g) is ___.",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to the nearest integer.",
+  "topic_name": "ΔH° and ΔS° from K at different temperatures"
+ },
+ {
+  "qno": 34,
+  "id": "A34",
+  "topic": 11,
+  "format": "NUM",
+  "group": null,
+  "stem": "A rigid vessel at 298 K contains excess liquid water and its vapour. CO, CO<sub>2</sub> and H<sub>2</sub> are introduced, each at a partial pressure of 1.00 bar. With a catalyst present, the equilibrium CO(g) + H<sub>2</sub>O(g) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g) is reached at 298 K while some liquid water still remains. The final partial pressure of CO is <i>y</i> × 10<sup>−3</sup> bar. The value of <i>y</i> is ___.<br>(Δ<sub>f</sub>G° at 298 K, in kJ mol<sup>−1</sup>: CO(g) −137.17; CO<sub>2</sub>(g) −394.36; H<sub>2</sub>O(g) −228.57; H<sub>2</sub>O(l) −237.13. <i>R</i> = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>; e<sup>8.1</sup> = 3.3 × 10<sup>3</sup>; neglect the solubility of the gases in water and the change in gas volume)",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to one decimal place.",
+  "topic_name": "Combining ΔG° values and threshold conditions"
+ },
+ {
+  "qno": 35,
+  "id": "A35",
+  "topic": 11,
+  "format": "SCQ",
+  "group": null,
+  "stem": "For Ag<sub>2</sub>O(s) ⇌ 2Ag(s) + ½O<sub>2</sub>(g), Δ<sub>r</sub>G° (in J mol<sup>−1</sup>) = 32384 + 17.32<i>T</i> log <i>T</i> − 116.48<i>T</i>, where <i>T</i> is in K. Samples of Ag<sub>2</sub>O(s) are kept at 440 K in three gas streams, each at a total pressure of 1 bar: (I) pure O<sub>2</sub>; (II) a mixture with 60 mole % O<sub>2</sub>; (III) air with 21 mole % O<sub>2</sub>. The equilibrium pressure of O<sub>2</sub> at 440 K, and the stream(s) in which Ag<sub>2</sub>O decomposes, are<br>(Given: <i>p</i>° = 1 bar; <i>R</i> = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>; log 440 = 2.6435; e<sup>−0.35</sup> = 0.705)",
+  "options": {
+   "A": "0.50 bar; none, because Δ<sub>r</sub>G° > 0",
+   "B": "0.70 bar; II and III",
+   "C": "0.50 bar; III only",
+   "D": "2.0 bar; I, II and III"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Combining ΔG° values and threshold conditions"
+ },
+ {
+  "qno": 36,
+  "id": "A36",
+  "topic": 11,
+  "format": "MSQ",
+  "group": null,
+  "stem": "Consider the following data, taken as independent of temperature. The correct statement(s) is (are)<br>(Given: <i>R</i> = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>; ln 10 = 2.303; <i>p</i>° = 1 bar; use the physical states shown at all temperatures)",
+  "options": {
+   "A": "With all gases at 1 bar, carbon can reduce ZnO at a lower temperature than it can reduce ZnS.",
+   "B": "Since the sum of reactions 2 and 3 is spontaneous at 298 K under standard conditions, reaction 3 is also spontaneous at 298 K under standard conditions.",
+   "C": "For the sum of reactions 2 and 3, Δ<sub>r</sub>G° is negative at all temperatures.",
+   "D": "At 1400 K, reaction 3 can proceed if <i>p</i>(CO<sub>2</sub>) is kept at 0.10 bar."
+  },
+  "table": {
+   "head": [
+    "No.",
+    "Reaction",
+    "Δ<sub>r</sub>H° / kJ mol<sup>−1</sup>",
+    "Δ<sub>r</sub>S° / J K<sup>−1</sup> mol<sup>−1</sup>"
+   ],
+   "rows": [
+    [
+     "1",
+     "2ZnS(s) + C(s) → 2Zn(s) + CS<sub>2</sub>(g)",
+     "+528.6",
+     "+158.2"
+    ],
+    [
+     "2",
+     "2ZnS(s) + 3O<sub>2</sub>(g) → 2ZnO(s) + 2SO<sub>2</sub>(g)",
+     "−879.0",
+     "−146.9"
+    ],
+    [
+     "3",
+     "2ZnO(s) + C(s) → 2Zn(s) + CO<sub>2</sub>(g)",
+     "+303.1",
+     "+203.8"
+    ]
+   ]
+  },
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Combining ΔG° values and threshold conditions"
+ },
+ {
+  "qno": 37,
+  "id": "A37",
+  "topic": 11,
+  "format": "NUM",
+  "group": null,
+  "stem": "CuSO<sub>4</sub>·5H<sub>2</sub>O(s) is heated in a stream of moist air that contains 2.0 mole % water vapour at a total pressure of 1 bar. From the data below, the lowest temperature (in K) at which the change CuSO<sub>4</sub>·5H<sub>2</sub>O(s) → CuSO<sub>4</sub>(s) + 5H<sub>2</sub>O(g) is spontaneous under these conditions is ___.<br>(Given: <i>R</i> = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>; ln 0.020 = −3.91; <i>p</i>° = 1 bar; Δ<sub>r</sub>H° and Δ<sub>r</sub>S° are independent of temperature; ignore other hydrates)",
+  "table": {
+   "head": [
+    "Substance",
+    "Δ<sub>f</sub>H° / kJ mol<sup>−1</sup>",
+    "<i>S</i>° / J K<sup>−1</sup> mol<sup>−1</sup>"
+   ],
+   "rows": [
+    [
+     "CuSO<sub>4</sub>·5H<sub>2</sub>O(s)",
+     "−2279.7",
+     "300.4"
+    ],
+    [
+     "CuSO<sub>4</sub>(s)",
+     "−771.36",
+     "109"
+    ],
+    [
+     "H<sub>2</sub>O(g)",
+     "−241.82",
+     "188.83"
+    ]
+   ]
+  },
+  "figure": null,
+  "answer_format": "Give the answer to the nearest integer.",
+  "topic_name": "Combining ΔG° values and threshold conditions"
+ },
+ {
+  "qno": 38,
+  "id": "B01",
+  "topic": 12,
+  "format": "SCQ",
+  "group": null,
+  "stem": "In water, glycine can exist as H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH, H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COO<sup>−</sup>, H<sub>2</sub>NCH<sub>2</sub>COOH and H<sub>2</sub>NCH<sub>2</sub>COO<sup>−</sup>. For the −COOH group <i>K</i><sub>a</sub> = 4.0 × 10<sup>−3</sup>, and for the −NH<sub>3</sub><sup>+</sup> group <i>K</i><sub>a</sub> = 1.5 × 10<sup>−10</sup>. Assume that each group keeps its <i>K</i><sub>a</sub> whether the other group is ionised or not. The correct statement is",
+  "options": {
+   "A": "In H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COO<sup>−</sup>, −COO<sup>−</sup> is a stronger base than −NH<sub>2</sub> is in H<sub>2</sub>NCH<sub>2</sub>COO<sup>−</sup>, because −COOH is a stronger acid than −NH<sub>3</sub><sup>+</sup>",
+   "B": "The ratio [H<sub>2</sub>NCH<sub>2</sub>COOH]/[H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COO<sup>−</sup>] is 3.75 × 10<sup>−8</sup> at pH 3.0 and also at pH 9.0",
+   "C": "At pH 3.0, more glycine is present as H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH than as H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COO<sup>−</sup>",
+   "D": "<i>K</i> for H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COOH + H<sub>2</sub>NCH<sub>2</sub>COO<sup>−</sup> ⇌ 2 H<sub>3</sub>N<sup>+</sup>CH<sub>2</sub>COO<sup>−</sup> is 6.0 × 10<sup>−13</sup>"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Brønsted and Lewis acids and bases"
+ },
+ {
+  "qno": 39,
+  "id": "B02",
+  "topic": 12,
+  "format": "NUM",
+  "group": null,
+  "stem": "At 25 °C, 100 mL of 0.10 M NaCN solution is mixed with 100 mL of 0.10 M CH<sub>3</sub>COOH solution. The pH of the resulting solution is ______.<br>[Given: <i>K</i><sub>a</sub>(CH<sub>3</sub>COOH) = 1.8 × 10<sup>−5</sup>, <i>K</i><sub>a</sub>(HCN) = 4.9 × 10<sup>−10</sup>; log 2 = 0.301, log 3 = 0.477, log 7 = 0.845]",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to two decimal places.",
+  "topic_name": "Brønsted and Lewis acids and bases"
+ },
+ {
+  "qno": 40,
+  "id": "B03",
+  "topic": 12,
+  "format": "MATCH",
+  "group": null,
+  "stem": "Match each reaction in List-I with the description in List-II that fits the <b>first-written species</b> of the reaction. In Lewis structures, take SO<sub>2</sub> to have one S=O double bond, with an octet around S.",
+  "options": {
+   "A": "P → 4; Q → 2; R → 1; S → 3",
+   "B": "P → 4; Q → 3; R → 1; S → 2",
+   "C": "P → 3; Q → 2; R → 1; S → 4",
+   "D": "P → 4; Q → 2; R → 3; S → 1"
+  },
+  "lists": {
+   "titles": [
+    "List-I",
+    "List-II"
+   ],
+   "I": {
+    "P": "SeOCl<sub>2</sub> + BCl<sub>3</sub> → SeOCl<sup>+</sup> + BCl<sub>4</sub><sup>−</sup>",
+    "Q": "SiF<sub>4</sub> + 2F<sup>−</sup> → SiF<sub>6</sub><sup>2−</sup>",
+    "R": "SO<sub>2</sub> + OH<sup>−</sup> → HSO<sub>3</sub><sup>−</sup>",
+    "S": "SnCl<sub>2</sub> + 2Cl<sup>−</sup> → SnCl<sub>4</sub><sup>2−</sup>"
+   },
+   "II": {
+    "1": "Accepts an electron pair as a π bond at the central atom opens; the central atom has 8 electrons before and after",
+    "2": "Accepts electron pairs; the electrons around the central atom increase from 8 to 12",
+    "3": "Accepts electron pairs; the electrons around the central atom increase from 6 to 10",
+    "4": "Behaves as an electron-pair donor through an anion that it gives up",
+    "5": "Behaves only as a Brønsted acid"
+   }
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Brønsted and Lewis acids and bases"
+ },
+ {
+  "qno": 41,
+  "id": "B04",
+  "topic": 12,
+  "format": "MSQ",
+  "group": null,
+  "stem": "For an oxoacid (HO)<sub><i>m</i></sub>ZO<sub><i>n</i></sub>, in which H may also be bonded directly to Z, the acid strength depends mainly on <i>n</i>, the number of O atoms bonded to Z but not to H: <i>n</i> = 0, very weak; 1, weak; 2, strong; 3, very strong. The correct statement(s) is(are)",
+  "options": {
+   "A": "H<sub>3</sub>PO<sub>2</sub>, H<sub>3</sub>PO<sub>3</sub> and H<sub>3</sub>PO<sub>4</sub> have first ionisation constants of similar magnitude, although the oxidation state of P is different in the three acids",
+   "B": "H<sub>3</sub>PO<sub>3</sub> is a very weak acid like H<sub>3</sub>BO<sub>3</sub>, since both have the formula H<sub>3</sub>ZO<sub>3</sub>",
+   "C": "For equal volumes of equimolar H<sub>3</sub>PO<sub>2</sub>, H<sub>3</sub>PO<sub>3</sub> and H<sub>3</sub>PO<sub>4</sub>, the volumes of the same NaOH solution needed to remove all the ionisable H are in the ratio 1 : 2 : 3",
+   "D": "Among 0.1 M solutions of NaClO, NaClO<sub>2</sub>, NaClO<sub>3</sub> and NaClO<sub>4</sub>, the NaClO solution has the highest pH"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Brønsted and Lewis acids and bases"
+ },
+ {
+  "qno": 42,
+  "id": "B05",
+  "topic": 13,
+  "format": "INT",
+  "group": null,
+  "stem": "In 100 mL of an aqueous solution of HCN at 25 °C, [H<sup>+</sup>] is four times [OH<sup>−</sup>]. The volume of water (in mL) that must be added to this solution to make [H<sup>+</sup>] two times [OH<sup>−</sup>] is ______.<br>[Given: <i>K</i><sub>a</sub>(HCN) = 5.0 × 10<sup>−10</sup>, <i>K</i><sub>w</sub> = 1.0 × 10<sup>−14</sup>. Volumes are additive. Give the nearest integer.]",
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Kw and pH, including very dilute solutions"
+ },
+ {
+  "qno": 43,
+  "id": "B06",
+  "topic": 13,
+  "format": "MSQ",
+  "group": null,
+  "stem": "A solution of 1.5 × 10<sup>−7</sup> M NaOH in pure water is prepared at 25 °C. The correct statement(s) is(are)<br>[Given: <i>K</i><sub>w</sub> = 1.0 × 10<sup>−14</sup> at 25 °C and 5.474 × 10<sup>−14</sup> at 50 °C; log 2 = 0.30. Neglect the change in volume with temperature.]",
+  "options": {
+   "A": "The pH of the solution at 25 °C is 7.30",
+   "B": "At 25 °C, water supplies 5.0 × 10<sup>−8</sup> M OH<sup>−</sup>, which is half of that present in pure water",
+   "C": "If the solution is diluted to twice its volume at 25 °C, [OH<sup>−</sup>] becomes half of its initial value",
+   "D": "At 50 °C the pH of the solution is less than 7, but the solution is still basic"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Kw and pH, including very dilute solutions"
+ },
+ {
+  "qno": 44,
+  "id": "B07",
+  "topic": 13,
+  "format": "INT",
+  "group": null,
+  "stem": "In 50.0 mL of an aqueous solution of HF, [H<sub>3</sub>O<sup>+</sup>] = 2.684 × 10<sup>−3</sup> M. The volume of water (in mL) that must be added to this solution to lower [H<sub>3</sub>O<sup>+</sup>] to 6.71 × 10<sup>−4</sup> M is ______.<br>[Given: <i>K</i><sub>a</sub>(HF) = 6.71 × 10<sup>−4</sup>. Volumes are additive.]",
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Kw and pH, including very dilute solutions"
+ },
+ {
+  "qno": 45,
+  "id": "B08",
+  "topic": 14,
+  "format": "NUM",
+  "group": null,
+  "stem": "At 25 °C, 100 mL of 2.0 M CH<sub>3</sub>COOH is mixed with 300 mL of 0.80 M HCN. The concentration of CN<sup>−</sup> in the resulting solution is <i>X</i> × 10<sup>−8</sup> M. The value of <i>X</i> is ______.<br>[Given: <i>K</i><sub>a</sub>(CH<sub>3</sub>COOH) = 1.8 × 10<sup>−5</sup>, <i>K</i><sub>a</sub>(HCN) = 4.0 × 10<sup>−10</sup>]",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to one decimal place.",
+  "topic_name": "Polyprotic acids and mixtures of acids"
+ },
+ {
+  "qno": 46,
+  "id": "B09",
+  "topic": 14,
+  "format": "MSQ",
+  "group": null,
+  "stem": "For H<sub>2</sub>S at 25 °C, <i>K</i><sub>1</sub> = 1.1 × 10<sup>−7</sup> and <i>K</i><sub>2</sub> = 1.0 × 10<sup>−14</sup>. Solution I is 0.10 M H<sub>2</sub>S. Solution II contains 0.10 M H<sub>2</sub>S and 0.10 M HCl. The correct statement(s) is(are)",
+  "options": {
+   "A": "In solution I, [S<sup>2−</sup>] is 1.0 × 10<sup>−14</sup> M, and it stays nearly the same if the concentration of H<sub>2</sub>S is made 0.05 M",
+   "B": "In solution I, [H<sup>+</sup>] = 2[S<sup>2−</sup>]",
+   "C": "On going from solution I to solution II, [HS<sup>−</sup>] and [S<sup>2−</sup>] decrease by the same factor",
+   "D": "In solution II, [S<sup>2−</sup>] is 1.1 × 10<sup>−20</sup> M"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Polyprotic acids and mixtures of acids"
+ },
+ {
+  "qno": 47,
+  "id": "B10",
+  "topic": 14,
+  "format": "NUM",
+  "group": null,
+  "stem": "The figure shows how the fractions of a diprotic acid present as H<sub>2</sub>A and as A<sup>2−</sup> vary with pH in a narrow pH range. The two curves cross at pH 5.0, where each fraction is 1/12. The curve for HA<sup>−</sup> is not shown.<br>The pH of 1.0 L of a solution made from 0.10 mol of H<sub>2</sub>A and 0.15 mol of NaOH is ______.",
+  "table": null,
+  "figure": "Equilibrium_Q47_figure.svg",
+  "answer_format": "Give the answer to one decimal place.",
+  "topic_name": "Polyprotic acids and mixtures of acids"
+ },
+ {
+  "qno": 48,
+  "id": "B11",
+  "topic": 14,
+  "format": "MATCH",
+  "group": null,
+  "stem": "For H<sub>3</sub>PO<sub>4</sub>, p<i>K</i><sub>1</sub> = 2.1, p<i>K</i><sub>2</sub> = 7.2 and p<i>K</i><sub>3</sub> = 12.3 at 25 °C. A little phosphate is present in four solutions whose [H<sup>+</sup>] or [OH<sup>−</sup>] is held at the value given in List-I. Match each solution with the ratio [conjugate base]/[acid] of its <b>two most abundant</b> phosphorus species in List-II. An entry in List-II may be used more than once.<br>[log 2 = 0.3]",
+  "options": {
+   "A": "P → 2; Q → 1; R → 1; S → 3",
+   "B": "P → 2; Q → 1; R → 4; S → 5",
+   "C": "P → 1; Q → 2; R → 3; S → 4",
+   "D": "P → 2; Q → 1; R → 4; S → 3"
+  },
+  "lists": {
+   "titles": [
+    "List-I",
+    "List-II"
+   ],
+   "I": {
+    "P": "[H<sup>+</sup>] = 0.1 M",
+    "Q": "[H<sup>+</sup>] = 2 × 10<sup>−3</sup> M",
+    "R": "[OH<sup>−</sup>] = 2 × 10<sup>−3</sup> M",
+    "S": "[OH<sup>−</sup>] = 1 M"
+   },
+   "II": {
+    "1": "4",
+    "2": "0.08",
+    "3": "50",
+    "4": "0.10",
+    "5": "0.02"
+   }
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Polyprotic acids and mixtures of acids"
+ },
+ {
+  "qno": 49,
+  "id": "B12",
+  "topic": 15,
+  "format": "NUM",
+  "group": null,
+  "stem": "The volume (in mL) of 0.10 M HCl that must be added to 100 mL of 0.10 M NH<sub>3</sub> solution at 25 °C to obtain a solution of pH 9.0 is ______.<br>[Given: <i>K</i><sub>b</sub>(NH<sub>3</sub>) = 1.8 × 10<sup>−5</sup>, <i>K</i><sub>w</sub> = 1.0 × 10<sup>−14</sup>]",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to one decimal place.",
+  "topic_name": "Buffer solutions"
+ },
+ {
+  "qno": 50,
+  "id": "B13",
+  "topic": 15,
+  "format": "SCQ",
+  "group": null,
+  "stem": "At 25 °C, 100 mL of 0.10 M H<sub>3</sub>PO<sub>4</sub> is mixed with 150 mL of 0.10 M Na<sub>3</sub>PO<sub>4</sub>. The pH of the resulting solution is closest to<br>[Given, for H<sub>3</sub>PO<sub>4</sub>: <i>K</i><sub>a1</sub> = 7.5 × 10<sup>−3</sup>, <i>K</i><sub>a2</sub> = 6.2 × 10<sup>−8</sup>, <i>K</i><sub>a3</sub> = 1.0 × 10<sup>−12</sup>; log 2 = 0.30, log 6.2 = 0.79]",
+  "options": {
+   "A": "6.61",
+   "B": "7.21",
+   "C": "7.81",
+   "D": "11.70"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Buffer solutions"
+ },
+ {
+  "qno": 51,
+  "id": "B14",
+  "topic": 15,
+  "format": "MSQ",
+  "group": null,
+  "stem": "Buffer A is 0.010 M in CH<sub>3</sub>COOH and 0.010 M in CH<sub>3</sub>COONa. Buffer B is 0.10 M in CH<sub>3</sub>COOH and 0.10 M in CH<sub>3</sub>COONa. HCl gas is passed into separate 1.0 L portions of the buffers at 25 °C with no change in volume. The correct statement(s) is(are)<br>[Given: <i>K</i><sub>a</sub>(CH<sub>3</sub>COOH) = 1.8 × 10<sup>−5</sup>; log 2 = 0.30, log 3 = 0.48]",
+  "options": {
+   "A": "After 0.010 mol of HCl is passed into A, the pH is 2.0",
+   "B": "The fall in pH when 0.010 mol of HCl is passed into B is equal to the fall in pH when 0.0010 mol of HCl is passed into A",
+   "C": "If 0.010 mol of HCl is passed into A and then 0.010 mol of solid NaOH is added, the pH returns to that of the original buffer",
+   "D": "Since A and B have the same pH, 0.0010 mol of HCl changes the pH of A and of B by the same amount"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Buffer solutions"
+ },
+ {
+  "qno": 52,
+  "id": "B15",
+  "topic": 16,
+  "format": "NUM",
+  "group": "PB1",
+  "stem": "The total volume of HCl added (in mL) when the pH of the solution is 6.35 is ______.",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to one decimal place.",
+  "passage": "A 50.0 mL sample contains both Na<sub>2</sub>CO<sub>3</sub> and NaHCO<sub>3</sub>. It is titrated with 0.10 M HCl at 25 °C. With phenolphthalein, which marks the change CO<sub>3</sub><sup>2−</sup> → HCO<sub>3</sub><sup>−</sup>, the end point comes at 10.0 mL. When methyl orange is then added and the titration is continued, the second end point, which marks the change HCO<sub>3</sub><sup>−</sup> → CO<sub>2</sub>(aq), comes at a <b>total</b> volume of 35.0 mL of HCl. Assume that no CO<sub>2</sub> escapes.<br>[Given: p<i>K</i><sub>a1</sub> = 6.35 for CO<sub>2</sub>(aq) + H<sub>2</sub>O ⇌ H<sup>+</sup> + HCO<sub>3</sub><sup>−</sup>; p<i>K</i><sub>a2</sub> = 10.33 for HCO<sub>3</sub><sup>−</sup>; log 2 = 0.30, log 3 = 0.48]",
+  "topic_name": "Acid–base titrations and indicators"
+ },
+ {
+  "qno": 53,
+  "id": "B16",
+  "topic": 16,
+  "format": "SCQ",
+  "group": "PB1",
+  "stem": "The pH of the sample before the addition of HCl is closest to",
+  "options": {
+   "A": "10.51",
+   "B": "10.15",
+   "C": "9.93",
+   "D": "8.34"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Acid–base titrations and indicators"
+ },
+ {
+  "qno": 54,
+  "id": "B17",
+  "topic": 16,
+  "format": "NUM",
+  "group": null,
+  "stem": "A solution of a weak monobasic acid HX is titrated with NaOH solution at 25 °C. The pH is 5.8 after the addition of 10.0 mL of NaOH and 6.4 after the addition of 20.0 mL. The pH after the addition of 27.0 mL of the NaOH is ______.<br>[Given: log 2 = 0.30, log 3 = 0.48]",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to two decimal places.",
+  "topic_name": "Acid–base titrations and indicators"
+ },
+ {
+  "qno": 55,
+  "id": "B18",
+  "topic": 16,
+  "format": "MSQ",
+  "group": null,
+  "stem": "The figure shows titration I, 25.0 mL of 0.10 M CH<sub>3</sub>COOH with 0.10 M NaOH, and titration II, 25.0 mL of 0.10 M NH<sub>3</sub> with 0.10 M HCl, both at 25 °C. An indicator HIn (<i>K</i><sub>a</sub> = 9.0 × 10<sup>−9</sup>) is yellow as HIn and red as In<sup>−</sup>. Its solution looks yellow when [HIn]/[In<sup>−</sup>] is 30 or more, and looks red when [In<sup>−</sup>]/[HIn] is 2 or more. The correct statement(s) is(are)<br>[Given: log 2 = 0.30, log 3 = 0.48; <i>K</i><sub>a</sub>(CH<sub>3</sub>COOH) = 1.75 × 10<sup>−5</sup>, <i>K</i><sub>b</sub>(NH<sub>3</sub>) = 1.8 × 10<sup>−5</sup>]",
+  "options": {
+   "A": "The indicator changes colour over the pH range 7.0 to 9.0",
+   "B": "In titration II, the solution stays red until more than 24 mL of HCl has been added",
+   "C": "In titration I, the solution becomes red within 0.1 mL of the equivalence point",
+   "D": "At the equivalence point of titration II, the solution is yellow"
+  },
+  "table": null,
+  "figure": "Equilibrium_Q55_figure.svg",
+  "answer_format": "",
+  "topic_name": "Acid–base titrations and indicators"
+ },
+ {
+  "qno": 56,
+  "id": "B19",
+  "topic": 17,
+  "format": "MSQ",
+  "group": null,
+  "stem": "Solution I is 1.0 M CH<sub>3</sub>COONa and solution II is 1.0 M CH<sub>3</sub>COONH<sub>4</sub>. Each solution is diluted 100 times at 25 °C. The correct statement(s) is(are)<br>[Given: <i>K</i><sub>a</sub>(CH<sub>3</sub>COOH) = <i>K</i><sub>b</sub>(NH<sub>3</sub>) = 1.8 × 10<sup>−5</sup>; <i>K</i><sub>w</sub> = 1.0 × 10<sup>−14</sup>]",
+  "options": {
+   "A": "The degree of hydrolysis of CH<sub>3</sub>COO<sup>−</sup> in solution II does not change on dilution",
+   "B": "The degree of hydrolysis of CH<sub>3</sub>COO<sup>−</sup> in solution I becomes 10 times its initial value",
+   "C": "[H<sup>+</sup>] in solution I becomes 10 times its initial value",
+   "D": "The pH of solution II is 7.0, since CH<sub>3</sub>COO<sup>−</sup> and NH<sub>4</sub><sup>+</sup> are not hydrolysed when present together"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Hydrolysis of salts"
+ },
+ {
+  "qno": 57,
+  "id": "B20",
+  "topic": 17,
+  "format": "NUM",
+  "group": null,
+  "stem": "Equal volumes of 0.10 M aniline solution and 0.10 M CH<sub>3</sub>COOH solution are mixed at 25 °C. The percentage of the aniline that is present as C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub><sup>+</sup> in the resulting solution is ______.<br>[Given: <i>K</i><sub>b</sub>(aniline) = 4.0 × 10<sup>−10</sup>, <i>K</i><sub>a</sub>(CH<sub>3</sub>COOH) = 1.8 × 10<sup>−5</sup>, <i>K</i><sub>w</sub> = 1.0 × 10<sup>−14</sup>; <span class=\"sqrt\">2</span> = 1.414]",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to one decimal place.",
+  "topic_name": "Hydrolysis of salts"
+ },
+ {
+  "qno": 58,
+  "id": "B21",
+  "topic": 17,
+  "format": "SCQ",
+  "group": null,
+  "stem": "The pH values of 0.10 M solutions of the sodium salts NaY and NaZ at 25 °C are 9.0 and 11.0, respectively. HY and HZ are weak monobasic acids. When 50 mL of 0.10 M HY is mixed with 100 mL of 0.10 M NaZ at 25 °C, the pH of the resulting solution is closest to<br>[Given: <i>K</i><sub>w</sub> = 1.0 × 10<sup>−14</sup>]",
+  "options": {
+   "A": "5.0",
+   "B": "7.0",
+   "C": "8.7",
+   "D": "9.0"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Hydrolysis of salts"
+ },
+ {
+  "qno": 59,
+  "id": "B22",
+  "topic": 18,
+  "format": "NUM",
+  "group": null,
+  "stem": "Excess solid BaSO<sub>4</sub> is shaken with pure water at 25 °C until equilibrium is reached. The experiment is repeated with a mixture of excess solid BaSO<sub>4</sub> and excess solid SrSO<sub>4</sub>. The ratio of [Ba<sup>2+</sup>] in the first solution to [Ba<sup>2+</sup>] in the second solution is ______.<br>[Given: <i>K</i><sub>sp</sub>(BaSO<sub>4</sub>) = 1.5 × 10<sup>−9</sup>, <i>K</i><sub>sp</sub>(SrSO<sub>4</sub>) = 7.6 × 10<sup>−7</sup>. Ignore hydrolysis of the ions.]",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to one decimal place.",
+  "topic_name": "Solubility product and common ion effect"
+ },
+ {
+  "qno": 60,
+  "id": "B23",
+  "topic": 18,
+  "format": "MSQ",
+  "group": null,
+  "stem": "1.0 mol of AgNO<sub>3</sub> and 1.0 mol of Hg<sub>2</sub>(NO<sub>3</sub>)<sub>2</sub> are added to 1.0 L of an aqueous solution containing 3.0 mol of NaCl at 25 °C. There is no change in volume. At equilibrium, the correct statement(s) is(are)<br>[Given: <i>K</i><sub>sp</sub>(AgCl) = 1.6 × 10<sup>−10</sup>, <i>K</i><sub>sp</sub>(Hg<sub>2</sub>Cl<sub>2</sub>) = 2.0 × 10<sup>−18</sup>; <span class=\"sqrt\">1.6</span> = 1.265]",
+  "options": {
+   "A": "[Cl<sup>−</sup>] is about 1.3 × 10<sup>−5</sup> M",
+   "B": "[Hg<sub>2</sub><sup>2+</sup>] is about 1.25 × 10<sup>−8</sup> M",
+   "C": "[Ag<sup>+</sup>] is about 10<sup>3</sup> times [Hg<sub>2</sub><sup>2+</sup>]",
+   "D": "If a little more NaCl is dissolved so that [Ag<sup>+</sup>] is halved, [Hg<sub>2</sub><sup>2+</sup>] becomes one-fourth of its value"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Solubility product and common ion effect"
+ },
+ {
+  "qno": 61,
+  "id": "B24",
+  "topic": 18,
+  "format": "MSQ",
+  "group": null,
+  "stem": "At 25 °C, <i>K</i><sub>sp</sub>(Ag<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = 1.1 × 10<sup>−11</sup> and <i>K</i><sub>sp</sub>(CaC<sub>2</sub>O<sub>4</sub>) = 1.3 × 10<sup>−9</sup>. Ignoring hydrolysis of the ions, the correct statement(s) is(are)",
+  "options": {
+   "A": "CaC<sub>2</sub>O<sub>4</sub> has the higher molar solubility in water",
+   "B": "When solid Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> is added slowly to a solution 0.10 M in Ag<sup>+</sup> and 0.10 M in Ca<sup>2+</sup>, Ag<sub>2</sub>C<sub>2</sub>O<sub>4</sub> begins to precipitate first",
+   "C": "CaC<sub>2</sub>O<sub>4</sub> has the higher molar solubility in 0.10 M Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> solution",
+   "D": "The molar solubility of Ag<sub>2</sub>C<sub>2</sub>O<sub>4</sub> in 0.10 M AgNO<sub>3</sub> is the same as in 0.10 M Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub>"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Solubility product and common ion effect"
+ },
+ {
+  "qno": 62,
+  "id": "B25",
+  "topic": 18,
+  "format": "NUM",
+  "group": null,
+  "stem": "At 18 °C, the conductivity of a saturated aqueous solution of CaF<sub>2</sub> is 3.86 × 10<sup>−5</sup> S cm<sup>−1</sup> and that of the water used is 1.5 × 10<sup>−6</sup> S cm<sup>−1</sup>. The molar conductivities of ½Ca<sup>2+</sup> and F<sup>−</sup> at this temperature are 51.1 and 47.0 S cm<sup>2</sup> mol<sup>−1</sup>, respectively, and may be used for the dilute solution. The solubility of CaF<sub>2</sub> at 18 °C in a solution made by mixing equal volumes of 0.020 M NaF and 0.020 M NaCl solutions is <i>X</i> × 10<sup>−7</sup> mol L<sup>−1</sup>. The value of <i>X</i> is ______.<br>[Use: (1.89)<sup>3</sup> = 6.75. Ignore hydrolysis of F<sup>−</sup>.]",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to one decimal place.",
+  "topic_name": "Solubility product and common ion effect"
+ },
+ {
+  "qno": 63,
+  "id": "B26",
+  "topic": 19,
+  "format": "SCQ",
+  "group": "PB2",
+  "stem": "The ratio of the molar solubility of PbSO<sub>4</sub> in 0.15 M H<sub>2</sub>SO<sub>4</sub> to that in 0.15 M NaHSO<sub>4</sub> is closest to<br>[Use: <span class=\"sqrt\">0.0340</span> = 0.1844, <span class=\"sqrt\">0.00772</span> = 0.0879]",
+  "options": {
+   "A": "0.29",
+   "B": "1.0",
+   "C": "3.5",
+   "D": "12"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "passage": "Many sulphates dissolve to different extents in water and in acids, because SO<sub>4</sub><sup>2−</sup> takes part in the equilibrium HSO<sub>4</sub><sup>−</sup> ⇌ H<sup>+</sup> + SO<sub>4</sub><sup>2−</sup>, for which <i>K</i><sub>a2</sub> = 1.26 × 10<sup>−2</sup> at 25 °C. The first ionisation of H<sub>2</sub>SO<sub>4</sub> is complete. At 25 °C, <i>K</i><sub>sp</sub>(PbSO<sub>4</sub>) = 1.3 × 10<sup>−8</sup> and <i>K</i><sub>sp</sub>(Ag<sub>2</sub>SO<sub>4</sub>) = 1.2 × 10<sup>−5</sup>.",
+  "topic_name": "Solubility of salts of weak acids and pH"
+ },
+ {
+  "qno": 64,
+  "id": "B27",
+  "topic": 19,
+  "format": "NUM",
+  "group": "PB2",
+  "stem": "The value of [H<sup>+</sup>] (in M) that must be maintained in a nitric acid solution to make the molar solubility of Ag<sub>2</sub>SO<sub>4</sub> twice its value in pure water is ______.<br>[Take SO<sub>4</sub><sup>2−</sup> in pure water as not protonated.]",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to three decimal places.",
+  "topic_name": "Solubility of salts of weak acids and pH"
+ },
+ {
+  "qno": 65,
+  "id": "B28",
+  "topic": 19,
+  "format": "NUM",
+  "group": null,
+  "stem": "The molar solubility <i>s</i> of CaF<sub>2</sub> was measured in solutions buffered at different values of [H<sup>+</sup>] at 25 °C. The plot of <i>s</i><sup>3/2</sup> against [H<sup>+</sup>] is the straight line shown in the figure. The line meets the vertical axis at 3.04 × 10<sup>−6</sup> and passes through the point (2.0 × 10<sup>−3</sup>, 12.1 × 10<sup>−6</sup>). The value of [H<sup>+</sup>] at which CaF<sub>2</sub> is four times as soluble as it is in pure water is <i>X</i> × 10<sup>−3</sup> M. The value of <i>X</i> is ______.<br>[HF is a weak acid. Take F<sup>−</sup> in pure water as not hydrolysed.]",
+  "table": null,
+  "figure": "Equilibrium_Q65_figure.svg",
+  "answer_format": "Give the answer to one decimal place.",
+  "topic_name": "Solubility of salts of weak acids and pH"
+ },
+ {
+  "qno": 66,
+  "id": "B29",
+  "topic": 19,
+  "format": "MSQ",
+  "group": null,
+  "stem": "Excess solid CaC<sub>2</sub>O<sub>4</sub> (<i>K</i><sub>sp</sub> = 2.3 × 10<sup>−9</sup>) is kept in contact with aqueous solutions of fixed pH at 25 °C. For H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>, <i>K</i><sub>a1</sub> = 5.4 × 10<sup>−2</sup> and <i>K</i><sub>a2</sub> = 5.1 × 10<sup>−5</sup>. The correct statement(s) is(are)",
+  "options": {
+   "A": "At pH 2.0, the main oxalate species in solution is HC<sub>2</sub>O<sub>4</sub><sup>−</sup>",
+   "B": "At pH 2.0, the molar solubility is about 15 times the value expected in the absence of protonation of C<sub>2</sub>O<sub>4</sub><sup>2−</sup>",
+   "C": "At pH 1.0, the main oxalate species in solution is H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>",
+   "D": "At pH 2.0, [Ca<sup>2+</sup>] = [C<sub>2</sub>O<sub>4</sub><sup>2−</sup>]"
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Solubility of salts of weak acids and pH"
+ },
+ {
+  "qno": 67,
+  "id": "B30",
+  "topic": 20,
+  "format": "NUM",
+  "group": null,
+  "stem": "A solution contains 0.10 M Pb<sup>2+</sup> and 0.10 M Zn<sup>2+</sup>. Before H<sub>2</sub>S is passed, its [H<sup>+</sup>] is adjusted to the minimum value at which ZnS cannot precipitate at any stage, even before any PbS has formed. The solution is then saturated with H<sub>2</sub>S at 25 °C. The concentration of Pb<sup>2+</sup> left in the solution is <i>X</i> × 10<sup>−7</sup> M. The value of <i>X</i> is ______.<br>[Given: <i>K</i><sub>sp</sub>(ZnS) = 2.5 × 10<sup>−22</sup>, <i>K</i><sub>sp</sub>(PbS) = 7.0 × 10<sup>−29</sup>; <i>K</i><sub>1</sub><i>K</i><sub>2</sub> for H<sub>2</sub>S = 1.1 × 10<sup>−21</sup>; [H<sub>2</sub>S] = 0.10 M in its saturated solution; <span class=\"sqrt\">0.044</span> = 0.21. Ignore hydrolysis of the ions and any other equilibrium.]",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to two decimal places.",
+  "topic_name": "Selective precipitation"
+ },
+ {
+  "qno": 68,
+  "id": "B31",
+  "topic": 20,
+  "format": "MATCH",
+  "group": null,
+  "stem": "Solid AgNO<sub>3</sub> is added slowly to 1.0 L of a solution that is 0.10 M in each of Cl<sup>−</sup>, Br<sup>−</sup> and I<sup>−</sup> at 25 °C. The volume does not change. Match the total amount of AgNO<sub>3</sub> added in List-I with the value of [Ag<sup>+</sup>] (in M) at equilibrium in List-II.<br>[Given: <i>K</i><sub>sp</sub>(AgCl) = 1.7 × 10<sup>−10</sup>, <i>K</i><sub>sp</sub>(AgBr) = 5.0 × 10<sup>−13</sup>, <i>K</i><sub>sp</sub>(AgI) = 8.5 × 10<sup>−17</sup>; <span class=\"sqrt\">85</span> = 9.22]",
+  "options": {
+   "A": "P → 2; Q → 1; R → 5; S → 4",
+   "B": "P → 2; Q → 3; R → 5; S → 4",
+   "C": "P → 2; Q → 3; R → 1; S → 4",
+   "D": "P → 4; Q → 1; R → 5; S → 2"
+  },
+  "lists": {
+   "titles": [
+    "List-I",
+    "List-II"
+   ],
+   "I": {
+    "P": "0.050 mol",
+    "Q": "0.10 mol",
+    "R": "0.15 mol",
+    "S": "0.25 mol"
+   },
+   "II": {
+    "1": "5.0 × 10<sup>−12</sup>",
+    "2": "1.7 × 10<sup>−15</sup>",
+    "3": "9.2 × 10<sup>−9</sup>",
+    "4": "3.4 × 10<sup>−9</sup>",
+    "5": "1.0 × 10<sup>−11</sup>"
+   }
+  },
+  "table": null,
+  "figure": null,
+  "answer_format": "",
+  "topic_name": "Selective precipitation"
+ },
+ {
+  "qno": 69,
+  "id": "B32",
+  "topic": 20,
+  "format": "MSQ",
+  "group": null,
+  "stem": "In the figure, lines I and II show the values of [Ag<sup>+</sup>] at which AgCl and Ag<sub>2</sub>CrO<sub>4</sub> just begin to precipitate at 25 °C, for different concentrations of the anion X (X = Cl<sup>−</sup> for AgCl and CrO<sub>4</sub><sup>2−</sup> for Ag<sub>2</sub>CrO<sub>4</sub>). The lines are not labelled with the names of the salts. In each case below, solid AgNO<sub>3</sub> is added slowly to the solution with no change in volume. The correct statement(s) is(are)<br>[Given: <i>K</i><sub>sp</sub>(AgCl) = 1.7 × 10<sup>−10</sup>, <i>K</i><sub>sp</sub>(Ag<sub>2</sub>CrO<sub>4</sub>) = 1.9 × 10<sup>−12</sup>; <span class=\"sqrt\">19</span> = 4.36]",
+  "options": {
+   "A": "Line I represents Ag<sub>2</sub>CrO<sub>4</sub>, because its formula contains two Ag<sup>+</sup> ions",
+   "B": "A solution in which both anions have the concentration given by the point of intersection becomes saturated with both salts at the same time as AgNO<sub>3</sub> is added",
+   "C": "From a solution 0.10 M in both Cl<sup>−</sup> and CrO<sub>4</sub><sup>2−</sup>, Ag<sub>2</sub>CrO<sub>4</sub> precipitates first because its <i>K</i><sub>sp</sub> is smaller",
+   "D": "From a solution 0.10 M in Cl<sup>−</sup> and 1.0 × 10<sup>−3</sup> M in CrO<sub>4</sub><sup>2−</sup>, [Cl<sup>−</sup>] is about 3.9 × 10<sup>−6</sup> M when Ag<sub>2</sub>CrO<sub>4</sub> begins to precipitate"
+  },
+  "table": null,
+  "figure": "Equilibrium_Q69_figure.svg",
+  "answer_format": "",
+  "topic_name": "Selective precipitation"
+ },
+ {
+  "qno": 70,
+  "id": "B33",
+  "topic": 20,
+  "format": "NUM",
+  "group": null,
+  "stem": "500 mL of 0.178 M Mg(NO<sub>3</sub>)<sub>2</sub> solution is to be mixed with 500 mL of 0.20 M NH<sub>3</sub> solution at 25 °C. The minimum mass (in g) of solid NH<sub>4</sub>Cl that must be dissolved in the NH<sub>3</sub> solution beforehand, so that no Mg(OH)<sub>2</sub> precipitates on mixing, is ______.<br>[Given: <i>K</i><sub>sp</sub>(Mg(OH)<sub>2</sub>) = 8.9 × 10<sup>−12</sup>, <i>K</i><sub>b</sub>(NH<sub>3</sub>) = 1.8 × 10<sup>−5</sup>; molar mass of NH<sub>4</sub>Cl = 53.5 g mol<sup>−1</sup>. Dissolving the solid does not change the volume.]",
+  "table": null,
+  "figure": null,
+  "answer_format": "Give the answer to two decimal places.",
+  "topic_name": "Selective precipitation"
+ }
+]

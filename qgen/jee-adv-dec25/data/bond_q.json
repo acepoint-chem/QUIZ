@@ -1,0 +1,748 @@
+[
+ {
+  "id": 1,
+  "draft_id": 1,
+  "topic": "B1",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Two atoms approach each other along the <b>y-axis</b>, which is therefore the internuclear axis. The correct statement(s) about the combination of one orbital from each atom is(are)",
+  "options": {
+   "A": "d<sub>xy</sub> + p<sub>x</sub> gives a π bond",
+   "B": "d<sub>xz</sub> + d<sub>xz</sub> gives a π bond",
+   "C": "d<sub>yz</sub> + p<sub>x</sub> gives zero net overlap",
+   "D": "p<sub>z</sub> + p<sub>z</sub> gives a σ bond because the lobes meet head-on"
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 2,
+  "draft_id": 3,
+  "topic": "B1",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Bond energies (kJ mol<sup>−1</sup>): H–H 432; F–F 155; Cl–Cl 240; Br–Br 190; I–I 149; Cl–F 255; C–C 346; C=C 598; C≡C 813.<br>The <b>INCORRECT</b> statement(s) is(are)",
+  "options": {
+   "A": "The second π bond of C≡C adds less energy than the first π bond adds in going from C–C to C=C.",
+   "B": "In the halogens X<sub>2</sub>, the bond energy falls steadily as the X–X bond gets longer from F<sub>2</sub> to I<sub>2</sub>.",
+   "C": "The Cl–F bond is stronger than expected for a purely covalent bond of average strength, which points to some ionic character.",
+   "D": "At the same internuclear distance p–p σ overlap is better than s–s overlap, and therefore F–F is stronger than H–H."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 3,
+  "draft_id": 7,
+  "topic": "B2",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The correct statement(s) about Lewis structures in which every atom other than H has an octet is(are)",
+  "options": {
+   "A": "HCN and HNC have the same number of σ bonds, the same number of π bonds and the same number of lone pairs, but different formal charges.",
+   "B": "In CO the negative formal charge is on oxygen, the more electronegative atom.",
+   "C": "For N<sub>3</sub><sup>−</sup>, the formal charges on the atoms, taken in order, can be −1, +1, −1 in one structure and −2, +1, 0 in another.",
+   "D": "The arrangement N=O=N is unfavourable because it puts a formal charge of +2 on oxygen."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 4,
+  "draft_id": 11,
+  "topic": "B3",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The pair(s) in which both species have the <b>same shape</b>, but the central atoms differ <b>both</b> in hybridisation and in number of lone pairs is(are)",
+  "options": {
+   "A": "NO<sub>2</sub><sup>−</sup> and ClO<sub>2</sub><sup>−</sup>",
+   "B": "SnCl<sub>2</sub> and ICl<sub>2</sub><sup>+</sup>",
+   "C": "ICl<sub>2</sub><sup>+</sup> and ICl<sub>2</sub><sup>−</sup>",
+   "D": "BeCl<sub>2</sub>(g) and ICl<sub>2</sub><sup>−</sup>"
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 5,
+  "draft_id": 12,
+  "topic": "B3",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Of the radicals •CH<sub>3</sub> and •CF<sub>3</sub>, one is planar and the other is pyramidal. The correct statement(s) is(are)",
+  "options": {
+   "A": "The H–C–H angles follow the order CH<sub>3</sub><sup>+</sup> &gt; •CH<sub>3</sub> &gt; CH<sub>3</sub><sup>−</sup>.",
+   "B": "N(SiH<sub>3</sub>)<sub>3</sub> and P(SiH<sub>3</sub>)<sub>3</sub> both have a planar skeleton around the central atom.",
+   "C": "•CF<sub>3</sub> is the pyramidal one, and the orbital of its single electron has some s-character.",
+   "D": "The lone-pair orbital on nitrogen has more p-character in N(SiH<sub>3</sub>)<sub>3</sub> than in N(CH<sub>3</sub>)<sub>3</sub>."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 6,
+  "draft_id": 15,
+  "topic": "B4",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The correct statement(s) about four-coordinate complexes is(are)<br>(Atomic numbers: Mn 25, Co 27, Ni 28, Cu 29, Pt 78)",
+  "options": {
+   "A": "[Cu(CN)<sub>4</sub>]<sup>3−</sup> is square planar and has one unpaired electron.",
+   "B": "A four-coordinate Co(II) complex with a spin-only magnetic moment of 1.73 BM is square planar.",
+   "C": "[MnBr<sub>4</sub>]<sup>2−</sup> and [NiCl<sub>4</sub>]<sup>2−</sup> have the same shape, but the manganese complex has three more unpaired electrons.",
+   "D": "[PtCl<sub>4</sub>]<sup>2−</sup> is paramagnetic, because Cl<sup>−</sup> is a weak-field ligand."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 7,
+  "draft_id": 19,
+  "topic": "B5",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The correct statement(s) about molecular shapes is(are)",
+  "options": {
+   "A": "[CF<sub>3</sub>]<sup>+</sup>, [SF<sub>3</sub>]<sup>+</sup> and [XeF<sub>3</sub>]<sup>+</sup> have three different shapes.",
+   "B": "BO<sub>3</sub><sup>3−</sup>, SO<sub>3</sub><sup>2−</sup> and SnCl<sub>3</sub><sup>−</sup> all have the same shape.",
+   "C": "Solid Cl<sub>2</sub>O<sub>6</sub> is [ClO<sub>2</sub>]<sup>+</sup>[ClO<sub>4</sub>]<sup>−</sup>, and its cation is linear.",
+   "D": "The oxygen atom in OSF<sub>4</sub> and the lone pair in SF<sub>4</sub> occupy the same type of position around sulphur."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 8,
+  "draft_id": 23,
+  "topic": "B6",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The correct statement(s) about bond lengths is(are)",
+  "options": {
+   "A": "In SF<sub>4</sub>, the two S–F bonds with an angle of about 103° between them are longer than the two that are almost in line with each other.",
+   "B": "The ratio (number of longer E–F bonds) : (number of shorter E–F bonds) is 2 : 1 in ClF<sub>3</sub> and 5 : 2 in IF<sub>7</sub>.",
+   "C": "In PCl<sub>3</sub>F<sub>2</sub>, the axial bonds are the longest bonds in the molecule.",
+   "D": "In PCl<sub>2</sub>F<sub>3</sub>, two of the P–F bonds are longer than the third."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 9,
+  "draft_id": 24,
+  "topic": "B6",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Some measured bond angles are given.<br>Equatorial F–S–F angle: SF<sub>4</sub> 103°; O=SF<sub>4</sub> 110°; H<sub>2</sub>C=SF<sub>4</sub> 97°.<br>Angle between the apical atom and a basal F at the central atom: IF<sub>5</sub> 82°; XeOF<sub>4</sub> 91°.<br>The correct inference(s) is(are)",
+  "options": {
+   "A": "In these compounds a double bond always repels less than a lone pair.",
+   "B": "In O=SF<sub>4</sub>, each O–S–F angle in the equatorial plane is 125°.",
+   "C": "In IF<sub>5</sub> the iodine atom lies on the side of the basal plane away from the apical F, but in XeOF<sub>4</sub> the xenon atom lies slightly on the side of the oxygen atom.",
+   "D": "Among a lone pair, =O and =CH<sub>2</sub> on sulphur, =O pushes the equatorial F atoms together the least."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 10,
+  "draft_id": 26,
+  "topic": "B7",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "A main-group species has the formula AX<sub>n</sub>, where all X atoms are the same and each is joined to A by a single bond. Its net dipole moment is μ. Assume the usual shapes for up to seven electron pairs around A. The correct statement(s) is(are)",
+  "options": {
+   "A": "If n = 3 and μ = 0, A has no lone pair.",
+   "B": "If n = 4 and μ = 0, A has no lone pair.",
+   "C": "If n = 5 and μ = 0, the shape must be trigonal bipyramidal.",
+   "D": "If n = 5 and μ ≠ 0, A has one lone pair."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 11,
+  "draft_id": 27,
+  "topic": "B7",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Observed dipole moments: one form of (Et<sub>3</sub>P)<sub>2</sub>PtCl<sub>2</sub>, 0 D; trans-(Et<sub>2</sub>S)<sub>2</sub>PtCl<sub>2</sub>, 2.4 D. The correct statement(s) is(are)",
+  "options": {
+   "A": "The non-zero moment of (Et<sub>2</sub>S)<sub>2</sub>PtCl<sub>2</sub> shows that platinum has a tetrahedral arrangement in this complex.",
+   "B": "The given form of (Et<sub>3</sub>P)<sub>2</sub>PtCl<sub>2</sub> is square planar with the two Cl atoms at 180° to each other.",
+   "C": "Liquid O<sub>2</sub> is attracted by a magnet but its stream is not deflected by a charged rod, while O<sub>3</sub> has a permanent dipole moment but is not attracted by a magnet.",
+   "D": "An isomer of C<sub>2</sub>H<sub>2</sub>Cl<sub>2</sub> with a non-zero dipole moment must be the cis isomer."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 12,
+  "draft_id": 30,
+  "topic": "B8",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The correct statement(s) about dipole moments is(are)",
+  "options": {
+   "A": "OF<sub>2</sub> has a much smaller dipole moment than H<sub>2</sub>O, because in OF<sub>2</sub> the bond moments and the lone-pair moments oppose each other.",
+   "B": "CH<sub>3</sub>Cl has a larger dipole moment than CH<sub>3</sub>F, although fluorine is more electronegative.",
+   "C": "In CO the oxygen atom is the negative end of the small dipole moment, because oxygen is more electronegative than carbon.",
+   "D": "In NF<sub>3</sub> the small net dipole moment is directed from nitrogen towards the side of the fluorine atoms."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 13,
+  "draft_id": 34,
+  "topic": "B9",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Consider the solids K<sub>2</sub>O<sub>2</sub>, KO<sub>2</sub>, O<sub>2</sub>[PtF<sub>6</sub>], NO[BF<sub>4</sub>] and Na<sub>2</sub>C<sub>2</sub>. The correct statement(s) about the diatomic ions in them is(are)",
+  "options": {
+   "A": "NO[BF<sub>4</sub>] and Na<sub>2</sub>C<sub>2</sub> contain diatomic ions with the same number of electrons, the same bond order and no unpaired electron.",
+   "B": "The cation of O<sub>2</sub>[PtF<sub>6</sub>] has a higher bond order than O<sub>2</sub> and the same number of unpaired electrons as the anion of KO<sub>2</sub>.",
+   "C": "The cation of O<sub>2</sub>[PtF<sub>6</sub>] and the anion of KO<sub>2</sub> together have as many antibonding electrons as two O<sub>2</sub> molecules.",
+   "D": "The anions of KO<sub>2</sub> and K<sub>2</sub>O<sub>2</sub> are both attracted by a magnetic field."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 14,
+  "draft_id": 37,
+  "topic": "B10",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The <b>INCORRECT</b> statement(s) about diatomic species is(are)",
+  "options": {
+   "A": "H<sub>2</sub><sup>+</sup> and H<sub>2</sub><sup>−</sup> have the same bond order, and so they are equally stable.",
+   "B": "When one electron is removed from N<sub>2</sub> and from O<sub>2</sub>, the bond becomes shorter in both cases, because repulsion between electrons is reduced.",
+   "C": "The O–O distance in KO<sub>2</sub> is longer than that in O<sub>2</sub>[PtF<sub>6</sub>].",
+   "D": "C<sub>2</sub> and O<sub>2</sub> have the same bond order, but the bond in C<sub>2</sub> is longer."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 15,
+  "draft_id": 41,
+  "topic": "B11",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The correct statement(s) about the frontier orbitals of diatomic molecules is(are)",
+  "options": {
+   "A": "When F<sub>2</sub> absorbs light and one electron moves from the highest occupied to the lowest unoccupied orbital, the value of ½(N<sub>b</sub> − N<sub>a</sub>) does not change.",
+   "B": "The extra electron in F<sub>2</sub><sup>−</sup> enters the same type of orbital as the extra electron in N<sub>2</sub><sup>−</sup>.",
+   "C": "The highest occupied orbitals of C<sub>2</sub> and O<sub>2</sub> have zero electron density at every point on the internuclear axis, but that of N<sub>2</sub> does not.",
+   "D": "The lowest unoccupied orbitals of N<sub>2</sub> and F<sub>2</sub> both have the internuclear axis in a nodal plane."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 16,
+  "draft_id": 42,
+  "topic": "B11",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Atomic orbitals of two atoms combine with z as the internuclear axis. The correct statement(s) is(are)",
+  "options": {
+   "A": "When the two atoms are of the same element, 2p<sub>z</sub> of one atom does not combine with 2p<sub>x</sub> of the other, because the two orbitals have different energies.",
+   "B": "The bonding orbital formed from 1s of one atom and 2p<sub>z</sub> of the other has a nodal plane that contains the z-axis.",
+   "C": "π*2p<sub>x</sub> and π*2p<sub>y</sub> of the same molecule have one nodal plane in common, but π2p<sub>x</sub> and π2p<sub>y</sub> have none in common.",
+   "D": "Both σ*2p<sub>z</sub> and π*2p<sub>x</sub> have a nodal plane midway between the nuclei, but neither σ2p<sub>z</sub> nor π2p<sub>x</sub> has one there."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 17,
+  "draft_id": 44,
+  "topic": "B12",
+  "format": "MSQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The correct statement(s) about hydrogen bonding is(are)",
+  "options": {
+   "A": "The boiling points increase in the order PH<sub>3</sub> &lt; AsH<sub>3</sub> &lt; SbH<sub>3</sub> &lt; NH<sub>3</sub>.",
+   "B": "One F–H···F hydrogen bond is stronger than one O–H···O hydrogen bond, yet the enthalpy of vaporisation of HF is lower than that of H<sub>2</sub>O.",
+   "C": "(CH<sub>3</sub>)<sub>3</sub>NH<sup>+</sup>OH<sup>−</sup> is a stronger base in water than (CH<sub>3</sub>)<sub>4</sub>N<sup>+</sup>OH<sup>−</sup>, because it has an N–H bond.",
+   "D": "In solid KHF<sub>2</sub> the hydrogen atom of the anion lies midway between the two fluorine atoms, and each H–F distance is longer than the bond in an HF molecule."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 18,
+  "draft_id": 16,
+  "topic": "B4",
+  "format": "SCQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Two different complexes, X and Y, have the same empirical formula Ni(NH<sub>3</sub>)<sub>4</sub>(NO<sub>3</sub>)<sub>2</sub>·2H<sub>2</sub>O. Their magnetic moments are 0 and 2.84 BM respectively. In water, one mole of either complex gives three moles of ions. The descriptions of X and Y that fit all these facts are",
+  "options": {
+   "A": "X: [Ni(NH<sub>3</sub>)<sub>4</sub>](NO<sub>3</sub>)<sub>2</sub>·2H<sub>2</sub>O, tetrahedral cation; Y: [Ni(NH<sub>3</sub>)<sub>4</sub>(H<sub>2</sub>O)<sub>2</sub>](NO<sub>3</sub>)<sub>2</sub>, octahedral cation",
+   "B": "X: [Ni(NH<sub>3</sub>)<sub>4</sub>](NO<sub>3</sub>)<sub>2</sub>·2H<sub>2</sub>O, square planar cation; Y: [Ni(NH<sub>3</sub>)<sub>4</sub>(H<sub>2</sub>O)<sub>2</sub>](NO<sub>3</sub>)<sub>2</sub>, octahedral cation",
+   "C": "X: [Ni(NH<sub>3</sub>)<sub>4</sub>(H<sub>2</sub>O)<sub>2</sub>](NO<sub>3</sub>)<sub>2</sub>, octahedral cation; Y: [Ni(NH<sub>3</sub>)<sub>4</sub>](NO<sub>3</sub>)<sub>2</sub>·2H<sub>2</sub>O, square planar cation",
+   "D": "X: [Ni(NH<sub>3</sub>)<sub>4</sub>](NO<sub>3</sub>)<sub>2</sub>·2H<sub>2</sub>O, square planar cation; Y: [Ni(NH<sub>3</sub>)<sub>4</sub>(NO<sub>3</sub>)<sub>2</sub>]·2H<sub>2</sub>O, octahedral molecule"
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 19,
+  "draft_id": 21,
+  "topic": "B6",
+  "format": "SCQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The correct increasing order of the bond angle at the central atom is",
+  "options": {
+   "A": "OF<sub>2</sub> &lt; H<sub>2</sub>O &lt; Cl<sub>2</sub>O &lt; NO<sub>2</sub> &lt; O<sub>3</sub>",
+   "B": "Cl<sub>2</sub>O &lt; OF<sub>2</sub> &lt; H<sub>2</sub>O &lt; O<sub>3</sub> &lt; NO<sub>2</sub>",
+   "C": "OF<sub>2</sub> &lt; H<sub>2</sub>O &lt; Cl<sub>2</sub>O &lt; O<sub>3</sub> &lt; NO<sub>2</sub>",
+   "D": "H<sub>2</sub>O &lt; OF<sub>2</sub> &lt; Cl<sub>2</sub>O &lt; O<sub>3</sub> &lt; NO<sub>2</sub>"
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 20,
+  "draft_id": 22,
+  "topic": "B6",
+  "format": "SCQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Three comparisons of bond angle are considered:<br>(I) H–N–H in NH<sub>3</sub> and F–N–F in NF<sub>3</sub><br>(II) H–P–H in PH<sub>3</sub> and F–P–F in PF<sub>3</sub><br>(III) F–C–F in CH<sub>2</sub>F<sub>2</sub> and Cl–C–Cl in CH<sub>2</sub>Cl<sub>2</sub><br>The option in which all three comparisons are correct is",
+  "options": {
+   "A": "NF<sub>3</sub> &lt; NH<sub>3</sub>; PH<sub>3</sub> &lt; PF<sub>3</sub>; CH<sub>2</sub>F<sub>2</sub> &lt; CH<sub>2</sub>Cl<sub>2</sub>",
+   "B": "NF<sub>3</sub> &lt; NH<sub>3</sub>; PF<sub>3</sub> &lt; PH<sub>3</sub>; CH<sub>2</sub>F<sub>2</sub> &lt; CH<sub>2</sub>Cl<sub>2</sub>",
+   "C": "NH<sub>3</sub> &lt; NF<sub>3</sub>; PH<sub>3</sub> &lt; PF<sub>3</sub>; CH<sub>2</sub>F<sub>2</sub> &lt; CH<sub>2</sub>Cl<sub>2</sub>",
+   "D": "NF<sub>3</sub> &lt; NH<sub>3</sub>; PH<sub>3</sub> &lt; PF<sub>3</sub>; CH<sub>2</sub>Cl<sub>2</sub> &lt; CH<sub>2</sub>F<sub>2</sub>"
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 21,
+  "draft_id": 29,
+  "topic": "B8",
+  "format": "SCQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Consider the dipole moments of the following:<br>(I) the o-, m- and p-isomers of NH<sub>2</sub>–C<sub>6</sub>H<sub>4</sub>–NO<sub>2</sub><br>(II) the o-, m- and p-isomers of Cl–C<sub>6</sub>H<sub>4</sub>–CN<br>(III) C<sub>2</sub>H<sub>5</sub>Cl and CH<sub>2</sub>=CHCl<br>(IV) C<sub>6</sub>H<sub>5</sub>F and C<sub>6</sub>H<sub>5</sub>Cl<br>The option in which all four orders are correct is",
+  "options": {
+   "A": "(I) o &gt; m &gt; p; (II) o &gt; m &gt; p; (III) C<sub>2</sub>H<sub>5</sub>Cl &gt; CH<sub>2</sub>=CHCl; (IV) C<sub>6</sub>H<sub>5</sub>Cl &gt; C<sub>6</sub>H<sub>5</sub>F",
+   "B": "(I) p &gt; m &gt; o; (II) o &gt; m &gt; p; (III) C<sub>2</sub>H<sub>5</sub>Cl &gt; CH<sub>2</sub>=CHCl; (IV) C<sub>6</sub>H<sub>5</sub>F &gt; C<sub>6</sub>H<sub>5</sub>Cl",
+   "C": "(I) p &gt; m &gt; o; (II) p &gt; m &gt; o; (III) C<sub>2</sub>H<sub>5</sub>Cl &gt; CH<sub>2</sub>=CHCl; (IV) C<sub>6</sub>H<sub>5</sub>Cl &gt; C<sub>6</sub>H<sub>5</sub>F",
+   "D": "(I) p &gt; m &gt; o; (II) o &gt; m &gt; p; (III) C<sub>2</sub>H<sub>5</sub>Cl &gt; CH<sub>2</sub>=CHCl; (IV) C<sub>6</sub>H<sub>5</sub>Cl &gt; C<sub>6</sub>H<sub>5</sub>F"
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 22,
+  "draft_id": 32,
+  "topic": "B9",
+  "format": "SCQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Two changes are considered, each adding two electrons to a diatomic cation:<br>(I) N<sub>2</sub><sup>+</sup> → N<sub>2</sub><sup>−</sup><br>(II) O<sub>2</sub><sup>+</sup> → O<sub>2</sub><sup>−</sup><br>The correct statement is",
+  "options": {
+   "A": "In both changes the bond order falls by 1.",
+   "B": "In (I) both added electrons enter π*2p orbitals.",
+   "C": "In both changes the spin-only magnetic moment is the same before and after, but only in (I) do the two electrons enter orbitals of different types.",
+   "D": "In (II) the magnetic moment changes, because the number of unpaired electrons rises from 1 to 3."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 23,
+  "draft_id": 33,
+  "topic": "B9",
+  "format": "SCQ",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "X<sub>2</sub> is a neutral homonuclear diatomic molecule of a second-period element. It has the same bond order as C<sub>2</sub> but more electrons in antibonding molecular orbitals. If the <b>x-axis</b> is the internuclear axis, the valence electron configuration of X<sub>2</sub><sup>+</sup>, with the orbitals written in order of increasing energy, is",
+  "options": {
+   "A": "σ2s<sup>2</sup> σ*2s<sup>2</sup> (π2p<sub>y</sub><sup>2</sup> = π2p<sub>z</sub><sup>2</sup>) σ2p<sub>x</sub><sup>2</sup> (π*2p<sub>y</sub><sup>1</sup> = π*2p<sub>z</sub><sup>0</sup>)",
+   "B": "σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>x</sub><sup>2</sup> (π2p<sub>y</sub><sup>2</sup> = π2p<sub>z</sub><sup>2</sup>) (π*2p<sub>y</sub><sup>1</sup> = π*2p<sub>z</sub><sup>0</sup>)",
+   "C": "σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>x</sub><sup>2</sup> (π2p<sub>y</sub><sup>2</sup> = π2p<sub>z</sub><sup>1</sup>) (π*2p<sub>y</sub><sup>1</sup> = π*2p<sub>z</sub><sup>1</sup>)",
+   "D": "σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> (π2p<sub>x</sub><sup>2</sup> = π2p<sub>y</sub><sup>2</sup>) (π*2p<sub>x</sub><sup>1</sup> = π*2p<sub>y</sub><sup>0</sup>)"
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 24,
+  "draft_id": 2,
+  "topic": "B1",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "White phosphorus consists of tetrahedral P<sub>4</sub> molecules. Imagine a nitrogen molecule N<sub>4</sub> with the same structure. Using only the bond energies below, let<br>x = ΔH (kJ mol<sup>−1</sup>) for 2 N<sub>2</sub>(g) → N<sub>4</sub>(g), and<br>y = ΔH (kJ mol<sup>−1</sup>) for 2 P<sub>2</sub>(g) → P<sub>4</sub>(g).<br>Bond energies (kJ mol<sup>−1</sup>): N≡N 942; N–N 167; P≡P 481; P–P 201.<br>The value of (x − y) is ______.",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 25,
+  "draft_id": 4,
+  "topic": "B2",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Consider the following species:<br>O<sub>3</sub>, CO, CS<sub>2</sub>, HNO<sub>3</sub>, NO<sub>2</sub>, H<sub>2</sub>CO<sub>3</sub>, HNC, BF<sub>4</sub><sup>−</sup>, PF<sub>5</sub>, ClO<sub>2</sub>, H<sub>2</sub>SO<sub>4</sub>, N<sub>2</sub>O (linear, N–N–O), NH<sub>2</sub>OH<br>For each, use the best Lewis structure (least formal charge; atoms of period 3 may expand their octet). The number of species that satisfy <b>both</b> conditions below is ______.<br>(i) every atom has a noble-gas number of electrons (2 for H, 8 for the others), and<br>(ii) at least one atom carries a non-zero formal charge.",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 26,
+  "draft_id": 6,
+  "topic": "B2",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The electronic structure of N<sub>2</sub>O is described as a weighted average of two structures in which every atom has an octet:<br>I: N=N=O  and  II: N≡N–O (lone pairs and formal charges are not shown).<br>The average formal charge on the <b>terminal nitrogen</b> is found to be −⅓. If x is the average N–N bond order and y is the average N–O bond order for the same weights, the value of (x − y) is ______. (Give the answer to two decimal places.)",
+  "options": null,
+  "match": null,
+  "answer_format": "two decimals"
+ },
+ {
+  "id": 27,
+  "draft_id": 10,
+  "topic": "B3",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "For equivalent s–p hybrid orbitals of a central atom, cos θ = S/(S − 1), where θ is the angle between two such orbitals and S is the fraction of s-character in each.<br>x = percentage p-character of the lone-pair orbital in NH<sub>3</sub> (H–N–H angle 107.5°, cos θ = −0.30).<br>y = percentage p-character of the lone-pair orbital in SbH<sub>3</sub>, in which each Sb–H bonding orbital has 1.0% s-character.<br>The value of (x − y) is ______. (Give the answer to two decimal places.)",
+  "options": null,
+  "match": null,
+  "answer_format": "two decimals"
+ },
+ {
+  "id": 28,
+  "draft_id": 13,
+  "topic": "B3",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Consider the following species:<br>[ClF<sub>4</sub>]<sup>−</sup>, [XeF<sub>3</sub>]<sup>+</sup>, SF<sub>4</sub>, [ICl<sub>2</sub>]<sup>+</sup>, [ICl<sub>2</sub>]<sup>−</sup>, XeOF<sub>2</sub>, XeO<sub>3</sub>, NO<sub>3</sub><sup>−</sup>, XeO<sub>2</sub>F<sub>2</sub><br>The number of species in which <b>all the atoms lie in one plane</b> and, by the steric-number method, the central atom uses <b>at least one d orbital</b> in its hybridisation is ______. (Treat a linear species as planar.)",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 29,
+  "draft_id": 14,
+  "topic": "B4",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Among the four-coordinate species below, x have a <b>tetrahedral</b> shape and y have a <b>square planar</b> shape. The value of (2x + y) is ______.<br>[Co(CO)<sub>4</sub>]<sup>−</sup>, [Cd(CN)<sub>4</sub>]<sup>2−</sup>, [NiCl<sub>4</sub>]<sup>2−</sup>, [AgF<sub>4</sub>]<sup>−</sup>, [AuCl<sub>4</sub>]<sup>−</sup>, XeO<sub>4</sub>, [BeF<sub>4</sub>]<sup>2−</sup>, [BrF<sub>4</sub>]<sup>−</sup>, [AsF<sub>4</sub>]<sup>−</sup>, SeCl<sub>4</sub><br>(Atomic numbers: Co 27, Ni 28, As 33, Se 34, Br 35, Ag 47, Cd 48, Xe 54, Au 79)",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 30,
+  "draft_id": 17,
+  "topic": "B5",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The total number of lone pairs of electrons on the <b>central atoms</b> of the following seven species is ______.<br>XeOF<sub>2</sub>, [I(CN)<sub>2</sub>]<sup>−</sup>, [SF<sub>3</sub>]<sup>+</sup>, [TeF<sub>5</sub>]<sup>−</sup>, XeO<sub>2</sub>F<sub>4</sub>, [BrF<sub>4</sub>]<sup>−</sup>, [SbCl<sub>6</sub>]<sup>3−</sup><br>(Take each Xe–O bond as a double bond. In [I(CN)<sub>2</sub>]<sup>−</sup> each CN group is joined to iodine through carbon by a single bond. Atomic numbers: S 16, Br 35, Sb 51, Te 52, I 53, Xe 54)",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 31,
+  "draft_id": 18,
+  "topic": "B5",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Assume ideal geometries (no distortion by lone pairs). The total number of F–E–F angles of exactly 90° in one unit each of the following species is ______.<br>PF<sub>5</sub>, TeF<sub>6</sub>, XeF<sub>4</sub>, IF<sub>7</sub>, [XeF<sub>5</sub>]<sup>−</sup>",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 32,
+  "draft_id": 25,
+  "topic": "B7",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Among the following twelve molecules, the number with a <b>non-zero</b> dipole moment (experimentally observed, gas phase or solution) is ______.<br>O<sub>3</sub>, H<sub>2</sub>S<sub>2</sub>, PCl<sub>3</sub>F<sub>2</sub>, PCl<sub>2</sub>F<sub>3</sub>, POF<sub>3</sub>, P(CH<sub>3</sub>)<sub>3</sub>(CF<sub>3</sub>)<sub>2</sub>, H<sub>2</sub>C=C=CH<sub>2</sub>, B<sub>3</sub>N<sub>3</sub>H<sub>6</sub>, H<sub>2</sub>C=SF<sub>4</sub>, IF<sub>7</sub>, ClO<sub>2</sub>, 1,4-dihydroxybenzene",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 33,
+  "draft_id": 28,
+  "topic": "B8",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Treat HF and H<sub>2</sub>O as point charges: +δ<sub>1</sub> on H and −δ<sub>1</sub> on F in HF; +δ<sub>2</sub> on each H atom and −2δ<sub>2</sub> on the O atom in H<sub>2</sub>O (no separate lone-pair contribution).<br>Data: HF: μ = 1.78 D, H–F bond length 92 pm. H<sub>2</sub>O: μ = 1.85 D, O–H bond length 96 pm, H–O–H angle 104.5° (cos 52.25° = 0.612).<br>The ratio δ<sub>1</sub>/δ<sub>2</sub> is ______. (Give the answer to two decimal places.)",
+  "options": null,
+  "match": null,
+  "answer_format": "two decimals"
+ },
+ {
+  "id": 34,
+  "draft_id": 31,
+  "topic": "B9",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Consider Be<sub>2</sub>, B<sub>2</sub>, N<sub>2</sub><sup>−</sup>, O<sub>2</sub> and O<sub>2</sub><sup>2−</sup>. Use molecular orbital theory, with s–p mixing where it applies.<br>x = total number of unpaired electrons in the five species (one of each).<br>y = total number of electrons in <b>all</b> antibonding molecular orbitals of one B<sub>2</sub> and one O<sub>2</sub><sup>2−</sup>.<br>The value of (x + y) is ______.",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 35,
+  "draft_id": 38,
+  "topic": "B10",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Consider the following twelve species, including those that are not stable:<br>H<sub>2</sub><sup>−</sup>, He<sub>2</sub><sup>+</sup>, Li<sub>2</sub>, Be<sub>2</sub>, B<sub>2</sub>, C<sub>2</sub>, N<sub>2</sub>, N<sub>2</sub><sup>−</sup>, O<sub>2</sub>, O<sub>2</sub><sup>2−</sup>, F<sub>2</sub>, Ne<sub>2</sub><br>The number of species in which removing one electron from the highest occupied molecular orbital <b>increases</b> the bond order is ______.",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 36,
+  "draft_id": 40,
+  "topic": "B11",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Take z as the internuclear axis. For each of the five species He<sub>2</sub><sup>+</sup>, B<sub>2</sub>, N<sub>2</sub>, F<sub>2</sub> and Ne<sub>2</sub> (treat Ne<sub>2</sub> as if it existed), consider the <b>highest-energy molecular orbital that contains at least one electron</b>. If two such orbitals have the same energy, take only one of them.<br>x = total number of nodal planes, in these five orbitals, that contain the z-axis.<br>y = total number of nodal planes, in these five orbitals, that are perpendicular to the z-axis.<br>Count every nodal plane, including those at or near the nuclei. The value of (y − x) is ______.",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 37,
+  "draft_id": 45,
+  "topic": "B12",
+  "format": "NUM",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Assume that in O–H···O hydrogen bonding each O–H hydrogen atom can form one hydrogen bond and each lone pair on oxygen can accept one.<br>x = the maximum number of hydrogen bonds in which one molecule of glycerol, HOCH<sub>2</sub>–CH(OH)–CH<sub>2</sub>OH, can take part.<br>y = the energy, in kJ, needed to break all the hydrogen bonds in 54 g of ice, if every H<sub>2</sub>O molecule takes part in the maximum number of hydrogen bonds and the energy of one mole of these hydrogen bonds is 25 kJ.<br>The value of (x + y) is ______. (Molar mass of H<sub>2</sub>O = 18 g mol<sup>−1</sup>)",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 38,
+  "draft_id": 8,
+  "topic": "B2",
+  "format": "PARA",
+  "para_id": "PA1",
+  "para_html": "Some oxides of nitrogen exist as ions. Solid N<sub>2</sub>O<sub>5</sub> contains a linear cation A<sup>+</sup> and a planar anion B<sup>−</sup>. Solid N<sub>2</sub>O<sub>3</sub> contains a diatomic cation C<sup>+</sup> and a bent anion D<sup>−</sup>. In liquid N<sub>2</sub>O<sub>4</sub> there is a small amount of self-ionisation: N<sub>2</sub>O<sub>4</sub> ⇌ C<sup>+</sup> + B<sup>−</sup>. In the gas phase N<sub>2</sub>O<sub>5</sub> is a covalent molecule, O<sub>2</sub>N–O–NO<sub>2</sub>.<br>Use Lewis structures in which every atom has an octet.",
+  "stem_html": "For each substance below, add the bond orders of all the N–O bonds in one formula unit (use the resonance average where needed) and divide by the number of N–O bonds.<br>P: solid N<sub>2</sub>O<sub>5</sub>; Q: solid N<sub>2</sub>O<sub>3</sub>; R: the ion pair C<sup>+</sup>B<sup>−</sup>; S: gaseous N<sub>2</sub>O<sub>5</sub>.<br>The correct order of the values is",
+  "options": {
+   "A": "P &gt; Q &gt; R &gt; S",
+   "B": "Q &gt; R &gt; P &gt; S",
+   "C": "Q &gt; P &gt; R &gt; S",
+   "D": "R &gt; Q &gt; P = S"
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 39,
+  "draft_id": 9,
+  "topic": "B2",
+  "format": "PARA",
+  "para_id": "PA1",
+  "para_html": null,
+  "stem_html": "The correct statement is",
+  "options": {
+   "A": "One formula unit of A<sup>+</sup>B<sup>−</sup> has fewer lone pairs in total than one covalent O<sub>2</sub>N–O–NO<sub>2</sub> molecule.",
+   "B": "D<sup>−</sup> and A<sup>+</sup> have the same total number of lone pairs.",
+   "C": "The hybridisation of nitrogen is the same in A<sup>+</sup> and B<sup>−</sup>.",
+   "D": "Nitrogen has the same formal charge in A<sup>+</sup> and B<sup>−</sup>, but in C<sup>+</sup> the positive formal charge is on oxygen."
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 40,
+  "draft_id": 35,
+  "topic": "B10",
+  "format": "PARA",
+  "para_id": "PA2",
+  "para_html": "Ionisation removes an electron from the highest occupied orbital. If this orbital of X<sub>2</sub> is bonding, it lies lower in energy than the atomic orbital, and X<sub>2</sub> is harder to ionise than the atom X. If it is antibonding, X<sub>2</sub> is easier to ionise than X.<br>Data (kJ mol<sup>−1</sup>): first ionisation energies: N 1402, N<sub>2</sub> 1503, O 1314, O<sub>2</sub> 1164. Bond energies: N<sub>2</sub> 942, O<sub>2</sub> 494.",
+  "stem_html": "On the same reasoning, the correct pair of relations between first ionisation energies is",
+  "options": {
+   "A": "B<sub>2</sub> &gt; B and F<sub>2</sub> &lt; F",
+   "B": "B<sub>2</sub> &lt; B and F<sub>2</sub> &lt; F",
+   "C": "B<sub>2</sub> &gt; B and F<sub>2</sub> &gt; F",
+   "D": "B<sub>2</sub> &lt; B and F<sub>2</sub> &gt; F"
+  },
+  "match": null,
+  "answer_format": null
+ },
+ {
+  "id": 41,
+  "draft_id": 36,
+  "topic": "B10",
+  "format": "PARA",
+  "para_id": "PA2",
+  "para_html": null,
+  "stem_html": "Let D(X<sub>2</sub><sup>+</sup>) be the energy, in kJ mol<sup>−1</sup>, needed for X<sub>2</sub><sup>+</sup>(g) → X<sup>+</sup>(g) + X(g). The value of D(N<sub>2</sub><sup>+</sup>) − D(O<sub>2</sub><sup>+</sup>) is ______.",
+  "options": null,
+  "match": null,
+  "answer_format": "integer"
+ },
+ {
+  "id": 42,
+  "draft_id": 5,
+  "topic": "B2",
+  "format": "MATCH",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "List-I shows four proposed arrangements for N<sub>2</sub>O (lone pairs and formal charges are left out). Complete each one so that every atom has eight electrons and work out the formal charges. Match each arrangement with the comment in List-II that fits it. (Experiment: N<sub>2</sub>O is linear with the order N, N, O.)",
+  "options": {
+   "A": "P → 1; Q → 2; R → 4; S → 3",
+   "B": "P → 2; Q → 1; R → 3; S → 4",
+   "C": "P → 2; Q → 1; R → 4; S → 3",
+   "D": "P → 2; Q → 1; R → 4; S → 5"
+  },
+  "match": {
+   "I": [
+    "(P) N=N=O (linear)",
+    "(Q) N≡N–O (linear)",
+    "(R) N–N≡O (linear)",
+    "(S) three-membered ring: N=N, with O singly bonded to both N atoms"
+   ],
+   "II": [
+    "(1) important contributor; its negative formal charge is on oxygen",
+    "(2) important contributor; its negative formal charge is on nitrogen",
+    "(3) not a resonance structure of N<sub>2</sub>O, because the positions of the nuclei are different",
+    "(4) unfavourable, because two neighbouring atoms both carry positive formal charge",
+    "(5) important contributor, because no atom carries a formal charge"
+   ]
+  },
+  "answer_format": null
+ },
+ {
+  "id": 43,
+  "draft_id": 20,
+  "topic": "B5",
+  "format": "MATCH",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Match each ion in List-I with its description in List-II (ideal shapes).",
+  "options": {
+   "A": "P → 3; Q → 1; R → 4; S → 2",
+   "B": "P → 1; Q → 3; R → 4; S → 2",
+   "C": "P → 3; Q → 1; R → 5; S → 2",
+   "D": "P → 3; Q → 1; R → 2; S → 4"
+  },
+  "match": {
+   "I": [
+    "(P) [XeF<sub>5</sub>]<sup>+</sup>",
+    "(Q) [XeF<sub>5</sub>]<sup>−</sup>",
+    "(R) [AsF<sub>4</sub>]<sup>−</sup>",
+    "(S) [XeF<sub>3</sub>]<sup>+</sup>"
+   ],
+   "II": [
+    "(1) two lone pairs on the central atom; all F atoms equivalent",
+    "(2) two lone pairs on the central atom; F atoms in a set of two and a set of one",
+    "(3) one lone pair on the central atom; F atoms in a set of four and a set of one",
+    "(4) one lone pair on the central atom; F atoms in two sets of two",
+    "(5) no lone pair on the central atom; all F atoms equivalent"
+   ]
+  },
+  "answer_format": null
+ },
+ {
+  "id": 44,
+  "draft_id": 39,
+  "topic": "B11",
+  "format": "MATCH",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "The pictures in List-I show molecular orbitals formed from one 2p orbital of each atom in a homonuclear diatomic molecule. Black dots are the nuclei and the dashed line is the internuclear (z) axis. Shaded and unshaded lobes have opposite signs. Match each picture with its description in List-II. (Count all nodal planes, including those at or near the nuclei.)",
+  "options": {
+   "A": "P → 3; Q → 1; R → 2; S → 4",
+   "B": "P → 5; Q → 1; R → 4; S → 2",
+   "C": "P → 1; Q → 3; R → 4; S → 2",
+   "D": "P → 3; Q → 1; R → 4; S → 2"
+  },
+  "match": {
+   "I": [
+    "(P) <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 120\" width=\"260\" height=\"120\" role=\"img\" aria-label=\"MO picture P\"><line x1=\"10\" y1=\"60\" x2=\"240\" y2=\"60\" stroke=\"#000\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"245\" y=\"64\" font-size=\"13\" font-family=\"Arial, sans-serif\" fill=\"#000\">z</text><ellipse cx=\"67\" cy=\"60\" rx=\"23\" ry=\"12\" transform=\"rotate(0 67 60)\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.6\"/><ellipse cx=\"125\" cy=\"60\" rx=\"35\" ry=\"20\" transform=\"rotate(0 125 60)\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"1.6\"/><ellipse cx=\"183\" cy=\"60\" rx=\"23\" ry=\"12\" transform=\"rotate(0 183 60)\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"60\" r=\"3.5\" fill=\"#000\"/><circle cx=\"160\" cy=\"60\" r=\"3.5\" fill=\"#000\"/></svg>",
+    "(Q) <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 120\" width=\"260\" height=\"120\" role=\"img\" aria-label=\"MO picture Q\"><line x1=\"10\" y1=\"60\" x2=\"240\" y2=\"60\" stroke=\"#000\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"245\" y=\"64\" font-size=\"13\" font-family=\"Arial, sans-serif\" fill=\"#000\">z</text><ellipse cx=\"62\" cy=\"60\" rx=\"28\" ry=\"17\" transform=\"rotate(0 62 60)\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"1.6\"/><ellipse cx=\"105\" cy=\"60\" rx=\"15\" ry=\"10\" transform=\"rotate(0 105 60)\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.6\"/><ellipse cx=\"145\" cy=\"60\" rx=\"15\" ry=\"10\" transform=\"rotate(0 145 60)\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"1.6\"/><ellipse cx=\"188\" cy=\"60\" rx=\"28\" ry=\"17\" transform=\"rotate(0 188 60)\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"60\" r=\"3.5\" fill=\"#000\"/><circle cx=\"160\" cy=\"60\" r=\"3.5\" fill=\"#000\"/></svg>",
+    "(R) <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 120\" width=\"260\" height=\"120\" role=\"img\" aria-label=\"MO picture R\"><line x1=\"10\" y1=\"60\" x2=\"240\" y2=\"60\" stroke=\"#000\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"245\" y=\"64\" font-size=\"13\" font-family=\"Arial, sans-serif\" fill=\"#000\">z</text><ellipse cx=\"125\" cy=\"33\" rx=\"58\" ry=\"17\" transform=\"rotate(0 125 33)\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"1.6\"/><ellipse cx=\"125\" cy=\"87\" rx=\"58\" ry=\"17\" transform=\"rotate(0 125 87)\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"60\" r=\"3.5\" fill=\"#000\"/><circle cx=\"160\" cy=\"60\" r=\"3.5\" fill=\"#000\"/></svg>",
+    "(S) <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 120\" width=\"260\" height=\"120\" role=\"img\" aria-label=\"MO picture S\"><line x1=\"10\" y1=\"60\" x2=\"240\" y2=\"60\" stroke=\"#000\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"245\" y=\"64\" font-size=\"13\" font-family=\"Arial, sans-serif\" fill=\"#000\">z</text><ellipse cx=\"78\" cy=\"34\" rx=\"15\" ry=\"24\" transform=\"rotate(-25 78 34)\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"1.6\"/><ellipse cx=\"172\" cy=\"34\" rx=\"15\" ry=\"24\" transform=\"rotate(25 172 34)\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.6\"/><ellipse cx=\"78\" cy=\"86\" rx=\"15\" ry=\"24\" transform=\"rotate(25 78 86)\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.6\"/><ellipse cx=\"172\" cy=\"86\" rx=\"15\" ry=\"24\" transform=\"rotate(-25 172 86)\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"60\" r=\"3.5\" fill=\"#000\"/><circle cx=\"160\" cy=\"60\" r=\"3.5\" fill=\"#000\"/></svg>"
+   ],
+   "II": [
+    "(1) three nodal planes, all perpendicular to the z-axis; an electron in it lowers the bond order",
+    "(2) two nodal planes, only one of which contains the z-axis; an electron in it lowers the bond order",
+    "(3) two nodal planes, both perpendicular to the z-axis; an electron in it raises the bond order",
+    "(4) one nodal plane, containing the z-axis; an electron in it raises the bond order",
+    "(5) no nodal plane; an electron in it raises the bond order"
+   ]
+  },
+  "answer_format": null
+ },
+ {
+  "id": 45,
+  "draft_id": 43,
+  "topic": "B12",
+  "format": "MATCH",
+  "para_id": null,
+  "para_html": null,
+  "stem_html": "Match each observation in List-I with the explanation in List-II that fits it best.",
+  "options": {
+   "A": "P → 2; Q → 1; R → 4; S → 5",
+   "B": "P → 4; Q → 1; R → 2; S → 5",
+   "C": "P → 4; Q → 3; R → 2; S → 5",
+   "D": "P → 4; Q → 5; R → 2; S → 1"
+  },
+  "match": {
+   "I": [
+    "(P) K<sub>a2</sub> of maleic acid (cis) is smaller than K<sub>a2</sub> of fumaric acid (trans)",
+    "(Q) The entropy of vaporisation of HF is only 26 J K<sup>−1</sup> mol<sup>−1</sup>, but that of NH<sub>3</sub> is 97 J K<sup>−1</sup> mol<sup>−1</sup>",
+    "(R) 2-Hydroxybenzaldehyde melts at 7 °C, but 4-hydroxybenzaldehyde melts at 116 °C",
+    "(S) Ice floats on water at 0 °C"
+   ],
+   "II": [
+    "(1) many intermolecular hydrogen bonds are still present in the vapour",
+    "(2) an intramolecular hydrogen bond in the neutral molecule reduces the attraction between molecules",
+    "(3) a symmetrical hydrogen bond, with H midway between two atoms",
+    "(4) an intramolecular hydrogen bond in the anion makes the next change more difficult",
+    "(5) intermolecular hydrogen bonds hold the molecules in an open three-dimensional network"
+   ]
+  },
+  "answer_format": null
+ }
+]

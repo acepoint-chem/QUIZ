@@ -1,0 +1,2885 @@
+[
+ {
+  "no": 1,
+  "sources": [
+   {
+    "item": "A1-R5",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "281",
+    "section_or_problem": "10.4.3 Position of equilibrium and structure",
+    "used_for": "enol percentages, lower boiling point of the enol, effect of water",
+    "verified": "page opened"
+   },
+   {
+    "item": "A1-R5",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "282",
+    "section_or_problem": "10.4.3 Position of equilibrium and structure",
+    "used_for": "enol percentages, lower boiling point of the enol, effect of water",
+    "verified": "page opened"
+   },
+   {
+    "item": "A5-R8",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "502",
+    "section_or_problem": "Problem 20 (p.502); Problems 54d and 54h (p.529)",
+    "used_for": "2,4-diol oxidised to a 2,4-dione on mild oxidation",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test on CH3CO group",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Problem 20 of Bruice uses hexane-2,4-diol; the shorter pentane-2,4-diol is used so that the product is the diketone whose enol data Sykes prints. PCC replaces the HOCl of the book. Enol percentages are verbatim.",
+  "tier": 4,
+  "benchmark_pyq": "2016-P1-Q31",
+  "confusion_point": "Intramolecular H-bond lowers association, on a new substrate (from 2016-P1-Q31-C1)",
+  "concepts": [
+   "alcohol oxidation",
+   "keto-enol tautomerism",
+   "intramolecular H-bonding and boiling point",
+   "equilibrium ratio",
+   "meso compounds"
+  ],
+  "steps": 5,
+  "trap_pattern": "hydrogen bonding misjudged; exception to general rule",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 2,
+  "sources": [
+   {
+    "item": "A1-R1",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "115",
+    "section_or_problem": "Sec. 3.9, Table 3.4 and \"Hydrogen Bonds\"",
+    "used_for": "boiling points and hydrogen bonding",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R4",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "529",
+    "section_or_problem": "Problem 54a",
+    "used_for": "tert-butyl ethyl ether + HBr",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R1",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "503",
+    "section_or_problem": "11.6 Nucleophilic Substitution Reactions of Ethers",
+    "used_for": "methyl propyl ether + HI",
+    "verified": "page opened"
+   },
+   {
+    "item": "A9-R1",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "471",
+    "section_or_problem": "10.10 Williamson ether synthesis",
+    "used_for": "alkoxide + alkyl halide gives ether",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "NCERT Chemistry Class XII Part I, Unit 7",
+    "edition": "Reprint 2026-27",
+    "printed_page": "205",
+    "section_or_problem": "7.4.3 (a) Reaction with metals (NCERT reference)",
+    "used_for": "2ROH + 2Na gives 2RONa + H2",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Conceptual Synthesis",
+  "adaptation": "Table 3.4 values used verbatim; the compounds are reached through ether cleavage and Williamson steps. Na replaces NaH.",
+  "tier": 3,
+  "benchmark_pyq": "2018-P2-Q17",
+  "confusion_point": "HX cleaves tert-alkyl ethers at the tertiary carbon (from 2018-P2-Q17-C2); H-bond type fixes the compound (2024-P2-Q13-C3)",
+  "concepts": [
+   "SN1/SN2 ether cleavage",
+   "Williamson synthesis",
+   "hydrogen bonding",
+   "boiling points"
+  ],
+  "steps": 5,
+  "trap_pattern": "wrong site of attack; distractor data in stem",
+  "extension": "no",
+  "writer_tier": 3
+ },
+ {
+  "no": 3,
+  "sources": [
+   {
+    "item": "A1-R4",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "481",
+    "section_or_problem": "Ch. 21, \"Electrophilic substitution on phenols\" (nitration)",
+    "used_for": "separation of nitrophenols by steam",
+    "verified": "page opened"
+   },
+   {
+    "item": "A7-R1",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "290",
+    "section_or_problem": "10.5.3.3 Reimer-Tiemann reaction",
+    "used_for": "Reimer-Tiemann reaction, para attack when both ortho positions are filled",
+    "verified": "page opened"
+   },
+   {
+    "item": "A7-R3",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "291",
+    "section_or_problem": "10.5.3.3, Kolbe-Schmidt, compounds (71)-(72)",
+    "used_for": "CO2 on dry sodium phenoxide",
+    "verified": "page opened"
+   },
+   {
+    "item": "A1-R6",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "36",
+    "section_or_problem": "2.1 Energetics of reaction (last page of the section)",
+    "used_for": "1,2-diols prefer intramolecular hydrogen bonding",
+    "verified": "page opened"
+   },
+   {
+    "item": "A8-R7",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "529",
+    "section_or_problem": "Problems 52 and 59c",
+    "used_for": "cyclohexene to the cis-1,2-diol (Problem 52 prints the product; the reagent box is blank)",
+    "verified": "corrected"
+   },
+   {
+    "item": "A10-R7",
+    "book": "Carey & Sundberg, Advanced Organic Chemistry Part B",
+    "edition": "5th ed.",
+    "printed_page": "241",
+    "section_or_problem": "Scheme 3.3 entry 3",
+    "used_for": "ArOCH3 cleaved, Br, CHO and OH kept",
+    "verified": "page opened"
+   },
+   {
+    "item": "A9-R7",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "340",
+    "section_or_problem": "Ch. 8 pKa scale; Ch. 15 \"A closer look at the SN2 reaction\"",
+    "used_for": "O-alkylation of a phenoxide",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Carruthers & Coldham, Modern Methods of Organic Synthesis",
+    "edition": "4th ed.",
+    "printed_page": "356",
+    "section_or_problem": "Sec. 5.3, eq. 5.91",
+    "used_for": "KMnO4, H2O, NaOH, 0 °C gives the cis-diol from a cyclic alkene",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Carey & Sundberg, Advanced Organic Chemistry Part B",
+    "edition": "5th ed.",
+    "printed_page": "1074",
+    "section_or_problem": "12.2.1.1 Dihydroxylation of alkenes",
+    "used_for": "syn addition through the cyclic manganese ester",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "173",
+    "section_or_problem": "Ch. 8 Constructing a pKa scale",
+    "used_for": "phenoxide + allylic/benzylic type bromide gives the ether",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "2,6-Dimethylphenol is the Reader example of the page rule; benzylation of salicylaldehyde is a standard phenoxide alkylation. Other substrates as in the books.",
+  "tier": 4,
+  "benchmark_pyq": "2016-P1-Q31",
+  "confusion_point": "Intramolecular H-bonding needs ortho groups (from 2016-P1-Q31-C1); vicinal diol H-bond (2021-P1-Q2-C2)",
+  "concepts": [
+   "directing effects",
+   "Reimer-Tiemann and Kolbe reactions",
+   "ether formation and cleavage",
+   "syn dihydroxylation",
+   "intramolecular hydrogen bonding"
+  ],
+  "steps": 7,
+  "trap_pattern": "hydrogen bonding misjudged",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 4,
+  "sources": [
+   {
+    "item": "A2-R3",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "495",
+    "section_or_problem": "Problem-Solving Strategy (pp.495-496); Problem 69 (p.531)",
+    "used_for": "1,2,2-trimethylcycloheptanol gives three alkenes",
+    "verified": "page opened"
+   },
+   {
+    "item": "A2-R3",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "496",
+    "section_or_problem": "Problem-Solving Strategy (pp.495-496); Problem 69 (p.531)",
+    "used_for": "1,2,2-trimethylcycloheptanol gives three alkenes",
+    "verified": "page opened"
+   },
+   {
+    "item": "A2-R3",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "531",
+    "section_or_problem": "Problem-Solving Strategy (pp.495-496); Problem 69 (p.531)",
+    "used_for": "1,2,2-trimethylcycloheptanol gives three alkenes",
+    "verified": "page opened"
+   },
+   {
+    "item": "A8-R7",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "529",
+    "section_or_problem": "Problems 52 and 59c",
+    "used_for": "cyclohexene to the cis-1,2-diol (Problem 52 prints the product; the reagent box is blank)",
+    "verified": "corrected"
+   },
+   {
+    "item": "corrected by Reviewer",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "262",
+    "section_or_problem": "6.11 The addition of ozone to an alkene: ozonolysis",
+    "used_for": "C=C is replaced by two C=O groups",
+    "verified": "corrected"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "443",
+    "section_or_problem": "Ch. 19 Periodate cleavage and ozonolysis",
+    "used_for": "ozonolysis with mild reductive work-up stops at aldehydes and ketones (Zn/H2O is the JEE form of the work-up)",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Carruthers & Coldham, Modern Methods of Organic Synthesis",
+    "edition": "4th ed.",
+    "printed_page": "356",
+    "section_or_problem": "Sec. 5.3, eq. 5.91",
+    "used_for": "KMnO4, H2O, NaOH, 0 °C gives the cis-diol from a cyclic alkene",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Carey & Sundberg, Advanced Organic Chemistry Part B",
+    "edition": "5th ed.",
+    "printed_page": "1074",
+    "section_or_problem": "12.2.1.1 Dihydroxylation of alkenes",
+    "used_for": "syn addition through the cyclic manganese ester",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Problem",
+  "adaptation": "Substrate and the three alkenes exactly as Problem 69; ozonolysis, haloform and dihydroxylation follow-up added.",
+  "tier": 5,
+  "benchmark_pyq": "2015-P2-Q21",
+  "confusion_point": "Rearrangement changes the alkene; cold KMnO4 dihydroxylates (from 2015-P2-Q21-C2 and C3)",
+  "concepts": [
+   "carbocation rearrangement (ring contraction, methyl shift)",
+   "ozonolysis",
+   "haloform reaction",
+   "syn dihydroxylation",
+   "stereoisomer count"
+  ],
+  "steps": 8,
+  "trap_pattern": "rearrangement overlooked; stereochemistry miscounted",
+  "extension": "no",
+  "writer_tier": 5
+ },
+ {
+  "no": 5,
+  "sources": [
+   {
+    "item": "A2-R2",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "530",
+    "section_or_problem": "Problem 61",
+    "used_for": "1-cyclobutylethanol gives 1-methylcyclopentene",
+    "verified": "page opened"
+   },
+   {
+    "item": "A2-R1",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "496",
+    "section_or_problem": "Problem 15b",
+    "used_for": "1-cyclobutylpropan-1-ol + H2SO4",
+    "verified": "page opened"
+   },
+   {
+    "item": "A2-R5",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "531",
+    "section_or_problem": "Problem 67b",
+    "used_for": "diol gives 1,1-dimethylisochroman",
+    "verified": "page opened"
+   },
+   {
+    "item": "A2-R8",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "389",
+    "section_or_problem": "Ch. 17, \"Substrate structure may allow E1\"",
+    "used_for": "bridgehead alcohol does not eliminate",
+    "verified": "page opened"
+   },
+   {
+    "item": "corrected by Reviewer",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "262",
+    "section_or_problem": "6.11 The addition of ozone to an alkene: ozonolysis",
+    "used_for": "C=C is replaced by two C=O groups",
+    "verified": "corrected"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "443",
+    "section_or_problem": "Ch. 19 Periodate cleavage and ozonolysis",
+    "used_for": "ozonolysis with mild reductive work-up stops at aldehydes and ketones (Zn/H2O is the JEE form of the work-up)",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Exact Textbook Problem, combined",
+  "adaptation": "Substrates as printed; products identified through ozonolysis and tests instead of being asked directly.",
+  "tier": 4,
+  "benchmark_pyq": "2015-P2-Q21",
+  "confusion_point": "Rearrangement overlooked (2015-P2-Q21-C2); diol cyclises to an ether (2019-P2-Q18-C1)",
+  "concepts": [
+   "ring expansion",
+   "hydride shift",
+   "intramolecular ether formation",
+   "bridgehead cation",
+   "ozonolysis and haloform test"
+  ],
+  "steps": 7,
+  "trap_pattern": "rearrangement overlooked; exception to general rule",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 6,
+  "sources": [
+   {
+    "item": "A2-R4",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "493",
+    "section_or_problem": "11.4 (E1 dehydration data; stereochemistry)",
+    "used_for": "2-methylbutan-2-ol gives 84% and 16% of the two alkenes",
+    "verified": "page opened"
+   },
+   {
+    "item": "corrected by Reviewer",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "262",
+    "section_or_problem": "6.11 The addition of ozone to an alkene: ozonolysis",
+    "used_for": "C=C is replaced by two C=O groups",
+    "verified": "corrected"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test",
+    "verified": "page opened"
+   },
+   {
+    "item": "A5-R9",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "89",
+    "section_or_problem": "Expt 8.1 II, iodoform test",
+    "used_for": "ethanal gives CHI3",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "443",
+    "section_or_problem": "Ch. 19 Periodate cleavage and ozonolysis",
+    "used_for": "ozonolysis with mild reductive work-up stops at aldehydes and ketones (Zn/H2O is the JEE form of the work-up)",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Percentages verbatim; starting mass chosen.",
+  "tier": 4,
+  "benchmark_pyq": "2018-P2-Q11",
+  "confusion_point": "Saytzeff alkene is the major product (2015-P2-Q38-C1); every carbonyl fragment must be tested",
+  "concepts": [
+   "E1 orientation",
+   "ozonolysis",
+   "haloform reaction",
+   "stoichiometry of a mixture"
+  ],
+  "steps": 6,
+  "trap_pattern": "hidden second step; stoichiometry / equivalents slip",
+  "extension": "no",
+  "writer_tier": 3
+ },
+ {
+  "no": 7,
+  "sources": [
+   {
+    "item": "A2-R7",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "113",
+    "section_or_problem": "5.4.2.3 Pinacol/pinacolone rearrangements",
+    "used_for": "diphenyl dimethyl diol: methyl migrates; migratory order",
+    "verified": "page opened"
+   },
+   {
+    "item": "A2-R7",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "114",
+    "section_or_problem": "5.4.2.3 Pinacol/pinacolone rearrangements",
+    "used_for": "diphenyl dimethyl diol: methyl migrates; migratory order",
+    "verified": "page opened"
+   },
+   {
+    "item": "A2-R6",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "947",
+    "section_or_problem": "Problems 84, 85, 86, 88a, 88b (Bruice); \"The pinacol rearrangement\" (Clayden)",
+    "used_for": "cyclopentanol diol gives 2,2-diphenylcyclohexanone",
+    "verified": "page opened"
+   },
+   {
+    "item": "A2-R6",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "946",
+    "section_or_problem": "Problems 84, 85, 86, 88a, 88b (Bruice); \"The pinacol rearrangement\" (Clayden)",
+    "used_for": "bicyclopentyl diol gives the spiro ketone",
+    "verified": "page opened"
+   },
+   {
+    "item": "A2-R6",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "533",
+    "section_or_problem": "Problems 84, 85, 86, 88a, 88b (Bruice); \"The pinacol rearrangement\" (Clayden)",
+    "used_for": "2,3-dimethylbutane-2,3-diol gives 3,3-dimethylbutan-2-one",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Substrates as printed; product identity tested by the haloform reaction.",
+  "tier": 4,
+  "benchmark_pyq": "2018-P2-Q16",
+  "confusion_point": "Which OH leaves decides before migratory aptitude (2018-P2-Q16-C2, inverted)",
+  "concepts": [
+   "carbocation stability",
+   "1,2-shift",
+   "ring expansion",
+   "haloform reaction"
+  ],
+  "steps": 6,
+  "trap_pattern": "rearrangement overlooked; exception to general rule",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 8,
+  "sources": [
+   {
+    "item": "A3-R4",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "208",
+    "section_or_problem": "Ch. 10 \"Ester formation is reversible\"",
+    "used_for": "acid-catalysed esterification is an equilibrium with K about 1; 3 equivalents of ethanol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R6",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "95",
+    "section_or_problem": "Expt 8.1 III Theory and Note (ii); V Theory, tests A and B; Clayden Ch. 8 box on picric acid (question source, pKa only)",
+    "used_for": "carboxylic acids give CO2 with NaHCO3",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R6",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "96",
+    "section_or_problem": "Expt 8.1 III Theory and Note (ii); V Theory, tests A and B; Clayden Ch. 8 box on picric acid (question source, pKa only)",
+    "used_for": "carboxylic acids give CO2 with NaHCO3",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "R = CH3 chosen for the printed ROCH2CO2H; K taken as 1.0 (book: about 1); 3 mol ethanol per mol acid as in the book.",
+  "tier": 3,
+  "benchmark_pyq": "2023-P1-Q7",
+  "confusion_point": "New confusion point: excess alcohol shifts the equilibrium but does not complete it",
+  "concepts": [
+   "reversible esterification",
+   "equilibrium constant",
+   "NaHCO3 test",
+   "gas stoichiometry"
+  ],
+  "steps": 5,
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "extension": "yes",
+  "writer_tier": 3
+ },
+ {
+  "no": 9,
+  "sources": [
+   {
+    "item": "A10-R5",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "351",
+    "section_or_problem": "Ch. 15 \"Ethers as electrophiles\"; Sykes 4.5.2 (leaving group)",
+    "used_for": "anisole + HI gives phenol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R1",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "481",
+    "section_or_problem": "Ch. 21 Kolbe-Schmitt (Clayden); \"Aspirin, NSAIDs, and COX-2 Inhibitors\" (Bruice)",
+    "used_for": "phenol to salicylic acid to aspirin",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R1",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "747",
+    "section_or_problem": "Ch. 21 Kolbe-Schmitt (Clayden); \"Aspirin, NSAIDs, and COX-2 Inhibitors\" (Bruice)",
+    "used_for": "acylation of salicylic acid gives aspirin",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R9",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "96",
+    "section_or_problem": "Expt 8.1 V-C Ester test; Expt 10.1 Acetanilide",
+    "used_for": "acid + methanol + conc. H2SO4 gives the ester",
+    "verified": "page opened"
+   },
+   {
+    "item": "A1-R4",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "481",
+    "section_or_problem": "Ch. 21, \"Electrophilic substitution on phenols\" (nitration)",
+    "used_for": "ortho isomer with intramolecular H-bond is the steam-volatile one",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R4",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III Theory; III-A Ferric chloride test",
+    "used_for": "ferric chloride test",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Methyl ester S comes from the lab-manual ester test applied to salicylic acid.",
+  "tier": 4,
+  "benchmark_pyq": "2023-P1-Q7",
+  "confusion_point": "Aspirin is the O-acetyl compound (2023-P1-Q7-C1); loss of the FeCl3 test (2016-P1-Q31-C2)",
+  "concepts": [
+   "ether cleavage",
+   "Kolbe reaction",
+   "O-acylation against esterification",
+   "ester hydrolysis stoichiometry",
+   "ferric chloride test"
+  ],
+  "steps": 6,
+  "trap_pattern": "hidden second step; partially correct option bait",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 10,
+  "sources": [
+   {
+    "item": "A3-R5",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "750",
+    "section_or_problem": "Problems 31 and 32",
+    "used_for": "18O in ester formation and hydrolysis",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R6",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "745",
+    "section_or_problem": "16.10 \"Hydrolysis of an Ester with a Tertiary Alkyl Group\"; Problems 27, 29",
+    "used_for": "tert-alkyl ester breaks at the alkyl-oxygen bond",
+    "verified": "page opened"
+   },
+   {
+    "item": "A4-R5",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "92",
+    "section_or_problem": "4.4.5 SNi mechanism: retention of configuration",
+    "used_for": "ROH + SOCl2 through ROSOCl to RCl + SO2 + HCl",
+    "verified": "page opened"
+   },
+   {
+    "item": "A4-R5",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "93",
+    "section_or_problem": "4.4.5 SNi mechanism: retention of configuration",
+    "used_for": "ROH + SOCl2 through ROSOCl to RCl + SO2 + HCl",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Exact Textbook Problem, combined",
+  "adaptation": "P and R as Problems 32 and 31; label placed on the printed tert-butyl ester and 1-phenylethanol reactions.",
+  "tier": 4,
+  "benchmark_pyq": "2018-P2-Q17",
+  "confusion_point": "Tertiary C–O bond breaks (2018-P2-Q17-C2, moved to esters)",
+  "concepts": [
+   "ester hydrolysis mechanism",
+   "SN1 cleavage of tert-alkyl esters",
+   "esterification mechanism",
+   "SOCl2 mechanism"
+  ],
+  "steps": 6,
+  "trap_pattern": "wrong site of attack; familiar-looking but different substrate",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 11,
+  "sources": [
+   {
+    "item": "A1-R4",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "481",
+    "section_or_problem": "Ch. 21, \"Electrophilic substitution on phenols\" (nitration)",
+    "used_for": "36% ortho and 25% para; separation by steam",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R3",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "481",
+    "section_or_problem": "Ch. 23 \"Selectivity\"; box \"Paracetamol from a phenol\"",
+    "used_for": "p-nitrophenol to 4-aminophenol; di- and mono-acetylation; NaOH removes only the O-acetyl group",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R3",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "529",
+    "section_or_problem": "Ch. 23 \"Selectivity\"; box \"Paracetamol from a phenol\"",
+    "used_for": "p-nitrophenol to 4-aminophenol; di- and mono-acetylation; NaOH removes only the O-acetyl group",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Yields verbatim; starting mass chosen; NaOH/H2O of the page written as cold dilute NaOH.",
+  "tier": 4,
+  "benchmark_pyq": "2018-P2-Q11",
+  "confusion_point": "Apply the stated yield of the right isomer (2018-P2-Q11-C2; 2016-P1-Q31-C1); excess against 1 equivalent",
+  "concepts": [
+   "nitration of phenol",
+   "steam volatility",
+   "reduction",
+   "N- and O-acetylation",
+   "selective ester hydrolysis"
+  ],
+  "steps": 6,
+  "trap_pattern": "stoichiometry / equivalents slip; hydrogen bonding misjudged",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 12,
+  "sources": [
+   {
+    "item": "A4-R4",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "490",
+    "section_or_problem": "Problem 8 (solved, pp.490-491); Problem 9",
+    "used_for": "PBr3/pyridine then CH3O-, and TsCl/pyridine then CH3O-, on trans-2-methylcyclohexanol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A4-R4",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "491",
+    "section_or_problem": "Problem 8 (solved, pp.490-491); Problem 9",
+    "used_for": "PBr3/pyridine then CH3O-, and TsCl/pyridine then CH3O-, on trans-2-methylcyclohexanol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A4-R6",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "344",
+    "section_or_problem": "Ch. 15 \"Stereochemistry and substitution\"",
+    "used_for": "tosylate + acetate inverts; ester hydrolysis does not",
+    "verified": "page opened"
+   },
+   {
+    "item": "A4-R9",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "529",
+    "section_or_problem": "Problems 51 and 66",
+    "used_for": "alkoxide + CH3I keeps the configuration",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "NCERT Chemistry Class XII Part I, Unit 7",
+    "edition": "Reprint 2026-27",
+    "printed_page": "205",
+    "section_or_problem": "7.4.3 (a) Reaction with metals (NCERT reference)",
+    "used_for": "2ROH + 2Na gives 2RONa + H2",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Problem",
+  "adaptation": "Problem 9 substrate; longer sequences built from the Clayden tosylate-acetate-hydroxide steps.",
+  "tier": 4,
+  "benchmark_pyq": "2018-P1-Q4",
+  "confusion_point": "Count the inversions (2018-P1-Q4-C1)",
+  "concepts": [
+   "SN2 inversion",
+   "leaving-group activation",
+   "ester hydrolysis at acyl carbon",
+   "Williamson synthesis"
+  ],
+  "steps": 7,
+  "trap_pattern": "stereochemistry miscounted",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 13,
+  "sources": [
+   {
+    "item": "A4-R7",
+    "book": "Carey & Sundberg, Advanced Organic Chemistry Part B",
+    "edition": "5th ed.",
+    "printed_page": "277",
+    "section_or_problem": "Problem 3.2",
+    "used_for": "signs of rotation for the hexenol and its chloride",
+    "verified": "page opened"
+   },
+   {
+    "item": "A4-R5",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "92",
+    "section_or_problem": "4.4.5 SNi mechanism: retention of configuration",
+    "used_for": "SOCl2 with pyridine gives inversion",
+    "verified": "page opened"
+   },
+   {
+    "item": "A4-R5",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "93",
+    "section_or_problem": "4.4.5 SNi mechanism: retention of configuration",
+    "used_for": "SOCl2 with pyridine gives inversion",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Exact Textbook Problem, extended",
+  "adaptation": "TsCl replaces the 4-bromobenzenesulfonyl chloride of the page; the Ph3P/CCl4 part is dropped.",
+  "tier": 4,
+  "benchmark_pyq": "2018-P1-Q4",
+  "confusion_point": "Reagent stereochemistry (2018-P1-Q4-C1); sign of rotation is not configuration",
+  "concepts": [
+   "SN2 inversion",
+   "optical rotation and configuration",
+   "stereochemistry of PCl5 and SOCl2/pyridine",
+   "racemic mixture"
+  ],
+  "steps": 6,
+  "trap_pattern": "stereochemistry miscounted; distractor data in stem",
+  "extension": "no",
+  "writer_tier": 5
+ },
+ {
+  "no": 14,
+  "sources": [
+   {
+    "item": "A4-R2",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "486",
+    "section_or_problem": "Problem 5 c, d, e, f",
+    "used_for": "HX on 3,3-dimethylbutan-2-ol, 2-methylpentan-3-ol, 2-methylcyclohexanol and 1-(2-methylcyclohexyl)ethanol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A4-R3",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "487",
+    "section_or_problem": "11.2 and Table 11.1; Problem 7",
+    "used_for": "PBr3/pyridine: SN2, no rearrangement",
+    "verified": "page opened"
+   },
+   {
+    "item": "A4-R9",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "531",
+    "section_or_problem": "Problem 66",
+    "used_for": "2-methylpropan-1-ol does not rearrange with HBr",
+    "verified": "page opened"
+   },
+   {
+    "item": "A2-R2",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "530",
+    "section_or_problem": "Problem 62",
+    "used_for": "1-cyclobutylethanol + 1 equiv. HBr",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Exact Textbook Problem, combined",
+  "adaptation": "All substrates printed; asked as a carbon-tracking count.",
+  "tier": 5,
+  "benchmark_pyq": "2019-P1-Q12",
+  "confusion_point": "Rearrangement overlooked (2019-P1-Q12-C3; 2015-P2-Q21-C2)",
+  "concepts": [
+   "SN1 with hydride and methyl shifts",
+   "ring expansion",
+   "SN2 with PBr3",
+   "atom tracking"
+  ],
+  "steps": 8,
+  "trap_pattern": "rearrangement overlooked; wrong site of attack",
+  "extension": "no",
+  "writer_tier": 5
+ },
+ {
+  "no": 15,
+  "sources": [
+   {
+    "item": "A4-R8",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "348",
+    "section_or_problem": "Ch. 15 \"Nucleophilic substitutions on alcohols\"",
+    "used_for": "propane-1,3-diol + conc. HBr gives 1,3-dibromopropane, 91%; 2-methylpropan-1-ol to the bromide",
+    "verified": "page opened"
+   },
+   {
+    "item": "A9-R1",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "471",
+    "section_or_problem": "10.10 Williamson ether synthesis",
+    "used_for": "ROH gives H2 on forming the alkoxide (NaH on the page)",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "NCERT Chemistry Class XII Part I, Unit 7",
+    "edition": "Reprint 2026-27",
+    "printed_page": "205",
+    "section_or_problem": "7.4.3 (a) Reaction with metals (NCERT reference)",
+    "used_for": "2ROH + 2Na gives 2RONa + H2",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "596",
+    "section_or_problem": "Ch. 25 Alkylation of 1,3-dicarbonyl compounds",
+    "used_for": "ethoxide is made by adding sodium metal to ethanol (question-source page; H2 is not printed)",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Yield verbatim. Composition of the mixture chosen. Hydrogen from ROH + Na: the page shows NaH; NCERT Unit 7 p.205 (reference only) gives Na.",
+  "tier": 3,
+  "benchmark_pyq": "2022-P1-Q6",
+  "confusion_point": "Count every halogen introduced (2022-P1-Q6-C2)",
+  "concepts": [
+   "acidity of O-H with Na",
+   "simultaneous equations",
+   "substitution of OH by Br",
+   "percentage yield"
+  ],
+  "steps": 6,
+  "trap_pattern": "stoichiometry / equivalents slip",
+  "extension": "no",
+  "writer_tier": 3
+ },
+ {
+  "no": 16,
+  "sources": [
+   {
+    "item": "A5-R4",
+    "book": "Carey & Sundberg, Advanced Organic Chemistry Part B",
+    "edition": "5th ed.",
+    "printed_page": "1067",
+    "section_or_problem": "Scheme 12.1 entry 10",
+    "used_for": "3,7-dimethyloct-6-en-1-ol + PCC gives the aldehyde, C=C kept",
+    "verified": "page opened"
+   },
+   {
+    "item": "A5-R8",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "529",
+    "section_or_problem": "Problems 54d and 54h",
+    "used_for": "2-cyclohexylethanol + H2CrO4; 1-cyclohexylethanol to the ketone",
+    "verified": "page opened"
+   },
+   {
+    "item": "A5-R8",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "502",
+    "section_or_problem": "Problem 20",
+    "used_for": "2-methylpentan-2-ol is not oxidised",
+    "verified": "page opened"
+   },
+   {
+    "item": "A5-R5",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "545",
+    "section_or_problem": "Ch. 23 \"Selectivity in oxidation reactions\"",
+    "used_for": "over-oxidation through the aldehyde hydrate",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R1",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-A Ceric ammonium nitrate test",
+    "used_for": "ceric ammonium nitrate test",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R1",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "89",
+    "section_or_problem": "Expt 8.1 II-A Ceric ammonium nitrate test",
+    "used_for": "ceric ammonium nitrate test",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R6",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "95",
+    "section_or_problem": "Expt 8.1 III Theory and Note (ii); V Theory, tests A and B; Clayden Ch. 8 box on picric acid (question source, pKa only)",
+    "used_for": "NaHCO3 test",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "95",
+    "section_or_problem": "Expt 8.1 IV-B Tollens test",
+    "used_for": "silver mirror shows an aldehyde",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Exact Textbook Problem, combined",
+  "adaptation": "HOCl/NaOCl of the book replaced by H2CrO4 or PCC. Tollens test is a supporting step from the carbonyl chapter.",
+  "tier": 3,
+  "benchmark_pyq": "2025-P2-Q4",
+  "confusion_point": "What survives each oxidant (2024-P2-Q6-C1; 2025-P2-Q4-C3)",
+  "concepts": [
+   "PCC against chromic acid",
+   "oxidation of 1°, 2° and 3° alcohols",
+   "functional group tests",
+   "aldehyde hydrate"
+  ],
+  "steps": 6,
+  "trap_pattern": "reagent selectivity misjudged",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 17,
+  "sources": [
+   {
+    "item": "A5-R8",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "502",
+    "section_or_problem": "Problem 20",
+    "used_for": "the six alcohols",
+    "verified": "page opened"
+   },
+   {
+    "item": "A5-R1",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "499",
+    "section_or_problem": "11.5 Oxidation of Alcohols; Summary of Reactions 5",
+    "used_for": "products with H2CrO4 for 1, 2 and 3 alcohols",
+    "verified": "page opened"
+   },
+   {
+    "item": "A5-R5",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "545",
+    "section_or_problem": "Ch. 23 \"Selectivity in oxidation reactions\"",
+    "used_for": "aqueous Cr(VI) takes RCH2OH to RCOOH",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Exact Textbook Problem, extended",
+  "adaptation": "Same six alcohols; aqueous acidic dichromate replaces the mild oxidant, so primary OH goes to COOH, and the electron count is asked.",
+  "tier": 4,
+  "benchmark_pyq": "2025-P2-Q4",
+  "confusion_point": "Each class of OH takes a different number of electrons; new confusion point built on 2025-P2-Q4-C3",
+  "concepts": [
+   "oxidation of 1°, 2° and 3° alcohols",
+   "over-oxidation in water",
+   "electron balance",
+   "stoichiometry"
+  ],
+  "steps": 6,
+  "trap_pattern": "stoichiometry / equivalents slip; reaction condition changes outcome",
+  "extension": "no",
+  "writer_tier": 3
+ },
+ {
+  "no": 18,
+  "sources": [
+   {
+    "item": "A5-R7",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "530",
+    "section_or_problem": "Problems 58 and 59",
+    "used_for": "C7H14O alcohol, its aldehyde and its two alkenes; return to the alcohol; cleavage to hexanedioic acid",
+    "verified": "page opened"
+   },
+   {
+    "item": "A5-R5",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "546",
+    "section_or_problem": "Ch. 23 \"Selectivity in oxidation reactions\"",
+    "used_for": "hot KMnO4 as a strong oxidant",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform reaction removes the CH3 of CH3CO",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "89",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform reaction removes the CH3 of CH3CO",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "95",
+    "section_or_problem": "Expt 8.1 IV-B Tollens test",
+    "used_for": "silver mirror shows an aldehyde",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Carey & Sundberg, Advanced Organic Chemistry Part B",
+    "edition": "5th ed.",
+    "printed_page": "1128",
+    "section_or_problem": "Scheme 12.18, entry 7",
+    "used_for": "KMnO4 cleaves a substituted cyclohexene to an open-chain dicarboxylic acid",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Exact Textbook Problem, extended",
+  "adaptation": "PCC replaces HOCl; KMnO4 cleavage and haloform steps added (page 530, Problem 59 gives cyclohexene to hexanedioic acid). Hydroboration is only a supporting step.",
+  "tier": 4,
+  "benchmark_pyq": "2024-P2-Q14",
+  "confusion_point": "Degree of unsaturation fixes the structure (2024-P2-Q14-C3); primary alcohol rearranges (2015-P2-Q21-C2)",
+  "concepts": [
+   "degree of unsaturation",
+   "oxidation level",
+   "hydride shift in dehydration",
+   "oxidative cleavage",
+   "haloform reaction"
+  ],
+  "steps": 7,
+  "trap_pattern": "hidden second step; rearrangement overlooked",
+  "extension": "yes",
+  "writer_tier": 5
+ },
+ {
+  "no": 19,
+  "sources": [
+   {
+    "item": "A5-R7",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "530",
+    "section_or_problem": "Problems 58 and 59",
+    "used_for": "C7H14O alcohol, its aldehyde and its two alkenes; return to the alcohol; cleavage to hexanedioic acid",
+    "verified": "page opened"
+   },
+   {
+    "item": "A8-R7",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "529",
+    "section_or_problem": "Problems 52 and 59c",
+    "used_for": "cyclohexene to the cis-1,2-diol (Problem 52 prints the product; the reagent box is blank)",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Carruthers & Coldham, Modern Methods of Organic Synthesis",
+    "edition": "4th ed.",
+    "printed_page": "356",
+    "section_or_problem": "Sec. 5.3, eq. 5.91",
+    "used_for": "KMnO4, H2O, NaOH, 0 °C gives the cis-diol from a cyclic alkene",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Carey & Sundberg, Advanced Organic Chemistry Part B",
+    "edition": "5th ed.",
+    "printed_page": "1074",
+    "section_or_problem": "12.2.1.1 Dihydroxylation of alkenes",
+    "used_for": "syn addition through the cyclic manganese ester",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Dihydroxylation of the two alkenes of Problem 58 added.",
+  "tier": 3,
+  "benchmark_pyq": "2015-P2-Q21",
+  "confusion_point": "Cold KMnO4 dihydroxylates and does not cleave (2015-P2-Q21-C3)",
+  "concepts": [
+   "structure identification",
+   "syn dihydroxylation",
+   "stereoisomer count",
+   "achiral ring carbon"
+  ],
+  "steps": 5,
+  "trap_pattern": "stereochemistry miscounted; reaction condition changes outcome",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 20,
+  "sources": [
+   {
+    "item": "A6-R3",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "128",
+    "section_or_problem": "5.7.2 Hydroperoxide rearrangements (Sykes); 11.3 autoxidation (Carey A)",
+    "used_for": "hydroperoxide route: phenol + acetone",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R1",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "479",
+    "section_or_problem": "Ch. 21 \"Phenols react rapidly with bromine\"",
+    "used_for": "bromine water fills all free ortho and para positions",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R6",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "154",
+    "section_or_problem": "6.7.1.3 Y = OCOR, NHCOR, OR, OH, NH2, NR2",
+    "used_for": "O-acylation lowers activation",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R6",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "155",
+    "section_or_problem": "6.7.1.3 Y = OCOR, NHCOR, OR, OH, NH2, NR2",
+    "used_for": "O-acylation lowers activation",
+    "verified": "page opened"
+   },
+   {
+    "item": "A8-R2",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "334",
+    "section_or_problem": "11.5.2.3 Aromatic substitution (phenol oxidation, end of section)",
+    "used_for": "2,2-dihydroxybiphenyl structure",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R7",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "965",
+    "section_or_problem": "Problem 57f",
+    "used_for": "3-hydroxybenzoic acid",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R3",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "529",
+    "section_or_problem": "Ch. 23 \"Selectivity\"; box \"Paracetamol from a phenol\"",
+    "used_for": "NaOH hydrolyses an aryl acetate",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Carey & Sundberg, Advanced Organic Chemistry Part A",
+    "edition": "5th ed.",
+    "printed_page": "1025",
+    "section_or_problem": "Table 11.9 and Sec. 11.3 autoxidation",
+    "used_for": "ArCH(CH3)2 is far more reactive to O2 than ArCH3 (1.0 against 0.015), so the isopropyl group of p-cymene is attacked",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "939",
+    "section_or_problem": "Solution before 19.16",
+    "used_for": "Br2 on a phenyl ester enters ortho and para to the ester oxygen, one Br",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "p-Cymene is a substituted cumene; bromine water applied to printed phenols other than phenol itself.",
+  "tier": 4,
+  "benchmark_pyq": "2023-P2-Q16",
+  "confusion_point": "Blocked phenol takes fewer bromines (2023-P2-Q16-C1); O-acyl group reduces activation; autoxidation site (2015-P2-Q30-C2)",
+  "concepts": [
+   "hydroperoxide rearrangement",
+   "activation by OH and OCOCH3",
+   "directing effects",
+   "counting free positions"
+  ],
+  "steps": 7,
+  "trap_pattern": "familiar-looking but different substrate; protecting/directing group effect missed",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 21,
+  "sources": [
+   {
+    "item": "A6-R3",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "128",
+    "section_or_problem": "5.7.2 Hydroperoxide rearrangements (Sykes); 11.3 autoxidation (Carey A)",
+    "used_for": "cumene gives phenol + acetone",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R1",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "480",
+    "section_or_problem": "Ch. 21 \"Phenols react rapidly with bromine\"",
+    "used_for": "Br2/CS2, <5 °C, 85% 4-bromophenol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R1",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "479",
+    "section_or_problem": "Ch. 21 \"Phenols react rapidly with bromine\"",
+    "used_for": "2,4,6-tribromophenol with bromine water",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "89",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "85% yield verbatim; starting mass chosen.",
+  "tier": 4,
+  "benchmark_pyq": "2019-P1-Q18",
+  "confusion_point": "CS2 against water (2019-P1-Q18-C1); every yield applied (2018-P2-Q11-C2)",
+  "concepts": [
+   "cumene process",
+   "solvent control of bromination",
+   "haloform reaction",
+   "yield calculation"
+  ],
+  "steps": 7,
+  "trap_pattern": "reaction condition changes outcome; stoichiometry / equivalents slip",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 22,
+  "sources": [
+   {
+    "item": "A6-R8",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "168",
+    "section_or_problem": "6.10.1 Substitution of hydrogen, (74)-(75)",
+    "used_for": "nitrobenzene + KOH/air gives o-nitrophenol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A1-R4",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "481",
+    "section_or_problem": "Ch. 21, \"Electrophilic substitution on phenols\" (nitration)",
+    "used_for": "ortho isomer separated by steam",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R6",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "154",
+    "section_or_problem": "6.7.1.3 Y = OCOR, NHCOR, OR, OH, NH2, NR2",
+    "used_for": "O-acylation and orientation",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R6",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "155",
+    "section_or_problem": "6.7.1.3 Y = OCOR, NHCOR, OR, OH, NH2, NR2",
+    "used_for": "O-acylation and orientation",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R9",
+    "book": "NCERT Chemistry Class XII Part I, Unit 7",
+    "edition": "Reprint 2026-27",
+    "printed_page": "202",
+    "section_or_problem": "7.4.2 Preparation of Phenols",
+    "used_for": "diazonium salt + warm water gives the phenol (supporting step, NCERT reference)",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R3",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "529",
+    "section_or_problem": "Ch. 23 \"Selectivity\"; box \"Paracetamol from a phenol\"",
+    "used_for": "NaOH hydrolyses an aryl acetate",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "965",
+    "section_or_problem": "Problem 60a",
+    "used_for": "phenyl acetate + HNO3/H2SO4",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "169",
+    "section_or_problem": "6.10.2 Substitution of atoms other than hydrogen",
+    "used_for": "diazonium salt: the nucleophile takes the place of N2 at the same carbon",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "The KOH fusion is beyond NCERT, so its mechanism is given in the stem. The Reviewer added the ortho preference to the stem because the page says o- with a little p-.",
+  "tier": 4,
+  "benchmark_pyq": "2024-P1-Q17",
+  "confusion_point": "New confusion point: NO2 directs nucleophiles ortho/para; with 2016-P1-Q31-C1",
+  "concepts": [
+   "steam volatility",
+   "nucleophilic against electrophilic attack",
+   "directing effects",
+   "diazonium hydrolysis"
+  ],
+  "steps": 6,
+  "trap_pattern": "familiar-looking but different substrate; wrong site of attack",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 23,
+  "sources": [
+   {
+    "item": "A6-R7",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "965",
+    "section_or_problem": "Problem 62b",
+    "used_for": "nitration of methyl 4-acetoxybenzoate",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R3",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "529",
+    "section_or_problem": "Ch. 23 \"Selectivity\"; box \"Paracetamol from a phenol\"",
+    "used_for": "ester hydrolysis by NaOH; nitro reduction; 1 equiv. Ac2O acylates N only",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R3",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "481",
+    "section_or_problem": "Ch. 23 \"Selectivity\"; box \"Paracetamol from a phenol\"",
+    "used_for": "ester hydrolysis by NaOH; nitro reduction; 1 equiv. Ac2O acylates N only",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R6",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "154",
+    "section_or_problem": "6.7.1.3 Y = OCOR, NHCOR, OR, OH, NH2, NR2",
+    "used_for": "activating order of O-substituents",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Exact Textbook Problem, extended",
+  "adaptation": "Sn/HCl is used as the JEE form of the nitro reduction (H2/Pd on the page).",
+  "tier": 4,
+  "benchmark_pyq": "2024-P1-Q17",
+  "confusion_point": "Wrong site of attack; equivalents decide N or O (2024-P1-Q17-C1, C3)",
+  "concepts": [
+   "competing directing effects",
+   "ester hydrolysis",
+   "nitro reduction",
+   "selective N-acylation"
+  ],
+  "steps": 6,
+  "trap_pattern": "wrong site of attack; stoichiometry / equivalents slip",
+  "extension": "no",
+  "writer_tier": 3
+ },
+ {
+  "no": 24,
+  "sources": [
+   {
+    "item": "A7-R2",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "291",
+    "section_or_problem": "10.5.3.3, compounds (67)-(70)",
+    "used_for": "p-cresol gives the ortho aldehyde and the 4-dichloromethyl dienone",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "94",
+    "section_or_problem": "Expt 8.1 IV-A 2,4-DNP test",
+    "used_for": "orange precipitate shows C=O",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Structure deduction from formula and tests; reaction exactly as printed.",
+  "tier": 4,
+  "benchmark_pyq": "2016-P1-Q31",
+  "confusion_point": "New confusion point: attack at a substituted para carbon stops at the dienone; keto side of phenols (2024-P2-Q13-C1)",
+  "concepts": [
+   "dichlorocarbene as electrophile",
+   "ambident phenoxide",
+   "loss of aromaticity",
+   "functional group tests"
+  ],
+  "steps": 5,
+  "trap_pattern": "competing pathway ignored",
+  "extension": "no",
+  "writer_tier": 5
+ },
+ {
+  "no": 25,
+  "sources": [
+   {
+    "item": "A7-R2",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "291",
+    "section_or_problem": "10.5.3.3, compounds (67)-(70)",
+    "used_for": "p-cresol gives the ortho aldehyde and the 4-dichloromethyl dienone",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R1",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "479",
+    "section_or_problem": "Ch. 21 \"Phenols react rapidly with bromine\"",
+    "used_for": "bromine water substitutes free ortho and para positions",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Bromination of X added.",
+  "tier": 3,
+  "benchmark_pyq": "2016-P1-Q31",
+  "confusion_point": "Blocked phenol takes fewer bromines (2023-P2-Q16-C1)",
+  "concepts": [
+   "Reimer-Tiemann regiochemistry",
+   "directing effect of OH",
+   "hybridisation count"
+  ],
+  "steps": 5,
+  "trap_pattern": "familiar-looking but different substrate",
+  "extension": "yes",
+  "writer_tier": 3
+ },
+ {
+  "no": 26,
+  "sources": [
+   {
+    "item": "A7-R3",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "291",
+    "section_or_problem": "10.5.3.3, Kolbe-Schmidt, compounds (71)-(72)",
+    "used_for": "sodium against potassium phenoxide with CO2",
+    "verified": "page opened"
+   },
+   {
+    "item": "A7-R4",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "481",
+    "section_or_problem": "Ch. 21 Kolbe-Schmitt process",
+    "used_for": "Kolbe-Schmitt process and aspirin; phenol pKa 10",
+    "verified": "page opened"
+   },
+   {
+    "item": "A7-R4",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "482",
+    "section_or_problem": "Ch. 21 Kolbe-Schmitt process",
+    "used_for": "Kolbe-Schmitt process and aspirin; phenol pKa 10",
+    "verified": "page opened"
+   },
+   {
+    "item": "A7-R6",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "146",
+    "section_or_problem": "6.6 Diazo coupling",
+    "used_for": "diazo coupling para to O-",
+    "verified": "page opened"
+   },
+   {
+    "item": "A7-R6",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "147",
+    "section_or_problem": "6.6 Diazo coupling",
+    "used_for": "diazo coupling para to O-",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R6",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III Theory and Note (ii); V Theory, tests A and B; Clayden Ch. 8 box on picric acid (question source, pKa only)",
+    "used_for": "phenols do not react with NaHCO3",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "The potassium result is stated in the stem because NCERT does not give it.",
+  "tier": 3,
+  "benchmark_pyq": "2026-P2-Q8",
+  "confusion_point": "Kolbe needs phenoxide (2017-P1-Q34-C2); X is still a phenol that couples (2026-P2-Q8-C3)",
+  "concepts": [
+   "Kolbe reaction",
+   "chelation by Na+",
+   "intramolecular hydrogen bonding",
+   "acid strength",
+   "azo coupling position"
+  ],
+  "steps": 6,
+  "trap_pattern": "named reaction scope misapplied; partially correct option bait",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 27,
+  "sources": [
+   {
+    "item": "A7-R1",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "290",
+    "section_or_problem": "10.5.3.3 Reimer-Tiemann reaction",
+    "used_for": "salicylaldehyde with a little p-isomer",
+    "verified": "page opened"
+   },
+   {
+    "item": "A7-R5",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "939",
+    "section_or_problem": "19.16 The Effect of Substituents on pKa",
+    "used_for": "pKa values of p-substituted phenols",
+    "verified": "page opened"
+   },
+   {
+    "item": "A1-R4",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "481",
+    "section_or_problem": "Ch. 21, \"Electrophilic substitution on phenols\" (nitration)",
+    "used_for": "ortho isomer is steam volatile",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "pKa values verbatim; buffer condition chosen.",
+  "tier": 4,
+  "benchmark_pyq": "2016-P1-Q31",
+  "confusion_point": "Only the ortho isomer is steam volatile (2016-P1-Q31-C1); distractor data",
+  "concepts": [
+   "Reimer-Tiemann isomers",
+   "steam volatility",
+   "acid strength and substituents",
+   "Henderson equation used twice"
+  ],
+  "steps": 5,
+  "trap_pattern": "distractor data in stem; hydrogen bonding misjudged",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 28,
+  "sources": [
+   {
+    "item": "A8-R2",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "334",
+    "section_or_problem": "11.5.2.3 Aromatic substitution (phenol oxidation, end of section)",
+    "used_for": "phenoxide oxidised by Fe(III); radical positions; o- and p-coupling",
+    "verified": "page opened"
+   },
+   {
+    "item": "A8-R2",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "335",
+    "section_or_problem": "11.5.2.3 Aromatic substitution (phenol oxidation, end of section)",
+    "used_for": "phenoxide oxidised by Fe(III); radical positions; o- and p-coupling",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "The coupling rule is given in the stem; methylphenols added as substrates of the same reaction.",
+  "tier": 5,
+  "benchmark_pyq": "2024-P2-Q13",
+  "confusion_point": "Isomer count; positions that look the same are not (2024-P2-Q13-C3 pattern)",
+  "concepts": [
+   "one-electron oxidation of phenoxide",
+   "delocalisation of the unpaired electron",
+   "need to regain aromaticity",
+   "isomer counting"
+  ],
+  "steps": 5,
+  "trap_pattern": "isomer count over/under-counted",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 29,
+  "sources": [
+   {
+    "item": "A8-R6",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "551",
+    "section_or_problem": "Ch. 23, benzyl ethers (margin note)",
+    "used_for": "H2, Pd/C cleaves ArO-CH2Ph",
+    "verified": "page opened"
+   },
+   {
+    "item": "A8-R5",
+    "book": "Carruthers & Coldham, Modern Methods of Organic Synthesis",
+    "edition": "4th ed.",
+    "printed_page": "482",
+    "section_or_problem": "Answers to problems from Chapter 6, answer 1",
+    "used_for": "quinones from phenols; naphthoquinone from 1-naphthol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A8-R8",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "472",
+    "section_or_problem": "Ch. 20 \"Consequences of enolization\"; Ch. 21 deuteration of phenol",
+    "used_for": "D exchange at O and C2, C4, C6",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R3",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "505",
+    "section_or_problem": "Problem 23c",
+    "used_for": "benzyl phenyl ether + HI",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R6",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "552",
+    "section_or_problem": "Ch. 23 benzyl ethers; \"deprotection of aryl methyl ethers\"",
+    "used_for": "ROCH2Ph + HBr gives PhCH2Br",
+    "verified": "page opened"
+   },
+   {
+    "item": "A8-R1",
+    "book": "NCERT Chemistry Class XII Part I, Unit 7",
+    "edition": "Reprint 2026-27",
+    "printed_page": "213",
+    "section_or_problem": "7.4.4 (c) 4 Reaction with zinc dust; 5 Oxidation",
+    "used_for": "phenol + Na2Cr2O7/H2SO4 gives p-benzoquinone (supporting step, NCERT reference)",
+    "verified": "page opened"
+   },
+   {
+    "item": "A8-R4",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "198",
+    "section_or_problem": "7.5.2 Diels-Alder reaction, dienophiles (83)-(87)",
+    "used_for": "p-benzoquinone structure",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R4",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III Theory; III-A Ferric chloride test",
+    "used_for": "ferric chloride test",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Fremy's salt of the page replaced by Na2Cr2O7/H2SO4 with the type of product stated. The oxidation of phenol itself is an NCERT supporting step.",
+  "tier": 4,
+  "benchmark_pyq": "2023-P1-Q17",
+  "confusion_point": "Reagent selectivity (2024-P2-Q6-C1); quinone side of phenols (2024-P2-Q13-C1)",
+  "concepts": [
+   "hydrogenolysis of a benzyl ether",
+   "oxidation of phenols to quinones",
+   "electrophilic H/D exchange",
+   "HBr cleavage of ethers",
+   "ferric chloride test"
+  ],
+  "steps": 7,
+  "trap_pattern": "reagent selectivity misjudged; qualitative test misread",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 30,
+  "sources": [
+   {
+    "item": "A8-R6",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "551",
+    "section_or_problem": "Ch. 23, benzyl ethers (margin note)",
+    "used_for": "H2, Pd/C cleaves ArO-CH2Ph and keeps the ring",
+    "verified": "page opened"
+   },
+   {
+    "item": "A5-R5",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "546",
+    "section_or_problem": "Ch. 23 \"Selectivity in oxidation reactions\"",
+    "used_for": "KMnO4 takes ArCH3 to ArCO2H",
+    "verified": "page opened"
+   },
+   {
+    "item": "A8-R1",
+    "book": "NCERT Chemistry Class XII Part I, Unit 7",
+    "edition": "Reprint 2026-27",
+    "printed_page": "213",
+    "section_or_problem": "7.4.4 (c) 4 Reaction with zinc dust; 5 Oxidation",
+    "used_for": "phenol + zinc dust gives the arene (supporting step, NCERT reference)",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Carey & Sundberg, Advanced Organic Chemistry Part B",
+    "edition": "5th ed.",
+    "printed_page": "241",
+    "section_or_problem": "Scheme 3.3 entry 7",
+    "used_for": "benzyl ether of a 4-methylphenol cleaved at the benzylic C-O bond (another reagent on the page)",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "A methyl group is added to the aryl benzyl ether; the reaction type is as on the page. Zinc dust step is an NCERT supporting step.",
+  "tier": 3,
+  "benchmark_pyq": "2023-P1-Q17",
+  "confusion_point": "Reagent selectivity (2024-P2-Q6-C1); both paths meet at the same hydrocarbon (new)",
+  "concepts": [
+   "hydrogenolysis",
+   "reduction of a phenol by zinc dust",
+   "side-chain oxidation",
+   "stoichiometry"
+  ],
+  "steps": 6,
+  "trap_pattern": "hidden second step; reagent selectivity misjudged",
+  "extension": "yes",
+  "writer_tier": 3
+ },
+ {
+  "no": 31,
+  "sources": [
+   {
+    "item": "A9-R3",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "468",
+    "section_or_problem": "10.9 Competition between substitution and elimination",
+    "used_for": "2-chloropropane with ethoxide (25% ether, 75% propene) and with acetate (100% ester)",
+    "verified": "page opened"
+   },
+   {
+    "item": "A9-R4",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "958",
+    "section_or_problem": "Ch. 19, cyclic ethers by intramolecular reactions; Problem 45",
+    "used_for": "5-chloro-2-methylpentan-2-ol cyclises",
+    "verified": "page opened"
+   },
+   {
+    "item": "A9-R2",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "478",
+    "section_or_problem": "Problem 47",
+    "used_for": "tert-butyl phenyl ether cannot be made by the Williamson method",
+    "verified": "page opened"
+   },
+   {
+    "item": "A9-R1",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "471",
+    "section_or_problem": "10.10 Williamson ether synthesis",
+    "used_for": "tertiary halide + alkoxide gives only alkene",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R4",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III Theory; III-A Ferric chloride test",
+    "used_for": "ferric chloride test",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "NCERT Chemistry Class XII Part I, Unit 7",
+    "edition": "Reprint 2026-27",
+    "printed_page": "205",
+    "section_or_problem": "7.4.3 (a) Reaction with metals (NCERT reference)",
+    "used_for": "2ROH + 2Na gives 2RONa + H2",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Percentages verbatim, given as a mole ratio. Na replaces NaH in R.",
+  "tier": 4,
+  "benchmark_pyq": "2018-P2-Q17",
+  "confusion_point": "Tertiary halide eliminates (2018-P2-Q17-C1), extended to secondary halides and phenoxide",
+  "concepts": [
+   "SN2 against E2",
+   "base strength and nucleophilicity",
+   "intramolecular Williamson reaction",
+   "functional group tests"
+  ],
+  "steps": 7,
+  "trap_pattern": "competing pathway ignored",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 32,
+  "sources": [
+   {
+    "item": "A9-R5",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "836",
+    "section_or_problem": "Ch. 32 epoxide formation from bromohydrins",
+    "used_for": "trans-2-bromocyclohexanol closes to the epoxide; the cis isomer cannot",
+    "verified": "page opened"
+   },
+   {
+    "item": "A9-R5",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "837",
+    "section_or_problem": "Ch. 32 epoxide formation from bromohydrins",
+    "used_for": "trans-2-bromocyclohexanol closes to the epoxide; the cis isomer cannot",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "529",
+    "section_or_problem": "Problem 50",
+    "used_for": "cyclohexene + Br2/H2O, then HO-",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "437",
+    "section_or_problem": "Ch. 19 bromohydrins",
+    "used_for": "Br2/H2O then NaOH gives the epoxide",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Br2/H2O then base on cyclohexene is Bruice Problem 50; the stereochemistry is from Clayden pp.836-837.",
+  "tier": 4,
+  "benchmark_pyq": "2018-P2-Q17",
+  "confusion_point": "Geometry, not the class of halide, blocks ether formation (2018-P2-Q17-C1 in stereo form)",
+  "concepts": [
+   "anti addition of Br2/H2O",
+   "back-side attack",
+   "cyclic ether formation",
+   "meso compounds"
+  ],
+  "steps": 6,
+  "trap_pattern": "ring strain or conformation ignored; stereochemistry miscounted",
+  "extension": "no",
+  "writer_tier": 3
+ },
+ {
+  "no": 33,
+  "sources": [
+   {
+    "item": "A9-R8",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "531",
+    "section_or_problem": "Problem 68",
+    "used_for": "isopropyl propyl ether from isopropyl alcohol as the only carbon source",
+    "verified": "page opened"
+   },
+   {
+    "item": "A6-R3",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "128",
+    "section_or_problem": "5.7.2 Hydroperoxide rearrangements (Sykes); 11.3 autoxidation (Carey A)",
+    "used_for": "cumene, hydroperoxide, phenol + acetone",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R1",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "481",
+    "section_or_problem": "Ch. 21 Kolbe-Schmitt (Clayden); \"Aspirin, NSAIDs, and COX-2 Inhibitors\" (Bruice)",
+    "used_for": "phenol to salicylic acid to aspirin",
+    "verified": "page opened"
+   },
+   {
+    "item": "A9-R7",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "340",
+    "section_or_problem": "Ch. 8 pKa scale; Ch. 15 \"A closer look at the SN2 reaction\"",
+    "used_for": "O-alkylation of phenoxide",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R5",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "351",
+    "section_or_problem": "Ch. 15 \"Ethers as electrophiles\"; Sykes 4.5.2 (leaving group)",
+    "used_for": "aryl alkyl ether + HI gives phenol + RI",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R5",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "99",
+    "section_or_problem": "Ch. 15 \"Ethers as electrophiles\"; Sykes 4.5.2 (leaving group)",
+    "used_for": "aryl alkyl ether + HI gives phenol + RI",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R4",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III Theory; III-A Ferric chloride test",
+    "used_for": "ferric chloride test",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R6",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "95",
+    "section_or_problem": "Expt 8.1 III Theory and Note (ii); V Theory, tests A and B; Clayden Ch. 8 box on picric acid (question source, pKa only)",
+    "used_for": "NaHCO3 test",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "143",
+    "section_or_problem": "6.5.1 Friedel-Crafts alkylation",
+    "used_for": "propene + H+ + benzene gives cumene (H+/BF3 on the page)",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Conceptual Synthesis",
+  "adaptation": "Problem 68 route joined to the cumene, Kolbe and Williamson steps. Benzene + propene/H+ to cumene is a supporting step from the hydrocarbon chapter.",
+  "tier": 4,
+  "benchmark_pyq": "2016-P1-Q31",
+  "confusion_point": "Loss of the FeCl3 test after O-substitution (2016-P1-Q31-C2); Kolbe product still a phenol (2026-P2-Q8-C3)",
+  "concepts": [
+   "peroxide effect",
+   "Williamson synthesis",
+   "cumene process",
+   "Kolbe reaction and acetylation",
+   "functional group tests"
+  ],
+  "steps": 9,
+  "trap_pattern": "hidden second step; qualitative test misread",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 34,
+  "sources": [
+   {
+    "item": "A9-R8",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "531",
+    "section_or_problem": "Problem 68",
+    "used_for": "isopropyl propyl ether (C) from isopropyl alcohol as the only carbon source",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R2",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "504",
+    "section_or_problem": "Problem 21",
+    "used_for": "excess HI also converts the alcohol formed from the ether into the iodoalkane",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R5",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "351",
+    "section_or_problem": "Ch. 15 \"Ethers as electrophiles\"",
+    "used_for": "aryl alkyl ether + HI gives the phenol and the iodoalkane; no attack on the ring carbon",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R5",
+    "book": "Sykes, A Guidebook to Mechanism in Organic Chemistry",
+    "edition": "6th ed.",
+    "printed_page": "99",
+    "section_or_problem": "4.5.2 The leaving group",
+    "used_for": "R–OPh with acid and I⁻ gives RI + PhOH",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Problem",
+  "adaptation": "Excess-HI cleavage of Problem 21 (methyl propyl ether) applied to isopropyl propyl ether, and the aryl alkyl ether cleavage applied to phenyl propyl ether; both ethers come from the G3 roadmap. Amounts chosen. Weighing the iodine as AgI is a standard supporting step with no page in the supplied books.",
+  "tier": 4,
+  "benchmark_pyq": "2018-P2-Q17",
+  "confusion_point": "Aryl–O bond not cleaved (2023-P1-Q7-C2); excess against 1 equivalent of HI (every halogen counted, 2022-P1-Q6-C2)",
+  "concepts": [
+   "peroxide effect and Williamson synthesis (identifying C and J)",
+   "cleavage of dialkyl ethers with excess HI",
+   "cleavage of aryl alkyl ethers",
+   "stoichiometry of AgI"
+  ],
+  "steps": 5,
+  "trap_pattern": "stoichiometry / equivalents slip; wrong site of attack",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 35,
+  "sources": [
+   {
+    "item": "A9-R4",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "958",
+    "section_or_problem": "Ch. 19, cyclic ethers by intramolecular reactions; Problem 45",
+    "used_for": "hept-6-en-2-ol + acid gives 2,6-dimethyltetrahydropyran",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R4",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "531",
+    "section_or_problem": "Problem 72b",
+    "used_for": "six-membered cyclic ether + excess HX gives the 1,5-dihalide",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R2",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "504",
+    "section_or_problem": "Problem 21 (solved); Problem 77",
+    "used_for": "excess HX also converts the alcohol first formed into the halide",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "H+ written in place of HCl. Ring opening of tetrahydropyran by excess HBr (printed, Problem 72b) applied to its 2,6-dimethyl derivative. HI of the first draft was changed to HBr to match the page.",
+  "tier": 5,
+  "benchmark_pyq": "2024-P2-Q13",
+  "confusion_point": "Symmetric molecule with two stereocentres has a meso form (2016/2018/2019 recurring group); intramolecular ether formation (2019-P2-Q18-C1)",
+  "concepts": [
+   "Markovnikov protonation",
+   "intramolecular ether formation",
+   "ether cleavage with excess HI",
+   "meso forms"
+  ],
+  "steps": 6,
+  "trap_pattern": "stereochemistry miscounted; competing pathway ignored",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 36,
+  "sources": [
+   {
+    "item": "A10-R3",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "505",
+    "section_or_problem": "Problem 23f",
+    "used_for": "2,2-dimethyltetrahydrofuran + 1 equiv. HI",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R1",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "502",
+    "section_or_problem": "11.6 Nucleophilic Substitution Reactions of Ethers",
+    "used_for": "SN1 cleavage at a tertiary carbon",
+    "verified": "page opened"
+   },
+   {
+    "item": "A5-R1",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "499",
+    "section_or_problem": "11.5 Oxidation of Alcohols; Summary of Reactions 5",
+    "used_for": "primary alcohol + PCC gives the aldehyde",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "95",
+    "section_or_problem": "Expt 8.1 IV-B Tollens test",
+    "used_for": "silver mirror shows an aldehyde",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Exact Textbook Problem, extended",
+  "adaptation": "Problem 23f turned into a structure deduction.",
+  "tier": 4,
+  "benchmark_pyq": "2018-P2-Q17",
+  "confusion_point": "Cleavage at the tertiary carbon (2018-P2-Q17-C2)",
+  "concepts": [
+   "degree of unsaturation",
+   "SN1 ether cleavage",
+   "PCC oxidation",
+   "kinetics of SN1 hydrolysis"
+  ],
+  "steps": 6,
+  "trap_pattern": "wrong site of attack",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 37,
+  "sources": [
+   {
+    "item": "A10-R8",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "468",
+    "section_or_problem": "Ch. 20 \"Hydrolysis of enol ethers\"",
+    "used_for": "enol ether + dilute HCl gives a carbonyl compound + CH3OH",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R3",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "505",
+    "section_or_problem": "Problem 23a",
+    "used_for": "enol formed from an unsaturated ether changes to the carbonyl compound",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "95",
+    "section_or_problem": "Expt 8.1 IV-B Tollens test",
+    "used_for": "silver mirror shows an aldehyde",
+    "verified": "corrected"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "1173",
+    "section_or_problem": "Ch. 43",
+    "used_for": "2-methoxypropene is named as the methyl enol ether of acetone: supports the ketone case",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "The page prints the aldehyde case. A ketone-type enol ether is used, same reaction type; option B is the printed type.",
+  "tier": 4,
+  "benchmark_pyq": "2018-P2-Q17",
+  "confusion_point": "Familiar-looking but different ether; carbon bearing OCH3 becomes C=O (new, equal in kind to 2023-P1-Q7-C2)",
+  "concepts": [
+   "enol ether hydrolysis",
+   "carbocation stabilised by oxygen",
+   "tautomerism",
+   "haloform and Tollens tests"
+  ],
+  "steps": 5,
+  "trap_pattern": "familiar-looking but different substrate",
+  "extension": "yes",
+  "writer_tier": 4
+ },
+ {
+  "no": 38,
+  "sources": [
+   {
+    "item": "A10-R7",
+    "book": "Carey & Sundberg, Advanced Organic Chemistry Part B",
+    "edition": "5th ed.",
+    "printed_page": "241",
+    "section_or_problem": "Scheme 3.3 entry 3",
+    "used_for": "ArOCH3 cleaved by HBr/HOAc at 85 °C; Br, CHO, OH kept",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R6",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "551",
+    "section_or_problem": "Ch. 23 benzyl ethers; \"deprotection of aryl methyl ethers\"",
+    "used_for": "HBr cleaves benzyl and aryl methyl ethers",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R6",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "552",
+    "section_or_problem": "Ch. 23 benzyl ethers; \"deprotection of aryl methyl ethers\"",
+    "used_for": "HBr cleaves benzyl and aryl methyl ethers",
+    "verified": "page opened"
+   },
+   {
+    "item": "A9-R7",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "173",
+    "section_or_problem": "Ch. 8 pKa scale; Ch. 15 \"A closer look at the SN2 reaction\"",
+    "used_for": "K2CO3 and an alkyl halide etherify a phenol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R4",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III Theory; III-A Ferric chloride test",
+    "used_for": "ferric chloride test",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "94",
+    "section_or_problem": "Expt 8.1 IV-A 2,4-DNP test",
+    "used_for": "orange precipitate shows C=O",
+    "verified": "corrected"
+   },
+   {
+    "item": "none",
+    "book": "no page in the supplied books",
+    "edition": "",
+    "printed_page": "",
+    "section_or_problem": "standard step",
+    "used_for": "Carius estimation: one AgBr per Br atom",
+    "verified": "standard step, no page"
+   }
+  ],
+  "nature": "Adapted from Textbook Reaction",
+  "adaptation": "Benzylation of the free OH added before the HBr step.",
+  "tier": 4,
+  "benchmark_pyq": "2016-P1-Q31",
+  "confusion_point": "Etherified phenol loses the FeCl3 test (2016-P1-Q31-C2); Carius counts every Br (2022-P1-Q6-C2); ring–O bond not cleaved (2023-P1-Q7-C2)",
+  "concepts": [
+   "selective ether cleavage",
+   "etherification of phenols",
+   "Carius estimation",
+   "functional group tests"
+  ],
+  "steps": 6,
+  "trap_pattern": "wrong site of attack; stoichiometry / equivalents slip",
+  "extension": "yes",
+  "writer_tier": 3
+ },
+ {
+  "no": 39,
+  "sources": [
+   {
+    "item": "A11-R1",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-A Ceric ammonium nitrate test",
+    "used_for": "ceric ammonium nitrate test",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R1",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "89",
+    "section_or_problem": "Expt 8.1 II-A Ceric ammonium nitrate test",
+    "used_for": "ceric ammonium nitrate test",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R4",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III Theory; III-A Ferric chloride test",
+    "used_for": "ferric chloride test on cresols and catechol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R4",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "91",
+    "section_or_problem": "Expt 8.1 III Theory; III-A Ferric chloride test",
+    "used_for": "ferric chloride test on cresols and catechol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R5",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III-B Phthalein dye test; Table 8.1",
+    "used_for": "phthalein dye test, Table 8.1",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R5",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "91",
+    "section_or_problem": "Expt 8.1 III-B Phthalein dye test; Table 8.1",
+    "used_for": "phthalein dye test, Table 8.1",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R5",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "351",
+    "section_or_problem": "Ch. 15 \"Ethers as electrophiles\"; Sykes 4.5.2 (leaving group)",
+    "used_for": "anisole + HI gives phenol",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Lab Manual Experiment",
+  "adaptation": "Observations as printed; anisole and benzyl alcohol complete the set of C7H8O isomers.",
+  "tier": 3,
+  "benchmark_pyq": "2025-P1-Q16",
+  "confusion_point": "Free para position needed for the dye (2025-P1-Q16; 2026-P2-Q8-C3); masked phenol (2016-P1-Q31-C2)",
+  "concepts": [
+   "test for alcoholic OH",
+   "ferric chloride test",
+   "phthalein dye test",
+   "ether cleavage"
+  ],
+  "steps": 5,
+  "trap_pattern": "exception to general rule; qualitative test misread",
+  "extension": "no",
+  "writer_tier": 3
+ },
+ {
+  "no": 40,
+  "sources": [
+   {
+    "item": "A11-R9",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "99",
+    "section_or_problem": "Discussion question (xi)",
+    "used_for": "separation of a phenol + benzoic acid mixture",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R6",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III Theory and Note (ii); V Theory, tests A and B; Clayden Ch. 8 box on picric acid (question source, pKa only)",
+    "used_for": "phenols dissolve in NaOH, not in NaHCO3; acids give CO2",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R6",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "95",
+    "section_or_problem": "Expt 8.1 III Theory and Note (ii); V Theory, tests A and B; Clayden Ch. 8 box on picric acid (question source, pKa only)",
+    "used_for": "phenols dissolve in NaOH, not in NaHCO3; acids give CO2",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R7",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "479",
+    "section_or_problem": "Ch. 21 (bromine and phenol)",
+    "used_for": "white precipitate of 2,4,6-tribromophenol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A10-R5",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "351",
+    "section_or_problem": "Ch. 15 \"Ethers as electrophiles\"; Sykes 4.5.2 (leaving group)",
+    "used_for": "anisole + HI gives phenol + CH3I",
+    "verified": "page opened"
+   },
+   {
+    "item": "none",
+    "book": "no page in the supplied books",
+    "edition": "",
+    "printed_page": "",
+    "section_or_problem": "standard step",
+    "used_for": "iodine of CH3I weighed as AgI",
+    "verified": "standard step, no page"
+   }
+  ],
+  "nature": "Lab Manual Experiment",
+  "adaptation": "Anisole added as the neutral component; masses chosen. AgI estimation is the usual halide estimation.",
+  "tier": 4,
+  "benchmark_pyq": "2022-P1-Q18",
+  "confusion_point": "Phenol too weak for NaHCO3 (2022-P1-Q18-C1); ring–O bond not cleaved (2023-P1-Q7-C2)",
+  "concepts": [
+   "acid strength and extraction",
+   "bromination of phenol",
+   "ether cleavage",
+   "gravimetric estimation"
+  ],
+  "steps": 7,
+  "trap_pattern": "resonance vs inductive misjudged; stoichiometry / equivalents slip",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 41,
+  "sources": [
+   {
+    "item": "A11-R3",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 Lucas test; Bruice box \"The Lucas Test\"",
+    "used_for": "Lucas test applies only to alcohols soluble in the reagent",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R3",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 Lucas test; Bruice box \"The Lucas Test\"",
+    "used_for": "Lucas test applies only to alcohols soluble in the reagent",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R3",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "484",
+    "section_or_problem": "Expt 8.1 Lucas test; Bruice box \"The Lucas Test\"",
+    "used_for": "fewer than six carbons; 1-5 min for secondary alcohols",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R6",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III Theory and Note (ii); V Theory, tests A and B; Clayden Ch. 8 box on picric acid (question source, pKa only)",
+    "used_for": "2,4-dinitrophenol dissolves in NaHCO3",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R6",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "91",
+    "section_or_problem": "Expt 8.1 III Theory and Note (ii); V Theory, tests A and B; Clayden Ch. 8 box on picric acid (question source, pKa only)",
+    "used_for": "2,4-dinitrophenol dissolves in NaHCO3",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R5",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "91",
+    "section_or_problem": "Table 8.1",
+    "used_for": "colours of the cresols",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R4",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III Theory; III-A Ferric chloride test",
+    "used_for": "ferric chloride test on cresols",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R1",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-A Ceric ammonium nitrate test",
+    "used_for": "ceric ammonium nitrate test",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R2",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "88",
+    "section_or_problem": "Expt 8.1 II-B Iodoform test; Sykes 10.5.6 (question source for the mechanism)",
+    "used_for": "iodoform test",
+    "verified": "page opened"
+   }
+  ],
+  "nature": "Lab Manual Experiment",
+  "adaptation": "Notes and tables of the manual turned into inferences to be judged. Insolubility of the C8 compound is now stated in option A.",
+  "tier": 4,
+  "benchmark_pyq": "2022-P1-Q18",
+  "confusion_point": "Exceptions to NaHCO3 and Lucas tests (2022-P1-Q18-C1, inverted)",
+  "concepts": [
+   "Lucas test and solubility",
+   "acid strength of nitrophenols",
+   "phthalein dye test",
+   "identification of isomers"
+  ],
+  "steps": 6,
+  "trap_pattern": "exception to general rule; qualitative test misread",
+  "extension": "no",
+  "writer_tier": 4
+ },
+ {
+  "no": 42,
+  "sources": [
+   {
+    "item": "A11-R4",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "90",
+    "section_or_problem": "Expt 8.1 III Theory; III-A Ferric chloride test",
+    "used_for": "FeCl3 colours of phenols; naphthols give no characteristic colour",
+    "verified": "page opened"
+   },
+   {
+    "item": "A11-R4",
+    "book": "NCERT Laboratory Manual Chemistry Class XII, Unit 8",
+    "edition": "reprint year not printed on supplied pages",
+    "printed_page": "91",
+    "section_or_problem": "Expt 8.1 III Theory; III-A Ferric chloride test",
+    "used_for": "FeCl3 colours of phenols; naphthols give no characteristic colour",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R7",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "741",
+    "section_or_problem": "Problem 22 (solved)",
+    "used_for": "hydrolysis of phenyl acetates",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R1",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "747",
+    "section_or_problem": "Ch. 21 Kolbe-Schmitt (Clayden); \"Aspirin, NSAIDs, and COX-2 Inhibitors\" (Bruice)",
+    "used_for": "aspirin and salicylic acid",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R6",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "745",
+    "section_or_problem": "16.10 \"Hydrolysis of an Ester with a Tertiary Alkyl Group\"; Problems 27, 29",
+    "used_for": "phenyl acetate as an ester of phenol",
+    "verified": "page opened"
+   },
+   {
+    "item": "A3-R3",
+    "book": "Clayden, Greeves & Warren, Organic Chemistry",
+    "edition": "2nd ed.",
+    "printed_page": "529",
+    "section_or_problem": "Ch. 23 \"Selectivity\"; box \"Paracetamol from a phenol\"",
+    "used_for": "NaOH hydrolyses an aryl acetate",
+    "verified": "page opened"
+   },
+   {
+    "item": "added by Reviewer",
+    "book": "Bruice, Organic Chemistry",
+    "edition": "7th ed.",
+    "printed_page": "747",
+    "section_or_problem": "16.11 Hydroxide-ion-promoted ester hydrolysis",
+    "used_for": "alkyl ester + NaOH",
+    "verified": "corrected"
+   }
+  ],
+  "nature": "Lab Manual Experiment",
+  "adaptation": "Hydrolysis step placed before the lab-manual test; 2-naphthyl and benzyl acetates are close relatives of the printed esters. The naphthol result of p.90 is now given in the stem.",
+  "tier": 4,
+  "benchmark_pyq": "2016-P1-Q31",
+  "confusion_point": "Masked phenols (2016-P1-Q31-C2; 2025-P1-Q16-C2 pattern); naphthol exception",
+  "concepts": [
+   "ester against ether towards NaOH",
+   "phenol against alcohol",
+   "ferric chloride test",
+   "exception of naphthols"
+  ],
+  "steps": 8,
+  "trap_pattern": "protecting/directing group effect missed; exception to general rule",
+  "extension": "yes",
+  "writer_tier": 4
+ }
+]

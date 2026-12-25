@@ -1,0 +1,681 @@
+[
+ {
+  "no": 1,
+  "answer": "B, C, D",
+  "solution": "PCC oxidises both secondary CHOH groups, so Y is {{CC(=O)CC(C)=O}} and its enol is {{CC(=O)C=C(C)O}}.\nIn the enol the O–H is hydrogen bonded to the C=O of the same molecule. The molecule is compact and less polar, so it does not associate with its neighbours and boils lower than the keto form.\nK = [enol]/[keto]: in hexane 92/8 = 11.5; in water 15/85 = 0.176. Ratio = 11.5/0.176 = 65.\nY has two CH₃CO groups, so it gives CHI₃ with I₂/NaOH.\nX has two similar stereocentres: one meso form and one pair of enantiomers, three stereoisomers. Oxidation removes both stereocentres, so all three give Y.",
+  "option_reasons": [
+   "Wrong. The enol O–H is tied up inside its own molecule, so the enol boils lower.",
+   "Correct. 11.5 ÷ 0.176 ≈ 65, and water stabilises the keto form by intermolecular hydrogen bonding.",
+   "Correct. Y contains CH₃CO groups.",
+   "Correct. One meso form and two enantiomers, all oxidised to the same achiral diketone."
+  ],
+  "common_mistake": "Assuming that a tautomer with an O–H group must always have the higher boiling point.",
+  "structures": {
+   "X": "CC(O)CC(C)O",
+   "Y (keto)": "CC(=O)CC(C)=O",
+   "Y (enol)": "CC(=O)C=C(C)O"
+  }
+ },
+ {
+  "no": 2,
+  "answer": "B",
+  "solution": "P: the protonated ether loses the tertiary carbocation, so the products are {{CC(C)(C)Br}} and ethanol {{CCO}}.\nQ: I⁻ attacks the less hindered CH₃ group, giving CH₃I and propan-1-ol {{CCCO}}.\nR: Williamson synthesis gives ethyl methyl ether {{CCOC}}.\nS: Williamson synthesis gives dimethyl ether {{COC}}.\nAlcohols associate through O–H···O hydrogen bonds; ethers cannot, so both alcohols boil far above both ethers. Within each pair the heavier molecule boils higher: propan-1-ol 97.4, ethanol 78; ethyl methyl ether 10.8, dimethyl ether −23.7 °C. Dimethyl ether is polar and boils above propane (−42.1 °C), which has nearly the same mass.",
+  "option_reasons": [
+   "Wrong. The two alcohols are interchanged.",
+   "Correct.",
+   "Wrong. It gives the propane value to dimethyl ether.",
+   "Wrong. Both errors are made."
+  ],
+  "common_mistake": "Breaking the ethyl–oxygen bond in P, or giving the lowest value in the list to dimethyl ether.",
+  "structures": {
+   "P product": "CCO",
+   "Q product": "CCCO",
+   "R product": "CCOC",
+   "S product": "COC"
+  }
+ },
+ {
+  "no": 3,
+  "answer": "4",
+  "solution": "(i) The ortho isomer passes over with steam; p-nitrophenol {{O=[N+]([O-])c1ccc(O)cc1}} stays. No.\n(ii) {{O=Cc1ccccc1O}}: OH and CHO are ortho. Yes.\n(iii) Both ortho positions are occupied, so CHO enters para: {{Cc1cc(C=O)cc(C)c1O}}. No.\n(iv) {{OC(=O)c1ccccc1O}}: OH and COOH are ortho. Yes.\n(v) {{O=Cc1ccccc1OCc1ccccc1}} has no O–H. No.\n(vi) The syn diol {{O[C@H]1CCCC[C@H]1O}} is a 1,2-diol. Yes.\n(vii) Only the CH₃–O bond is broken: {{O=Cc1cc(Br)cc(O)c1O}}. Yes.\nTotal = 4.",
+  "option_reasons": null,
+  "common_mistake": "Taking every Reimer–Tiemann product as an ortho hydroxy aldehyde, and forgetting that the ortho nitrophenol is in the distillate, not in the flask.",
+  "structures": {
+   "i": "O=[N+]([O-])c1ccc(O)cc1",
+   "ii": "O=Cc1ccccc1O",
+   "iii": "Cc1cc(C=O)cc(C)c1O",
+   "iv": "OC(=O)c1ccccc1O",
+   "v": "O=Cc1ccccc1OCc1ccccc1",
+   "vi": "O[C@H]1CCCC[C@H]1O",
+   "vii": "O=Cc1cc(Br)cc(O)c1O"
+  }
+ },
+ {
+  "no": 4,
+  "answer": "6",
+  "solution": "Loss of water gives a tertiary carbocation next to C(CH₃)₂.\nLoss of H⁺ from the ring CH₂ gives Y, {{CC1=CCCCCC1(C)C}}. Ozonolysis gives CH₃CO–C(CH₃)₂–(CH₂)₄–CHO, a methyl ketone.\nA ring bond can shift, contracting the ring to six members and giving a new tertiary cation, (1-methylcyclohexyl)C⁺(CH₃)₂. Loss of H⁺ from CH₃ gives X, {{CC(=C)C1(C)CCCCC1}}.\nA methyl shift in this cation followed by loss of ring H⁺ gives Z, {{CC(C)(C)C1=CCCCC1}}. Its ozonolysis product is (CH₃)₃C–CO–(CH₂)₄–CHO, which has no CH₃CO group.\n(The ring alkene with an exocyclic =CH₂ group on the seven-membered ring would also give methanal and a ketone. Its diol too has one stereocentre and 2 stereoisomers, so the total does not change.)\nCold alkaline KMnO₄ adds two OH groups to the same face.\nX: only C(OH)(CH₃) is a stereocentre (the ring carbon carries two identical ring arms): 2 stereoisomers.\nY: syn addition gives one pair of enantiomers: 2.\nZ: syn addition gives one pair of enantiomers: 2.\nTotal = 6.",
+  "option_reasons": null,
+  "common_mistake": "Counting four stereoisomers for the ring diols (anti diols are not formed), or missing the ring contraction.",
+  "structures": {
+   "X": "CC(=C)C1(C)CCCCC1",
+   "Y": "CC1=CCCCCC1(C)C",
+   "Z": "CC(C)(C)C1=CCCCC1"
+  }
+ },
+ {
+  "no": 5,
+  "answer": "D",
+  "solution": "P: the cation next to the four-membered ring expands to a five-membered ring, and a hydride shift gives the tertiary cation. The alkene is {{CC1=CCCC1}}; ozonolysis gives {{CC(=O)CCCC=O}}, a methyl ketone (yellow CHI₃).\nQ: the same steps give {{CCC1=CCCC1}}; ozonolysis gives {{CCC(=O)CCCC=O}}, an ethyl ketone (no CHI₃).\nR: the tertiary benzylic OH is lost and the other OH traps the cation: cyclic ether {{CC1(C)OCCc2ccccc12}}.\nS: the cation at the bridgehead carbon cannot become planar, so there is no elimination; the alcohol remains.",
+  "option_reasons": [
+   "Wrong. It ignores ring expansion in P and Q.",
+   "Wrong. R is an ether and S is still an alcohol, not the reverse.",
+   "Wrong. The methyl ketone comes from P, the ethyl ketone from Q.",
+   "Correct."
+  ],
+  "common_mistake": "Placing the double bond outside the four-membered ring without ring expansion, or dehydrating the bridgehead alcohol because it is tertiary.",
+  "structures": {
+   "P product": "CC1=CCCC1",
+   "Q product": "CCC1=CCCC1",
+   "R product": "CC1(C)OCCc2ccccc12",
+   "S (unchanged)": "OC12CCC(CC1)C2"
+  }
+ },
+ {
+  "no": 6,
+  "answer": "72.50",
+  "solution": "Moles of alcohol (M = 88) = 8.80/88 = 0.100.\nMajor alkene (more substituted) {{CC=C(C)C}}: 0.084 mol → CH₃CHO + CH₃COCH₃. Both give CHI₃: 2 × 0.084 = 0.168 mol.\nMinor alkene {{C=C(C)CC}}: 0.016 mol → HCHO + CH₃COC₂H₅. Only butanone gives CHI₃: 0.016 mol.\nTotal CHI₃ = 0.184 mol; M = 394; mass = 0.184 × 394 = 72.50 g.",
+  "option_reasons": null,
+  "common_mistake": "Counting only the ketones (39.40 g) and forgetting that ethanal also gives iodoform.",
+  "structures": {
+   "major alkene": "CC=C(C)C",
+   "minor alkene": "C=C(C)CC",
+   "yellow solid": "IC(I)I"
+  }
+ },
+ {
+  "no": 7,
+  "answer": "A, D",
+  "solution": "The OH that leaves is the one that gives the more stable carbocation; then a group moves from the neighbouring carbon.\nA: Ph₂C⁺ forms, so a CH₃ group of the neighbouring C(OH)(CH₃)₂ moves. Product {{CC(=O)C(C)(c1ccccc1)c1ccccc1}}, a methyl ketone.\nB: Ph₂C⁺ forms and a ring CH₂ moves, so the ring expands: {{O=C1CCCCC1(c1ccccc1)c1ccccc1}}.\nC: a ring CH₂ moves, giving the spiro ketone {{O=C1CCCCC12CCCC2}}.\nD: a CH₃ group moves: {{CC(=O)C(C)(C)C}}, a methyl ketone.\nOnly A and D give CH₃CO– compounds.",
+  "option_reasons": [
+   "Correct. CH₃ migrates to Ph₂C⁺ and a methyl ketone forms.",
+   "Wrong. Ring expansion gives 2,2-diphenylcyclohexanone, which has no CH₃CO group.",
+   "Wrong. The product is a cyclic (spiro) ketone.",
+   "Correct. The product is 3,3-dimethylbutan-2-one."
+  ],
+  "common_mistake": "Moving phenyl in A because phenyl has the higher migratory ease; phenyl is on the carbon that becomes positive, so it cannot be the migrating group.",
+  "structures": {
+   "A product": "CC(=O)C(C)(c1ccccc1)c1ccccc1",
+   "B product": "O=C1CCCCC1(c1ccccc1)c1ccccc1",
+   "C product": "O=C1CCCCC12CCCC2",
+   "D product": "CC(=O)C(C)(C)C"
+  }
+ },
+ {
+  "no": 8,
+  "answer": "2.80",
+  "solution": "Acid: M = 90, 0.50 mol. Ethanol: M = 46, 1.50 mol.\nCH₃OCH₂COOH + C₂H₅OH ⇌ CH₃OCH₂COOC₂H₅ + H₂O\nK = x²/[(0.50 − x)(1.50 − x)] = 1.0\nx² = 0.75 − 2.0x + x², so x = 0.375 mol.\nAcid left = 0.50 − 0.375 = 0.125 mol. Only the acid gives CO₂ with NaHCO₃; the ester, alcohol and water do not.\nV(CO₂) = 0.125 × 22.4 = 2.80 L.",
+  "option_reasons": null,
+  "common_mistake": "Assuming that a three-fold excess of alcohol converts all the acid, or leaving water out of K.",
+  "structures": {
+   "ester": "CCOC(=O)COC"
+  }
+ },
+ {
+  "no": 9,
+  "answer": "C",
+  "solution": "P is phenol, Q is {{OC(=O)c1ccccc1O}}, R is {{CC(=O)Oc1ccccc1C(=O)O}} and S is {{COC(=O)c1ccccc1O}}.\nIn R the phenolic O–H is acetylated and COOH is free. In S the COOH is esterified and the phenolic O–H is free.\nR with hot excess NaOH: 1 mol for COOH + 1 mol for the ester + 1 mol for the phenol set free = 3 mol.\nS with hot excess NaOH: 1 mol for the ester + 1 mol for the phenol = 2 mol.",
+  "option_reasons": [
+   "Wrong. R has no free phenolic OH.",
+   "Wrong. Acetylation takes place on the phenolic oxygen, not on the ring carbon.",
+   "Correct.",
+   "Wrong. In S the OH is hydrogen bonded within the molecule, so S is the more steam volatile isomer."
+  ],
+  "common_mistake": "Forgetting the phenolic OH that is set free when aspirin is hydrolysed, and so counting 2 mol of NaOH for R.",
+  "structures": {
+   "P": "Oc1ccccc1",
+   "Q": "OC(=O)c1ccccc1O",
+   "R": "CC(=O)Oc1ccccc1C(=O)O",
+   "S": "COC(=O)c1ccccc1O"
+  }
+ },
+ {
+  "no": 10,
+  "answer": "A",
+  "solution": "P: HO⁻ attacks the C=O carbon and the acyl–oxygen bond breaks, so the label leaves in ethanol.\nQ: with a tertiary alkyl group the protonated ester loses (CH₃)₃C⁺; the alkyl–oxygen bond breaks and the label stays in ethanoic acid. The tert-butyl alcohol takes its oxygen from water.\nR: the acid loses its OH and the alcohol loses only H, so the label is in {{CCCC(=O)[18O]C}} and not in water.\nS: the alcohol oxygen becomes attached to sulfur (RO–SO–Cl) and leaves in SO₂, a gas.",
+  "option_reasons": [
+   "Correct.",
+   "Wrong. Q breaks at the tertiary carbon–oxygen bond, and in R the acid, not the alcohol, supplies the OH of water.",
+   "Wrong. Base hydrolysis of P breaks the acyl–oxygen bond, and S gives SO₂, not water.",
+   "Wrong. In R the label is kept in the ester, and S gives SO₂."
+  ],
+  "common_mistake": "Applying acyl–oxygen cleavage to the tert-butyl ester.",
+  "structures": {
+   "P (label)": "CC[18OH]",
+   "Q (label)": "CC(=O)[18OH]",
+   "R (label)": "CCCC(=O)[18O]C",
+   "S (label)": "O=S=[18O]"
+  }
+ },
+ {
+  "no": 11,
+  "answer": "4.20",
+  "solution": "Phenol: 37.6/94 = 0.400 mol.\no-Nitrophenol passes over with steam, so A is p-nitrophenol: 0.400 × 0.25 = 0.100 mol.\nB is {{Nc1ccc(O)cc1}}. Excess acetic anhydride acetylates both N and O: C is {{CC(=O)Nc1ccc(OC(C)=O)cc1}} (M = 193).\nDilute NaOH hydrolyses the ester but not the amide: D is {{CC(=O)Nc1ccc(O)cc1}} (M = 151).\nDifference = 0.100 × (193 − 151) = 4.20 g.",
+  "option_reasons": null,
+  "common_mistake": "Using the 36% yield (the steam-volatile isomer), or acetylating only the nitrogen in the second step.",
+  "structures": {
+   "A": "O=[N+]([O-])c1ccc(O)cc1",
+   "B": "Nc1ccc(O)cc1",
+   "C": "CC(=O)Nc1ccc(OC(C)=O)cc1",
+   "D": "CC(=O)Nc1ccc(O)cc1"
+  }
+ },
+ {
+  "no": 12,
+  "answer": "A, B, D",
+  "solution": "In the ether shown, OCH₃ occupies the same side of the ring as the OH of the alcohol, so there must be no inversion or an even number of inversions at that carbon.\nA: PBr₃/pyridine inverts; CH₃O⁻ inverts again. Two inversions.\nB: TsCl does not touch the C–O bond; CH₃COO⁻ inverts; NaOH hydrolyses the ester at the acyl–oxygen bond (no change); TsCl (no change); CH₃O⁻ inverts. Two inversions.\nC: only the CH₃COO⁻ step inverts; hydrolysis and Na/CH₃I leave the ring C–O bond alone. One inversion, so the other ether {{C[C@@H]1CCCC[C@@H]1OC}} is formed.\nD: Na and CH₃I form the new bond at oxygen; the ring C–O bond is never broken. No inversion.",
+  "option_reasons": [
+   "Correct. Two inversions.",
+   "Correct. Two inversions, in steps (ii) and (v).",
+   "Wrong. One inversion, in step (ii) only.",
+   "Correct. The ring C–O bond is not broken."
+  ],
+  "common_mistake": "Counting TsCl or ester hydrolysis as an inversion. In both steps the ring C–O bond stays intact.",
+  "structures": {
+   "product of A, B, D": "C[C@@H]1CCCC[C@H]1OC",
+   "product of C": "C[C@@H]1CCCC[C@@H]1OC"
+  }
+ },
+ {
+  "no": 13,
+  "answer": "A, B, C, D",
+  "solution": "TsCl keeps the C–O bond; Cl⁻ then displaces OTs⁻ from the back. So (+)-chloride has the arrangement opposite to (−)-W: {{C[C@H](Cl)CCC=C}}.\nTherefore (−)-chloride is {{C[C@@H](Cl)CCC=C}}, with Cl in the place where (−)-W has OH.\n(+)-W is {{C[C@H](O)CCC=C}}. PCl₅ turns it into (−)-chloride, {{C[C@@H](Cl)CCC=C}}: the arrangement is reversed, so PCl₅ also acts with inversion.\nSOCl₂ with pyridine acts with inversion, so (−)-W gives (+)-chloride.\nThe two experiments give opposite enantiomers; equal amounts make a racemic mixture.",
+  "option_reasons": [
+   "Correct.",
+   "Correct. Cl takes the place that OH has in (−)-W.",
+   "Correct. SOCl₂/pyridine also inverts.",
+   "Correct. It is a racemic mixture."
+  ],
+  "common_mistake": "Reading a change in the sign of rotation as proof of inversion. The sign must be tied to a drawn structure through a reaction whose stereochemistry is known.",
+  "structures": {
+   "(-)-W": "C[C@@H](O)CCC=C",
+   "(+)-W": "C[C@H](O)CCC=C",
+   "(+)-chloride": "C[C@H](Cl)CCC=C",
+   "(-)-chloride": "C[C@@H](Cl)CCC=C"
+  }
+ },
+ {
+  "no": 14,
+  "answer": "4",
+  "solution": "(i) CH₃ shift: {{CC(C)C(C)(C)Br}}; Br is on the neighbouring carbon. Counted.\n(ii) H shift: {{CCCC(C)(C)Br}}. Counted.\n(iii) PBr₃/pyridine acts by SN2, no carbocation: {{CC(C)C(C)Br}}. Not counted.\n(iv) H shift: {{CC1(Cl)CCCCC1}}. Counted.\n(v) Primary alcohol, SN2: {{CC(C)CBr}}. Not counted.\n(vi) The ring expands: the ring carbon that loses the bond becomes positive, and then H shifts to it from the original CHOH carbon. The tertiary cation is therefore at the original carbinol carbon, which now carries CH₃ inside the ring: {{CC1(Br)CCCC1}}. Not counted, although the skeleton has changed.\n(vii) H shift from the ring carbon: {{CCC1(Cl)CCCCC1C}}. Counted.\nTotal = 4.",
+  "option_reasons": null,
+  "common_mistake": "Counting (vi) because the skeleton rearranges. After two shifts the positive charge returns to the original carbinol carbon.",
+  "structures": {
+   "i": "CC(C)C(C)(C)Br",
+   "ii": "CCCC(C)(C)Br",
+   "iii": "CC(C)C(C)Br",
+   "iv": "CC1(Cl)CCCCC1",
+   "v": "CC(C)CBr",
+   "vi": "CC1(Br)CCCC1",
+   "vii": "CCC1(Cl)CCCCC1C"
+  }
+ },
+ {
+  "no": 15,
+  "answer": "9.19",
+  "solution": "Let the sample have a mol of the diol (M = 76) and b mol of 2-methylpropan-1-ol (M = 74).\nMass: 76a + 74b = 7.50.\n2 ROH → H₂, so moles of OH = 2 × 1.68/22.4 = 0.150: 2a + b = 0.150.\nSolving: b = 0.150 − 2a; 76a + 11.1 − 148a = 7.50; a = 0.0500, b = 0.0500.\nConc. HBr/H₂SO₄ replaces both OH groups of the diol: {{BrCCCBr}} (M = 202). 2-Methylpropan-1-ol gives only a monobromide.\nMass = 0.0500 × 0.91 × 202 = 9.19 g.",
+  "option_reasons": null,
+  "common_mistake": "Taking one mole of H₂ per OH group, or counting the diol as having one OH group.",
+  "structures": {
+   "dibromo compound": "BrCCCBr"
+  }
+ },
+ {
+  "no": 16,
+  "answer": "C",
+  "solution": "P: PCC in dry CH₂Cl₂ stops at the aldehyde and leaves C=C alone: {{CC(C)=CCCC(C)CC=O}}. Properties 1 and 2.\nQ: in water the aldehyde forms its hydrate, which is oxidised further: {{OC(=O)CC1CCCCC1}}. Property 4.\nR: a secondary alcohol gives a ketone and stops: {{CC(=O)C1CCCCC1}}, a methyl ketone. Property 3.\nS: a tertiary alcohol has no H on the carbinol carbon, so it is unchanged; as an alcohol it gives the red colour with ceric ammonium nitrate. Property 5.",
+  "option_reasons": [
+   "Wrong. In aqueous acidic dichromate Q goes on to the carboxylic acid.",
+   "Wrong. PCC does not give an acid from P.",
+   "Correct.",
+   "Wrong. R cannot give an acid here, and S has no CH₃CH(OH) or CH₃CO group."
+  ],
+  "common_mistake": "Stopping Q at the aldehyde, or letting PCC attack the C=C bond in P.",
+  "structures": {
+   "P": "CC(C)=CCCC(C)CC=O",
+   "Q": "OC(=O)CC1CCCCC1",
+   "R": "CC(=O)C1CCCCC1",
+   "S": "CCCC(C)(C)O"
+  }
+ },
+ {
+  "no": 17,
+  "answer": "3.33",
+  "solution": "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O, so 1 mol of K₂Cr₂O₇ takes 6 mol of electrons.\nEach CHOH → C=O gives 2 electrons; each CH₂OH → COOH gives 4 electrons; a tertiary alcohol gives none.\nPentan-3-ol: 2. Pentan-1-ol: 4. 2-Methylpentan-2-ol: 0. Hexane-2,4-diol: 2 × 2 = 4. Cyclohexanol: 2. Butane-1,4-diol: both CH₂OH groups go to COOH (no cyclic ester is left), 2 × 4 = 8.\nTotal = 20 mol of electrons. K₂Cr₂O₇ = 20/6 = 3.33 mol.",
+  "option_reasons": null,
+  "common_mistake": "Stopping primary alcohols at the aldehyde (14/6 = 2.33 mol).",
+  "structures": {
+   "from pentan-3-ol": "CCC(=O)CC",
+   "from pentan-1-ol": "CCCCC(=O)O",
+   "from hexane-2,4-diol": "CCC(=O)CC(C)=O",
+   "from cyclohexanol": "O=C1CCCCC1",
+   "from butane-1,4-diol": "OC(=O)CCC(=O)O",
+   "unchanged": "CCCC(C)(C)O"
+  }
+ },
+ {
+  "no": 18,
+  "answer": "A",
+  "solution": "P is oxidised to an aldehyde, so it is a primary alcohol. One degree of unsaturation and no C=C means one ring.\nS is a terminal alkene that adds water the reverse way to return P, so P is ring–CH₂OH or ring–CH₂CH₂OH.\nIf P were 2-cyclopentylethanol, R could be 1-ethylcyclopentene, whose T would be an ethyl ketone (no CHI₃), or ethylidenecyclopentane, which would give two fragments. T must be an unbranched methyl ketone with 7 carbons, so R is {{CC1=CCCCC1}} and T is {{CC(=O)CCCCC(=O)O}}.\nHence P is {{OCC1CCCCC1}} and S is {{C=C1CCCCC1}}.\nI₂/NaOH changes CH₃CO– into –COO⁻ with loss of CHI₃: U is {{OC(=O)CCCCC(=O)O}}.",
+  "option_reasons": [
+   "Correct.",
+   "Wrong. This P would not lead to a methyl ketone C₇H₁₂O₃.",
+   "Wrong. The second structure is T, before the haloform reaction.",
+   "Wrong. U is right but P is not."
+  ],
+  "common_mistake": "Stopping at T, or forgetting that the haloform reaction removes one carbon.",
+  "structures": {
+   "P": "OCC1CCCCC1",
+   "Q": "O=CC1CCCCC1",
+   "R": "CC1=CCCCC1",
+   "S": "C=C1CCCCC1",
+   "T": "CC(=O)CCCCC(=O)O",
+   "U": "OC(=O)CCCCC(=O)O"
+  }
+ },
+ {
+  "no": 19,
+  "answer": "D",
+  "solution": "R is {{CC1=CCCCC1}}. Syn addition of two OH groups gives a diol with two different stereocentres whose OH groups are on the same face, formed as a pair of enantiomers: 2.\nS is {{C=C1CCCCC1}}. Its diol {{OCC1(O)CCCCC1}} has no stereocentre, because the ring carbon has two identical ring arms: 1.",
+  "option_reasons": [
+   "Wrong. Anti diols are not formed, and the diol from S is achiral.",
+   "Wrong. Anti diols are not formed from R.",
+   "Wrong. The diol from S has no stereocentre.",
+   "Correct."
+  ],
+  "common_mistake": "Counting all four stereoisomers of the diol from R. Cold KMnO₄ gives only syn addition.",
+  "structures": {
+   "R": "CC1=CCCCC1",
+   "S": "C=C1CCCCC1",
+   "diol from S": "OCC1(O)CCCCC1",
+   "diol from R (one enantiomer)": "C[C@]1(O)CCCC[C@H]1O"
+  }
+ },
+ {
+  "no": 20,
+  "answer": "B",
+  "solution": "P: O₂ attacks the tertiary benzylic C–H; acid gives p-cresol and acetone. The para position is blocked, so bromine water fills only the two ortho positions: {{Cc1cc(Br)c(O)c(Br)c1}}. Two.\nQ: acetylation ties up the oxygen lone pair, so only one Br enters, mainly para; hydrolysis gives {{Oc1ccc(Br)cc1}}. One.\nR: each ring has one free ortho and one free para position: {{Oc1c(Br)cc(Br)cc1-c1cc(Br)cc(Br)c1O}}. Four.\nS: the OH group controls the reaction; both ortho positions and the para position are free: {{OC(=O)c1c(Br)cc(Br)c(O)c1Br}}. Three.",
+  "option_reasons": [
+   "Wrong. P has its para position blocked and S does not.",
+   "Correct.",
+   "Wrong. The acetate in Q takes only one Br, and R has four free positions, not six.",
+   "Wrong. All four entries miscount the free positions or the activation."
+  ],
+  "common_mistake": "Putting three bromine atoms on every phenol without checking which ortho and para positions are free.",
+  "structures": {
+   "P": "Cc1cc(Br)c(O)c(Br)c1",
+   "Q": "Oc1ccc(Br)cc1",
+   "R": "Oc1c(Br)cc(Br)cc1-c1cc(Br)cc(Br)c1O",
+   "S": "OC(=O)c1c(Br)cc(Br)c(O)c1Br"
+  }
+ },
+ {
+  "no": 21,
+  "answer": "135.07",
+  "solution": "Cumene: 24.0/120 = 0.200 mol, giving 0.200 mol of phenol (F) and 0.200 mol of propanone (G).\nG: CH₃COCH₃ → CHI₃; 0.200 × 394 = 78.80 g.\nF: Br₂ in CS₂ in the cold gives 4-bromophenol, 0.200 × 0.85 = 0.170 mol.\nBromine water fills the two remaining ortho positions: {{Oc1c(Br)cc(Br)cc1Br}} (M = 331); 0.170 × 331 = 56.27 g.\nTotal = 78.80 + 56.27 = 135.07 g.",
+  "option_reasons": null,
+  "common_mistake": "Taking tribromophenol as the product in CS₂, or neglecting the 85% yield before the last step.",
+  "structures": {
+   "F": "Oc1ccccc1",
+   "G": "CC(C)=O",
+   "main bromophenol": "Oc1ccc(Br)cc1",
+   "white solid": "Oc1c(Br)cc(Br)cc1Br",
+   "yellow solid": "IC(I)I"
+  }
+ },
+ {
+  "no": 22,
+  "answer": "B, D",
+  "solution": "X is a nitrophenol. Only the ortho isomer {{O=[N+]([O-])c1ccccc1O}} has the hydrogen bond within the molecule, so X is o-nitrophenol.\nA: acetylation lowers the activation, and nitration of the acetate goes mainly para; hydrolysis gives p-nitrophenol.\nB: the ortho isomer distils over with steam. Yes.\nC: OH replaces N₂⁺ at the same carbon: m-nitrophenol.\nD: NO₂ withdraws electrons from the ortho and para positions, so these are the positions attacked by the nucleophile HO⁻. The ortho position is the nearer one, so o-nitrophenol is the main product (with a little p-nitrophenol). Yes.",
+  "option_reasons": [
+   "Wrong. The major product is p-nitrophenol.",
+   "Correct.",
+   "Wrong. The product is m-nitrophenol.",
+   "Correct."
+  ],
+  "common_mistake": "Using the rule 'NO₂ is meta-directing' in D. That rule is for electrophiles; HO⁻ is a nucleophile.",
+  "structures": {
+   "X": "O=[N+]([O-])c1ccccc1O",
+   "product of A": "O=[N+]([O-])c1ccc(O)cc1",
+   "product of C": "O=[N+]([O-])c1cccc(O)c1"
+  }
+ },
+ {
+  "no": 23,
+  "answer": "C",
+  "solution": "P: OCOCH₃ is ortho/para directing and COOCH₃ is meta directing. Both direct to the carbon ortho to OCOCH₃: {{COC(=O)c1ccc(OC(C)=O)c(c1)[N+](=O)[O-]}}.\nQ: excess hot NaOH hydrolyses both esters: {{O=C(O)c1ccc(O)c(c1)[N+](=O)[O-]}}.\nR: NO₂ is reduced to NH₂: {{Nc1cc(ccc1O)C(=O)O}}.\nS: one equivalent of acetic anhydride acetylates the more nucleophilic NH₂ group, not the OH group: {{CC(=O)Nc1cc(ccc1O)C(=O)O}}.",
+  "option_reasons": [
+   "Wrong. NH₂ is more nucleophilic than OH.",
+   "Wrong. NO₂ enters ortho to OCOCH₃, not ortho to COOCH₃.",
+   "Correct.",
+   "Wrong. Hot excess NaOH also hydrolyses the methyl ester."
+  ],
+  "common_mistake": "Keeping the methyl ester through step 2, or acetylating the OH group with one equivalent of anhydride.",
+  "structures": {
+   "P": "COC(=O)c1ccc(OC(C)=O)c(c1)[N+](=O)[O-]",
+   "Q": "O=C(O)c1ccc(O)c(c1)[N+](=O)[O-]",
+   "R": "Nc1cc(ccc1O)C(=O)O",
+   "S": "CC(=O)Nc1cc(ccc1O)C(=O)O"
+  }
+ },
+ {
+  "no": 24,
+  "answer": "B",
+  "solution": "CHCl₃ and NaOH give :CCl₂, which attacks the phenoxide at the carbons that carry negative charge: ortho and para to O⁻.\nAttack at the ortho carbon, followed by loss of H⁺ and hydrolysis of CHCl₂, gives X, {{Cc1ccc(O)c(C=O)c1}}.\nAttack at the para carbon, which carries CH₃: this carbon has no H to lose, so the ring cannot become aromatic again. The CCl₂ carbon picks up H⁺ and the ring remains a dienone: {{CC1(C(Cl)Cl)C=CC(=O)C=C1}}.\nThis structure has C=O (orange solid) but no O–H (insoluble in NaOH, no FeCl₃ colour).",
+  "option_reasons": [
+   "Wrong. This is a phenol; it would dissolve in NaOH and give the FeCl₃ colour.",
+   "Correct.",
+   "Wrong. The ring carbon still has H, so this form changes at once into the aromatic phenol of option A.",
+   "Wrong. This has no C=O group and would not react with 2,4-dinitrophenylhydrazine."
+  ],
+  "common_mistake": "Assuming that :CCl₂ can attack only at the ortho position, so that Y must be a phenol or an ether.",
+  "structures": {
+   "X": "Cc1ccc(O)c(C=O)c1",
+   "Y": "CC1(C(Cl)Cl)C=CC(=O)C=C1"
+  }
+ },
+ {
+  "no": 25,
+  "answer": "D",
+  "solution": "X is {{Cc1ccc(O)c(C=O)c1}}. Relative to OH, one ortho position carries CHO and the para position carries CH₃. Only one ortho position is free, so p = 1.\nY is {{CC1(C(Cl)Cl)C=CC(=O)C=C1}}. Its sp³ carbons are the ring carbon bearing CH₃ and CHCl₂, the CH₃ carbon and the CHCl₂ carbon, so q = 3.",
+  "option_reasons": [
+   "Wrong. Only one position activated by OH is free, and Y has three sp³ carbons.",
+   "Wrong. Hydrogens meta to OH are not replaced.",
+   "Wrong. The quaternary ring carbon of Y is also sp³.",
+   "Correct."
+  ],
+  "common_mistake": "Treating Y as an aromatic compound (q = 2), or counting all ring hydrogens of X.",
+  "structures": {
+   "X": "Cc1ccc(O)c(C=O)c1",
+   "Y": "CC1(C(Cl)Cl)C=CC(=O)C=C1",
+   "X after bromination": "Cc1cc(Br)c(O)c(C=O)c1"
+  }
+ },
+ {
+  "no": 26,
+  "answer": "A, C",
+  "solution": "X is {{OC(=O)c1ccccc1O}}: Na⁺ holds the phenoxide oxygen and CO₂ together, so the ortho carbon is attacked. Y is {{OC(=O)c1ccc(O)cc1}}.\nA: only in X are OH and COOH close enough for a hydrogen bond within the molecule.\nB: aspirin is the acetate of X. Y gives the para isomer of aspirin.\nC: CO₂ is a weak electrophile and needs the strongly activated phenoxide ion. Phenol (pKₐ 10) does not react with NaHCO₃, so no phenoxide forms.\nD: C₆H₅N₂⁺ couples para to O⁻. In X this carbon is meta to the COO⁻ group.",
+  "option_reasons": [
+   "Correct.",
+   "Wrong. Y gives 4-acetoxybenzoic acid, not aspirin.",
+   "Correct.",
+   "Wrong. Coupling is para to O⁻, which is meta to COO⁻."
+  ],
+  "common_mistake": "Accepting any hydroxybenzoic acid as the starting compound for aspirin.",
+  "structures": {
+   "X": "OC(=O)c1ccccc1O",
+   "Y": "OC(=O)c1ccc(O)cc1",
+   "azo dye from X": "OC(=O)c1cc(ccc1O)N=Nc1ccccc1"
+  }
+ },
+ {
+  "no": 27,
+  "answer": "66.3",
+  "solution": "The steam-volatile product is salicylaldehyde. Q is the para isomer {{O=Cc1ccc(O)cc1}}, pKₐ = 7.66.\nFor phenol: [A⁻]/[HA] = 1/99, so pH = 9.95 + log(1/99) = 9.95 − 1.9956 = 7.954.\nFor Q: log([A⁻]/[HA]) = 7.954 − 7.66 = 0.294, so [A⁻]/[HA] = 1.969.\nPercentage ionised = 100 × 1.969/2.969 = 66.32%. (Any value from 66.2 to 66.4 is acceptable.)",
+  "option_reasons": null,
+  "common_mistake": "Using the pKₐ of phenol for Q, or giving the ratio 1.969 instead of the percentage of the total.",
+  "structures": {
+   "steam-volatile product": "O=Cc1ccccc1O",
+   "Q": "O=Cc1ccc(O)cc1"
+  }
+ },
+ {
+  "no": 28,
+  "answer": "10",
+  "solution": "Only ring carbons ortho or para to O that carry H can be used, because this H must be lost for the ring to become aromatic again.\nPhenol: two equivalent ortho positions and one para position give two types of site. Pairs: o–o, o–p, p–p; x = 3.\n3-Methylphenol: C2, C6 (ortho) and C4 (para) are all free and all different. Pairs from three types: 3 like pairs + 3 unlike pairs; y = 6.\n4-Methylphenol: the para carbon carries CH₃, so only the equivalent ortho positions are used; z = 1.\nx + y + z = 10.",
+  "option_reasons": null,
+  "common_mistake": "Treating C2 and C6 of 3-methylphenol as the same, which gives y = 3.",
+  "structures": {
+   "o,o (phenol)": "Oc1ccccc1-c1ccccc1O",
+   "o,p (phenol)": "Oc1ccc(cc1)-c1ccccc1O",
+   "p,p (phenol)": "Oc1ccc(cc1)-c1ccc(O)cc1",
+   "from p-cresol": "Cc1ccc(O)c(c1)-c1cc(C)ccc1O"
+  }
+ },
+ {
+  "no": 29,
+  "answer": "A, B, C",
+  "solution": "W has eight degrees of unsaturation in two benzene rings. H₂ over Pd/C breaks the benzylic C–O bond: W is {{C(Oc1ccccc1)c1ccccc1}}, P is phenol and the hydrocarbon is toluene.\nQ is {{O=C1C=CC(=O)C=C1}} and S is {{O=C1C=CC(=O)c2ccccc12}}.\nA: D₃O⁺ exchanges the O–H and the ring hydrogens at the two ortho positions and the para position: 1 + 3 = 4.\nB: Br⁻ attacks the benzylic sp³ carbon of protonated W, giving C₆H₅CH₂Br and phenol.\nC: Q and S are not phenols, so neither gives a colour with FeCl₃. In S the ring without oxygen is still a benzene ring; Q has no benzene ring.\nD: the ring that carries OH is the electron-rich one, and it is this ring that is oxidised.",
+  "option_reasons": [
+   "Correct. One on oxygen and three on the ring.",
+   "Correct. The benzylic C–O bond breaks.",
+   "Correct.",
+   "Wrong. The ring carrying OH is oxidised; the other ring stays aromatic."
+  ],
+  "common_mistake": "Counting only the O–H hydrogen, or all six hydrogens, in the exchange with D₃O⁺.",
+  "structures": {
+   "W": "C(Oc1ccccc1)c1ccccc1",
+   "P": "Oc1ccccc1",
+   "hydrocarbon": "Cc1ccccc1",
+   "Q": "O=C1C=CC(=O)C=C1",
+   "S": "O=C1C=CC(=O)c2ccccc12"
+  }
+ },
+ {
+  "no": 30,
+  "answer": "24.40",
+  "solution": "Ether: C₁₄H₁₄O, M = 198; 0.100 mol.\nH₂/Pd–C breaks the benzylic C–O bond only: L is toluene (0.100 mol) and M is p-cresol {{Cc1ccc(O)cc1}} (0.100 mol).\nZinc dust removes the phenolic oxygen: N is also toluene (0.100 mol).\nHot KMnO₄ oxidises the CH₃ group of toluene to COOH: benzoic acid {{OC(=O)c1ccccc1}}, M = 122.\nMass = 0.200 × 122 = 24.40 g.",
+  "option_reasons": null,
+  "common_mistake": "Taking N as benzene (as from phenol itself) and so getting only 12.20 g.",
+  "structures": {
+   "L": "Cc1ccccc1",
+   "M": "Cc1ccc(O)cc1",
+   "N": "Cc1ccccc1",
+   "acid": "OC(=O)c1ccccc1"
+  }
+ },
+ {
+  "no": 31,
+  "answer": "A",
+  "solution": "P: ethoxide is a strong base and the halide is secondary, so elimination leads: 25% ether {{CCOC(C)C}} and 75% propene (1 : 3).\nQ: acetate is a weak base, so only substitution takes place: {{CC(=O)OC(C)C}}. Boiling NaOH gives propan-2-ol, which gives CHI₃.\nR: the alkoxide attacks the CH₂Cl carbon of its own chain: {{CC1(C)CCCO1}}, a cyclic ether.\nS: a tertiary halide cannot undergo SN2. The phenoxide acts as a base: {{CC(C)=C}} and phenol.",
+  "option_reasons": [
+   "Correct.",
+   "Wrong. Acetate gives only the ester, and P does not give a phenol.",
+   "Wrong. In R the ring closes; elimination does not take place at the primary carbon.",
+   "Wrong. The ester in Q does react with hot NaOH."
+  ],
+  "common_mistake": "Writing tert-butyl phenyl ether for S, or expecting the ether to be the main product in P.",
+  "structures": {
+   "P (ether)": "CCOC(C)C",
+   "P (alkene)": "CC=C",
+   "Q": "CC(=O)OC(C)C",
+   "R": "CC1(C)CCCO1",
+   "S (alkene)": "CC(C)=C",
+   "S (phenol)": "Oc1ccccc1"
+  }
+ },
+ {
+  "no": 32,
+  "answer": "B",
+  "solution": "Br⁺ adds to the double bond and water opens the ring from the opposite face, so X is the trans bromo-alcohol {{O[C@@H]1CCCC[C@H]1Br}} together with its mirror image.\nNaOH forms O⁻, which attacks the neighbouring carbon from the side opposite to Br. The three-membered ring ether Y is {{C1CCC2OC2C1}}.\nY has a plane of symmetry, so both enantiomers of X give the same, optically inactive Y.\nIn the cis bromo-alcohol O⁻ cannot reach the back of the C–Br bond, so Y cannot form from it.\nThe bond broken in X → Y is C–Br; the C–O bond stays.",
+  "option_reasons": [
+   "Wrong. Br and OH add to opposite faces.",
+   "Correct.",
+   "Wrong. Back-side attack is then impossible.",
+   "Wrong. The C–Br bond is broken."
+  ],
+  "common_mistake": "Thinking that O⁻ and Br must be on the same side of the ring to react.",
+  "structures": {
+   "X (one enantiomer)": "O[C@@H]1CCCC[C@H]1Br",
+   "Y": "C1CCC2OC2C1"
+  }
+ },
+ {
+  "no": 33,
+  "answer": "B",
+  "solution": "A {{CC=C}}; B {{CCCBr}} (peroxide effect); C {{CCCOC(C)C}}; D {{CC(C)c1ccccc1}}; E {{CC(C)(OO)c1ccccc1}}; F phenol; G {{CC(C)=O}}; H {{OC(=O)c1ccccc1O}}; I {{CC(=O)Oc1ccccc1C(=O)O}}; J {{CCCOc1ccccc1}}; K {{CCCI}}.\nFeCl₃: a free phenolic OH is needed; F and H, so x = 2.\nI₂/NaOH: a CH₃CO or CH₃CH(OH) group on C or H is needed; only G, so y = 1. The CH₃CO of I is part of an ester.\nNaHCO₃: a COOH group is needed; H and I, so z = 2.",
+  "option_reasons": [
+   "Wrong. I has no free phenolic OH.",
+   "Correct.",
+   "Wrong. The acetyl group of I is part of an ester, not a methyl ketone.",
+   "Wrong. I is counted as a phenol and as a methyl ketone, and its COOH group is missed."
+  ],
+  "common_mistake": "Including I among the phenols, or counting its acetyl group as a methyl ketone.",
+  "structures": {
+   "A": "CC=C",
+   "B": "CCCBr",
+   "C": "CCCOC(C)C",
+   "D": "CC(C)c1ccccc1",
+   "E": "CC(C)(OO)c1ccccc1",
+   "F": "Oc1ccccc1",
+   "G": "CC(C)=O",
+   "H": "OC(=O)c1ccccc1O",
+   "I": "CC(=O)Oc1ccccc1C(=O)O",
+   "J": "CCCOc1ccccc1",
+   "K": "CCCI"
+  }
+ },
+ {
+  "no": 34,
+  "answer": "C",
+  "solution": "Step 1: A is {{CC=C}}. HBr with peroxide gives B, {{CCCBr}}, so C is {{CCCOC(C)C}}. F is phenol, so J is {{CCCOc1ccccc1}}.\nStep 2: HI first breaks one C–O bond of C to give an iodoalkane and an alcohol. The alcohol then reacts with the excess HI, so both alkyl groups end up as iodoalkanes: {{CCCI}} and {{CC(C)I}}. 0.10 mol of C gives 0.20 mol of C–I bonds.\nStep 3: In J, I⁻ attacks the sp³ carbon of the propyl group. The products are {{CCCI}} and phenol. The bond between the ring carbon and oxygen is not broken, so phenol does not react further with HI. 0.10 mol of J gives 0.10 mol of C–I bonds.\nStep 4: M(AgI) = 235. From C: 0.20 × 235 = 47.0 g. From J: 0.10 × 235 = 23.5 g.",
+  "option_reasons": [
+   "Wrong. This assumes that phenol from J is also converted into an iodo compound.",
+   "Wrong. This assumes that the alcohol formed from C does not react with the excess HI.",
+   "Correct.",
+   "Wrong. This makes both mistakes: the alcohol from C is left unreacted and phenol from J is converted into an iodo compound."
+  ],
+  "common_mistake": "Treating phenol like an alcohol towards excess HI, or stopping the reaction of C at the alcohol.",
+  "structures": {
+   "A": "CC=C",
+   "B": "CCCBr",
+   "C": "CCCOC(C)C",
+   "F": "Oc1ccccc1",
+   "J": "CCCOc1ccccc1",
+   "K": "CCCI",
+   "second iodoalkane from C": "CC(C)I"
+  }
+ },
+ {
+  "no": 35,
+  "answer": "6",
+  "solution": "H⁺ adds to the CH₂= end and gives the secondary cation, which is trapped by the OH group of the same molecule. X is the six-membered cyclic ether {{CC1CCCC(C)O1}}.\nX has two similar stereocentres and a possible plane of symmetry: the cis form is meso and the trans form is a pair of enantiomers. 3 stereoisomers.\nExcess HBr opens the ring and replaces the OH formed: Y is {{CC(Br)CCCC(C)Br}}. It has two similar stereocentres: one meso form and one pair of enantiomers. 3 stereoisomers.\nSum = 6.",
+  "option_reasons": null,
+  "common_mistake": "Counting 2² = 4 stereoisomers for each and missing the meso forms.",
+  "structures": {
+   "X": "CC1CCCC(C)O1",
+   "Y": "CC(Br)CCCC(C)Br"
+  }
+ },
+ {
+  "no": 36,
+  "answer": "D",
+  "solution": "X has one degree of unsaturation, no C=C and no O–H, so it is a cyclic ether.\nZ is an aldehyde, so Y has a CH₂OH group.\nThe C–I bond of Y breaks by SN1, so the iodine is on a tertiary carbon.\nY is {{CC(C)(I)CCCO}} and X is {{CC1(C)CCCO1}}. HI breaks the bond between oxygen and the tertiary carbon, and the oxygen stays on the CH₂ carbon.",
+  "option_reasons": [
+   "Wrong. Y would be a secondary alcohol and Z a ketone.",
+   "Wrong. Y would be a primary iodide, which does not react by SN1.",
+   "Wrong. No tertiary iodide can form from this ether.",
+   "Correct."
+  ],
+  "common_mistake": "Letting I⁻ attack the less hindered CH₂ carbon, which would leave a tertiary alcohol that PCC cannot oxidise.",
+  "structures": {
+   "X": "CC1(C)CCCO1",
+   "Y": "CC(C)(I)CCCO",
+   "Z": "CC(C)(I)CCC=O"
+  }
+ },
+ {
+  "no": 37,
+  "answer": "A",
+  "solution": "An ordinary ether is not cleaved by cold dilute HCl. X′ must have the OCH₃ group on a C=C carbon. H⁺ adds to the other carbon of the C=C bond, water adds to the C⁺–OCH₃ carbon, and CH₃OH leaves. The carbon that carried OCH₃ becomes C=O.\nW is a methyl ketone with 5 carbons (yellow solid, no silver mirror): {{CCCC(C)=O}}.\nSo OCH₃ is on C2 of the chain: {{C=C(CCC)OC}}.",
+  "option_reasons": [
+   "Correct. W is pentan-2-one.",
+   "Wrong. W would be pentanal, which gives a silver mirror.",
+   "Wrong. W would be pentan-3-one, which gives no yellow solid.",
+   "Wrong. The C=C bond is not next to oxygen, so cold dilute HCl does not cleave this ether."
+  ],
+  "common_mistake": "Choosing the ether whose C=C bond is far from oxygen, or placing C=O on the wrong carbon.",
+  "structures": {
+   "X′": "C=C(CCC)OC",
+   "W": "CCCC(C)=O"
+  }
+ },
+ {
+  "no": 38,
+  "answer": "B, D",
+  "solution": "HBr cleaves the CH₃–O bond of the aryl methyl ether; the ring–Br, CHO and OH groups are not affected: P is {{O=Cc1cc(Br)cc(O)c1O}}.\nQ is {{COc1cc(Br)cc(C=O)c1OCc1ccccc1}}. Excess HBr cleaves both the CH₃–O and the C₆H₅CH₂–O bonds, using 2 mol of HBr and giving CH₃Br and C₆H₅CH₂Br.\nCarius: P and Q each contain one Br atom per molecule, so equal moles give equal masses of AgBr.\nQ has no free phenolic OH, so no colour with FeCl₃; it still has CHO, so it gives the orange solid. P has phenolic OH groups and CHO.",
+  "option_reasons": [
+   "Wrong. Two C–O bonds are cleaved, so 2 mol of HBr are used.",
+   "Correct. Each has one Br atom, on the ring.",
+   "Wrong. The bromine atom on the ring is not lost.",
+   "Correct."
+  ],
+  "common_mistake": "Forgetting that the aryl–Br bond survives and is counted in the Carius method.",
+  "structures": {
+   "P": "O=Cc1cc(Br)cc(O)c1O",
+   "Q": "COc1cc(Br)cc(C=O)c1OCc1ccccc1"
+  }
+ },
+ {
+  "no": 39,
+  "answer": "C",
+  "solution": "P is an alcohol: red with ceric ammonium nitrate, no FeCl₃ colour (3).\nQ and R are phenols and give violet or blue with FeCl₃. In the phthalein test phthalic anhydride joins two phenol rings at the carbon para to OH. In o-cresol this position is free (red dye, 1); in p-cresol it carries CH₃ (no dye, 2).\nS is an ether. HI gives CH₃I and phenol, which gives violet with FeCl₃ (4).\nEntry 5 belongs to benzene-1,2-diol.",
+  "option_reasons": [
+   "Wrong. The blocked para position is in R, not Q.",
+   "Wrong. P is an alcohol and S an ether, not the reverse.",
+   "Correct.",
+   "Wrong. Green, darkening rapidly, is given by benzene-1,2-diol."
+  ],
+  "common_mistake": "Assuming that every phenol gives the phthalein dye.",
+  "structures": {
+   "P": "OCc1ccccc1",
+   "Q": "Cc1ccccc1O",
+   "R": "Cc1ccc(O)cc1",
+   "S": "COc1ccccc1"
+  }
+ },
+ {
+  "no": 40,
+  "answer": "7.05",
+  "solution": "Step 1: only benzoic acid reacts with NaHCO₃. CO₂ = 0.448/22.4 = 0.0200 mol, so benzoic acid = 0.0200 × 122 = 2.44 g.\nStep 2: phenol dissolves in NaOH. White solid = 2,4,6-tribromophenol (M = 331): 9.93/331 = 0.0300 mol, so phenol = 0.0300 × 94 = 2.82 g.\nStep 3: anisole = 8.50 − 2.44 − 2.82 = 3.24 g = 3.24/108 = 0.0300 mol.\nC₆H₅OCH₃ + HI → C₆H₅OH + CH₃I. One mole of anisole gives one mole of AgI (M = 235): 0.0300 × 235 = 7.05 g.",
+  "option_reasons": null,
+  "common_mistake": "Supposing that phenol also reacts with NaHCO₃, or that anisole gives two C–I bonds with excess HI.",
+  "structures": {
+   "white solid": "Oc1c(Br)cc(Br)cc1Br",
+   "substance left in step 3": "COc1ccccc1",
+   "iodoalkane": "CI"
+  }
+ },
+ {
+  "no": 41,
+  "answer": "C, D",
+  "solution": "A: the Lucas test works only if the alcohol dissolves in the reagent, because the sign is a separate layer of alkyl chloride. This compound does not dissolve, so two layers are seen at once whatever its class.\nB: C₆H₄N₂O₅ is a dinitrophenol. With two NO₂ groups, 2,4-dinitrophenol {{Oc1ccc(cc1[N+](=O)[O-])[N+](=O)[O-]}} is acidic enough to dissolve in NaHCO₃ without a COOH group.\nC: the colour with FeCl₃ shows a cresol. o-Cresol gives a red dye and m-cresol a bluish-purple dye; only p-cresol {{Cc1ccc(O)cc1}} gives no colour.\nD: red with ceric ammonium nitrate shows an alcohol; layers after a few minutes show a secondary alcohol; only {{CCC(C)O}} is secondary among the C₄H₁₀O alcohols, and it gives CHI₃.",
+  "option_reasons": [
+   "Not valid. The two layers are only the undissolved compound and the reagent. The test cannot be used for a compound that does not dissolve in the reagent.",
+   "Not valid. 2,4-Dinitrophenol also dissolves in NaHCO₃.",
+   "Valid.",
+   "Valid."
+  ],
+  "common_mistake": "Applying a test outside its range: the Lucas test to alcohols insoluble in the reagent, and the NaHCO₃ test as proof of COOH.",
+  "structures": {
+   "B (example)": "Oc1ccc(cc1[N+](=O)[O-])[N+](=O)[O-]",
+   "C": "Cc1ccc(O)cc1",
+   "D": "CCC(C)O"
+  }
+ },
+ {
+  "no": 42,
+  "answer": "5",
+  "solution": "NaOH hydrolyses esters but not ethers.\n(i) gives phenol: yes.\n(ii) anisole is an ether and is not cleaved by NaOH: no.\n(iii) aspirin gives salicylic acid, which has a free phenolic OH: yes.\n(iv) gives benzyl alcohol, not a phenol: no.\n(v) gives 2-naphthol, which gives no characteristic colour with FeCl₃: no.\n(vi) gives p-cresol: yes.\n(vii) gives salicylic acid: yes.\n(viii) gives phenol and benzoic acid: yes.\nTotal = 5.",
+  "option_reasons": null,
+  "common_mistake": "Counting 2-naphthol, which is a phenol but gives no characteristic colour, or rejecting aspirin because it fails the test before hydrolysis.",
+  "structures": {
+   "i": "Oc1ccccc1",
+   "iii": "OC(=O)c1ccccc1O",
+   "iv": "OCc1ccccc1",
+   "v": "Oc1ccc2ccccc2c1",
+   "vi": "Cc1ccc(O)cc1",
+   "vii": "OC(=O)c1ccccc1O",
+   "viii": "Oc1ccccc1"
+  }
+ }
+]
