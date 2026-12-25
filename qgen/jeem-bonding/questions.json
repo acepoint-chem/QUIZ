@@ -1,0 +1,936 @@
+[
+ {
+  "id": "CB-M-01",
+  "level": "hard",
+  "time": 120,
+  "topic": "Fajans' rules",
+  "q": "In which of the following pairs does the first compound have greater covalent character than the second?\nA. ZnCl₂, MgCl₂\nB. BeCl₂, BaCl₂\nC. PbCl₂, PbCl₄\nD. AgF, AgI\nE. LiI, LiF\nChoose the correct answer from the options given below.",
+  "options": [
+   "B and E only",
+   "A, B and E only",
+   "A, B and C only",
+   "B, D and E only"
+  ],
+  "fixed": true,
+  "answer": 1,
+  "mistakes": {
+   "0": "Zn²⁺ was treated like Mg²⁺ because the size and charge match. Tip: a cation with filled d orbitals polarises more than a noble-gas-type cation.",
+   "2": "A higher cation charge raises covalent character, so PbCl₄ is more covalent than PbCl₂. Pair E was also missed.",
+   "3": "AgI is more covalent than AgF because I⁻ is larger. Pair A was also missed."
+  },
+  "explain": "Use Fajans' rules.\nA: Zn²⁺ and Mg²⁺ have nearly the same size and the same charge, but Zn²⁺ has filled d orbitals (3d¹⁰) and polarises the anion more, so ZnCl₂ is more covalent.\nB: Be²⁺ is much smaller than Ba²⁺, so BeCl₂ is more covalent.\nE: I⁻ is larger and more polarisable than F⁻, so LiI is more covalent.\nC is reversed, because Pb⁴⁺ has the higher charge. D is reversed, because I⁻ is larger than F⁻.",
+  "traps": [
+   "Same size and same charge do not mean the same covalent character. Check for d electrons in the cation."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-02",
+  "level": "easy",
+  "time": 60,
+  "topic": "Lattice enthalpy",
+  "q": "Given below are two statements.\nStatement I: Lattice enthalpy of an ionic solid is the energy released when one mole of the solid is completely separated into its gaseous constituent ions.\nStatement II: Lattice enthalpy of a three-dimensional ionic solid cannot be calculated from the forces of attraction and repulsion alone. Factors associated with the crystal geometry must also be included.\nIn the light of the above statements, choose the correct answer from the options given below.",
+  "options": [
+   "Both Statement I and Statement II are true",
+   "Both Statement I and Statement II are false",
+   "Statement I is true but Statement II is false",
+   "Statement I is false but Statement II is true"
+  ],
+  "fixed": true,
+  "answer": 3,
+  "mistakes": {
+   "0": "One word is wrong in Statement I: energy is required, not released, to separate the ions.",
+   "1": "Statement II is true: attraction and repulsion alone are not enough for a three-dimensional crystal.",
+   "2": "This is the wrong way round. Statement I has the word 'released' in place of 'required'."
+  },
+  "explain": "Statement I is false. Separating the solid into gaseous ions needs energy, so lattice enthalpy is the energy required, not released.\nStatement II is true, because the solid crystal is three-dimensional and its geometry must be included.",
+  "traps": [
+   "Read each word of a definition: 'released' and 'required' change the answer."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-03",
+  "level": "easy",
+  "time": 60,
+  "topic": "Lattice enthalpy",
+  "q": "The correct decreasing order of lattice enthalpy of the following compounds is:\nA. NaF\nB. MgO\nC. KCl\nD. CaO\nChoose the correct answer from the options given below.",
+  "options": [
+   "A > B > D > C",
+   "B > A > D > C",
+   "B > D > A > C",
+   "D > B > A > C"
+  ],
+  "fixed": true,
+  "answer": 2,
+  "mistakes": {
+   "0": "Small size in NaF was put ahead of the higher charge in MgO and CaO. Tip: compare charge first, then size.",
+   "1": "NaF was placed above CaO. The 2+ and 2− ions in CaO attract much more strongly.",
+   "3": "Mg²⁺ is smaller than Ca²⁺, so MgO has the higher lattice enthalpy."
+  },
+  "explain": "Lattice enthalpy rises first with the charge on the ions, then with smaller ion size. The oxides (2+ and 2− ions) are far above the halides (1+ and 1− ions). Mg²⁺ is smaller than Ca²⁺, so MgO > CaO. Na⁺ and F⁻ are smaller than K⁺ and Cl⁻, so NaF > KCl.\nOrder: MgO > CaO > NaF > KCl, that is B > D > A > C.",
+  "traps": [
+   "Compare the charges first. Use size only when the charges are equal."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-04",
+  "level": "medium",
+  "time": 90,
+  "topic": "Octet rule exceptions",
+  "q": "Match List-I with List-II.\nList-I (Molecule)\nA. ClO₂\nB. AlCl₃ (monomer)\nC. H₂SO₄\nD. SCl₂\nList-II (Electrons around the central atom)\nI. Expanded octet\nII. Odd number of electrons\nIII. Complete octet\nIV. Incomplete octet\nChoose the correct answer from the options given below.",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-IV, C-I, D-III",
+   "A-III, B-IV, C-I, D-II",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "fixed": true,
+  "answer": 1,
+  "mistakes": {
+   "0": "AlCl₃ and H₂SO₄ were interchanged. Al has only 6 electrons, while S in H₂SO₄ has 12.",
+   "2": "ClO₂ has 19 valence electrons, so it cannot have all electrons paired. SCl₂ has 20.",
+   "3": "Not every sulphur compound has an expanded octet. S in SCl₂ has 8 electrons."
+  },
+  "explain": "ClO₂ has 7 + 12 = 19 valence electrons, so it is an odd-electron molecule (II).\nIn the AlCl₃ monomer, Al has only 6 electrons (IV).\nIn H₂SO₄, S has 12 electrons around it (I).\nIn SCl₂, S has 2 bond pairs and 2 lone pairs, a normal octet (III).",
+  "traps": [
+   "SCl₂ obeys the octet rule, although sulphur can expand its octet in other compounds."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-05",
+  "level": "hard",
+  "time": 120,
+  "topic": "Formal charge",
+  "q": "Given below are two statements.\nStatement I: CO₂, N₃⁻ and NO₂⁺ have the same number of valence electrons, and their central atoms have the same number of bond pairs and lone pairs.\nStatement II: The formal charge on the central atom is the same in CO₂, N₃⁻ and NO₂⁺.\nIn the light of the above statements, choose the correct answer from the options given below.",
+  "options": [
+   "Both Statement I and Statement II are true",
+   "Both Statement I and Statement II are false",
+   "Statement I is true but Statement II is false",
+   "Statement I is false but Statement II is true"
+  ],
+  "fixed": true,
+  "answer": 2,
+  "mistakes": {
+   "0": "Isoelectronic species need not have the same formal charges. C in CO₂ is 0, but the central N in N₃⁻ and NO₂⁺ is +1.",
+   "1": "Statement I is true: each species has 16 valence electrons and the central atom has 4 bond pairs and no lone pair.",
+   "3": "This is the wrong way round. Work out the formal charge on C and on N separately."
+  },
+  "explain": "Each species has 16 valence electrons and can be drawn as X=Y=X, with 4 bond pairs and no lone pair on the central atom. So Statement I is true.\nFormal charge on the central atom = valence electrons − 4. For C it is 4 − 4 = 0. For N it is 5 − 4 = +1 in both N₃⁻ and NO₂⁺. So Statement II is false.",
+  "traps": [
+   "Same number of electrons does not mean the same formal charge. The central atom also matters."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-06",
+  "level": "hard",
+  "time": 120,
+  "topic": "Formal charge",
+  "q": "In which of the following pairs is the average formal charge on the oxygen atoms the same in both ions? (Consider all resonance structures that obey the octet rule.)",
+  "options": [
+   "NO₃⁻ and NO₂⁻",
+   "CO₃²⁻ and NO₂⁻",
+   "HCOO⁻ and CO₃²⁻",
+   "CO₃²⁻ and NO₃⁻"
+  ],
+  "fixed": true,
+  "answer": 3,
+  "mistakes": {
+   "0": "Both are N–O anions with a charge of −1, but N is +1 in NO₃⁻ and 0 in NO₂⁻. The values are −2/3 and −1/2.",
+   "1": "The values are −2/3 for CO₃²⁻ and −1/2 for NO₂⁻.",
+   "2": "The values are −1/2 for HCOO⁻ and −2/3 for CO₃²⁻."
+  },
+  "explain": "Average formal charge on O = (charge on the ion − formal charge on the central atom) ÷ number of O atoms.\nCO₃²⁻: C is 0, so (−2 − 0)/3 = −2/3.\nNO₃⁻: N is +1, so (−1 − 1)/3 = −2/3.\nNO₂⁻: N is 0, so −1/2.\nHCOO⁻: C is 0, so −1/2.\nOnly CO₃²⁻ and NO₃⁻ match.",
+  "traps": [
+   "Do not forget the +1 on nitrogen in NO₃⁻. Without it you get −1/3 and no pair matches."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-07",
+  "level": "hard",
+  "time": 120,
+  "topic": "Bond parameters",
+  "q": "The correct increasing order of N–O bond length in the following species is:",
+  "options": [
+   "NO⁺ < NO₂⁺ < NO₂⁻ < NO₃⁻",
+   "NO₂⁺ < NO⁺ < NO₂⁻ < NO₃⁻",
+   "NO⁺ < NO₂⁺ < NO₃⁻ < NO₂⁻",
+   "NO₃⁻ < NO₂⁻ < NO₂⁺ < NO⁺"
+  ],
+  "fixed": true,
+  "answer": 0,
+  "mistakes": {
+   "1": "NO⁺ has a triple bond (bond order 3) and NO₂⁺ has bond order 2, so NO⁺ has the shorter bond.",
+   "2": "NO₃⁻ has more N–O bonds, but they share fewer π bonds each. Its bond order is 1.33, less than 1.5 in NO₂⁻, so its bond is longer.",
+   "3": "This is the increasing order of bond order, not of bond length."
+  },
+  "explain": "N–O bond order: NO⁺ = 3; NO₂⁺ = 4/2 = 2; NO₂⁻ = 3/2 = 1.5; NO₃⁻ = 4/3 = 1.33. A higher bond order means a shorter bond, so the order of length is NO⁺ < NO₂⁺ < NO₂⁻ < NO₃⁻.",
+  "traps": [
+   "Bond length and bond order run in opposite directions. Check which one the question asks for."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-08",
+  "level": "easy",
+  "time": 60,
+  "topic": "Resonance",
+  "q": "Consider the following statements about the ozone molecule.\nA. Both oxygen–oxygen bonds have the same length, which lies between the normal O–O and O=O bond lengths.\nB. The two canonical forms are in rapid equilibrium with each other.\nC. The energy of the resonance hybrid is less than that of either canonical form.\nD. The canonical forms differ in the positions of the nuclei.\nE. Resonance averages the bond characteristics as a whole.\nThe correct statements are:",
+  "options": [
+   "A, C and D only",
+   "A, B and C only",
+   "A, C and E only",
+   "B, C and E only"
+  ],
+  "fixed": true,
+  "answer": 2,
+  "mistakes": {
+   "0": "D is false. In canonical forms the nuclei stay in the same positions and only electrons are arranged differently.",
+   "1": "B is false. Canonical forms are not real molecules, so they cannot be in equilibrium. That idea belongs to tautomerism.",
+   "3": "B is false, and A was missed. Both O–O bonds in ozone are equal."
+  },
+  "explain": "A, C and E are correct.\nB is false: canonical forms have no real existence, so there is no equilibrium between them (that would be tautomerism).\nD is false: canonical forms have the same positions of nuclei and differ only in the arrangement of electrons.",
+  "traps": [
+   "Resonance is not an equilibrium. Only tautomers are in equilibrium."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-09",
+  "level": "medium",
+  "time": 90,
+  "topic": "Dipole moment",
+  "q": "Given below are two statements.\nStatement I: SF₄ and XeF₄ both have four bond pairs around the central atom, but only SF₄ has a net dipole moment.\nStatement II: PCl₅ and BrF₅ both have five bond pairs around the central atom, and the dipole moment of both is zero.\nIn the light of the above statements, choose the correct answer from the options given below.",
+  "options": [
+   "Both Statement I and Statement II are true",
+   "Both Statement I and Statement II are false",
+   "Statement I is true but Statement II is false",
+   "Statement I is false but Statement II is true"
+  ],
+  "fixed": true,
+  "answer": 2,
+  "mistakes": {
+   "0": "Not all AB₅ molecules are symmetrical. BrF₅ has a lone pair, is square pyramidal and is polar.",
+   "1": "Statement I is true: SF₄ is see-saw and polar, while the bond dipoles cancel in square planar XeF₄.",
+   "3": "This is the wrong way round. BrF₅ is polar, so Statement II is false."
+  },
+  "explain": "XeF₄ is square planar and its bond dipoles cancel. SF₄ is see-saw (one lone pair) and polar. So Statement I is true.\nPCl₅ is trigonal bipyramidal and non-polar, but BrF₅ is square pyramidal with one lone pair and is polar. So Statement II is false.",
+  "traps": [
+   "Count the lone pairs before you decide the shape. PCl₅ has none, but BrF₅ has one."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-10",
+  "level": "medium",
+  "time": 90,
+  "topic": "Dipole moment",
+  "q": "The number of molecules with a non-zero dipole moment among the following is:\nSO₂, SO₃, CS₂, ClF₃, XeF₂, PCl₃, SiF₄, OF₂",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "4"
+  ],
+  "fixed": true,
+  "answer": 3,
+  "mistakes": {
+   "0": "One polar molecule was missed. ClF₃ is T-shaped, so its bond dipoles do not cancel.",
+   "1": "XeF₂ was probably counted because Xe has lone pairs. Its three lone pairs are placed symmetrically and the molecule is linear, so it is non-polar.",
+   "2": "Two non-polar molecules were counted. SO₃, CS₂, XeF₂ and SiF₄ are all symmetrical."
+  },
+  "explain": "Polar: SO₂ (bent), ClF₃ (T-shaped), PCl₃ (pyramidal) and OF₂ (bent), so 4.\nNon-polar: SO₃ (trigonal planar), CS₂ (linear), XeF₂ (linear) and SiF₄ (tetrahedral).",
+  "traps": [
+   "Lone pairs do not always make a molecule polar. XeF₂ is linear and non-polar."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-11",
+  "level": "medium",
+  "time": 90,
+  "topic": "Dipole moment",
+  "q": "Three molecules of the type PX₃, QY₂ and RZ₄ have dipole moments that are non-zero, zero and non-zero respectively. The molecules can be:",
+  "options": [
+   "BF₃, SO₂, SiCl₄",
+   "NF₃, CS₂, SF₄",
+   "PCl₃, H₂O, XeF₄",
+   "ClF₃, CO₂, XeF₄"
+  ],
+  "fixed": true,
+  "answer": 1,
+  "mistakes": {
+   "0": "None of the three fits: BF₃ is non-polar, SO₂ is polar and SiCl₄ is non-polar.",
+   "2": "H₂O is polar, but QY₂ must be non-polar. XeF₄ is also non-polar.",
+   "3": "ClF₃ and CO₂ fit, but XeF₄ is square planar and non-polar. Check all three molecules."
+  },
+  "explain": "NF₃ is pyramidal (polar), CS₂ is linear (non-polar) and SF₄ is see-saw (polar), so this set fits.\nBF₃ is planar and non-polar. H₂O is bent and polar. XeF₄ is square planar and non-polar. So each of the other sets fails.",
+  "traps": [
+   "Do not stop after two molecules match. Check the third one too."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-12",
+  "level": "hard",
+  "time": 120,
+  "topic": "Dipole moment",
+  "q": "Three hypothetical molecules AB₂, CB₂ and DB₂ have bond angles of 90°, 120° and 180° respectively. If all the bonds have the same bond moment and the effect of lone pairs is ignored, the ratio of the resultant dipole moments of AB₂, CB₂ and DB₂ is:",
+  "options": [
+   "√2 : 1 : 0",
+   "1 : √2 : 2",
+   "√2 : √3 : 2",
+   "1 : 1 : 0"
+  ],
+  "fixed": true,
+  "answer": 0,
+  "mistakes": {
+   "1": "The dipole moment falls as the angle opens. At 180° the two bond moments cancel, so the last value is 0, not 2.",
+   "2": "This uses 2m sin(θ/2) in place of 2m cos(θ/2). It makes the linear molecule the most polar.",
+   "3": "The first two are not equal. At 90° the resultant is √2 m and at 120° it is m."
+  },
+  "explain": "The resultant of two equal bond moments m at an angle θ is 2m cos(θ/2).\n90°: 2m cos 45° = √2 m\n120°: 2m cos 60° = m\n180°: 2m cos 90° = 0\nRatio = √2 : 1 : 0.",
+  "traps": [
+   "A linear AB₂ molecule must give zero. Use this to check your formula."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-13",
+  "level": "hard",
+  "time": 120,
+  "topic": "VSEPR shapes",
+  "q": "In which of the following pairs do both species have the same shape?\nA. BrO₃⁻ and XeO₃\nB. IF₄⁺ and XeF₄\nC. ClO₂⁻ and BeF₂\nD. I₃⁻ and NO₂⁺\nE. PH₄⁺ and SF₄\nChoose the correct answer from the options given below.",
+  "options": [
+   "A only",
+   "A and D only",
+   "A, B and D only",
+   "B, D and E only"
+  ],
+  "fixed": true,
+  "answer": 1,
+  "mistakes": {
+   "0": "D was rejected because the hybridisations differ (sp³d and sp). The shape can still be the same: both are linear.",
+   "2": "IF₄⁺ has one lone pair and is see-saw. It was treated like IF₄⁻, which is square planar.",
+   "3": "B and E do not match: IF₄⁺ is see-saw but XeF₄ is square planar; PH₄⁺ is tetrahedral but SF₄ is see-saw."
+  },
+  "explain": "A: both have 3 bonded atoms and 1 lone pair, so both are pyramidal.\nD: I₃⁻ (3 lone pairs, all equatorial) and NO₂⁺ (no lone pair) are both linear.\nB: IF₄⁺ is see-saw, but XeF₄ is square planar.\nC: ClO₂⁻ is bent, but BeF₂ is linear.\nE: PH₄⁺ is tetrahedral, but SF₄ is see-saw.",
+  "traps": [
+   "Same shape does not need the same hybridisation. I₃⁻ is sp³d and NO₂⁺ is sp, but both are linear."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-14",
+  "level": "hard",
+  "time": 120,
+  "topic": "VSEPR shapes",
+  "q": "The correct increasing order of bond angle in the following species is:",
+  "options": [
+   "NO₂⁻ < H₂O < NO₂ < NO₂⁺",
+   "H₂O < NO₂ < NO₂⁻ < NO₂⁺",
+   "H₂O < NO₂⁻ < NO₂ < NO₂⁺",
+   "NO₂⁺ < NO₂ < NO₂⁻ < H₂O"
+  ],
+  "fixed": true,
+  "answer": 2,
+  "mistakes": {
+   "0": "NO₂⁻ is sp² with an angle near 115°, larger than 104.5° in H₂O (sp³, two lone pairs).",
+   "1": "The single electron in NO₂ repels less than the lone pair in NO₂⁻, so NO₂ has the larger angle.",
+   "3": "This is the decreasing order. NO₂⁺ is linear and has the largest angle."
+  },
+  "explain": "H₂O: sp³ oxygen with two lone pairs, 104.5°.\nNO₂⁻: sp² nitrogen with a full lone pair, a little less than 120°.\nNO₂: only one non-bonding electron on N, which repels less than a lone pair, so the angle is more than 120°.\nNO₂⁺: no non-bonding electron on N, so it is linear, 180°.",
+  "traps": [
+   "One non-bonding electron repels less than a lone pair, so the angle in NO₂ is larger than in NO₂⁻."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-15",
+  "level": "medium",
+  "time": 90,
+  "topic": "VSEPR shapes",
+  "q": "Match List-I with List-II.\nList-I (Molecule)\nA. XeOF₄\nB. XeO₂F₂\nC. XeO₃\nD. XeF₂\nList-II (Shape)\nI. Trigonal pyramidal\nII. See-saw\nIII. Square pyramidal\nIV. Linear\nChoose the correct answer from the options given below.",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-III, B-II, C-I, D-IV",
+   "A-III, B-I, C-II, D-IV",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "fixed": true,
+  "answer": 1,
+  "mistakes": {
+   "0": "XeOF₄ and XeO₂F₂ were interchanged. Count every atom bonded to Xe, including O: 5 in XeOF₄ and 4 in XeO₂F₂.",
+   "2": "XeO₂F₂ and XeO₃ were interchanged. XeO₂F₂ has 4 bonded atoms and XeO₃ has 3.",
+   "3": "XeO₃ and XeF₂ were interchanged. XeF₂ has only two bonded atoms, so it is linear."
+  },
+  "explain": "XeOF₄: 5 bonded atoms + 1 lone pair, square pyramidal (III).\nXeO₂F₂: 4 bonded atoms + 1 lone pair, see-saw (II).\nXeO₃: 3 bonded atoms + 1 lone pair, trigonal pyramidal (I).\nXeF₂: 2 bonded atoms + 3 lone pairs, linear (IV).",
+  "traps": [
+   "Count O atoms as well as F atoms. A double bond counts as one electron pair for the shape."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-16",
+  "level": "medium",
+  "time": 90,
+  "topic": "VSEPR shapes",
+  "q": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).\nAssertion (A): In SF₄, the F–S–F bond angle in the equatorial plane is greater than 120°.\nReason (R): The lone pair on sulphur occupies an equatorial position, and lone pair–bond pair repulsion is greater than bond pair–bond pair repulsion.\nIn the light of the above statements, choose the correct answer from the options given below.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is NOT the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "fixed": true,
+  "answer": 3,
+  "mistakes": {
+   "0": "The lone pair closes the bond angle; it does not open it. The angle is less than 120°, so A is false.",
+   "1": "A is false: the lone pair pushes the two equatorial S–F bonds closer, so the angle is less than 120°.",
+   "2": "This is the wrong way round. R is a correct statement and A is false."
+  },
+  "explain": "R is true: with the lone pair equatorial there are only two lone pair–bond pair repulsions at 90°.\nThis lone pair pushes the two equatorial S–F bonds closer together, so the angle becomes less than 120°. So A is false.",
+  "traps": [
+   "A lone pair makes the bond angle smaller, not larger."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-17",
+  "level": "medium",
+  "time": 90,
+  "topic": "VSEPR shapes",
+  "q": "The numbers of lone pairs of electrons on the central iodine atom in ICl₂⁺, ICl₂⁻ and ICl₄⁻ respectively are:",
+  "options": [
+   "3, 3 and 2",
+   "2, 2 and 1",
+   "2, 3 and 1",
+   "2, 3 and 2"
+  ],
+  "fixed": true,
+  "answer": 3,
+  "mistakes": {
+   "0": "The count for ICl₂⁻ was used for ICl₂⁺. The positive ion has two electrons fewer, so it has 2 lone pairs.",
+   "1": "ICl₂⁻ has 8 electrons on I before bonding, so (8 − 2)/2 = 3 lone pairs. ICl₄⁻ has (8 − 4)/2 = 2.",
+   "2": "ICl₄⁻ has (7 + 1 − 4)/2 = 2 lone pairs. The extra electron of the negative charge was missed."
+  },
+  "explain": "Lone pairs = (7 − charge − number of Cl atoms)/2.\nICl₂⁺: (7 − 1 − 2)/2 = 2\nICl₂⁻: (7 + 1 − 2)/2 = 3\nICl₄⁻: (7 + 1 − 4)/2 = 2",
+  "traps": [
+   "Include the charge: subtract one electron for each + and add one for each −."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-18",
+  "level": "hard",
+  "time": 120,
+  "topic": "Hybridisation",
+  "q": "The number of changes, among the following, in which the hybridisation of the central atom of the first species also changes is:\nBF₃ → BF₄⁻\nPCl₅ → PCl₆⁻\nCO₂ → CO₃²⁻\nH₂O → H₃O⁺\nSO₂ → SO₃\nNH₃ → NH₂⁻",
+  "options": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "fixed": true,
+  "answer": 0,
+  "mistakes": {
+   "1": "One change was missed. BF₃, PCl₅ and CO₂ all change hybridisation.",
+   "2": "SO₂ → SO₃ was probably counted because the shape changes from bent to trigonal planar. The hybridisation stays sp².",
+   "3": "Too many were counted. In H₂O → H₃O⁺, SO₂ → SO₃ and NH₃ → NH₂⁻ the number of electron pairs around the central atom stays the same."
+  },
+  "explain": "Changed: BF₃ (sp²) → BF₄⁻ (sp³); PCl₅ (sp³d) → PCl₆⁻ (sp³d²); CO₂ (sp) → CO₃²⁻ (sp²).\nUnchanged: H₂O → H₃O⁺ (sp³), SO₂ → SO₃ (sp²), NH₃ → NH₂⁻ (sp³).\nSo the number is 3.",
+  "traps": [
+   "A change of shape is not always a change of hybridisation. Count σ bonds + lone pairs."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-19",
+  "level": "easy",
+  "time": 60,
+  "topic": "Hybridisation",
+  "q": "Which of the following statements about hybridisation are correct?\nA. Promotion of an electron is an essential condition before hybridisation.\nB. Filled orbitals of the valence shell can also take part in hybridisation.\nC. The number of hybrid orbitals equals the number of atomic orbitals that hybridise.\nD. Hybrid orbitals form more stable bonds than pure atomic orbitals.\nE. 3p, 3d and 4s orbitals can hybridise together.\nChoose the correct answer from the options given below.",
+  "options": [
+   "A, B and C only",
+   "B, C and D only",
+   "B, C, D and E only",
+   "A, C and D only"
+  ],
+  "fixed": true,
+  "answer": 1,
+  "mistakes": {
+   "0": "A is false. N in NH₃ hybridises without promotion. D was also missed.",
+   "2": "E is false. The 3p and 4s orbitals differ too much in energy to mix.",
+   "3": "A is false. Promotion is seen in BeCl₂ and CH₄, but it is not a general rule. B was also missed."
+  },
+  "explain": "B, C and D are correct.\nA is false: promotion is not essential. For example, N in NH₃ uses a filled orbital without promotion.\nE is false: the energy difference between the 3p and 4s orbitals is large, so 3p, 3d and 4s cannot mix.",
+  "traps": [
+   "Promotion happens in some molecules only. It is not a condition for hybridisation."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-20",
+  "level": "medium",
+  "time": 90,
+  "topic": "Valence bond theory",
+  "q": "If the x-axis is taken as the internuclear axis, which of the following pairs of atomic orbitals gives zero overlap?",
+  "options": [
+   "2s and 2p_x",
+   "2p_y and 2p_y",
+   "2p_x and 2p_x",
+   "2s and 2p_y"
+  ],
+  "fixed": true,
+  "answer": 3,
+  "mistakes": {
+   "0": "This pair is zero only when z is the internuclear axis. Here x is the axis, so 2s and 2p_x overlap head-on (σ).",
+   "1": "Two 2p_y orbitals overlap sideways and give a π bond, so the overlap is not zero.",
+   "2": "Two 2p_x orbitals lie along the axis and overlap head-on (σ)."
+  },
+  "explain": "The 2p_y orbital is perpendicular to the x-axis. Its positive and negative lobes overlap the 2s orbital equally, so the net overlap is zero.\n2s–2p_x and 2p_x–2p_x give σ overlap. 2p_y–2p_y gives π overlap.",
+  "traps": [
+   "Read which axis is the internuclear axis. It is x here, not the usual z."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-21",
+  "level": "hard",
+  "time": 120,
+  "topic": "MO theory (bond order & magnetism)",
+  "q": "Given below are two statements.\nStatement I: When one electron is removed from N₂ and from O₂, the bond order changes by the same magnitude but in opposite directions.\nStatement II: N₂⁺ and O₂⁺ have the same bond order and the same number of unpaired electrons.\nIn the light of the above statements, choose the correct answer from the options given below.",
+  "options": [
+   "Both Statement I and Statement II are true",
+   "Both Statement I and Statement II are false",
+   "Statement I is true but Statement II is false",
+   "Statement I is false but Statement II is true"
+  ],
+  "fixed": true,
+  "answer": 0,
+  "mistakes": {
+   "1": "Both are true. Bond order: N₂ 3 → 2.5 and O₂ 2 → 2.5; both ions have one unpaired electron.",
+   "2": "O₂ has two unpaired electrons, but O₂⁺ has lost one of them and has only one, the same as N₂⁺.",
+   "3": "Statement I is true: the bond order falls by 0.5 in N₂ and rises by 0.5 in O₂."
+  },
+  "explain": "N₂ (bond order 3) → N₂⁺ (2.5): the electron leaves a bonding orbital. O₂ (2) → O₂⁺ (2.5): the electron leaves an antibonding orbital. Both changes are 0.5, in opposite directions, so Statement I is true.\nN₂⁺ and O₂⁺ both have bond order 2.5 and one unpaired electron, so Statement II is true.",
+  "traps": [
+   "O₂ has two unpaired electrons, but O₂⁺ has only one."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-22",
+  "level": "hard",
+  "time": 120,
+  "topic": "MO theory (bond order & magnetism)",
+  "q": "If the σ2p_z molecular orbital of C₂ were lower in energy than the π2p_x and π2p_y orbitals (as in O₂), the C₂ molecule would have:",
+  "options": [
+   "bond order 2 and be diamagnetic",
+   "bond order 1 and be paramagnetic",
+   "bond order 2 and be paramagnetic",
+   "bond order 3 and be diamagnetic"
+  ],
+  "fixed": true,
+  "answer": 2,
+  "mistakes": {
+   "0": "This is the real C₂ molecule, with (π2p_x)² (π2p_y)². The question changes the order of the orbitals.",
+   "1": "The number of bonding electrons is still 8, so the bond order stays (8 − 4)/2 = 2.",
+   "3": "C₂ has only 8 bonding and 4 antibonding electrons, so the bond order cannot be 3."
+  },
+  "explain": "C₂ has 12 electrons, so four of them enter the orbitals formed from 2p. With σ2p_z lowest, the filling is (σ2p_z)² (π2p_x)¹ (π2p_y)¹.\nThe bond order is still (8 − 4)/2 = 2, but there are now two unpaired electrons, so the molecule would be paramagnetic.",
+  "traps": [
+   "Use the condition given in the question, not the actual configuration of C₂."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-23",
+  "level": "hard",
+  "time": 120,
+  "topic": "MO theory (bond order & magnetism)",
+  "q": "The correct increasing order of bond length in the following molecules is:",
+  "options": [
+   "N₂ < O₂ < F₂ < C₂ < B₂",
+   "N₂ < O₂ < C₂ < F₂ < B₂",
+   "N₂ < C₂ < O₂ < B₂ < F₂",
+   "O₂ < N₂ < C₂ < F₂ < B₂"
+  ],
+  "fixed": true,
+  "answer": 1,
+  "mistakes": {
+   "0": "F₂ has bond order 1 and C₂ has bond order 2, so C₂ (131 pm) is shorter than F₂ (143 pm).",
+   "2": "The bond orders are right, but atomic size decreases from B to F. So O₂ is shorter than C₂, and F₂ is shorter than B₂.",
+   "3": "N₂ has bond order 3 and the shortest bond (110 pm)."
+  },
+  "explain": "Bond orders: N₂ = 3; O₂ and C₂ = 2; F₂ and B₂ = 1. When the bond orders are equal, the larger atoms give the longer bond: C is larger than O, and B is larger than F.\nNCERT values (pm): N₂ 110, O₂ 121, C₂ 131, F₂ 143, B₂ 159.",
+  "traps": [
+   "First compare bond order. If it is equal, compare the size of the atoms."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-24",
+  "level": "hard",
+  "time": 120,
+  "topic": "MO theory (bond order & magnetism)",
+  "q": "N_b and N_a are the total numbers of electrons in bonding and antibonding molecular orbitals. The ratio N_b/N_a is the same for:",
+  "options": [
+   "C₂ and O₂⁺",
+   "C₂ and O₂",
+   "N₂ and O₂⁺",
+   "N₂ and C₂"
+  ],
+  "fixed": true,
+  "answer": 0,
+  "mistakes": {
+   "1": "C₂ and O₂ have the same bond order (2), but the ratios are 8/4 = 2 and 10/6 = 1.67. Equal N_b − N_a does not mean equal N_b/N_a.",
+   "2": "Both have 10 bonding electrons, but N₂ has 4 antibonding electrons and O₂⁺ has 5.",
+   "3": "Both have 4 antibonding electrons, but N₂ has 10 bonding electrons and C₂ has 8."
+  },
+  "explain": "Including the 1s electrons:\nC₂: 8/4 = 2\nN₂: 10/4 = 2.5\nO₂: 10/6 = 1.67\nO₂⁺: 10/5 = 2\nSo C₂ and O₂⁺ have the same ratio, although their bond orders are 2 and 2.5.",
+  "traps": [
+   "The question asks for the ratio, not for the bond order."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-25",
+  "level": "hard",
+  "time": 120,
+  "topic": "MO theory (bond order & magnetism)",
+  "q": "Match List-I with List-II.\nList-I (Change)\nA. O₂⁻ → O₂²⁻\nB. CN → CN⁻\nC. N₂ → N₂⁻\nD. C₂ → C₂²⁻\nList-II (Effect)\nI. Bond order increases; paramagnetic to diamagnetic\nII. Bond order decreases; paramagnetic to diamagnetic\nIII. Bond order decreases; diamagnetic to paramagnetic\nIV. Bond order increases; remains diamagnetic\nChoose the correct answer from the options given below.",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-I, C-II, D-IV",
+   "A-II, B-I, C-III, D-IV"
+  ],
+  "fixed": true,
+  "answer": 3,
+  "mistakes": {
+   "0": "A and B were interchanged. The added electron enters an antibonding orbital in O₂⁻ but a bonding orbital in CN.",
+   "1": "Electrons added to C₂ enter a bonding orbital and strengthen the bond. Electrons added to N₂ enter an antibonding orbital.",
+   "2": "O₂⁻ is already paramagnetic, so A cannot start from diamagnetic. N₂ is diamagnetic and becomes paramagnetic."
+  },
+  "explain": "A: O₂⁻ (bond order 1.5, one unpaired electron) → O₂²⁻ (1, none), so II.\nB: CN (2.5, one unpaired) → CN⁻ (3, none), so I.\nC: N₂ (3, none) → N₂⁻ (2.5, one unpaired), so III.\nD: C₂ (2, none) → C₂²⁻ (3, none), because the added electrons enter the bonding σ2p_z orbital, so IV.",
+  "traps": [
+   "Added electrons do not always weaken a bond. In C₂ and CN they enter a bonding orbital."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-26",
+  "level": "easy",
+  "time": 60,
+  "topic": "MO theory (bond order & magnetism)",
+  "q": "The z-axis is taken as the internuclear axis of a homonuclear diatomic molecule. Consider the following statements.\nA. The σ2p_z molecular orbital is symmetrical around the bond axis.\nB. The π*2p_x molecular orbital has a node between the nuclei.\nC. A 2p_z orbital of one atom can combine with a 2p_x orbital of the other atom because they have the same energy.\nD. In a bonding molecular orbital, most of the electron density lies away from the region between the nuclei.\nThe correct statements are:",
+  "options": [
+   "A, B and C only",
+   "A and D only",
+   "A and B only",
+   "B and D only"
+  ],
+  "fixed": true,
+  "answer": 2,
+  "mistakes": {
+   "0": "C is false. Equal energy is not enough; the two orbitals must also have the same symmetry about the bond axis.",
+   "1": "D is false. In a bonding orbital the electron density is high between the nuclei. B was also missed.",
+   "3": "D describes an antibonding orbital. A is correct and was missed."
+  },
+  "explain": "A and B are correct.\nC is false: 2p_z and 2p_x have the same energy but different symmetry about the molecular axis, so they do not combine.\nD describes an antibonding orbital, not a bonding one.",
+  "traps": [
+   "Orbitals need both similar energy and the same symmetry to combine."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-27",
+  "level": "medium",
+  "time": 90,
+  "topic": "Hydrogen bonding",
+  "q": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).\nAssertion (A): The boiling point of H₂O is higher than that of HF, although the hydrogen bond in HF is stronger.\nReason (R): A water molecule can take part in more hydrogen bonds than an HF molecule.\nIn the light of the above statements, choose the correct answer from the options given below.",
+  "options": [
+   "Both A and R are true and R is the correct explanation of A",
+   "Both A and R are true but R is NOT the correct explanation of A",
+   "A is true but R is false",
+   "A is false but R is true"
+  ],
+  "fixed": true,
+  "answer": 0,
+  "mistakes": {
+   "1": "R is the reason for A. More hydrogen bonds per molecule give water the higher boiling point.",
+   "2": "R is true. H₂O can take part in up to four hydrogen bonds, HF in about two.",
+   "3": "The strongest hydrogen bond does not mean the highest boiling point. Water boils at 373 K and HF at 293 K, so A is true."
+  },
+  "explain": "Each H₂O molecule has two H atoms and two lone pairs, so it can take part in up to four hydrogen bonds. HF has only one H atom and forms about two per molecule. The larger number of hydrogen bonds gives water the higher boiling point (373 K against 293 K). Both are true and R explains A.",
+  "traps": [
+   "Look at the number of hydrogen bonds per molecule, not only at the strength of one bond."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-28",
+  "level": "medium",
+  "time": 90,
+  "topic": "Hydrogen bonding",
+  "q": "The number of compounds among the following that show intramolecular hydrogen bonding is:\n2-nitrophenol, 4-nitrophenol, 2-hydroxybenzaldehyde, 2-hydroxybenzoic acid, 2-methylphenol, 4-hydroxybenzaldehyde",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "fixed": true,
+  "answer": 1,
+  "mistakes": {
+   "0": "One was missed. 2-Nitrophenol, 2-hydroxybenzaldehyde and 2-hydroxybenzoic acid all have an O atom close to the OH group.",
+   "2": "2-Methylphenol was probably counted because it is ortho-substituted. Its CH₃ group cannot accept a hydrogen bond.",
+   "3": "The 4-substituted compounds cannot form this bond because the two groups are too far apart."
+  },
+  "explain": "An ortho group with an O atom that can accept the hydrogen bond is needed: 2-nitrophenol, 2-hydroxybenzaldehyde and 2-hydroxybenzoic acid. So the number is 3.\nIn 2-methylphenol, the ortho CH₃ group has no F, O or N atom. In the 4-substituted compounds the groups are too far apart, so the hydrogen bonding is intermolecular.",
+  "traps": [
+   "An ortho position is not enough. The ortho group must have an F, O or N atom."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-29",
+  "level": "easy",
+  "time": 60,
+  "topic": "Hydrogen bonding",
+  "q": "Which of the following statements about hydrogen bonding is NOT correct?",
+  "options": [
+   "Its magnitude is maximum in the solid state and minimum in the gaseous state.",
+   "In 2-nitrophenol, the hydrogen atom lies between two oxygen atoms of the same molecule.",
+   "An intermolecular hydrogen bond can form only between molecules of the same compound.",
+   "It is weaker than a covalent bond."
+  ],
+  "fixed": true,
+  "answer": 2,
+  "mistakes": {
+   "0": "This statement is correct. Hydrogen bonding depends on the physical state: it is maximum in solids and minimum in gases.",
+   "1": "This statement is correct. It describes the intramolecular hydrogen bond in 2-nitrophenol.",
+   "3": "This statement is correct. A hydrogen bond is stronger than van der Waals forces but weaker than a covalent bond."
+  },
+  "explain": "An intermolecular hydrogen bond can form between molecules of the same compound or of different compounds, for example alcohol and water. So the statement with 'only between molecules of the same compound' is not correct. The other three statements are correct.",
+  "traps": [
+   "The question asks for the statement that is NOT correct. Watch for the word 'only'."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-30",
+  "level": "medium",
+  "time": 90,
+  "topic": "Hydrogen bonding",
+  "q": "The correct increasing order of boiling point of the following compounds is:\nA. Propan-1-ol\nB. n-Butane\nC. Ethane-1,2-diol\nD. Methoxyethane\nChoose the correct answer from the options given below.",
+  "options": [
+   "D < B < A < C",
+   "B < D < C < A",
+   "B < A < D < C",
+   "B < D < A < C"
+  ],
+  "fixed": true,
+  "answer": 3,
+  "mistakes": {
+   "0": "Methoxyethane is slightly polar, so it boils a little above n-butane, not below it.",
+   "1": "Ethane-1,2-diol has two O–H groups and propan-1-ol has one, so the diol boils higher.",
+   "2": "An ether has no H on oxygen, so its molecules cannot hydrogen bond with each other. It boils below the alcohol."
+  },
+  "explain": "The molar masses are close (58–62 g mol⁻¹), so compare the forces between the molecules.\nn-Butane has only dispersion forces. Methoxyethane is slightly polar but has no H on O. Propan-1-ol has one O–H group. Ethane-1,2-diol has two O–H groups and the most hydrogen bonding.\nOrder: B < D < A < C.",
+  "traps": [
+   "An ether contains O but has no O–H group, so it cannot form hydrogen bonds with itself."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-31",
+  "level": "medium",
+  "time": 150,
+  "topic": "Lattice enthalpy",
+  "q": "For an ionic solid MX, the ionisation enthalpy of M(g) is 420 kJ mol⁻¹, the electron gain enthalpy of X(g) is −325 kJ mol⁻¹ and the lattice enthalpy is 704 kJ mol⁻¹. What is the magnitude of the enthalpy change (in kJ mol⁻¹) for the following reaction?\nM(g) + X(g) → MX(s)",
+  "type": "num",
+  "answer": "609",
+  "range": [
+   609,
+   609
+  ],
+  "explain": "Lattice enthalpy is the energy needed to separate the solid into ions, so forming the solid from gaseous ions releases 704 kJ mol⁻¹.\nΔH = 420 + (−325) + (−704) = −609 kJ mol⁻¹\nMagnitude = 609.",
+  "traps": [
+   "If you got 799, the lattice enthalpy was added as +704.",
+   "If you got 41, the electron gain enthalpy was taken as +325."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-32",
+  "level": "hard",
+  "time": 150,
+  "topic": "Formal charge",
+  "q": "How many of the following species have a formal charge of +1 on the central atom? (Use Lewis structures in which every second-period atom has an octet.)\nO₃, NO₂⁻, H₃O⁺, BF₄⁻, N₃⁻, NO₃⁻, CO₂",
+  "type": "num",
+  "answer": "4",
+  "range": [
+   4,
+   4
+  ],
+  "explain": "Formal charge = valence electrons − non-bonding electrons − number of bonds.\nO₃: 6 − 2 − 3 = +1\nNO₂⁻: 5 − 2 − 3 = 0\nH₃O⁺: 6 − 2 − 3 = +1\nBF₄⁻: 3 − 0 − 4 = −1\nN₃⁻: 5 − 0 − 4 = +1\nNO₃⁻: 5 − 0 − 4 = +1\nCO₂: 4 − 0 − 4 = 0\nSo 4 species: O₃, H₃O⁺, N₃⁻ and NO₃⁻.",
+  "traps": [
+   "If you got 2, N₃⁻ and NO₃⁻ were left out. An anion can have a positive central atom."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-33",
+  "level": "medium",
+  "time": 150,
+  "topic": "Lewis structures",
+  "q": "In XeOF₂ (oxygen joined to Xe by a double bond), x is the number of lone pairs on the Xe atom and y is the total number of lone pairs in the whole molecule, including those on Xe. Find the value of x + y.",
+  "type": "num",
+  "answer": "12",
+  "range": [
+   12,
+   12
+  ],
+  "explain": "Valence electrons = 8 + 6 + 2(7) = 28, that is 14 pairs.\nBond pairs = 2 (Xe=O) + 2 (Xe–F) = 4, so y = 14 − 4 = 10.\nOn Xe, 8 − 4 = 4 non-bonding electrons, so x = 2.\nx + y = 12.\nCheck: lone pairs are 3 + 3 on the F atoms, 2 on O and 2 on Xe, which gives 10.",
+  "traps": [
+   "If you got 10, you gave y alone and did not add x."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-34",
+  "level": "hard",
+  "time": 150,
+  "topic": "Bond parameters",
+  "q": "The successive bond dissociation enthalpies of the three X–H bonds in XH₃(g) are 450, 385 and 335 kJ mol⁻¹. The bond enthalpies of X≡X and H–H are 946 and 436 kJ mol⁻¹ respectively. What is the magnitude of the enthalpy of formation (in kJ mol⁻¹) of XH₃(g) from X₂(g) and H₂(g)?",
+  "type": "num",
+  "answer": "43",
+  "range": [
+   43,
+   43
+  ],
+  "explain": "½X₂(g) + (3/2)H₂(g) → XH₃(g)\nEnergy needed to break bonds = ½(946) + (3/2)(436) = 473 + 654 = 1127 kJ\nEnergy released on forming XH₃ = 450 + 385 + 335 = 1170 kJ\nΔH = 1127 − 1170 = −43 kJ mol⁻¹\nMagnitude = 43.",
+  "traps": [
+   "If you got 86, you used X₂ + 3H₂ → 2XH₃ and did not divide by 2.",
+   "If you got 223, you used 3 × 450 for the three bonds. The three values are different, so add them."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-35",
+  "level": "hard",
+  "time": 150,
+  "topic": "Bond parameters",
+  "q": "The A–A and B–B single bond lengths in A₂ and B₂ are 150 pm and 200 pm respectively. In the trigonal planar molecule AB₃, what is the distance (in pm) between the nuclei of any two B atoms? (Nearest integer. Assume covalent radii are additive. Given: √3 = 1.732)",
+  "type": "num",
+  "answer": "303",
+  "range": [
+   303,
+   303
+  ],
+  "explain": "Radius of A = 75 pm and radius of B = 100 pm, so the A–B bond length = 175 pm.\nThe angle B–A–B is 120°, so the B···B distance = 2 × 175 × sin 60° = 175 × 1.732 = 303.1 ≈ 303 pm.",
+  "traps": [
+   "If you got 200, you took the B···B distance as the B–B bond length. The B atoms are not bonded to each other in AB₃.",
+   "If you got 606, you added full bond lengths (350 pm) in place of radii."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-36",
+  "level": "hard",
+  "time": 150,
+  "topic": "Dipole moment",
+  "q": "The dipole moment of HCl is 1.07 D and its bond length is 127 pm. What is the charge on each atom, as a percentage of the charge of one electron? (Nearest integer)\nGiven: 1 D = 3.336 × 10⁻³⁰ C m; e = 1.6 × 10⁻¹⁹ C",
+  "type": "num",
+  "answer": "18",
+  "range": [
+   18,
+   18
+  ],
+  "explain": "Dipole moment μ = charge Q × bond length r, so Q = μ/r.\nQ = (1.07 × 3.336 × 10⁻³⁰)/(127 × 10⁻¹²) = 2.81 × 10⁻²⁰ C\nPercentage = (2.81 × 10⁻²⁰)/(1.6 × 10⁻¹⁹) × 100 = 17.6 ≈ 18.",
+  "traps": [
+   "If you got 22, you left out the bond length and took r as 100 pm (1 Å). Use 127 pm."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-37",
+  "level": "hard",
+  "time": 150,
+  "topic": "VSEPR shapes",
+  "q": "In the most stable structures of SF₄, ClF₃ and XeF₂, what is the total number of lone pair–bond pair repulsions at 90°? (Count one for each lone pair–bond pair combination and assume ideal geometry.)",
+  "type": "num",
+  "answer": "12",
+  "range": [
+   12,
+   12
+  ],
+  "explain": "All the lone pairs are equatorial in the trigonal bipyramidal arrangement. Each equatorial lone pair is at 90° to the two axial bond pairs only.\nSF₄: 1 × 2 = 2\nClF₃: 2 × 2 = 4\nXeF₂: 3 × 2 = 6\nTotal = 12.",
+  "traps": [
+   "If you got 13, you placed the lone pair of SF₄ in the axial position, which gives three repulsions at 90°."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-38",
+  "level": "hard",
+  "time": 150,
+  "topic": "Bond parameters",
+  "q": "How many of the following species have all the bonds formed by the central atom of equal length?\nPCl₅, SO₄²⁻, BrF₅, XeF₄, SF₄, NO₃⁻, ClF₃, NH₄⁺, SF₆",
+  "type": "num",
+  "answer": "5",
+  "range": [
+   5,
+   5
+  ],
+  "explain": "Equal: SO₄²⁻ and NO₃⁻ (because of resonance), and XeF₄, NH₄⁺ and SF₆ (all positions are equivalent).\nUnequal: PCl₅, SF₄ and ClF₃ (axial and equatorial bonds differ) and BrF₅ (the axial bond differs from the four basal bonds).\nSo the number is 5.",
+  "traps": [
+   "If you got 3, you left out SO₄²⁻ and NO₃⁻. One Lewis structure shows single and double bonds, but resonance makes all the bonds equal.",
+   "If you got 6, you counted BrF₅. Its axial bond differs from the four basal bonds."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-39",
+  "level": "easy",
+  "time": 150,
+  "topic": "Sigma & pi bonds",
+  "q": "In the molecule HC≡C–CH=CH–C≡N, x is the number of σ bonds, y is the number of π bonds and z is the number of sp hybridised carbon atoms. Find the value of x + y + z.",
+  "type": "num",
+  "answer": "16",
+  "range": [
+   16,
+   16
+  ],
+  "explain": "σ bonds: 3 C–H + 4 between carbon atoms + 1 C–N = 8.\nπ bonds: 2 (C≡C) + 1 (C=C) + 2 (C≡N) = 5.\nsp carbon atoms: the two carbon atoms of C≡C and the carbon atom of C≡N = 3.\nSum = 8 + 5 + 3 = 16.",
+  "traps": [
+   "If you got 15, you left out the carbon atom of C≡N while counting the sp carbon atoms."
+  ],
+  "exam": "Main"
+ },
+ {
+  "id": "CB-M-40",
+  "level": "medium",
+  "time": 150,
+  "topic": "MO theory (bond order & magnetism)",
+  "q": "How many of the following species have a bond order of 2.5?\nO₂⁺, N₂⁺, N₂⁻, NO, C₂⁻, CN⁻, O₂⁻, B₂",
+  "type": "num",
+  "answer": "5",
+  "range": [
+   5,
+   5
+  ],
+  "explain": "Bond order 2.5: O₂⁺ (15 electrons), N₂⁺ (13), N₂⁻ (15), NO (15) and C₂⁻ (13), so 5.\nThe others: CN⁻ = 3, O₂⁻ = 1.5 and B₂ = 1.",
+  "traps": [
+   "If you got 4, you left out N₂⁻ or C₂⁻. Adding an electron to N₂ lowers the bond order to 2.5, and adding one to C₂ raises it to 2.5."
+  ],
+  "exam": "Main"
+ }
+]
