@@ -17,6 +17,6 @@ for k in('ncert','exemplar'):
             q=by.get(x['id']); f=re.split(r'[.\[]',x['field'])[0]; f={'question':'q'}.get(f,f)
             if q and f in q:
                 t=json.dumps(q[f],ensure_ascii=False); o=jt(x['old'])
-                if t.count(o)==1: q[f]=json.loads(t.replace(o,jt(x['new']))); print('live fix',x['id'],f)
+                if t.count(o)==1 and jt(x['new']) not in t: q[f]=json.loads(t.replace(o,jt(x['new']))); print('live fix',x['id'],f)
     out+=[s[pos:a],J(L)]; pos=e; print(k,'was',len(have),'now',len(L))
 out.append(s[pos:]); open(p,'w',encoding='utf8').write(''.join(out))
