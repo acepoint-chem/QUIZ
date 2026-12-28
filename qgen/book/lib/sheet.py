@@ -6,6 +6,7 @@ cls=re.match(r'c(\d+)',ch)[1]; H='Question ID|Status|Course|Chapter|Topic|Type|S
 for k in kinds:
     L,_=json.JSONDecoder().raw_decode(s,re.compile(k+r':\s*(?=\[)').search(s,i).end()); wb=Workbook(); ws=wb.active; ws.title={'ncert':'NCERT','exemplar':'NCERT Exemplar','pyq':'CBSE PYQs'}[k]; ws.append(H)
     for q in L:
+        q=json.loads(re.sub(r'</?su[bp]>','',json.dumps(q,ensure_ascii=False)))
         t=q.get('type'); a=q['answer']; o=q.get('options',['']*4); lab={'written':'Written','multi':'Multi-correct','num':'Numerical'}.get(t,'MCQ')
         ans='' if t=='written' else ', '.join('ABCD'[x] for x in a) if t=='multi' else a if t=='num' else 'ABCD'[a]
         notes='; '.join(filter(None,['Reworded from the book' if k!='pyq' else 'Reworded','Pictures: '+', '.join(q.get('img',[])+q.get('aimg',[])) if q.get('img') or q.get('aimg') else '']))

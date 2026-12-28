@@ -60,3 +60,6 @@ From /home/claude/quiz/qgen/book: `python3 lib/check.py <ch> ncert` (or exemplar
 - The site's List-I/List-II table handles up to 6 rows (P–U). For longer matching lists write rows as `| a | b |` lines.
 - STP: say the pressure and molar volume used in the question (1 atm, 22.4 L or 1 bar, 22.7 L).
 - Exemplar long-answer questions need g='Long answer' (default is Short answer). NCERT: 1000 ÷ 18 = 55.56.
+- `explain` is read by a student: no notes about how YOU edited the question. Mention a book error only as "Some copies of the book print …; the correct value is …". Put edit notes in your report.
+- Never round a value in one line and use more digits in the next (write 3.044, not 3.04, if 3.044 is used).
+- Do not follow the book's sentence, even for simple "Calculate …" questions: change the wording and the order.

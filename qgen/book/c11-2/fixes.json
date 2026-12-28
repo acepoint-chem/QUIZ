@@ -1,0 +1,50 @@
+[
+ {
+  "id": "c11-2-N54",
+  "old": "Inner electrons are held thousands of times more strongly than outer ones",
+  "new": "Inner electrons are held hundreds of times more strongly than outer ones",
+  "field": "explain"
+ },
+ {
+  "id": "c11-2-N51",
+  "old": "1.9 × 1.602 × 10⁻¹⁹ J = 3.04 × 10⁻¹⁹ J",
+  "new": "1.9 × 1.602 × 10⁻¹⁹ J = 3.044 × 10⁻¹⁹ J",
+  "field": "answer"
+ },
+ {
+  "id": "c11-2-N46",
+  "old": "A number of photons alone gives only energy, so the time of one second is stated here.",
+  "new": "The number of photons gives only the energy. Divide by the time (here 1 s) to get the power.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-2-N49",
+  "old": "The question must say that 2 ns is taken as the period.",
+  "new": "Here 2 ns is taken as the period only to get a rough estimate.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-2-E06",
+  "old": "(The choice about stability is worded more exactly here, because Thomson did claim that his own arrangement was stable.)",
+  "new": "Thomson did claim that his own arrangement was stable, but it had no nucleus with electrons around it.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-2-E18",
+  "old": "(The words \"same subshell\" are added here, because two electrons in one single orbital are not strictly in different degenerate orbitals.)",
+  "new": "Two electrons in one single orbital are not in different degenerate orbitals, but they are in the same subshell and have the same energy.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-2-N19",
+  "old": "Find the energy needed to remove the electron completely from the n = 2 orbit. What is the longest wavelength of light, in cm, that can do this?",
+  "new": "The electron is in the n = 2 orbit. How much energy will set it completely free? Give the longest wavelength, in cm, of light that can do this.",
+  "field": "q"
+ },
+ {
+  "id": "c11-2-E10",
+  "old": "To draw a path we must know the exact position and the exact velocity of the electron at the same moment.",
+  "new": "A path can be drawn only if we know, at every moment, exactly where the electron is and how fast it moves.",
+  "field": "explain"
+ }
+]

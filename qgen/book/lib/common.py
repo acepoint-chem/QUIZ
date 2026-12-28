@@ -8,7 +8,7 @@ def c(s):
     for a,b in HY: s=s.replace(a,b)
     s=re.sub(r'S_?N([12])(?!\d)',lambda m:'S_N'+'①②'[int(m[1])-1],s)
     s=re.sub(r'\^(\d+[+-](?!\d)|[+-]\d+|\d+|[+-])',lambda m:m[1].translate(SUP),s)
-    s=re.sub(r'((?:(?<![A-Za-z])|(?<=[A-Za-z]))(?:'+EL+r')|[)\]])(\d+)',lambda m:m[1]+m[2].translate(SUB),s)
+    s=re.sub(r'((?:(?<![A-Za-z])|(?<=[A-Za-z]))(?:'+EL+r')|[)\]])(\d+)(?![spdf](?:[\^\s\d,)⁰¹²³⁴-⁹]|$)|\d)',lambda m:m[1]+m[2].translate(SUB),s)
     return s.replace('①','1').replace('②','2').replace('\u2060','')
 IC=lambda x:[f'img/cbse/{i}.webp' for i in ([x] if isinstance(x,str) else x)]
 AR4=['Both A and R are correct, and R explains A.','Both A and R are correct, but R does not explain A.','A is correct but R is incorrect.','A is incorrect but R is correct.']

@@ -6,3 +6,4 @@ Do not flag taste. Do not edit the question files.
 **Output:** /home/claude/work/<ch>_flags.json = list of {"id","field","problem","old","new","kind":"wrong|missing|unclear|notation|copied"}; "old" is an exact unique substring as shown in the full dump, "new" the ready replacement (use the same Unicode sub/superscripts), or "" with a clear instruction in "problem". Final report: questions solved, how many keys agreed, the list of real errors, anything doubtful for the teacher. Short.
 
 Field names: q, options, answer, explain, mistakes, traps, keywords, group. If a changed answer breaks a key point (keywords), add a flag for the keyword too.
+Launch rules: do not spawn other agents. Your report under 200 words.
