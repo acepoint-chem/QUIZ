@@ -1,0 +1,20 @@
+[
+ {
+  "id": "c12-2-N01",
+  "old": "Each of these metals can push another one out of its salt solution: Al, Cu, Fe, Mg, Zn. Arrange them so that every metal displaces the ones after it.",
+  "new": "Some metals can push others out of their salt solutions. Arrange Al, Cu, Fe, Mg and Zn so that every metal displaces the ones after it.",
+  "field": "q"
+ },
+ {
+  "id": "c12-2-E33",
+  "old": "Cu | Cu²⁺ || Ag⁺ | Ag / Cu Cu₂+ Ag+ Ag",
+  "new": "Cu | Cu²⁺ || Ag⁺ | Ag",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-2-E46",
+  "old": "E°_cell – (0.059/2) log ([Zn²⁺]/[Cu²⁺]) / 0.059/2 log",
+  "new": "E°_cell – (0.059 ÷ 2) log ([Zn²⁺] ÷ [Cu²⁺])",
+  "field": "keywords"
+ }
+]
