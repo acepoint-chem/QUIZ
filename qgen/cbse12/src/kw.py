@@ -1,6 +1,6 @@
 import re
 M=str.maketrans('₀₁₂₃₄₅₆₇₈₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻','01234567890123456789+-')
-norm=lambda t: re.sub(r'\s+',' ',re.sub(r'[^a-z0-9+\-\s]',' ',str(t).lower().translate(M))).strip()
+norm=lambda t: re.sub(r'\s+',' ',re.sub(r'(^|\s)-(?=\s|$)',' ',re.sub(r'[^a-z0-9+\-\s]',' ',re.sub(r'-(?=[a-z(=])',' ',re.sub('[–−]','-',str(t).lower().translate(M)))))).strip()
 def lev(a,b):
     p=list(range(len(b)+1))
     for i,x in enumerate(a,1):

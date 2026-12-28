@@ -45,7 +45,7 @@ W(GC,'medium',2,"2024:56/4",[],
 W(GC,'medium',2,"2025:56/2",[],
  "Tarnished silver is coated with Ag2S. Can the tarnish be removed by keeping the silver in an aluminium pan with NaCl solution?\nAg2S(s) + 2e^- → 2Ag(s) + S^2-, E° = –0.71 V\nAl^3+ + 3e^- → Al(s), E° = –1.66 V",
  "Yes.\nAluminium has the more negative electrode potential, so it is oxidised and reduces Ag2S to silver.\nE°(cell) = –0.71 – (–1.66) = +0.95 V\nE°(cell) is positive, so the reaction is spontaneous.",
- ["yes","0.95/0.95V","positive / spontaneous/spontaneous"],"NaCl does not react. It only lets ions carry the current.")
+ ["yes","0.95/0.95V/+0.95/+0.95 V/+0.95V","positive / spontaneous/spontaneous"],"NaCl does not react. It only lets ions carry the current.")
 W(GC,'easy',2,"2025:56/2,VI C;2024:VI C;2022:VI",
  ["What is an electrochemical cell? A device that converts chemical energy into electrical energy, or electrical energy into chemical energy, through a redox reaction. (2022)","Define a redox reaction: a reaction in which oxidation and reduction take place together. (2024)"],
  "Define: (a) galvanic cell (b) cell potential.",
@@ -304,7 +304,7 @@ W(BA,'easy',1,"2026:56/5;2024:VI;2023:56/C C",
 W(BA,'medium',2,"2023:VI C",[],
  "Write the anode, cathode and overall reactions of the H2–O2 fuel cell.",
  "Anode: 2H2(g) + 4OH^-(aq) → 4H2O(l) + 4e^-\nCathode: O2(g) + 2H2O(l) + 4e^- → 4OH^-(aq)\nOverall: 2H2(g) + O2(g) → 2H2O(l)",
- ["2H2 + 4OH- → 4H2O + 4e-/2H2 4OH","O2 + 2H2O + 4e- → 4OH-/O2 2H2O 4e","2H2 + O2 → 2H2O/2H2 O2"],"The electrolyte is concentrated aqueous NaOH or KOH, so OH⁻ appears in the reactions.")
+ ["2H2 + 4OH- → 4H2O + 4e-/2H2 4OH","O2 + 2H2O + 4e- → 4OH-/O2 + 2H2O/O2 2H2O 4e","2H2 + O2 → 2H2O/2H2 O2"],"The electrolyte is concentrated aqueous NaOH or KOH, so OH⁻ appears in the reactions.")
 W(BA,'medium',3,"2026:56/4,56/7 C;2025:56/1,56/7;2024:56/2,56/S C;2023:VI",
  ["What type of battery is the lead storage battery? Secondary (rechargeable). (2024)","Name the cell used in inverters and write its electrode reactions when it is in use. Lead storage battery. (2025)"],
  "Write the anode, cathode and overall reactions of a lead storage battery when it is in use.",
