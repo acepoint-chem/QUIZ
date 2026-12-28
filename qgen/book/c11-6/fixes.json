@@ -46,5 +46,11 @@
   "old": "Which names can be used for this temperature?",
   "new": "Which standard names does this fixed point of the substance have?",
   "field": "q"
+ },
+ {
+  "id": "c11-6-S08",
+  "old": "\"85.87 / 85.9 / 86\"",
+  "new": "\"85.87 / 85.9 / 86\", \"2.59 / 2.6 / 2.586\"",
+  "field": "keywords"
  }
 ]

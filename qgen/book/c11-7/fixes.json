@@ -1,0 +1,20 @@
+[
+ {
+  "id": "c11-7-N27",
+  "old": "H₂O to H₂ = –0.83 V",
+  "new": "H⁺ to H₂ = 0.00 V, H₂O to H₂ = –0.83 V",
+  "field": "q"
+ },
+ {
+  "id": "c11-7-N27",
+  "old": "(iii) Cathode, H₂ is formed:",
+  "new": "(iii) Cathode, H⁺ is reduced before water because 0.00 V is higher than –0.83 V. H₂ is formed:",
+  "field": "answer"
+ },
+ {
+  "id": "c11-7-E21",
+  "old": "3N₂H₄ + 4ClO₃⁻ → 6NO + 4Cl⁻\n",
+  "new": "3N₂H₄ + 4ClO₃⁻ gives 6NO + 4Cl⁻ (O and H not balanced yet)\n",
+  "field": "answer"
+ }
+]

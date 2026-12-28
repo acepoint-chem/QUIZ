@@ -9,7 +9,7 @@ def load(ch,kind):
         by={q['id']:q for q in L}
         for x in json.load(open(fp,encoding='utf8')):
             q=by.get(x['id'])
-            if q: a,b=(json.dumps(x[z],ensure_ascii=False)[1:-1] for z in('old','new')); q[x['field']]=json.loads(json.dumps(q[x['field']],ensure_ascii=False).replace(a,b,1))
+            if q: a,b=(jt(x[z]) for z in('old','new')); q[x['field']]=json.loads(json.dumps(q[x['field']],ensure_ascii=False).replace(a,b,1))
     return L
 def check(ch,kinds=('ncert','exemplar'),pics=True):
     meta=json.load(open(f'{BOOK}/{ch}/meta.json',encoding='utf8')); D={}; err=[]; warn=[]

@@ -64,3 +64,4 @@ From /home/claude/quiz/qgen/book: `python3 lib/check.py <ch> ncert` (or exemplar
 - Never round a value in one line and use more digits in the next (write 3.044, not 3.04, if 3.044 is used).
 - Do not follow the book's sentence, even for simple "Calculate …" questions: change the wording and the order.
 - Dot pictures: count the dots of every atom and ion (own electrons + gained) before you finish; the checker counts them.
+- Render pages into your own folder /tmp/<ch>-<yourset>/, never a shared /tmp/p.

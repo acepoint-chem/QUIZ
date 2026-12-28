@@ -62,3 +62,6 @@ def miss(text,k):
     n=' '+norm(text)+' '; W=n.split()
     ok=lambda w: any(x==w or ((t:=2 if len(w)>=9 else 1 if len(w)>=5 else 0) and abs(len(x)-len(w))<=t and lev(x,w)<=t) for x in W)
     return not any((an:=norm(a)) and (' '+an+' ' in n or all(ok(w) for w in an.split())) for a in k.split('/') if a.strip())
+
+# text of a fix as it stands inside the JSON of the field ('"a", "b"' = whole list items)
+def jt(t): return t if t.startswith('"') and t.endswith('"') and len(t)>2 else json.dumps(t,ensure_ascii=False)[1:-1]

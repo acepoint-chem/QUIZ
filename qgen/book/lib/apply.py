@@ -9,7 +9,7 @@ for x in new:
         if all(m): x['old'],x['new']=m[0][1],m[1][1]
     v=q and q.get(fl[0])
     if v is None: print('NO FIELD',x['id'],x['field']); continue
-    n=json.dumps(v,ensure_ascii=False).count(json.dumps(x['old'],ensure_ascii=False)[1:-1])
+    n=json.dumps(v,ensure_ascii=False).count(jt(x['old']))
     if n!=1: print('NOT UNIQUE',n,x['id'],x['field'],x['old'][:60]); continue
     ok.append({k:x[k] for k in('id','old','new')}|{'field':fl[0]})
 json.dump(old+ok,open(p,'w',encoding='utf8'),ensure_ascii=False,indent=1); print(len(ok),'of',len(new),'applied')
