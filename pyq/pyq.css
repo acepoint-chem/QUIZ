@@ -15,3 +15,4 @@ h2{color:#00427a;font-size:22px;line-height:1.25;margin:36px 0 12px}h2 small{fon
 footer{padding:24px 0;color:#566b80;font-size:14px}:focus-visible{outline:3px solid #f2b632;outline-offset:2px}
 @media(max-width:520px){.more ul{columns:1}.mtab{font-size:14px}.mtab th,.mtab td{padding:7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.askd{display:inline-block;background:#fff6e0;border:1px solid #f0d48a;color:#6b4a00;border-radius:10px;padding:2px 9px;font-weight:600}.ways{background:#fff6e0;border:1px solid #f0d48a;border-radius:10px;padding:10px 14px;margin-top:12px;font-size:15px}.ways ul{margin:6px 0 8px;padding-left:18px}.ways li{margin:5px 0}.ways .fl-meta{margin:0}.fl-sol .pre{white-space:pre-line}

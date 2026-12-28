@@ -2,7 +2,7 @@
 (function(){
   let done=0,right=0;const bar=document.querySelector(".bar"),sc=document.getElementById("sc");
   const score=ok=>{done++;if(ok)right++;bar.hidden=false;sc.textContent=`${right} right out of ${done}`};
-  document.querySelectorAll(".pq").forEach(el=>{
+  document.querySelectorAll(".pq:not(.wr)").forEach(el=>{
     const ops=[...el.querySelectorAll(".fl-op")],sol=el.querySelector(".fl-sol"),v=el.querySelector(".v"),inp=el.querySelector("input"),btn=el.querySelector(".fl-num .fl-btn, .chk");let over=false;
     const end=(ok,good,mine)=>{over=true;ops.forEach((b,i)=>{b.disabled=true;b.classList.remove("sel");if(good.includes(i))b.classList.add("ok");else if(mine.includes(i))b.classList.add("no")});if(btn)btn.disabled=true;if(inp)inp.disabled=true;v.textContent=ok?"✅ Correct":"Not quite";sol.open=true;score(ok)};
     if(el.dataset.a!==undefined){const a=+el.dataset.a;ops.forEach((b,i)=>b.onclick=()=>end(i===a,[a],[i]))}
