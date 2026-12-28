@@ -1,0 +1,32 @@
+[
+ {
+  "id": "c11-5-E03",
+  "old": "A sample of gas is to be described so that its state is completely fixed. Which set of quantities does this fully?",
+  "new": "The state of a gas is described by one relationship between several quantities. Which set lists all the quantities in this relationship?",
+  "field": "q"
+ },
+ {
+  "id": "c11-5-E03",
+  "old": "pV = nRT for an ideal gas, so the full relationship needs all four.",
+  "new": "pV = nRT for an ideal gas, so the full relationship contains all four. (If any three are known, the fourth can be calculated.)",
+  "field": "explain"
+ },
+ {
+  "id": "c11-5-E03",
+  "old": "The volume is left out. Tip: a full description lists p, V, T and n.",
+  "new": "These three are enough to calculate the volume, but the volume is also part of the relationship and is not listed. Tip: the question asks for all the quantities in pV = nRT.",
+  "field": "mistakes"
+ },
+ {
+  "id": "c11-5-E03",
+  "old": "The pressure is left out. Tip: a full description lists p, V, T and n.",
+  "new": "These three are enough to calculate the pressure, but the pressure is also part of the relationship and is not listed. Tip: the question asks for all the quantities in pV = nRT.",
+  "field": "mistakes"
+ },
+ {
+  "id": "c11-5-E38",
+  "old": "An ideal gas with a volume of 1 L expands isothermally into a vacuum until its total volume is 5 L. Find the work done and the change in internal energy.",
+  "new": "An ideal gas fills 1 L. It expands into a vacuum at constant temperature and now fills 5 L in all. What are w and ΔU for this change?",
+  "field": "q"
+ }
+]
