@@ -455,7 +455,7 @@ const CATALOGUE = [
     {id:"cbse12", name:"CBSE Class 12 Chemistry", desc:"NCERT, NCERT Exemplar and CBSE board PYQs", status:"live", ncert:true}
   ]},
   {group:"Karnataka", courses:[
-    {id:"kpuc2", name:"Karnataka 2nd PUC Chemistry", desc:"Karnataka board PYQs 2025–2026, chapter by chapter", status:"live", srcs:["kbpyq"]},
+    {id:"kpuc2", name:"Karnataka 2nd PUC Chemistry", desc:"Karnataka board PYQs 2019–2026, topic-wise, repeats counted", status:"live", srcs:["kbpyq"]},
     {id:"kcet",  name:"KCET Chemistry", desc:"KCET PYQs 2025–2026, chapter by chapter", status:"live", srcs:["cetpyq"]}
   ]},
   {group:"US", courses:[
@@ -5169,7 +5169,7 @@ const qImgs = q => (q.img || []).map(src => `<img class="qimg" src="${esc(src)}"
 // Clubbed past-paper questions: asked:[[year, paper], ...] = every paper that tested this idea, ways:[...] = the other forms it was asked in
 const askedYears = q => { const m = new Map(); q.asked.forEach(([y]) => m.set(y, (m.get(y)||0) + 1)); return [...m].map(([y,n]) => y + (n > 1 ? " ×" + n : "")).join(", "); };
 const askedHTML = q => !(q.asked||[]).length ? "" : `<div class="askd"><b>🔁 Asked ${q.asked.length === 1 ? "once" : q.asked.length + " times"} in ${q.src === "kbpyq" ? "2nd PUC" : "CBSE"}</b> <span>${esc(askedYears(q))}</span></div>`;
-const waysHTML = q => !(q.asked||[]).length ? "" : `<div class="ways">${(q.ways||[]).length ? `<b>Also asked in these ways</b><ul>${q.ways.map(w => `<li>${fx(w)}</li>`).join("")}</ul>` : ""}<div class="muted small">Papers: ${esc([...new Set(q.asked.map(a => a[0]))].map(y => y + ": " + q.asked.filter(a => a[0] === y).map(a => a[1]).join(", ")).join(" · "))}</div></div>`;
+const waysHTML = q => !(q.asked||[]).length ? "" : `<div class="ways">${(q.ways||[]).length ? `<b>${q.src === "kbpyq" ? "How it was asked each year" : "Also asked in these ways"}</b><ul>${q.ways.map(w => `<li>${fx(w)}</li>`).join("")}</ul>` : ""}<div class="muted small">Papers: ${esc([...new Set(q.asked.map(a => a[0]))].map(y => y + ": " + q.asked.filter(a => a[0] === y).map(a => a[1]).join(", ")).join(" · "))}</div></div>`;
 const aImgs = q => aPics(q) + waysHTML(q);
 const aPics = q => (q.aimg||[]).length ? `<div class="qzoom" data-zoom="${esc(q.aimg.join("|"))}">${q.aimg.map(src => `<img class="qimg" src="${esc(src)}" alt="Drawing for the solution" draggable="false" loading="lazy" oncontextmenu="return false">`).join("")}</div>` : "";
 const qHTML = q => (q.q ? (matchHTML(q.q) || `<div style="white-space:pre-line">${fx(q.q)}</div>`) : "") + ((q.img||[]).length ? `<div class="qzoom" data-zoom="${esc(q.img.join("|"))}">${qImgs(q)}</div>` : "") + askedHTML(q);
@@ -5998,9 +5998,16 @@ Views.chapter.after = () => {
     show(`${head("Whole chapter", SRCNAME[k], `${list.length - left.length} of ${list.length} done`)}
       ${part ? `<button class="sopt rec" data-sq="left"><span class="e">▶</span><div><b>Continue</b><small>${left.length} not done yet, in order</small></div></button>` : ""}
       <button class="sopt ${part ? "" : "rec"}" data-sq="all"><span class="e">📚</span><div><b>All ${list.length} questions</b><small>In order</small></div></button>
+      ${k === "kbpyq" ? `${list.some(q => q.asked.length > 1) ? `<button class="sopt" data-sq="rep"><span class="e">🔁</span><div><b>Repeated questions only</b><small>${list.filter(q => q.asked.length > 1).length} questions, most repeated first</small></div></button>` : ""}
+      <p class="small" style="margin:12px 0 6px"><b>Topic-wise</b></p>
+      ${ch.topics.map((t, i) => { const l = list.filter(q => q.topic === t); return l.length ? `<button class="sopt" data-kt="${i}"><span class="e">🎯</span><div><b>${esc(t)}</b><small>${l.filter(q => seen.has(q.id)).length} of ${l.length} done</small></div></button>` : ""; }).join("")}
+      <p class="muted small">Papers used: ${[...new Set((CHAPTERS[cid] || []).flatMap(c => (c[k] || []).flatMap(q => q.asked.map(a => a[0]))))].sort().join(", ")}. A question that came in more than one year is shown once, with the years it came in.</p>
+      <p class="small" style="margin:12px 0 6px"><b>By type</b></p>` : ""}
       ${mc && wr ? `<button class="sopt" data-sq="mcq"><span class="e">🔘</span><div><b>${list.some(isSel) ? "Auto-checked only" : "MCQs only"}</b><small>${mc} questions</small></div></button>
       <button class="sopt" data-sq="written"><span class="e">✍️</span><div><b>Written answers only</b><small>${wr} questions · no timer, mark yourself</small></div></button>` : ""}`);
+    sh.querySelectorAll("[data-kt]").forEach(b => b.onclick = () => { const t = ch.topics[b.dataset.kt]; close(); startQuiz({cid, chid, topic:t, mode:k, list: list.filter(q => q.topic === t), title: ch.name + " · " + SRCNAME[k]}); });
     sh.querySelectorAll("[data-sq]").forEach(b => b.onclick = () => { const m = b.dataset.sq; close();
+      if (m === "rep") return startQuiz({cid, chid, mode:k, list: list.filter(q => q.asked.length > 1).sort((x, y) => y.asked.length - x.asked.length), title: ch.name + " · Repeated questions"});
       startQuiz({cid, chid, mode:k, list: m === "left" ? left : m === "all" ? list : list.filter(q => (m === "written") === isW(q)), title: ch.name + " · " + SRCNAME[k] + (m === "mcq" ? " MCQs" : m === "written" ? " written answers" : "")}); });
   };
   const srcList = () => { const SR = chSrcs(ch, cid); if (SR.length === 1) return renderSrc(SR[0][0]);

@@ -5,208 +5,548 @@ window.KARNATAKA={
 "id": "kp-sol",
 "name": "Solutions",
 "topics": [
-"Henry's Law",
-"Concentration Terms",
-"Abnormal Molar Mass and van't Hoff Factor",
+"Types of Solutions and Concentration",
+"Solubility and Henry's Law",
 "Raoult's Law and Azeotropes",
-"Colligative Properties"
+"Colligative Properties and Molar Mass",
+"Osmosis and Reverse Osmosis",
+"van't Hoff Factor"
 ],
 "qs": [],
 "kbpyq": [
 {
-"id": "KP26-02",
-"year": 2026,
-"qno": 2,
-"topic": "Henry's Law",
+"id": "kp-sol-K01",
+"topic": "Types of Solutions and Concentration",
 "level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"32.1",
-"11.7",
-"74.2",
-"56.2"
+"year": 2025,
+"qno": "22",
+"type": "written",
+"marks": 2,
+"q": "(a) Define molarity.\n(b) Which of these depend on temperature: molarity, molality, mole fraction? Give the reason.",
+"answer": "(a) Molarity (M) is the number of moles of solute dissolved in one litre of solution.\n(b) Only molarity depends on temperature. It is based on the volume of the solution, and volume increases when temperature rises, so molarity decreases. Molality and mole fraction are based on mass and moles, which do not change with temperature.",
+"keywords": [
+"moles of solute per litre of solution/one litre",
+"molarity",
+"volume changes with temperature/volume"
 ],
-"answer": 1,
-"q": "Scuba divers use tanks in which air is diluted with helium. What percentage of helium is used?",
-"explain": "The tanks hold about 11.7% helium, 56.2% nitrogen and 32.1% oxygen. Helium dissolves less in blood than nitrogen, so it prevents 'bends'.\nKey idea: Helium is the smallest part of the three-gas mixture.",
-"traps": [
-"56.2% is nitrogen and 32.1% is oxygen."
+"asked": [
+[
+2025,
+"Q22"
+],
+[
+2022,
+"Q17"
+]
+],
+"ways": [
+"2025: Which of molarity, molality and mole fraction depend on temperature, and why?",
+"2022: Define molarity and say how it changes with temperature."
 ]
 },
 {
-"id": "KP26-12",
-"year": 2026,
-"qno": 12,
-"topic": "Concentration Terms",
+"id": "kp-sol-K02",
+"topic": "Types of Solutions and Concentration",
 "level": "easy",
+"year": 2024,
+"qno": "16",
 "marks": 1,
-"time": 70,
+"q": "What do we call the number of moles of solute present in one kilogram of the solvent?",
 "options": [
-"n_A > n_B",
-"n_A < n_B",
-"n_A = n_B",
-"n_A and n_B are both zero"
+"Molarity",
+"Mole fraction",
+"Mass percentage",
+"Molality"
 ],
-"answer": 2,
-"q": "In a solution of two components A and B, the mole fraction of A is 0.5. How are the moles of A and B related?",
-"explain": "x_A + x_B = 1, so x_B = 0.5 = x_A. Equal mole fractions mean equal numbers of moles.\nKey idea: The two mole fractions add up to 1."
+"answer": 3,
+"explain": "Molality (m) = moles of solute / mass of solvent in kg.\nKey idea: per kilogram of solvent, not per litre of solution.",
+"asked": [
+[
+2024,
+"Q16"
+]
+]
 },
 {
-"id": "KP26-20",
-"year": 2026,
-"qno": 20,
-"topic": "Abnormal Molar Mass and van't Hoff Factor",
+"id": "kp-sol-K03",
+"topic": "Types of Solutions and Concentration",
 "level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"one",
-"zero",
-"two",
-"infinity"
-],
-"answer": 0,
-"q": "Fill in the blank: for a solute that is a non-electrolyte, the van't Hoff factor is ____.",
-"explain": "A non-electrolyte (urea, glucose) neither dissociates nor associates, so the number of particles stays the same and i = 1.\nKey idea: i compares the particles after and before dissolving."
-},
-{
-"id": "KP26-33",
-"year": 2026,
-"qno": 33,
-"topic": "Raoult's Law and Azeotropes",
-"level": "easy",
-"marks": 3,
-"type": "written",
-"answer": "Ideal solutions obey Raoult's law over the whole range of concentration.\nCharacteristics (any two):\n(1) ΔmixH = 0: no heat is absorbed or released on mixing.\n(2) ΔmixV = 0: the volume does not change on mixing.\n(3) A–B attractions are nearly equal to A–A and B–B attractions.",
-"keywords": [
-"obey Raoult's law / Raoult",
-"enthalpy of mixing zero / H = 0 / no heat",
-"volume of mixing zero / V = 0 / volume does not change / attractions nearly equal"
-],
-"q": "What are ideal solutions? Write two of their characteristics.",
-"explain": "Examples: n-hexane + n-heptane, benzene + toluene."
-},
-{
-"id": "KP26-41",
-"year": 2026,
-"qno": 41,
-"topic": "Raoult's Law and Azeotropes",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "p = 0.80 p°, so (p° – p)/p° = 0.20 = mole fraction of solute\nMoles of octane = 114/114 = 1 mol\nn/(n + 1) = 0.20, so n = 0.25 mol\nMass = 0.25 × 40 = 10 g",
-"keywords": [
-"0.20 / 0.2 / 20%",
-"1 mol",
-"0.25",
-"10 g / 10 / 8 g / 8.0"
-],
-"q": "What mass of a non-volatile solute (molar mass 40 g mol⁻¹) must be dissolved in 114 g of octane, C₈H₁₈, to bring its vapour pressure down to 80% of its value?",
-"explain": "The board's key also accepts 8.0 g, from the dilute-solution formula n₂/n₁ = 0.20. The solution is not dilute, so 10 g is the exact answer."
-},
-{
-"id": "KP26-44",
-"year": 2026,
-"qno": 44,
-"topic": "Colligative Properties",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "M₂ = (Kf × w₂ × 1000)/(ΔTf × w₁)\n= (5.12 × 1.00 × 1000)/(0.40 × 50)\n= 256 g mol⁻¹",
-"keywords": [
-"Kf × w2 × 1000 / 5.12 × 1.00 × 1000 / 5.12",
-"0.40 × 50 / 0.40 / 0.4",
-"256"
-],
-"q": "When 1.00 g of a non-electrolyte is dissolved in 50 g of benzene, the freezing point falls by 0.40 K. Find the molar mass of the solute. (Kf of benzene = 5.12 K kg mol⁻¹)",
-"explain": "Mass of solvent in grams goes with the factor 1000."
-},
-{
-"id": "KP25-02",
 "year": 2025,
-"qno": 2,
-"topic": "Concentration Terms",
-"level": "easy",
+"qno": "2",
 "marks": 1,
-"time": 70,
+"q": "Camphor vapour in nitrogen gas is an example of a",
 "options": [
-"liquid solution",
-"solid solution",
 "gaseous solution",
+"solid solution",
+"liquid solution",
 "aqueous solution"
 ],
-"answer": 2,
-"q": "A solution of camphor in nitrogen gas is a",
-"explain": "The solvent decides the type. Here nitrogen, a gas, is the solvent and solid camphor is the solute, so it is a gaseous solution.\nKey idea: The type of a solution is named after its solvent."
+"answer": 0,
+"explain": "The solvent decides the type of solution. Here the solvent is nitrogen, a gas, and the solute is a solid.\nKey idea: look at the state of the solvent.",
+"asked": [
+[
+2025,
+"Q2"
+]
+]
 },
 {
-"id": "KP25-22",
-"year": 2025,
-"qno": 22,
-"topic": "Concentration Terms",
+"id": "kp-sol-K04",
+"topic": "Types of Solutions and Concentration",
 "level": "easy",
-"marks": 2,
-"type": "written",
-"answer": "Molarity.\nIt depends on the volume of the solution, and volume changes with temperature. Molality and mole fraction depend only on masses and moles, which do not change with temperature.",
-"keywords": [
-"molarity",
-"volume"
+"year": 2026,
+"qno": "12",
+"marks": 1,
+"q": "A binary solution contains A and B. The mole fraction of A is 0.5. How are the numbers of moles n_A and n_B related?",
+"options": [
+"n_B = 0",
+"n_A = n_B",
+"n_A > n_B",
+"n_A < n_B"
 ],
-"q": "Molarity, molality and mole fraction all express concentration. Which one changes with temperature? Give the reason.",
-"explain": "One mark for the answer and one for the reason."
+"answer": 1,
+"explain": "x_A + x_B = 1, so x_B = 0.5 as well. Equal mole fractions mean equal moles.\nKey idea: the mole fractions of a binary solution add up to 1.",
+"asked": [
+[
+2026,
+"Q12"
+]
+]
 },
 {
-"id": "KP25-33",
-"year": 2025,
-"qno": 33,
+"id": "kp-sol-K05",
+"topic": "Types of Solutions and Concentration",
+"level": "medium",
+"year": 2024,
+"qno": "44",
+"type": "written",
+"marks": 3,
+"q": "A solution of benzene in carbon tetrachloride contains 30% benzene by mass. Calculate the mole fraction of benzene.\n(Molar mass: C₆H₆ = 78 g mol⁻¹, CCl₄ = 154 g mol⁻¹)",
+"answer": "Take 100 g of solution: benzene = 30 g, CCl₄ = 70 g.\nn(C₆H₆) = 30/78 = 0.385 mol\nn(CCl₄) = 70/154 = 0.455 mol\nx(C₆H₆) = 0.385/(0.385 + 0.455) = 0.385/0.840 = 0.458",
+"keywords": [
+"0.385",
+"0.455/0.454",
+"0.458/0.459"
+],
+"explain": "Mole fraction has no unit.",
+"asked": [
+[
+2024,
+"Q44"
+]
+]
+},
+{
+"id": "kp-sol-K06",
+"topic": "Solubility and Henry's Law",
+"level": "easy",
+"year": 2024,
+"qno": "33b",
+"type": "written",
+"marks": 2,
+"q": "(a) State Henry's law.\n(b) Different gases have different K_H values at the same temperature. What does this tell us?",
+"answer": "(a) At constant temperature, the partial pressure of a gas in the vapour phase is directly proportional to its mole fraction in the solution: p = K_H x.\n(b) K_H depends on the nature of the gas. At the same pressure, a gas with a higher K_H is less soluble.",
+"keywords": [
+"partial pressure",
+"mole fraction",
+"nature of the gas/nature",
+"higher K_H less soluble/less soluble/lower solubility"
+],
+"asked": [
+[
+2024,
+"Q33b"
+],
+[
+2022,
+"Q3"
+]
+],
+"ways": [
+"2024: State Henry's law.",
+"2022: What do the different K_H values of gases at one temperature suggest?"
+]
+},
+{
+"id": "kp-sol-K07",
+"topic": "Solubility and Henry's Law",
+"level": "easy",
+"year": 2024,
+"qno": "1",
+"marks": 1,
+"q": "A solid dissolves in a liquid and the process is endothermic. What happens to its solubility?",
+"options": [
+"It increases when temperature increases",
+"It decreases when temperature increases",
+"It stays the same at all temperatures",
+"It increases when temperature decreases"
+],
+"answer": 0,
+"explain": "By Le Chatelier's principle, an endothermic process is favoured by a rise in temperature.\nKey idea: treat heat as a reactant.",
+"asked": [
+[
+2024,
+"Q1"
+]
+]
+},
+{
+"id": "kp-sol-K08",
+"topic": "Solubility and Henry's Law",
+"level": "easy",
+"year": 2026,
+"qno": "2",
+"marks": 1,
+"q": "The tanks used by scuba divers are filled with air diluted with helium. What is the percentage of helium?",
+"options": [
+"74.2%",
+"11.7%",
+"32.1%",
+"56.2%"
+],
+"answer": 1,
+"explain": "The mixture is 11.7% helium, 56.2% nitrogen and 32.1% oxygen. Helium is less soluble in blood, so it avoids bends.\nKey idea: the other two numbers in the options are nitrogen and oxygen.",
+"asked": [
+[
+2026,
+"Q2"
+]
+]
+},
+{
+"id": "kp-sol-K09",
 "topic": "Raoult's Law and Azeotropes",
 "level": "easy",
-"marks": 3,
+"year": 2026,
+"qno": "33",
 "type": "written",
-"answer": "Azeotropes are binary mixtures that have the same composition in the liquid and in the vapour, and boil at a constant temperature.\nA large negative deviation gives a maximum boiling azeotrope.\nExample: 68% nitric acid and 32% water by mass (b.p. 393.5 K)",
+"marks": 3,
+"q": "What are ideal solutions? Give two characteristics. What happens to the volume when two volatile liquids mix to form an ideal solution?",
+"answer": "Ideal solutions obey Raoult's law over the entire range of concentration.\nCharacteristics:\n(1) Enthalpy of mixing is zero: ΔmixH = 0\n(2) Volume of mixing is zero: ΔmixV = 0\nSo there is no change in volume on mixing. (Also, A–B attractions are nearly equal to A–A and B–B attractions.)",
+"keywords": [
+"obey Raoult's law/Raoult's law",
+"ΔmixH = 0/enthalpy of mixing is zero",
+"ΔmixV = 0/volume of mixing is zero/no change in volume"
+],
+"asked": [
+[
+2026,
+"Q33"
+],
+[
+2019,
+"Q2"
+]
+],
+"ways": [
+"2026: Define ideal solutions and give two characteristics.",
+"2019: How does the volume change when two volatile liquids form an ideal solution?"
+]
+},
+{
+"id": "kp-sol-K10",
+"topic": "Raoult's Law and Azeotropes",
+"level": "medium",
+"year": 2024,
+"qno": "21",
+"type": "written",
+"marks": 2,
+"q": "Equal volumes of ethanol and acetone are mixed. Which type of deviation from Raoult's law is seen? Why?",
+"answer": "Positive deviation.\nIn pure ethanol the molecules are hydrogen bonded. Acetone molecules get in between them and break some of these hydrogen bonds. The ethanol–acetone attractions are weaker, so molecules escape more easily and the vapour pressure is higher than expected.",
+"keywords": [
+"positive deviation/positive",
+"hydrogen bonds",
+"weaker/break/breaks"
+],
+"asked": [
+[
+2024,
+"Q21"
+],
+[
+2022,
+"Q37b"
+]
+],
+"ways": [
+"2024: Type of deviation when equal volumes of ethanol and acetone are mixed, with reason.",
+"2022: The same question, word for word, as part (b) of a 5-mark question."
+]
+},
+{
+"id": "kp-sol-K11",
+"topic": "Raoult's Law and Azeotropes",
+"level": "medium",
+"year": 2025,
+"qno": "33",
+"type": "written",
+"marks": 3,
+"q": "(a) What are azeotropes?\n(b) Which type of azeotrope is formed by solutions with large positive deviation, and which by solutions with large negative deviation from Raoult's law? Give one example of each.",
+"answer": "(a) Azeotropes are binary mixtures that have the same composition in the liquid and vapour phases and boil at a constant temperature.\n(b) Large positive deviation: minimum boiling azeotrope, e.g. about 95% ethanol and 5% water by volume.\nLarge negative deviation: maximum boiling azeotrope, e.g. 68% nitric acid and 32% water by mass.",
 "keywords": [
 "same composition",
-"constant temperature / constant boiling",
-"maximum boiling",
-"nitric acid / HNO₃ / HCl"
+"constant temperature/constant boiling",
+"minimum boiling/minimum",
+"ethanol and water/ethanol",
+"maximum boiling/maximum",
+"nitric acid and water/nitric acid/HNO₃"
 ],
-"q": "What are azeotropes? Which type is formed by a solution that shows a large negative deviation from Raoult's law? Give one example.",
-"explain": "A large positive deviation gives a minimum boiling azeotrope, such as 95% ethanol by volume in water."
+"asked": [
+[
+2025,
+"Q33"
+],
+[
+2020,
+"Q28b"
+]
+],
+"ways": [
+"2025: Define azeotropes; which type comes from negative deviation? One example.",
+"2020: Define azeotropes and give an example of a minimum boiling azeotrope."
+]
 },
 {
-"id": "KP25-42",
-"year": 2025,
-"qno": 42,
-"topic": "Colligative Properties",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "π = (w/M)(RT/V)\nn = 1.0/185000 mol; V = 0.450 L; T = 310 K\nπ = (1.0 × 8.314 × 10³ × 310)/(185000 × 0.450)\n= 30.96 Pa",
-"keywords": [
-"nRT/V / CRT / RT/V / RT",
-"310",
-"30.96 / 31 / 30.9 / 31.0"
-],
-"q": "1.0 g of a polymer (molar mass 185000 g mol⁻¹) is dissolved in 450 mL of water at 37 °C. Calculate the osmotic pressure in pascal. (R = 8.314 × 10³ Pa L K⁻¹ mol⁻¹)",
-"explain": "Change 37 °C to 310 K and 450 mL to 0.450 L first."
-},
-{
-"id": "KP25-44",
-"year": 2025,
-"qno": 44,
+"id": "kp-sol-K12",
 "topic": "Raoult's Law and Azeotropes",
 "level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "p = p°B + (p°A – p°B)x_A\n600 = 700 + (450 – 700)x_A = 700 – 250x_A\nx_A = 100/250 = 0.40\nx_B = 1 – 0.40 = 0.60",
-"keywords": [
-"600 = 700 / 700 - 250 / 250",
-"0.40 / 0.4",
-"0.60 / 0.6"
+"year": 2020,
+"qno": "2",
+"marks": 1,
+"q": "10 mL of liquid A is mixed with 10 mL of liquid B. The final volume is 19.9 mL. Which deviation from Raoult's law is expected?",
+"options": [
+"It cannot be decided from the volume",
+"Negative deviation",
+"Positive deviation",
+"No deviation"
 ],
-"q": "At 350 K the vapour pressures of pure liquids A and B are 450 mm Hg and 700 mm Hg. The total vapour pressure of a mixture is 600 mm Hg. Find the composition of the liquid mixture.",
-"explain": "In the vapour, y_A = (0.40 × 450)/600 = 0.30 and y_B = 0.70: the vapour is richer in B, the more volatile liquid."
+"answer": 1,
+"explain": "The volume has decreased (ΔmixV < 0). A–B attractions are stronger than A–A and B–B attractions, so the molecules come closer.\nKey idea: volume shrinks → stronger attractions → negative deviation.",
+"asked": [
+[
+2020,
+"Q2"
+]
+]
+},
+{
+"id": "kp-sol-K13",
+"topic": "Raoult's Law and Azeotropes",
+"level": "medium",
+"year": 2025,
+"qno": "44",
+"type": "written",
+"marks": 3,
+"q": "At 350 K the vapour pressures of pure liquids A and B are 450 mm Hg and 700 mm Hg. Find the composition of the liquid mixture if the total vapour pressure is 600 mm Hg.",
+"answer": "p(total) = p°(A) + [p°(B) – p°(A)] x_B\n600 = 450 + (700 – 450) x_B\nx_B = 150/250 = 0.60\nx_A = 1 – 0.60 = 0.40",
+"keywords": [
+"x_B = 0.60/0.60/0.6",
+"x_A = 0.40/0.40/0.4"
+],
+"explain": "If the vapour composition is also asked: y_A = p_A/p(total) = (0.40 × 450)/600 = 0.30 and y_B = 0.70.",
+"asked": [
+[
+2025,
+"Q44"
+]
+]
+},
+{
+"id": "kp-sol-K14",
+"topic": "Colligative Properties and Molar Mass",
+"level": "medium",
+"year": 2026,
+"qno": "44",
+"type": "written",
+"marks": 3,
+"q": "1.00 g of a non-electrolyte solute dissolved in 50 g of benzene lowered the freezing point of benzene by 0.40 K. K_f of benzene is 5.12 K kg mol⁻¹. Find the molar mass of the solute.",
+"answer": "M₂ = (K_f × w₂ × 1000)/(ΔT_f × w₁)\n= (5.12 × 1.00 × 1000)/(0.40 × 50)\n= 5120/20\n= 256 g mol⁻¹",
+"keywords": [
+"formula for M₂ with K_f/1000",
+"256"
+],
+"explain": "Try the 2019 version: 31 g of solute in 500 g of water freezes at 271.14 K (K_f = 1.86 K kg mol⁻¹, water freezes at 273 K). Answer: ΔT_f = 1.86 K, so M₂ = (1.86 × 31 × 1000)/(1.86 × 500) = 62 g mol⁻¹.",
+"asked": [
+[
+2026,
+"Q44"
+],
+[
+2024,
+"Q45"
+],
+[
+2019,
+"Q28a"
+]
+],
+"ways": [
+"2026: Molar mass from freezing point: 1.00 g in 50 g of benzene.",
+"2024: The same numbers again: 1.00 g in 50 g of benzene, 0.40 K.",
+"2019: Same type with water: 31 g in 500 g of water, freezing at 271.14 K."
+]
+},
+{
+"id": "kp-sol-K15",
+"topic": "Colligative Properties and Molar Mass",
+"level": "hard",
+"year": 2026,
+"qno": "41",
+"type": "written",
+"marks": 3,
+"q": "Find the mass of a non-volatile solute (molar mass 40 g mol⁻¹) that must be dissolved in 114 g of octane, C₈H₁₈, to reduce its vapour pressure to 80%.",
+"answer": "Relative lowering = (p° – p)/p° = (100 – 80)/100 = 0.20\nMoles of octane = 114/114 = 1 mol\nRelative lowering = mole fraction of solute = n₂/(n₁ + n₂)\n0.20 = n₂/(1 + n₂)\n0.20 + 0.20 n₂ = n₂, so n₂ = 0.25 mol\nMass = 0.25 × 40 = 10 g",
+"keywords": [
+"relative lowering/0.20/0.2",
+"0.25",
+"10 g/10"
+],
+"explain": "The short formula for dilute solutions, (p° – p)/p° = (w₂ × M₁)/(M₂ × w₁), gives 8 g. The published 2026 answer key lists both 8 g and 10 g. The exact value is 10 g, because this solution is not dilute.\nTry the 2020 version: benzene (M = 78) has p° = 200 mm Hg; 2 g of solute in 78 g of benzene gives 195 mm Hg. Find M₂. Answer: 5/200 = (2 × 78)/(M₂ × 78), so M₂ = 80 g mol⁻¹.",
+"asked": [
+[
+2026,
+"Q41"
+],
+[
+2020,
+"Q28a"
+]
+],
+"ways": [
+"2026: Mass of solute needed to bring the vapour pressure of octane down to 80%.",
+"2020: Molar mass of a solute that lowers the vapour pressure of benzene from 200 to 195 mm Hg."
+]
+},
+{
+"id": "kp-sol-K16",
+"topic": "Colligative Properties and Molar Mass",
+"level": "medium",
+"year": 2022,
+"qno": "37a",
+"type": "written",
+"marks": 3,
+"q": "When 3.46 g of a non-volatile solute is dissolved in 100 g of water, the boiling point rises by 0.12 K. Calculate the molar mass of the solute. (K_b of water = 0.51 K kg mol⁻¹)",
+"answer": "M₂ = (K_b × w₂ × 1000)/(ΔT_b × w₁)\n= (0.51 × 3.46 × 1000)/(0.12 × 100)\n= 1764.6/12\n= 147 g mol⁻¹",
+"keywords": [
+"formula for M₂ with K_b/1000",
+"147/147.05"
+],
+"asked": [
+[
+2022,
+"Q37a"
+]
+]
+},
+{
+"id": "kp-sol-K17",
+"topic": "Colligative Properties and Molar Mass",
+"level": "medium",
+"year": 2025,
+"qno": "42",
+"type": "written",
+"marks": 3,
+"q": "1.0 g of a polymer of molar mass 185000 is dissolved in water to give 450 mL of solution at 37 °C. Calculate the osmotic pressure in pascal.\n(R = 8.314 × 10³ Pa L K⁻¹ mol⁻¹)",
+"answer": "π = (n/V)RT = (w₂ × R × T)/(M₂ × V)\nT = 37 + 273 = 310 K, V = 0.450 L\nπ = (1.0 × 8.314 × 10³ × 310)/(185000 × 0.450)\n= 30.96 Pa",
+"keywords": [
+"310 K/310",
+"0.450 L/0.450/0.45",
+"30.96/30.95/31"
+],
+"explain": "Change °C to K and mL to L before you put in the numbers.",
+"asked": [
+[
+2025,
+"Q42"
+]
+]
+},
+{
+"id": "kp-sol-K18",
+"topic": "Osmosis and Reverse Osmosis",
+"level": "easy",
+"year": 2024,
+"qno": "33a",
+"type": "written",
+"marks": 2,
+"q": "What is reverse osmosis? Mention one application.",
+"answer": "When a pressure greater than the osmotic pressure is applied on the solution side, pure solvent flows from the solution to the solvent through a semipermeable membrane. This is reverse osmosis.\nApplication: desalination of sea water (getting drinking water from sea water).",
+"keywords": [
+"pressure greater than osmotic pressure/osmotic pressure",
+"semipermeable membrane",
+"solvent flows out of the solution/solvent flows",
+"desalination of sea water/desalination/purification of water/drinking water"
+],
+"asked": [
+[
+2024,
+"Q33a"
+],
+[
+2022,
+"Q2"
+],
+[
+2019,
+"Q28b"
+]
+],
+"ways": [
+"2024: What is reverse osmosis? One application.",
+"2022: One practical use of reverse osmosis.",
+"2019: What is reverse osmosis? One use."
+]
+},
+{
+"id": "kp-sol-K19",
+"topic": "Osmosis and Reverse Osmosis",
+"level": "easy",
+"year": 2019,
+"qno": "1",
+"type": "written",
+"marks": 1,
+"q": "How does the size of blood cells change when they are placed in an aqueous solution containing more than 0.9% (mass/volume) sodium chloride?",
+"answer": "They shrink. The solution is hypertonic, so water flows out of the cells by osmosis.",
+"keywords": [
+"shrink/shrinks/decreases",
+"water flows out/hypertonic"
+],
+"explain": "In a solution with less than 0.9% NaCl (hypotonic) the cells swell.",
+"asked": [
+[
+2019,
+"Q1"
+]
+]
+},
+{
+"id": "kp-sol-K20",
+"topic": "van't Hoff Factor",
+"level": "easy",
+"year": 2026,
+"qno": "20",
+"type": "written",
+"marks": 1,
+"q": "Write the value of the van't Hoff factor (i) for:\n(a) K₂SO₄ (complete dissociation)\n(b) a non-electrolyte",
+"answer": "(a) K₂SO₄ → 2K⁺ + SO₄²⁻, three ions, so i = 3\n(b) i = 1, because a non-electrolyte neither dissociates nor associates.",
+"keywords": [
+"3/i = 3",
+"1/i = 1/one"
+],
+"asked": [
+[
+2026,
+"Q20"
+],
+[
+2020,
+"Q1"
+]
+],
+"ways": [
+"2026: Fill in the blank: i for a non-electrolyte.",
+"2020: Value of i for K₂SO₄."
+]
 }
 ]
 },
@@ -214,21 +554,461 @@ window.KARNATAKA={
 "id": "kp-el",
 "name": "Electrochemistry",
 "topics": [
-"Batteries and Fuel Cells",
-"Electrode Potential and Nernst Equation",
+"Electrodes and SHE",
+"Nernst Equation and Gibbs Energy",
+"Conductance and Kohlrausch's Law",
 "Electrolysis and Faraday's Laws",
-"Conductance and Kohlrausch's Law"
+"Batteries, Fuel Cells and Corrosion"
 ],
 "qs": [],
 "kbpyq": [
 {
-"id": "KP26-10",
+"id": "kp-el-K01",
+"topic": "Electrodes and SHE",
+"level": "medium",
 "year": 2026,
-"qno": 10,
-"topic": "Batteries and Fuel Cells",
+"qno": "32",
+"type": "written",
+"marks": 3,
+"q": "Draw a neat labelled diagram of the standard hydrogen electrode (SHE). Write its cell representation and half-cell reaction.",
+"answer": "Diagram: see below.\nRepresentation: Pt(s) | H₂(g, 1 bar) | H⁺(aq, 1 M)\nHalf-cell reaction: H⁺(aq) + e⁻ → ½H₂(g)\nIts potential is taken as zero at all temperatures.",
+"keywords": [
+"platinum/Pt",
+"H₂ at 1 bar/1 bar",
+"H⁺ at 1 M/1 M",
+"H⁺ + e⁻ → ½H₂/H⁺(aq) + e⁻"
+],
+"explain": "Label these for full marks: platinum wire, platinum foil coated with platinum black, H₂ gas at 1 bar, 1 M H⁺ solution.",
+"aimg": [
+"img/kar12/she.webp"
+],
+"asked": [
+[
+2026,
+"Q32"
+],
+[
+2025,
+"Q32"
+],
+[
+2024,
+"Q34"
+]
+],
+"ways": [
+"2026: Labelled diagram, cell representation and half-cell reaction.",
+"2025: Labelled diagram, cell representation and half-cell reaction.",
+"2024: Labelled diagram and half-cell reaction only."
+]
+},
+{
+"id": "kp-el-K02",
+"topic": "Electrodes and SHE",
 "level": "easy",
+"year": 2022,
+"qno": "4",
+"type": "written",
 "marks": 1,
-"time": 70,
+"q": "Give an example of an inert electrode.",
+"answer": "Platinum (gold and graphite are also inert electrodes).",
+"keywords": [
+"platinum/Pt/gold/graphite"
+],
+"explain": "An inert electrode does not take part in the reaction. It only gives a surface for the reaction and conducts electrons.",
+"asked": [
+[
+2022,
+"Q4"
+]
+]
+},
+{
+"id": "kp-el-K03",
+"topic": "Nernst Equation and Gibbs Energy",
+"level": "medium",
+"year": 2025,
+"qno": "43",
+"type": "written",
+"marks": 3,
+"q": "The standard emf of the Daniell cell is 1.1 V. Calculate the standard Gibbs energy for the reaction:\nZn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)\n(F = 96487 C mol⁻¹)",
+"answer": "ΔrG° = –nFE°(cell), with n = 2\n= –2 × 96487 × 1.1\n= –212271 J mol⁻¹\n= –212.27 kJ mol⁻¹",
+"keywords": [
+"ΔrG° = –nFE°/nFE",
+"n = 2/2",
+"212.27/212.3/212"
+],
+"explain": "Try the 2022 version: Mg + Cu²⁺ → Mg²⁺ + Cu; E°(Mg²⁺/Mg) = –2.37 V, E°(Cu²⁺/Cu) = +0.34 V, F = 96500 C. Answer: E° = 2.71 V, n = 2, ΔG° = –523.03 kJ mol⁻¹.\nTry the 2019 version: 3Mg + 2Al³⁺ → 3Mg²⁺ + 2Al; E°(Mg²⁺/Mg) = –2.36 V, E°(Al³⁺/Al) = –1.66 V, F = 96487 C. Answer: E° = 0.70 V, n = 6, ΔrG° = –405.2 kJ mol⁻¹.",
+"asked": [
+[
+2025,
+"Q43"
+],
+[
+2022,
+"Q38a"
+],
+[
+2019,
+"Q29b"
+]
+],
+"ways": [
+"2025: ΔrG° for the Daniell cell, E° = 1.1 V.",
+"2022: ΔG° for the Mg–Cu cell from two electrode potentials.",
+"2019: ΔrG° for the Mg–Al cell from two electrode potentials."
+]
+},
+{
+"id": "kp-el-K04",
+"topic": "Nernst Equation and Gibbs Energy",
+"level": "medium",
+"year": 2024,
+"qno": "46",
+"type": "written",
+"marks": 3,
+"q": "Calculate the emf of the cell in which this reaction takes place:\nNi(s) + 2Ag⁺(0.002 M) → Ni²⁺(0.160 M) + 2Ag(s)\nGiven: E°(cell) = 1.05 V at 298 K",
+"answer": "n = 2\nE(cell) = E°(cell) – (0.0591/n) log ([Ni²⁺]/[Ag⁺]²)\n= 1.05 – (0.0591/2) log (0.160/(0.002)²)\n= 1.05 – 0.02955 × log (4 × 10⁴)\n= 1.05 – 0.02955 × 4.602\n= 1.05 – 0.136\n= 0.914 V",
+"keywords": [
+"n = 2",
+"Nernst equation with log/log",
+"0.914/0.91"
+],
+"explain": "Common slip: forgetting to square [Ag⁺].",
+"asked": [
+[
+2024,
+"Q46"
+],
+[
+2020,
+"Q29a"
+]
+],
+"ways": [
+"2024: emf of the Ni–Ag cell with 0.002 M Ag⁺ and 0.160 M Ni²⁺.",
+"2020: The same cell with the same numbers."
+]
+},
+{
+"id": "kp-el-K05",
+"topic": "Nernst Equation and Gibbs Energy",
+"level": "medium",
+"year": 2026,
+"qno": "43",
+"type": "written",
+"marks": 3,
+"q": "Calculate log K_c at 298 K for the cell reaction:\n2Fe³⁺(aq) + 2I⁻(aq) ⇌ 2Fe²⁺(aq) + I₂(s)\nGiven: E°(cell) = 0.230 V",
+"answer": "n = 2\nE°(cell) = (0.0591/n) log K_c\nlog K_c = (n × E°)/0.0591 = (2 × 0.230)/0.0591 = 7.78",
+"keywords": [
+"n = 2",
+"log K_c = nE° ÷ 0.0591/0.0591/0.059",
+"7.78/7.79/7.8"
+],
+"asked": [
+[
+2026,
+"Q43"
+]
+]
+},
+{
+"id": "kp-el-K06",
+"topic": "Conductance and Kohlrausch's Law",
+"level": "easy",
+"year": 2024,
+"qno": "2",
+"marks": 1,
+"q": "When the concentration of an electrolyte solution approaches zero, its molar conductivity is called",
+"options": [
+"conductivity",
+"resistivity",
+"limiting molar conductivity",
+"specific conductance"
+],
+"answer": 2,
+"explain": "Limiting molar conductivity, Λ°m, is the molar conductivity at infinite dilution.\nKey idea: concentration → 0 means infinite dilution.",
+"asked": [
+[
+2024,
+"Q2"
+],
+[
+2020,
+"Q29b(ii)"
+]
+],
+"ways": [
+"2024: Name the molar conductivity when concentration approaches zero.",
+"2020: Define limiting molar conductivity."
+]
+},
+{
+"id": "kp-el-K07",
+"topic": "Conductance and Kohlrausch's Law",
+"level": "easy",
+"year": 2022,
+"qno": "18",
+"type": "written",
+"marks": 3,
+"q": "(a) State Kohlrausch's law of independent migration of ions.\n(b) Mention two applications of this law.",
+"answer": "(a) The limiting molar conductivity of an electrolyte is the sum of the individual contributions of its cation and anion: Λ°m = ν+ λ°+ + ν– λ°–.\n(b) Applications:\n(1) To calculate Λ°m of weak electrolytes such as acetic acid.\n(2) To calculate the degree of dissociation and the dissociation constant of a weak electrolyte.",
+"keywords": [
+"sum of contributions of cation and anion/sum of the individual contributions",
+"limiting molar conductivity",
+"Λ°m of weak electrolytes/weak electrolytes",
+"degree of dissociation/dissociation constant"
+],
+"asked": [
+[
+2022,
+"Q18"
+],
+[
+2020,
+"Q29b(i)"
+]
+],
+"ways": [
+"2022: Two applications of Kohlrausch's law.",
+"2020: State Kohlrausch's law."
+]
+},
+{
+"id": "kp-el-K08",
+"topic": "Conductance and Kohlrausch's Law",
+"level": "medium",
+"year": 2026,
+"qno": "45",
+"type": "written",
+"marks": 3,
+"q": "Calculate the limiting molar conductivity of Cl⁻ ion from this data:\nλ°(Ca²⁺) = 119.0 S cm² mol⁻¹\nΛ°m(CaCl₂) = 271.6 S cm² mol⁻¹",
+"answer": "Λ°m(CaCl₂) = λ°(Ca²⁺) + 2λ°(Cl⁻)\n271.6 = 119.0 + 2λ°(Cl⁻)\nλ°(Cl⁻) = (271.6 – 119.0)/2 = 76.3 S cm² mol⁻¹",
+"keywords": [
+"λ°(Ca²⁺) + 2λ°(Cl⁻)/271.6",
+"76.3"
+],
+"explain": "One CaCl₂ gives two Cl⁻ ions, so divide by 2.",
+"asked": [
+[
+2026,
+"Q45"
+]
+]
+},
+{
+"id": "kp-el-K09",
+"topic": "Conductance and Kohlrausch's Law",
+"level": "easy",
+"year": 2022,
+"qno": "19",
+"type": "written",
+"marks": 2,
+"q": "What is molar conductivity (molar conductance)? How is it related to concentration c (mol m⁻³) and conductivity κ (S m⁻¹)?",
+"answer": "Molar conductivity is the conducting power of all the ions produced by one mole of an electrolyte in a solution.\nΛm = κ/c\nWith κ in S m⁻¹ and c in mol m⁻³, Λm is in S m² mol⁻¹.",
+"keywords": [
+"one mole of electrolyte/one mole",
+"Λm = κ ÷ c"
+],
+"asked": [
+[
+2022,
+"Q19"
+]
+]
+},
+{
+"id": "kp-el-K10",
+"topic": "Conductance and Kohlrausch's Law",
+"level": "easy",
+"year": 2019,
+"qno": "3",
+"type": "written",
+"marks": 1,
+"q": "Draw the graph of molar conductivity (Λm) against √c for acetic acid, a weak electrolyte.",
+"answer": "The curve is almost flat at high concentration and rises steeply near zero concentration (see the graph).\nSo Λ°m of a weak electrolyte cannot be found by extending the graph to c = 0.",
+"keywords": [
+"rises steeply/steep/steeply"
+],
+"aimg": [
+"img/kar12/lambda.webp"
+],
+"asked": [
+[
+2019,
+"Q3"
+]
+]
+},
+{
+"id": "kp-el-K11",
+"topic": "Conductance and Kohlrausch's Law",
+"level": "hard",
+"year": 2025,
+"qno": "46",
+"type": "written",
+"marks": 3,
+"q": "The conductivity of 0.001028 mol L⁻¹ acetic acid is 4.95 × 10⁻⁵ S cm⁻¹. Calculate its dissociation constant if Λ°m for acetic acid is 390.5 S cm² mol⁻¹.",
+"answer": "Λm = (κ × 1000)/c = (4.95 × 10⁻⁵ × 1000)/0.001028 = 48.15 S cm² mol⁻¹\nα = Λm/Λ°m = 48.15/390.5 = 0.1233\nK_a = cα²/(1 – α) = (0.001028 × (0.1233)²)/(1 – 0.1233)\n= 1.78 × 10⁻⁵ mol L⁻¹",
+"keywords": [
+"48.15",
+"0.1233/0.123",
+"formula for K_a with 1 – α/1 –",
+"1.78 × 10⁻⁵/1.78"
+],
+"asked": [
+[
+2025,
+"Q46"
+]
+]
+},
+{
+"id": "kp-el-K12",
+"topic": "Conductance and Kohlrausch's Law",
+"level": "easy",
+"year": 2025,
+"qno": "8",
+"marks": 1,
+"q": "Which of these is NOT a semiconductor?",
+"options": [
+"Doped silicon",
+"Carbon black",
+"Silicon",
+"Gallium arsenide"
+],
+"answer": 1,
+"explain": "Carbon black is an electronic conductor. Silicon, doped silicon and gallium arsenide are semiconductors.\nKey idea: carbon black and graphite conduct well.",
+"asked": [
+[
+2025,
+"Q8"
+]
+]
+},
+{
+"id": "kp-el-K13",
+"topic": "Electrolysis and Faraday's Laws",
+"level": "medium",
+"year": 2024,
+"qno": "47",
+"type": "written",
+"marks": 3,
+"q": "A solution of CuSO₄ is electrolysed for 10 minutes with a current of 1.5 A. What mass of copper is deposited at the cathode?\n(Molar mass of Cu = 63 g mol⁻¹, 1 F = 96487 C)",
+"answer": "Q = I × t = 1.5 × 10 × 60 = 900 C\nCu²⁺ + 2e⁻ → Cu, so 2 × 96487 C deposits 63 g\nMass = (63 × 900)/(2 × 96487) = 0.294 g",
+"keywords": [
+"900 C/900",
+"2e⁻/2 × 96487",
+"0.294/0.2938/0.29"
+],
+"explain": "Try the 2020 version: Ni(NO₃)₂ solution, 5 A for 20 minutes, molar mass of Ni = 58.7 g mol⁻¹. Answer: Q = 6000 C, mass = (58.7 × 6000)/(2 × 96487) = 1.825 g.",
+"asked": [
+[
+2024,
+"Q47"
+],
+[
+2020,
+"Q12"
+]
+],
+"ways": [
+"2024: Mass of copper: 1.5 A for 10 minutes.",
+"2020: Mass of nickel from Ni(NO₃)₂: 5 A for 20 minutes."
+]
+},
+{
+"id": "kp-el-K14",
+"topic": "Electrolysis and Faraday's Laws",
+"level": "easy",
+"year": 2019,
+"qno": "12",
+"type": "written",
+"marks": 2,
+"q": "State Faraday's second law of electrolysis.",
+"answer": "When the same quantity of electricity is passed through different electrolytic solutions, the amounts of substances liberated are proportional to their chemical equivalent weights.\n(Equivalent weight = atomic mass of the metal / number of electrons needed to reduce its cation.)",
+"keywords": [
+"same quantity of electricity",
+"proportional to equivalent weights/equivalent weights/equivalent"
+],
+"asked": [
+[
+2019,
+"Q12"
+]
+]
+},
+{
+"id": "kp-el-K15",
+"topic": "Electrolysis and Faraday's Laws",
+"level": "easy",
+"year": 2026,
+"qno": "34",
+"type": "written",
+"marks": 3,
+"q": "Mention any three factors that decide the products of electrolysis.",
+"answer": "(1) Nature of the material being electrolysed (molten or aqueous)\n(2) Type of electrodes: inert or reactive\n(3) Standard electrode potentials of the oxidising and reducing species present\n(Overpotential and the concentration of the solution also matter.)",
+"keywords": [
+"nature of the electrolyte/nature of the material/molten or aqueous",
+"type of electrodes",
+"electrode potentials/overpotential"
+],
+"asked": [
+[
+2026,
+"Q34"
+]
+]
+},
+{
+"id": "kp-el-K16",
+"topic": "Batteries, Fuel Cells and Corrosion",
+"level": "medium",
+"year": 2025,
+"qno": "34",
+"type": "written",
+"marks": 3,
+"q": "(a) What is a secondary cell?\n(b) Write the reactions at the anode and cathode when a lead storage battery is discharging.",
+"answer": "(a) A secondary cell can be recharged by passing current through it in the opposite direction, so it can be used again.\n(b) Anode: Pb(s) + SO₄²⁻(aq) → PbSO₄(s) + 2e⁻\nCathode: PbO₂(s) + SO₄²⁻(aq) + 4H⁺(aq) + 2e⁻ → PbSO₄(s) + 2H₂O(l)",
+"keywords": [
+"recharged/used again",
+"anode: Pb → PbSO₄/Pb(s) + SO₄²⁻",
+"cathode: PbO₂ → PbSO₄/PbO₂(s)"
+],
+"explain": "Overall: Pb(s) + PbO₂(s) + 2H₂SO₄(aq) → 2PbSO₄(s) + 2H₂O(l). PbSO₄ forms at both electrodes. The electrolyte is 38% H₂SO₄.",
+"asked": [
+[
+2025,
+"Q34"
+],
+[
+2024,
+"Q3"
+],
+[
+2020,
+"Q3"
+],
+[
+2019,
+"Q29a"
+]
+],
+"ways": [
+"2025: Define a secondary cell; anode and cathode reactions while discharging.",
+"2024: MCQ: which half-cell reaction is right during discharge? (Pb → PbSO₄ at the anode)",
+"2020: What is a secondary cell?",
+"2019: Anode and cathode reactions of the lead storage battery."
+]
+},
+{
+"id": "kp-el-K17",
+"topic": "Batteries, Fuel Cells and Corrosion",
+"level": "easy",
+"year": 2026,
+"qno": "10",
+"marks": 1,
+"q": "Which cell provided electrical power in the Apollo space programme?",
 "options": [
 "Standard hydrogen electrode",
 "H₂–O₂ fuel cell",
@@ -236,159 +1016,57 @@ window.KARNATAKA={
 "Mercury cell"
 ],
 "answer": 1,
-"q": "Which cell supplied electric power in the Apollo space programme?",
-"explain": "The H₂–O₂ fuel cell gave electric power, and the water it produced was used by the astronauts for drinking.\nKey idea: The product of this cell is drinking water."
-},
-{
-"id": "KP26-32",
-"year": 2026,
-"qno": 32,
-"topic": "Electrode Potential and Nernst Equation",
-"level": "easy",
-"marks": 3,
-"type": "written",
-"answer": "Labels: platinum foil coated with platinum black, H₂ gas at 1 bar, solution with 1 M H⁺, 298 K (drawn below).\nRepresentation: Pt(s) | H₂(g, 1 bar) | H⁺(aq, 1 M)\nHalf-cell reaction: H⁺(aq) + e⁻ → ½H₂(g). As an anode the reaction is reversed. E° = 0 V.",
-"keywords": [
-"platinum / Pt",
-"H₂ gas / H₂(g) / hydrogen gas",
-"Pt(s) | H₂(g) | H+(aq) / Pt H₂ H+",
-"H+ + e- → ½H₂ / 2H+ + 2e- / e-"
-],
-"q": "Draw a labelled diagram of the standard hydrogen electrode. Write its cell representation and its half-cell reaction.",
-"explain": "One mark each for the diagram, the representation and the reaction.",
+"explain": "The hydrogen–oxygen fuel cell gave electricity, and the water vapour formed was condensed for drinking.\nKey idea: its only product is water.",
 "asked": [
 [
 2026,
-"Q32"
+"Q10"
+]
+]
+},
+{
+"id": "kp-el-K18",
+"topic": "Batteries, Fuel Cells and Corrosion",
+"level": "medium",
+"year": 2024,
+"qno": "35",
+"type": "written",
+"marks": 3,
+"q": "Write the anodic, cathodic and overall reactions for the corrosion of iron in the presence of water and air.",
+"answer": "Anode: 2Fe(s) → 2Fe²⁺ + 4e⁻\nCathode: O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)\nOverall: 2Fe(s) + O₂(g) + 4H⁺(aq) → 2Fe²⁺(aq) + 2H₂O(l)",
+"keywords": [
+"2Fe → 2Fe²⁺ + 4e⁻/2Fe(s)",
+"O₂ + 4H⁺ + 4e⁻ → 2H₂O/O₂(g) + 4H⁺(aq)",
+"2Fe + O₂ + 4H⁺/2Fe(s) + O₂(g)"
 ],
+"explain": "Fe²⁺ is then oxidised by air to rust, Fe₂O₃·xH₂O.",
+"asked": [
 [
-2025,
-"Q32"
+2024,
+"Q35"
 ]
-],
-"aimg": [
-"img/kar/she.webp"
 ]
 },
 {
-"id": "KP26-34",
-"year": 2026,
-"qno": 34,
-"topic": "Electrolysis and Faraday's Laws",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "Any three:\n(1) the material being electrolysed (molten or in solution)\n(2) the type of electrode: inert (Pt, gold) or reactive\n(3) the oxidising and reducing species present and their standard electrode potentials\n(4) the concentration of the electrolyte\n(5) overpotential",
-"keywords": [
-"type of electrode / nature of electrode / electrode",
-"electrode potentials / standard potentials / potential",
-"concentration / nature of the electrolyte / material / overpotential"
-],
-"q": "Write any three factors that decide the products of electrolysis.",
-"explain": "Example: molten NaCl gives sodium, but NaCl solution gives hydrogen at the cathode."
-},
-{
-"id": "KP26-43",
-"year": 2026,
-"qno": 43,
-"topic": "Electrode Potential and Nernst Equation",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "n = 2\nE°cell = (0.059/n) log Kc\nlog Kc = nE°cell/0.059 = (2 × 0.230)/0.059\n= 7.80",
-"keywords": [
-"n = 2 / 2",
-"0.059 / 0.0591",
-"7.80 / 7.8 / 7.79 / 7.78"
-],
-"q": "2Fe³⁺(aq) + 2I⁻(aq) ⇌ 2Fe²⁺(aq) + I₂(s)\nThe standard cell potential is 0.230 V at 298 K. Calculate log Kc.",
-"explain": "With 0.0591 the answer is 7.78. The board accepts 7.78 to 7.80."
-},
-{
-"id": "KP26-45",
-"year": 2026,
-"qno": 45,
-"topic": "Conductance and Kohlrausch's Law",
+"id": "kp-el-K19",
+"topic": "Batteries, Fuel Cells and Corrosion",
 "level": "easy",
-"marks": 3,
+"year": 2022,
+"qno": "38b",
 "type": "written",
-"answer": "Kohlrausch's law: Λ°m(CaCl₂) = λ°(Ca²⁺) + 2λ°(Cl⁻)\n271.6 = 119.0 + 2λ°(Cl⁻)\nλ°(Cl⁻) = 152.6/2 = 76.3 S cm² mol⁻¹",
+"marks": 2,
+"q": "Suggest any two methods to prevent the corrosion of a metal.",
+"answer": "(1) Barrier protection: cover the surface with paint, grease or a chemical such as bisphenol.\n(2) Sacrificial protection: coat or connect it with a more reactive metal such as zinc or magnesium, which corrodes first (galvanisation).",
 "keywords": [
-"2λ°(Cl-) / 2λ / Kohlrausch",
-"152.6 / 271.6 - 119.0 / 271.6",
-"76.3"
+"paint/grease/coating",
+"sacrificial/zinc/galvanisation/magnesium"
 ],
-"q": "λ° of Ca²⁺ is 119.0 S cm² mol⁻¹ and Λ°m of CaCl₂ is 271.6 S cm² mol⁻¹. Find λ° of Cl⁻.",
-"explain": "CaCl₂ gives two chloride ions, so divide by 2."
-},
-{
-"id": "KP25-08",
-"year": 2025,
-"qno": 8,
-"topic": "Conductance and Kohlrausch's Law",
-"level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"Silicon",
-"Carbon black",
-"Gallium arsenide",
-"Doped silicon"
-],
-"answer": 1,
-"q": "Which of these is NOT a semiconductor?",
-"explain": "Carbon black is an electronic conductor. Silicon, doped silicon and gallium arsenide are semiconductors.\nKey idea: Which one lets electrons flow well without doping?"
-},
-{
-"id": "KP25-34",
-"year": 2025,
-"qno": 34,
-"topic": "Batteries and Fuel Cells",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "A secondary cell can be recharged, by passing current through it in the opposite direction, and used again.\nAnode: Pb(s) + SO₄²⁻(aq) → PbSO₄(s) + 2e⁻\nCathode: PbO₂(s) + SO₄²⁻(aq) + 4H⁺(aq) + 2e⁻ → PbSO₄(s) + 2H₂O(l)",
-"keywords": [
-"recharged / rechargeable",
-"Pb + SO₄₂- → PbSO₄ + 2e- / PbSO₄(s) + 2e-",
-"PbO₂"
-],
-"q": "What is a secondary cell? Write the anode and cathode reactions of a lead storage battery while it supplies current.",
-"explain": "PbSO₄ forms at both electrodes during discharge, and H₂SO₄ is used up."
-},
-{
-"id": "KP25-43",
-"year": 2025,
-"qno": 43,
-"topic": "Electrode Potential and Nernst Equation",
-"level": "easy",
-"marks": 3,
-"type": "written",
-"answer": "ΔrG° = –nFE°cell, with n = 2\n= –2 × 96487 × 1.1\n= –212271 J mol⁻¹\n= –212.27 kJ mol⁻¹",
-"keywords": [
-"-nFE / nFE",
-"n = 2 / 2",
-"212.27 / 212.3 / 212 / 212271"
-],
-"q": "The standard potential of the Daniell cell is 1.1 V. Calculate the standard Gibbs energy of the reaction Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). (F = 96487 C mol⁻¹)",
-"explain": "Keep the negative sign: the reaction is spontaneous."
-},
-{
-"id": "KP25-46",
-"year": 2025,
-"qno": 46,
-"topic": "Conductance and Kohlrausch's Law",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "Λm = κ × 1000/c = (4.95 × 10⁻⁵ × 1000)/0.001028 = 48.15 S cm² mol⁻¹\nα = Λm/Λ°m = 48.15/390.5 = 0.1233\nK = cα²/(1 – α) = 0.001028 × (0.1233)²/(1 – 0.1233)\n= 1.78 × 10⁻⁵ mol L⁻¹",
-"keywords": [
-"48.15 / 48.2",
-"0.1233 / 0.123",
-"1.78 × 10⁻⁵ / 1.78 / 1.8"
-],
-"q": "The conductivity of 0.001028 mol L⁻¹ acetic acid is 4.95 × 10⁻⁵ S cm⁻¹. Its limiting molar conductivity is 390.5 S cm² mol⁻¹. Calculate its dissociation constant.",
-"explain": "One mark each for Λm, α and K. Do not drop (1 – α): α is about 12%."
+"asked": [
+[
+2022,
+"Q38b"
+]
+]
 }
 ]
 },
@@ -396,213 +1074,444 @@ window.KARNATAKA={
 "id": "kp-kin",
 "name": "Chemical Kinetics",
 "topics": [
-"Order and Molecularity",
-"Integrated Rate Equations and Half-life",
-"Temperature and Catalysts"
+"Rate, Order and Molecularity",
+"Integrated Rate Equations",
+"Half-life and First Order Numericals",
+"Temperature and Activation Energy",
+"Collision Theory and Catalysts"
 ],
 "qs": [],
 "kbpyq": [
 {
-"id": "KP26-08",
-"year": 2026,
-"qno": 8,
-"topic": "Order and Molecularity",
+"id": "kp-kin-K01",
+"topic": "Rate, Order and Molecularity",
 "level": "medium",
-"marks": 1,
-"time": 70,
-"options": [
-"I and IV",
-"III only",
-"II and IV",
-"II only"
-],
-"answer": 3,
-"q": "Which of these statements about order and molecularity is/are NOT correct?\n(I) More than three molecules colliding at the same time is very rare.\n(II) Order can only be 0, 1 or 2.\n(III) Order depends on the rate equation; molecularity does not.\n(IV) Order can have many different values.",
-"explain": "Order comes from experiment and can be zero, a whole number or a fraction, so (II) is wrong. The other three statements are correct.\nKey idea: Order can also be a fraction.",
-"traps": [
-"Molecularity, not order, is limited to 1, 2 or 3 in practice."
-]
-},
-{
-"id": "KP26-23",
-"year": 2026,
-"qno": 23,
-"topic": "Integrated Rate Equations and Half-life",
-"level": "easy",
+"year": 2022,
+"qno": "5",
+"type": "written",
 "marks": 2,
-"type": "written",
-"answer": "Half-life is the time in which the concentration of a reactant falls to half of its initial value.\nSymbol: t₁/₂. At t = t₁/₂, [R] = [R]₀/2.",
+"q": "Find the order of the reaction in each case:\n(a) Rate = k[A]⁻¹ [B]⁵⁄³\n(b) k = 2.3 × 10⁻⁶ L mol⁻¹ s⁻¹\n(c) The unit of k is the same as the unit of rate.",
+"answer": "(a) Order = –1 + 5/3 = 2/3\n(b) L mol⁻¹ s⁻¹ is the unit for a second order reaction, so order = 2\n(c) Zero order: rate = k[R]⁰ = k",
 "keywords": [
-"time",
-"half",
-"initial"
+"two-thirds/2 3",
+"second order/second",
+"zero order/zero"
 ],
-"q": "What is the half-life of a reaction? How is it written?",
-"explain": "For a first-order reaction, t₁/₂ = 0.693/k and does not depend on the initial concentration."
-},
-{
-"id": "KP26-31",
-"year": 2026,
-"qno": 31,
-"topic": "Integrated Rate Equations and Half-life",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "For R → P: rate = –d[R]/dt = k[R]\nd[R]/[R] = –k dt\nIntegrating: ln[R] = –kt + I\nAt t = 0, [R] = [R]₀, so I = ln[R]₀\nln[R] = –kt + ln[R]₀\nkt = ln([R]₀/[R])\nk = (2.303/t) log([R]₀/[R])",
-"keywords": [
-"-d[R]/dt = k[R] / rate = k[R]",
-"integrating / integrate / integration",
-"ln[R] = -kt + ln[R]₀ / ln[R]₀",
-"2.303"
+"explain": "Units of k. Zero order: mol L⁻¹ s⁻¹. First order: s⁻¹. Second order: L mol⁻¹ s⁻¹.",
+"asked": [
+[
+2022,
+"Q5"
 ],
-"q": "Derive the integrated rate equation for the rate constant of a first-order reaction.",
-"explain": "One mark for the rate law, one for the integration with its constant, one for the final equation."
-},
-{
-"id": "KP26-42",
-"year": 2026,
-"qno": 42,
-"topic": "Temperature and Catalysts",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "log k = log A – Ea/(2.303RT)\nComparing: Ea/(2.303R) = 1.25 × 10⁴ K\nEa = 1.25 × 10⁴ × 2.303 × 8.314\n= 2.393 × 10⁵ J mol⁻¹\n= 239.3 kJ mol⁻¹",
-"keywords": [
-"Ea/2.303RT / log A - Ea / 2.303 / log k = log A",
-"1.25 / 1.25 × 10⁴",
-"239.3 / 239 / 239.34 / 239.4"
+[
+2020,
+"Q4"
 ],
-"q": "For the first-order decomposition of H₂O₂, log k = 14.34 – (1.25 × 10⁴ K)/T. Calculate the activation energy. (R = 8.314 J K⁻¹ mol⁻¹)",
-"explain": "14.34 is log A, and it is not needed for Ea."
-},
-{
-"id": "KP26-46",
-"year": 2026,
-"qno": 46,
-"topic": "Integrated Rate Equations and Half-life",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "k = (2.303/t) log([R]₀/[R]) = (2.303/40) log(100/70)\n= 0.0576 × 0.1549 = 8.92 × 10⁻³ min⁻¹\nt₁/₂ = 0.693/k = 0.693/(8.92 × 10⁻³)\n= 77.7 min",
-"keywords": [
-"100/70 / log(100/70) / 70",
-"8.92 × 10⁻³ / 8.91 / 8.92 / 0.00892",
-"77.7 / 77.8 / 77.6 / 77.70"
+[
+2019,
+"Q4"
+]
 ],
-"q": "A first-order reaction is 30% complete in 40 minutes. Calculate its half-life.",
-"explain": "30% decomposed means 70% is left. Do not use 30 in place of 70."
-},
-{
-"id": "KP25-05",
-"year": 2025,
-"qno": 5,
-"topic": "Order and Molecularity",
-"level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"Decomposition of ammonia on hot platinum",
-"Reaction of hydrogen with chlorine in light",
-"Inversion of cane sugar",
-"Hydrogenation of ethene"
-],
-"answer": 2,
-"q": "Which of these is a pseudo first-order reaction?",
-"explain": "C₁₂H₂₂O₁₁ + H₂O (H⁺) → glucose + fructose. Water is in large excess, so its concentration hardly changes and the rate depends only on the sugar.\nKey idea: One reactant is in such large excess that it stays constant.",
-"traps": [
-"The first two are zero-order reactions; hydrogenation of ethene is first order."
+"ways": [
+"2022: Order from the rate expression k[A]⁻¹[B]⁵⁄³.",
+"2020: Order from k = 2.3 × 10⁻⁶ L mol⁻¹ s⁻¹.",
+"2019: Order when k and rate have the same unit."
 ]
 },
 {
-"id": "KP25-14",
-"year": 2025,
-"qno": 14,
-"topic": "Temperature and Catalysts",
+"id": "kp-kin-K02",
+"topic": "Rate, Order and Molecularity",
 "level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"It slows down the reverse reaction.",
-"It gives extra energy to the molecules.",
-"It gives another path with a lower activation energy.",
-"It increases the number of collisions."
+"year": 2026,
+"qno": "8",
+"type": "written",
+"marks": 2,
+"q": "Mention any two differences between the order and the molecularity of a reaction.",
+"answer": "(1) Order is found by experiment (it is the sum of the powers of concentration in the rate law). Molecularity is the number of species colliding at the same time in an elementary step.\n(2) Order can be zero or a fraction. Molecularity is never zero or a fraction; it is always a whole number (1, 2 or rarely 3).",
+"keywords": [
+"experimental/experiment/sum of the powers",
+"number of species colliding/number of species",
+"order can be zero or fraction/zero or a fraction",
+"whole number"
 ],
-"answer": 2,
-"q": "How does a catalyst make a reaction faster?",
-"explain": "On the new path the energy barrier is lower, so a larger fraction of the molecules can cross it at the same temperature.\nKey idea: Think of the energy barrier.",
-"traps": [
-"A catalyst speeds up the forward and the backward reactions equally."
+"explain": "Also: order applies to elementary and complex reactions; molecularity applies only to elementary reactions.",
+"asked": [
+[
+2026,
+"Q8"
+],
+[
+2024,
+"Q22"
+]
+],
+"ways": [
+"2026: MCQ: which statement is incorrect? (\"Order can only be 0, 1 or 2\" is the wrong one.)",
+"2024: Two differences between order and molecularity."
 ]
 },
 {
-"id": "KP25-16",
-"year": 2025,
-"qno": 16,
-"topic": "Temperature and Catalysts",
+"id": "kp-kin-K03",
+"topic": "Rate, Order and Molecularity",
 "level": "easy",
+"year": 2025,
+"qno": "5",
+"type": "written",
+"marks": 2,
+"q": "What is a pseudo first order reaction? Give an example.",
+"answer": "A reaction that is not truly of first order but behaves like first order under certain conditions, because one reactant is present in large excess and its concentration hardly changes.\nExample: inversion of cane sugar\nC₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ (glucose) + C₆H₁₂O₆ (fructose), in the presence of H⁺\nRate = k[C₁₂H₂₂O₁₁], as water is in large excess.",
+"keywords": [
+"behaves like first order/first order",
+"large excess/excess",
+"inversion of cane sugar/cane sugar/hydrolysis of ethyl acetate"
+],
+"asked": [
+[
+2025,
+"Q5"
+],
+[
+2019,
+"Q13"
+]
+],
+"ways": [
+"2025: MCQ: pick the example of a pseudo first order reaction. (Inversion of cane sugar)",
+"2019: Define pseudo first order reaction and give an example."
+]
+},
+{
+"id": "kp-kin-K04",
+"topic": "Rate, Order and Molecularity",
+"level": "easy",
+"year": 2022,
+"qno": "39b",
+"type": "written",
+"marks": 2,
+"q": "Mention any two factors that affect the rate of a chemical reaction.",
+"answer": "Any two:\n(1) Concentration (or pressure) of the reactants\n(2) Temperature\n(3) Presence of a catalyst\n(4) Nature and surface area of the reactants",
+"keywords": [
+"concentration/pressure",
+"temperature/catalyst/surface area"
+],
+"asked": [
+[
+2022,
+"Q39b"
+],
+[
+2020,
+"Q13"
+]
+],
+"ways": [
+"2022: Two factors that affect the rate.",
+"2020: Two factors that influence the rate."
+]
+},
+{
+"id": "kp-kin-K05",
+"topic": "Integrated Rate Equations",
+"level": "medium",
+"year": 2025,
+"qno": "31",
+"type": "written",
+"marks": 3,
+"q": "Derive the integrated rate equation for the rate constant of a zero order reaction.",
+"answer": "For R → P of zero order:\nRate = –d[R]/dt = k[R]⁰ = k\nd[R] = –k dt\nIntegrating both sides: [R] = –kt + I … (1)\nAt t = 0, [R] = [R]₀, so I = [R]₀\nPut I in (1): [R] = –kt + [R]₀\nk = ([R]₀ – [R])/t",
+"keywords": [
+"rate = k for zero order/dt",
+"integration constant I = [R]₀/integrating",
+"k = ([R]₀ – [R]) ÷ t/[R]₀ – [R]"
+],
+"explain": "A graph of [R] against t is a straight line with slope –k and intercept [R]₀.",
+"asked": [
+[
+2025,
+"Q31"
+],
+[
+2024,
+"Q36"
+],
+[
+2022,
+"Q39a"
+]
+],
+"ways": [
+"2025: Derive the integrated rate equation for zero order.",
+"2024: Derive the integrated rate equation for zero order.",
+"2022: Derive the integrated rate equation for zero order."
+]
+},
+{
+"id": "kp-kin-K06",
+"topic": "Integrated Rate Equations",
+"level": "medium",
+"year": 2026,
+"qno": "31",
+"type": "written",
+"marks": 3,
+"q": "Derive the integrated rate equation for the rate constant of a first order reaction.",
+"answer": "For R → P of first order:\nRate = –d[R]/dt = k[R]\nd[R]/[R] = –k dt\nIntegrating both sides: ln[R] = –kt + I … (1)\nAt t = 0, [R] = [R]₀, so I = ln[R]₀\nPut I in (1): ln[R] = –kt + ln[R]₀\nkt = ln([R]₀/[R])\nk = (2.303/t) log([R]₀/[R])",
+"keywords": [
+"rate = k[R]/k[R]",
+"integration gives ln[R]/ln[R]",
+"I = ln[R]₀/ln[R]₀",
+"final equation with 2.303 log/2.303"
+],
+"explain": "In these six papers the board asked this derivation or the zero order one every year. Learn both.",
+"asked": [
+[
+2026,
+"Q31"
+],
+[
+2020,
+"Q30a"
+],
+[
+2019,
+"Q30a"
+]
+],
+"ways": [
+"2026: Derive the integrated rate equation for first order.",
+"2020: Derive the integrated rate equation for first order.",
+"2019: Derive the integrated rate equation for first order."
+]
+},
+{
+"id": "kp-kin-K07",
+"topic": "Half-life and First Order Numericals",
+"level": "medium",
+"year": 2026,
+"qno": "46",
+"type": "written",
+"marks": 3,
+"q": "A first order reaction takes 40 minutes for 30% decomposition. Calculate its half-life.",
+"answer": "[R]₀ = 100, [R] = 100 – 30 = 70\nk = (2.303/40) log(100/70)\n= (2.303/40) × 0.1549\n= 8.92 × 10⁻³ min⁻¹\nt½ = 0.693/k = 0.693/(8.92 × 10⁻³) = 77.7 min",
+"keywords": [
+"70",
+"0.1549/0.155",
+"8.92 × 10⁻³/0.00892/0.0089",
+"77.7/77.8/77.77"
+],
+"explain": "All three use k = (2.303/t) log([R]₀/[R]).\nTry the 2025 version: N₂O₅ falls from 1.24 × 10⁻² to 0.20 × 10⁻² mol L⁻¹ in 60 min at 318 K. Find k. Answer: (2.303/60) log 6.2 = 0.0304 min⁻¹.\nTry the 2024 version: k = 1.15 × 10⁻³ s⁻¹; how long for 5 g to become 3 g? Answer: (2.303/(1.15 × 10⁻³)) log(5/3) = 444 s.",
+"asked": [
+[
+2026,
+"Q46"
+],
+[
+2025,
+"Q41"
+],
+[
+2024,
+"Q48"
+]
+],
+"ways": [
+"2026: Half-life from 30% decomposition in 40 min.",
+"2025: Rate constant for N₂O₅: 1.24 × 10⁻² M falls to 0.20 × 10⁻² M in 60 min.",
+"2024: Time for 5 g to reduce to 3 g, k = 1.15 × 10⁻³ s⁻¹."
+]
+},
+{
+"id": "kp-kin-K08",
+"topic": "Half-life and First Order Numericals",
+"level": "easy",
+"year": 2026,
+"qno": "23",
+"type": "written",
+"marks": 2,
+"q": "(a) What is the half-life of a reaction? Write its symbol.\n(b) Show that the half-life of a first order reaction does not depend on the initial concentration.",
+"answer": "(a) The time in which the concentration of a reactant is reduced to one half of its initial concentration. Symbol: t½.\n(b) k = (2.303/t) log([R]₀/[R])\nAt t = t½, [R] = [R]₀/2\nk = (2.303/t½) log 2 = (2.303 × 0.3010)/t½\nt½ = 0.693/k\nThere is no [R]₀ in this equation, so t½ does not depend on the initial concentration.",
+"keywords": [
+"one half of its initial concentration/half of its initial",
+"[R] = half of [R]₀/[R]₀",
+"t½ = 0.693 ÷ k/0.693"
+],
+"asked": [
+[
+2026,
+"Q23"
+],
+[
+2022,
+"Q40b"
+]
+],
+"ways": [
+"2026: Define half-life and give its symbol.",
+"2022: Show that t½ of a first order reaction is independent of the initial concentration."
+]
+},
+{
+"id": "kp-kin-K09",
+"topic": "Temperature and Activation Energy",
+"level": "medium",
+"year": 2025,
+"qno": "45",
+"type": "written",
+"marks": 3,
+"q": "The rate constant of a first order reaction increases from 2 × 10⁻² s⁻¹ to 4 × 10⁻² s⁻¹ when the temperature changes from 300 K to 310 K. Calculate the energy of activation.\n(R = 8.314 J K⁻¹ mol⁻¹, log 2 = 0.3010)",
+"answer": "log(k₂/k₁) = (Ea/(2.303R)) × ((T₂ – T₁)/(T₁T₂))\nlog 2 = (Ea/(2.303 × 8.314)) × (10/(300 × 310))\nEa = (2.303 × 8.314 × 0.3010 × 300 × 310)/10\n= 53598 J mol⁻¹\n= 53.6 kJ mol⁻¹",
+"keywords": [
+"Arrhenius equation at two temperatures/2.303",
+"0.3010/log 2",
+"53.6/53.59/53.60/53598"
+],
+"explain": "Try the 2024 version: the rate becomes four times from 293 K to 313 K. Answer: log 4 = 0.6021, Ea = 52.86 kJ mol⁻¹.\nTry the 2019 version: the rate becomes four times from 30 °C to 50 °C (303 K to 323 K). Answer: Ea = 56.4 kJ mol⁻¹.",
+"asked": [
+[
+2025,
+"Q45"
+],
+[
+2024,
+"Q49"
+],
+[
+2019,
+"Q30b"
+]
+],
+"ways": [
+"2025: k doubles from 300 K to 310 K.",
+"2024: Rate becomes four times from 293 K to 313 K.",
+"2019: Rate becomes four times from 30 °C to 50 °C."
+]
+},
+{
+"id": "kp-kin-K10",
+"topic": "Temperature and Activation Energy",
+"level": "medium",
+"year": 2026,
+"qno": "42",
+"type": "written",
+"marks": 3,
+"q": "For the first order decomposition of H₂O₂:\nlog k = 14.34 – (1.25 × 10⁴ K)/T\nCalculate Ea. (R = 8.314 J K⁻¹ mol⁻¹)",
+"answer": "Arrhenius equation: log k = log A – Ea/(2.303RT)\nCompare: Ea/(2.303R) = 1.25 × 10⁴ K\nEa = 2.303 × 8.314 × 1.25 × 10⁴\n= 239339 J mol⁻¹\n= 239.34 kJ mol⁻¹",
+"keywords": [
+"Arrhenius equation in log form/2.303",
+"239.34/239.3/239"
+],
+"asked": [
+[
+2026,
+"Q42"
+]
+]
+},
+{
+"id": "kp-kin-K11",
+"topic": "Temperature and Activation Energy",
+"level": "easy",
+"year": 2025,
+"qno": "16",
 "marks": 1,
-"time": 70,
+"q": "The Arrhenius factor (A) is also called the",
 "options": [
-"pre-exponential",
-"exponential",
-"unpaired",
-"van't Hoff"
+"pre-exponential factor",
+"exponential factor",
+"steric factor",
+"rate constant"
 ],
 "answer": 0,
-"q": "Fill in the blank: the Arrhenius factor A is also called the ____ factor.",
-"explain": "In k = A exp(–Ea/RT), A stands before the exponential term, so it is called the pre-exponential factor (or frequency factor).\nKey idea: Look at the place of A in the Arrhenius equation."
+"explain": "In k = A e⁻ᴱᵃ⁄ᴿᵀ, A stands before the exponential term, so it is called the pre-exponential factor (or frequency factor).\nKey idea: \"pre\" means before.",
+"asked": [
+[
+2025,
+"Q16"
+]
+]
 },
 {
-"id": "KP25-31",
-"year": 2025,
-"qno": 31,
-"topic": "Integrated Rate Equations and Half-life",
-"level": "medium",
-"marks": 3,
+"id": "kp-kin-K12",
+"topic": "Collision Theory and Catalysts",
+"level": "easy",
+"year": 2022,
+"qno": "40a",
 "type": "written",
-"answer": "For R → P: rate = –d[R]/dt = k[R]⁰ = k\nd[R] = –k dt\nIntegrating: [R] = –kt + I\nAt t = 0, [R] = [R]₀, so I = [R]₀\n[R] = –kt + [R]₀\nk = ([R]₀ – [R])/t",
+"marks": 3,
+"q": "What is an effective collision? Write two factors needed for a collision to be effective.",
+"answer": "A collision in which the molecules collide with enough kinetic energy and proper orientation, so that bonds break and products form, is an effective collision.\nFactors:\n(1) The energy must be equal to or more than the threshold energy.\n(2) The molecules must have proper orientation.",
 "keywords": [
-"-d[R]/dt = k / rate = k",
-"integrating / integrate / integration",
-"[R] = -kt + [R]₀ / kt + [R]₀",
-"k = ([R]₀ - [R])/t / k = ([R]₀ – [R])/t"
+"products form/products",
+"threshold energy",
+"proper orientation/orientation"
 ],
-"q": "Derive the integrated rate equation for a zero-order reaction.",
-"explain": "A graph of [R] against t is a straight line with slope –k."
+"asked": [
+[
+2022,
+"Q40a"
+],
+[
+2020,
+"Q30b"
+]
+],
+"ways": [
+"2022: Define effective collision and give two factors.",
+"2020: Two factors needed for effective collisions."
+]
 },
 {
-"id": "KP25-41",
+"id": "kp-kin-K13",
+"topic": "Collision Theory and Catalysts",
+"level": "easy",
 "year": 2025,
-"qno": 41,
-"topic": "Integrated Rate Equations and Half-life",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "k = (2.303/t) log([R]₀/[R])\n= (2.303/60) log[(1.24 × 10⁻²)/(0.20 × 10⁻²)]\n= (2.303/60) log 6.2 = 0.03838 × 0.7924\n= 0.0304 min⁻¹",
-"keywords": [
-"2.303/60 / 2.303",
-"6.2 / log 6.2",
-"0.0304 / 0.03 / 5.07 × 10⁻⁴ / 5.06"
+"qno": "14",
+"marks": 1,
+"q": "How does a catalyst increase the rate of a reaction?",
+"options": [
+"It gives another pathway with a lower activation energy",
+"It gives extra energy to the reacting molecules",
+"It slows down only the backward reaction",
+"It increases the number of collisions between molecules"
 ],
-"q": "The first-order decomposition of N₂O₅ starts with 1.24 × 10⁻² mol L⁻¹ at 318 K. After 60 minutes the concentration is 0.20 × 10⁻² mol L⁻¹. Calculate the rate constant.",
-"explain": "In seconds: k = 5.07 × 10⁻⁴ s⁻¹."
+"answer": 0,
+"explain": "A catalyst lowers the energy barrier between reactants and products. It speeds up the forward and backward reactions equally, so it does not change the equilibrium.\nKey idea: a lower barrier lets more molecules cross.",
+"asked": [
+[
+2025,
+"Q14"
+],
+[
+2024,
+"Q4"
+]
+],
+"ways": [
+"2025: Which statement explains how a catalyst increases the rate?",
+"2024: A catalyst works by decreasing which energy? (Activation energy)"
+]
 },
 {
-"id": "KP25-45",
-"year": 2025,
-"qno": 45,
-"topic": "Temperature and Catalysts",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "log(k₂/k₁) = (Ea/2.303R) × (T₂ – T₁)/(T₁T₂)\nlog 2 = 0.3010 = (Ea/19.147) × 10/(300 × 310)\nEa = (0.3010 × 19.147 × 300 × 310)/10\n= 53598 J mol⁻¹\n= 53.6 kJ mol⁻¹",
-"keywords": [
-"log(k2/k1) / log 2 / 0.3010",
-"300 × 310",
-"53.6 / 53.59 / 53.60 / 53598"
+"id": "kp-kin-K14",
+"topic": "Collision Theory and Catalysts",
+"level": "easy",
+"year": 2024,
+"qno": "17",
+"marks": 1,
+"q": "The number of collisions per second per unit volume of the reaction mixture is called",
+"options": [
+"threshold energy",
+"steric factor",
+"collision frequency",
+"activation energy"
 ],
-"q": "The rate constant of a first-order reaction rises from 2 × 10⁻² s⁻¹ at 300 K to 4 × 10⁻² s⁻¹ at 310 K. Calculate the activation energy. (log 2 = 0.3010, R = 8.314 J K⁻¹ mol⁻¹)",
-"explain": "The rate constant doubles for a rise of 10 K, which is typical of an activation energy near 50 kJ mol⁻¹."
+"answer": 2,
+"explain": "Collision frequency is written as Z.\nKey idea: number per second means frequency.",
+"asked": [
+[
+2024,
+"Q17"
+]
+]
 }
 ]
 },
@@ -610,99 +1519,338 @@ window.KARNATAKA={
 "id": "kp-df",
 "name": "The d- and f-Block Elements",
 "topics": [
-"Oxidation States",
-"Lanthanoids and Actinoids",
-"General Properties of Transition Elements",
-"Dichromate and Permanganate"
+"General Properties and Oxidation States",
+"Magnetic Properties and Colour",
+"Alloys, Interstitial Compounds and Catalysis",
+"Potassium Dichromate and Manganate",
+"Lanthanoids",
+"Actinoids"
 ],
 "qs": [],
 "kbpyq": [
 {
-"id": "KP26-03",
-"year": 2026,
-"qno": 3,
-"topic": "Oxidation States",
+"id": "kp-df-K01",
+"topic": "General Properties and Oxidation States",
 "level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"+3",
-"+4",
-"+5",
-"Both +3 and +5"
+"year": 2026,
+"qno": "21",
+"type": "written",
+"marks": 2,
+"q": "What are transition elements? Give one example.",
+"answer": "Transition elements are metals that have an incomplete d subshell either in the neutral atom or in their ions.\nExample: iron (3d⁶ 4s²); also Cr, Mn, Cu.",
+"keywords": [
+"incomplete d subshell/incomplete d/partly filled d",
+"iron/chromium/manganese/copper/Fe/Cr/Mn/Cu/Sc/Ti/V/Co/Ni"
 ],
-"answer": 0,
-"q": "Which oxidation state is commonly shown by the element with atomic number 21?",
-"explain": "Z = 21 is scandium, [Ar] 3d¹ 4s². It loses all three outer electrons to give Sc³⁺ with the stable argon configuration.\nKey idea: Count the electrons outside the argon core."
+"explain": "Zn, Cd and Hg have full d¹⁰ configuration in the atom and in their common ions, so they are not regarded as transition elements.",
+"asked": [
+[
+2026,
+"Q21"
+]
+]
 },
 {
-"id": "KP26-13",
+"id": "kp-df-K02",
+"topic": "General Properties and Oxidation States",
+"level": "easy",
 "year": 2026,
-"qno": 13,
-"topic": "Lanthanoids and Actinoids",
-"level": "hard",
+"qno": "3",
 "marks": 1,
-"time": 70,
+"q": "What is the common oxidation state of the element with atomic number 21?",
 "options": [
-"i–e, ii–d, iii–a, iv–b, v–c",
-"i–e, ii–d, iii–c, iv–b, v–a",
-"i–b, ii–a, iii–c, iv–e, v–d",
-"i–b, ii–e, iii–c, iv–d, v–a"
+"+5",
+"Both +3 and +5",
+"+3",
+"+4"
+],
+"answer": 2,
+"explain": "Z = 21 is scandium, [Ar] 3d¹ 4s². It loses all three electrons to reach the noble gas core.\nKey idea: write the configuration first.",
+"asked": [
+[
+2026,
+"Q3"
+]
+]
+},
+{
+"id": "kp-df-K03",
+"topic": "General Properties and Oxidation States",
+"level": "easy",
+"year": 2020,
+"qno": "23b",
+"type": "written",
+"marks": 1,
+"q": "Name one 3d series element that does not show variable oxidation states.",
+"answer": "Zinc (only +2). Scandium (only +3) is also correct.",
+"keywords": [
+"zinc/Zn/scandium/Sc"
+],
+"asked": [
+[
+2020,
+"Q23b"
+]
+]
+},
+{
+"id": "kp-df-K04",
+"topic": "General Properties and Oxidation States",
+"level": "medium",
+"year": 2024,
+"qno": "5",
+"marks": 1,
+"q": "In which pair are both metal oxides amphoteric?",
+"options": [
+"CrO and V₂O₅",
+"V₂O₅ and Cr₂O₃",
+"Mn₂O₇ and CrO₃",
+"V₂O₅ and V₂O₄"
 ],
 "answer": 1,
-"q": "Match each actinoid with its highest oxidation state.\nList-I\n(i) Th\n(ii) Pa\n(iii) Lr\n(iv) U\n(v) Pu\nList-II\n(a) +7\n(b) +6\n(c) +3\n(d) +5\n(e) +4",
-"explain": "The highest state rises from Th (+4) to Pa (+5), U (+6) and Np (+7); Pu also reaches +7. Lawrencium shows only +3.\nKey idea: The maximum state rises by one at each step from Th to Np."
+"explain": "Cr₂O₃ and V₂O₅ react with both acids and alkalis. Mn₂O₇ and CrO₃ are acidic, and CrO is basic.\nKey idea: acidic character increases with the oxidation state of the metal.",
+"asked": [
+[
+2024,
+"Q5"
+]
+]
 },
 {
-"id": "KP26-21",
-"year": 2026,
-"qno": 21,
-"topic": "General Properties of Transition Elements",
+"id": "kp-df-K05",
+"topic": "General Properties and Oxidation States",
 "level": "easy",
-"marks": 2,
-"type": "written",
-"answer": "Transition elements are metals whose atoms, or whose ions in a common oxidation state, have incompletely filled d-orbitals.\nExample: iron (also Sc, Ti, V, Cr, Mn, Co, Ni, Cu).",
-"keywords": [
-"incompletely filled / partly filled / incomplete",
-"d-orbitals / d orbital / d subshell",
-"iron / Fe / Sc / Ti / V / Cr / Mn / Co / Ni / Cu / scandium / titanium / chromium / copper"
+"year": 2024,
+"qno": "18",
+"marks": 1,
+"q": "Transition metals form a large number of complex compounds because of their small size, available d orbitals and high",
+"options": [
+"ionic charge",
+"molar mass",
+"molarity",
+"collision frequency"
 ],
-"q": "What are transition elements? Give one example.",
-"explain": "One mark for the definition and one for the example. Zn, Cd and Hg are not transition elements, because their d-orbitals are full in the atom and in the ion."
+"answer": 0,
+"explain": "Small, highly charged ions with vacant d orbitals attract ligands strongly.\nKey idea: high charge and small size mean strong attraction for lone pairs.",
+"asked": [
+[
+2024,
+"Q18"
+]
+]
 },
 {
-"id": "KP26-27",
-"year": 2026,
-"qno": 27,
-"topic": "Lanthanoids and Actinoids",
-"level": "easy",
-"marks": 3,
-"type": "written",
-"answer": "Lanthanoid contraction is the steady decrease in atomic and ionic radii from La to Lu as the atomic number increases.\nConsequences (any two):\n(1) Zr and Hf (second and third series) have almost the same radii.\n(2) The lanthanoids are very similar and hard to separate.\n(3) The basic strength of the hydroxides falls from La(OH)₃ to Lu(OH)₃.",
-"keywords": [
-"decrease / decreases",
-"atomic and ionic radii / radii / size",
-"Zr and Hf / separate / separation / basic / similar"
-],
-"q": "What is lanthanoid contraction? Write two of its consequences.",
-"explain": "The cause is the poor shielding of one 4f electron by another as the nuclear charge rises."
-},
-{
-"id": "KP26-29",
-"year": 2026,
-"qno": 29,
-"topic": "Dichromate and Permanganate",
+"id": "kp-df-K06",
+"topic": "Magnetic Properties and Colour",
 "level": "medium",
-"marks": 3,
+"year": 2024,
+"qno": "28a(i)",
 "type": "written",
-"answer": "(i) FeCr₂O₄ (chromite ore)\n(ii) 2H⁺\n(iii) K₂Cr₂O₇",
+"marks": 3,
+"q": "(a) Calculate the spin-only magnetic moment of the ferric ion, Fe³⁺. (Atomic number of Fe = 26)\n(b) The spin-only magnetic moment of Sc³⁺ is zero. Why?",
+"answer": "(a) Fe³⁺ is 3d⁵, so n = 5 unpaired electrons\nμ = √(n(n + 2)) = √(5 × 7) = √35 = 5.92 BM\n(b) Sc³⁺ is 3d⁰. It has no unpaired electron (n = 0), so μ = 0.",
 "keywords": [
-"FeCr₂O₄ / chromite",
-"H+ / 2H+ / acid / H₂SO₄",
-"K₂Cr₂O₇ / potassium dichromate"
+"3d⁵/five unpaired/n = 5",
+"5.92/5.9",
+"no unpaired electron/3d⁰"
 ],
-"q": "Fill in what is missing in each equation.\n(i) 4 ____ + 8Na₂CO₃ + 7O₂ → 8Na₂CrO₄ + 2Fe₂O₃ + 8CO₂\n(ii) 2Na₂CrO₄ + ____ → Na₂Cr₂O₇ + 2Na⁺ + H₂O\n(iii) Na₂Cr₂O₇ + 2KCl → ____ + 2NaCl",
-"explain": "These are the three steps for making potassium dichromate from chromite ore. K₂Cr₂O₇ is less soluble than Na₂Cr₂O₇, so it crystallises out in step (iii).",
+"asked": [
+[
+2024,
+"Q28a(i)"
+],
+[
+2022,
+"Q30a"
+]
+],
+"ways": [
+"2024: Give the reason: spin-only magnetic moment of Sc³⁺ is zero.",
+"2022: Calculate the spin-only magnetic moment of Fe³⁺."
+]
+},
+{
+"id": "kp-df-K07",
+"topic": "Magnetic Properties and Colour",
+"level": "easy",
+"year": 2022,
+"qno": "30b",
+"type": "written",
+"marks": 1,
+"q": "Which ion is colourless: Sc³⁺ or Cu²⁺?",
+"answer": "Sc³⁺. It has no d electron (3d⁰), so d–d transition is not possible. Cu²⁺ (3d⁹) is blue in water.",
+"keywords": [
+"Sc³⁺/scandium"
+],
+"asked": [
+[
+2022,
+"Q30b"
+]
+]
+},
+{
+"id": "kp-df-K08",
+"topic": "Magnetic Properties and Colour",
+"level": "easy",
+"year": 2025,
+"qno": "17",
+"marks": 1,
+"q": "Paramagnetism arises from the presence of",
+"options": [
+"paired electrons",
+"protons",
+"empty orbitals",
+"unpaired electrons"
+],
+"answer": 3,
+"explain": "Each unpaired electron has a magnetic moment. If all the electrons are paired, the substance is diamagnetic.\nKey idea: count the unpaired electrons.",
+"asked": [
+[
+2025,
+"Q17"
+]
+]
+},
+{
+"id": "kp-df-K09",
+"topic": "Alloys, Interstitial Compounds and Catalysis",
+"level": "easy",
+"year": 2025,
+"qno": "24",
+"type": "written",
+"marks": 3,
+"q": "(a) What are interstitial compounds?\n(b) Write any two characteristics of interstitial compounds.",
+"answer": "(a) Compounds formed when small atoms such as H, C or N are trapped inside the crystal lattices of metals. They are usually non-stoichiometric, e.g. TiC, Mn₄N, Fe₃H.\n(b) Any two:\n(1) Melting points are higher than those of the pure metals.\n(2) They are very hard.\n(3) They retain metallic conductivity.\n(4) They are chemically inert.",
+"keywords": [
+"small atoms/H, C or N",
+"trapped in crystal lattice/crystal lattice/lattices",
+"high melting point/higher melting/melting points",
+"hard/metallic conductivity/inert"
+],
+"asked": [
+[
+2025,
+"Q24"
+],
+[
+2019,
+"Q24(i)"
+]
+],
+"ways": [
+"2025: Two characteristic properties of interstitial compounds.",
+"2019: What are interstitial compounds?"
+]
+},
+{
+"id": "kp-df-K10",
+"topic": "Alloys, Interstitial Compounds and Catalysis",
+"level": "easy",
+"year": 2020,
+"qno": "23a",
+"type": "written",
+"marks": 2,
+"q": "Transition metals and their compounds are good catalysts. Give two reasons.",
+"answer": "(1) They show variable oxidation states, so they can form unstable intermediates and give a path with lower activation energy.\n(2) They provide a large surface area on which reactant molecules are adsorbed.",
+"keywords": [
+"variable oxidation states/multiple oxidation states/oxidation states",
+"large surface area/surface/form complexes/intermediates"
+],
+"asked": [
+[
+2020,
+"Q23a"
+],
+[
+2019,
+"Q24(ii)"
+]
+],
+"ways": [
+"2020: Two reasons for the catalytic property of transition elements.",
+"2019: Two reasons why transition metals are good catalysts."
+]
+},
+{
+"id": "kp-df-K11",
+"topic": "Alloys, Interstitial Compounds and Catalysis",
+"level": "easy",
+"year": 2024,
+"qno": "28a(ii)",
+"type": "written",
+"marks": 1,
+"q": "Alloys are readily formed by transition metals. Give the reason.",
+"answer": "Transition metals have similar atomic (metallic) radii, so atoms of one metal can easily take the place of atoms of another in the crystal lattice.",
+"keywords": [
+"similar radii/similar atomic radii/similar atomic sizes/similar size"
+],
+"asked": [
+[
+2024,
+"Q28a(ii)"
+]
+]
+},
+{
+"id": "kp-df-K12",
+"topic": "Alloys, Interstitial Compounds and Catalysis",
+"level": "easy",
+"year": 2022,
+"qno": "10",
+"type": "written",
+"marks": 1,
+"q": "Name the transition metal present in the alloy bronze.",
+"answer": "Copper (bronze is an alloy of copper and tin).",
+"keywords": [
+"copper/Cu"
+],
+"asked": [
+[
+2022,
+"Q10"
+]
+]
+},
+{
+"id": "kp-df-K13",
+"topic": "Alloys, Interstitial Compounds and Catalysis",
+"level": "medium",
+"year": 2025,
+"qno": "13",
+"marks": 1,
+"q": "Match the catalyst with the process.\nList-I\nA. V₂O₅\nB. TiCl₄ with Al(CH₃)₃\nC. PdCl₂\nD. Nickel complexes\nList-II\nI. Oxidation of ethyne to ethanal\nII. Polymerisation of alkynes\nIII. Oxidation of SO₂ in making sulphuric acid\nIV. Manufacture of polythene",
+"options": [
+"A-III, B-I, C-IV, D-II",
+"A-III, B-IV, C-I, D-II",
+"A-I, B-II, C-III, D-IV",
+"A-I, B-III, C-II, D-IV"
+],
+"answer": 1,
+"explain": "V₂O₅: contact process. TiCl₄ + Al(CH₃)₃: Ziegler catalyst for polythene. PdCl₂: Wacker process. Ni complexes: polymerisation of alkynes.\nKey idea: start with V₂O₅, the contact process catalyst.",
+"asked": [
+[
+2025,
+"Q13"
+]
+]
+},
+{
+"id": "kp-df-K14",
+"topic": "Potassium Dichromate and Manganate",
+"level": "medium",
+"year": 2026,
+"qno": "29",
+"type": "written",
+"marks": 3,
+"q": "Write the balanced chemical equations for the manufacture of potassium dichromate from chromite ore.",
+"answer": "(1) Fusion with sodium carbonate in excess of air:\n4FeCr₂O₄ + 8Na₂CO₃ + 7O₂ → 8Na₂CrO₄ + 2Fe₂O₃ + 8CO₂\n(2) Acidifying the yellow sodium chromate solution:\n2Na₂CrO₄ + 2H⁺ → Na₂Cr₂O₇ + 2Na⁺ + H₂O\n(3) Treating sodium dichromate with potassium chloride:\nNa₂Cr₂O₇ + 2KCl → K₂Cr₂O₇ + 2NaCl",
+"keywords": [
+"4FeCr₂O₄ + 8Na₂CO₃ + 7O₂/8Na₂CO₃",
+"2Na₂CrO₄ + 2H⁺/2H⁺",
+"Na₂Cr₂O₇ + 2KCl/2KCl"
+],
+"explain": "This came in all six papers. Learn the balancing numbers of step 1: 4, 8, 7 → 8, 2, 8.",
 "asked": [
 [
 2026,
@@ -710,79 +1858,179 @@ window.KARNATAKA={
 ],
 [
 2025,
-"Q27, asked as the full preparation"
-]
-]
-},
-{
-"id": "KP25-13",
-"year": 2025,
-"qno": 13,
-"topic": "General Properties of Transition Elements",
-"level": "medium",
-"marks": 1,
-"time": 70,
-"options": [
-"i–C, ii–D, iii–A, iv–B",
-"i–A, ii–B, iii–C, iv–D",
-"i–A, ii–C, iii–B, iv–D",
-"i–C, ii–A, iii–D, iv–B"
+"Q27"
 ],
-"answer": 0,
-"q": "Match each catalyst with its use.\nList-I\n(i) V₂O₅\n(ii) TiCl₄ with Al(CH₃)₃\n(iii) PdCl₂\n(iv) Nickel complexes\nList-II\n(A) Oxidation of ethyne to ethanal\n(B) Polymerisation of alkynes\n(C) Oxidation of SO₂ in making sulphuric acid\n(D) Making polyethylene",
-"explain": "V₂O₅: Contact process. TiCl₄ with Al(CH₃)₃: Ziegler catalyst for polyethylene. PdCl₂: Wacker process. Nickel complexes: polymerisation of alkynes.\nKey idea: Start with the Contact process and the Ziegler catalyst."
-},
-{
-"id": "KP25-17",
-"year": 2025,
-"qno": 17,
-"topic": "General Properties of Transition Elements",
-"level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"unpaired",
-"paired",
-"bonding",
-"core"
+[
+2024,
+"Q27"
 ],
-"answer": 0,
-"q": "Fill in the blank: a substance is paramagnetic because it has ____ electrons.",
-"explain": "Each unpaired electron has a magnetic moment, so the substance is attracted by a magnetic field. The spin-only moment is √(n(n+2)) BM for n unpaired electrons.\nKey idea: A pair of electrons cancels its own magnetism."
+[
+2022,
+"Q31"
+],
+[
+2020,
+"Q24"
+],
+[
+2019,
+"Q23"
+]
+],
+"ways": [
+"2026: The same three equations with one blank in each: FeCr₂O₄, 2H⁺ and K₂Cr₂O₇.",
+"2025: Write the balanced equations.",
+"2024: Write the balanced equations.",
+"2022: Write the balanced equations.",
+"2020: Write the equations.",
+"2019: Write the balanced equations."
+]
 },
 {
-"id": "KP25-24",
-"year": 2025,
-"qno": 24,
-"topic": "General Properties of Transition Elements",
+"id": "kp-df-K15",
+"topic": "Potassium Dichromate and Manganate",
 "level": "easy",
-"marks": 2,
+"year": 2024,
+"qno": "28b",
 "type": "written",
-"answer": "Any two:\n(1) They have high melting points, higher than those of the pure metals.\n(2) They are very hard.\n(3) They keep metallic conductivity.\n(4) They are chemically inert.",
+"marks": 1,
+"q": "Write the structure of the manganate ion, MnO₄²⁻.",
+"answer": "Tetrahedral: Mn at the centre with two Mn=O bonds and two Mn–O⁻ bonds (see the drawing).",
 "keywords": [
-"high melting points / melting / hard",
-"hard / metallic conductivity / conductivity / inert"
+"tetrahedral/tetrahedron/two Mn=O"
 ],
-"q": "Write any two characteristics of interstitial compounds.",
-"explain": "They form when small atoms such as H, C or N are trapped inside the crystal lattice of a metal."
+"explain": "Manganate is green and paramagnetic (one unpaired electron).",
+"aimg": [
+"img/kar12/mno4.webp"
+],
+"asked": [
+[
+2024,
+"Q28b"
+]
+]
 },
 {
-"id": "KP25-29",
-"year": 2025,
-"qno": 29,
-"topic": "Lanthanoids and Actinoids",
+"id": "kp-df-K16",
+"topic": "Lanthanoids",
 "level": "easy",
+"year": 2026,
+"qno": "27",
+"type": "written",
 "marks": 3,
-"type": "written",
-"answer": "The steady decrease in atomic and ionic radii from La to Lu is called lanthanoid contraction.\nSimilarity: the common oxidation state of both is +3.\nDifference: the lanthanoids go only up to +4, but the actinoids show many more states, up to +7.",
+"q": "What is lanthanoid contraction? Mention two consequences of it.",
+"answer": "The steady decrease in atomic and ionic radii from lanthanum to lutetium is called lanthanoid contraction. It is due to the poor shielding of one 4f electron by another.\nConsequences:\n(1) The atomic radii of the second and third transition series are almost the same, e.g. Zr (160 pm) and Hf (159 pm).\n(2) Lanthanoids have similar properties, so it is difficult to separate them.",
 "keywords": [
-"decrease / decreases",
-"radii / size",
-"+3",
-"+4 / +7 / more states / wider range"
+"decrease in atomic and ionic radii/decrease in radii/decrease",
+"La to Lu/lanthanum to lutetium",
+"second and third series have similar radii/Zr and Hf/Zr/almost the same",
+"difficult to separate/separation"
 ],
-"q": "What is lanthanoid contraction? Give one similarity and one difference between the lanthanoids and the actinoids in their oxidation states.",
-"explain": "Actinoids show more states because their 5f, 6d and 7s levels have similar energies."
+"explain": "The 2019 answer is simply \"because of lanthanoid contraction\".",
+"asked": [
+[
+2026,
+"Q27"
+],
+[
+2025,
+"Q29"
+],
+[
+2024,
+"Q29"
+],
+[
+2022,
+"Q32"
+],
+[
+2019,
+"Q14(ii)"
+]
+],
+"ways": [
+"2026: Definition and two consequences.",
+"2025: Definition (with one comparison of lanthanoids and actinoids).",
+"2024: Definition and two consequences.",
+"2022: Definition and two consequences.",
+"2019: Turned around: why are the radii of the second and third transition series almost identical?"
+]
+},
+{
+"id": "kp-df-K17",
+"topic": "Actinoids",
+"level": "medium",
+"year": 2025,
+"qno": "29",
+"type": "written",
+"marks": 3,
+"q": "(a) Actinoids show more oxidation states than lanthanoids. Why?\n(b) Write one similarity and one difference in the oxidation states of lanthanoids and actinoids.",
+"answer": "(a) The 5f, 6d and 7s levels of actinoids have comparable energies, so electrons from all three can take part in bonding.\n(b) Similarity: +3 is the common oxidation state in both.\nDifference: lanthanoids show only +2 and +4 besides +3, while actinoids show many more, up to +7 (Np, Pu).",
+"keywords": [
+"5f, 6d and 7s/5f 6d 7s",
+"comparable energies/comparable energy/similar energy",
+"+3 common/+3",
+"+7/+6/more oxidation states"
+],
+"asked": [
+[
+2025,
+"Q29"
+],
+[
+2019,
+"Q14(i)"
+]
+],
+"ways": [
+"2025: One similarity and one difference in oxidation states.",
+"2019: Why do actinoids show more oxidation states than lanthanoids?"
+]
+},
+{
+"id": "kp-df-K18",
+"topic": "Actinoids",
+"level": "easy",
+"year": 2020,
+"qno": "14",
+"type": "written",
+"marks": 2,
+"q": "Give two reasons why the chemistry of actinoids is more complicated than that of lanthanoids.",
+"answer": "(1) Actinoids show a wide range of oxidation states.\n(2) They are radioactive. The later ones have very short half-lives and are obtained only in tiny (nanogram) amounts, so they are difficult to study.",
+"keywords": [
+"range of oxidation states/oxidation states",
+"radioactive/radioactivity/half-lives"
+],
+"asked": [
+[
+2020,
+"Q14"
+]
+]
+},
+{
+"id": "kp-df-K19",
+"topic": "Actinoids",
+"level": "hard",
+"year": 2026,
+"qno": "13",
+"marks": 1,
+"q": "Match the actinoid with its maximum oxidation state.\nList-I\nA. Th\nB. Pa\nC. Lr\nD. U\nE. Pu\nList-II\nI. +7\nII. +6\nIII. +3\nIV. +5\nV. +4",
+"options": [
+"A-II, B-V, C-III, D-IV, E-I",
+"A-V, B-IV, C-III, D-II, E-I",
+"A-V, B-IV, C-I, D-II, E-III",
+"A-II, B-I, C-III, D-V, E-IV"
+],
+"answer": 1,
+"explain": "Th +4, Pa +5, U +6, and Np and Pu +7. Lr shows only +3.\nKey idea: the maximum rises one step at a time from Th to Np.",
+"asked": [
+[
+2026,
+"Q13"
+]
+]
 }
 ]
 },
@@ -790,206 +2038,497 @@ window.KARNATAKA={
 "id": "kp-co",
 "name": "Coordination Compounds",
 "topics": [
+"Werner's Theory and Important Terms",
+"Naming",
 "Isomerism",
-"Naming and Terms",
-"Bonding: VBT and CFT",
-"Metal Carbonyls and Werner"
+"Valence Bond Theory",
+"Crystal Field Theory",
+"Stability and Metal Carbonyls"
 ],
 "qs": [],
 "kbpyq": [
 {
-"id": "KP26-14",
-"year": 2026,
-"qno": 14,
-"topic": "Isomerism",
+"id": "kp-co-K01",
+"topic": "Werner's Theory and Important Terms",
 "level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"Orange",
-"Blue",
-"White",
-"Yellow"
-],
-"answer": 3,
-"q": "[Co(NH₃)₅(ONO)]Cl₂, in which nitrite is bonded through oxygen, is red. What is the colour of its linkage isomer, bonded through nitrogen?",
-"explain": "Jørgensen found two forms: the red nitrito form (Co–ONO) and the yellow nitro form (Co–NO₂). They are linkage isomers because NO₂⁻ is an ambidentate ligand.\nKey idea: One form is red (–ONO); recall the colour of the –NO₂ form."
-},
-{
-"id": "KP26-16",
-"year": 2026,
-"qno": 16,
-"topic": "Naming and Terms",
-"level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"zero",
-"one",
-"two",
-"four"
-],
-"answer": 0,
-"q": "Fill in the blank: the oxidation state of nickel in [Ni(CO)₄] is ____.",
-"explain": "CO is a neutral ligand and the complex has no charge, so Ni is in the zero oxidation state.\nKey idea: All the ligands are neutral.",
-"traps": [
-"Four is the coordination number, not the oxidation state."
-]
-},
-{
-"id": "KP26-26",
-"year": 2026,
-"qno": 26,
-"topic": "Bonding: VBT and CFT",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "Co³⁺ has the configuration [Ar] 3d⁶.\nNH₃ makes the 3d electrons pair up in three orbitals, which leaves two 3d orbitals empty.\nTwo 3d, one 4s and three 4p orbitals mix: d²sp³ hybridisation. Six NH₃ molecules give their lone pairs to these orbitals.\nShape: octahedral. There are no unpaired electrons, so the complex is diamagnetic (an inner orbital complex).",
-"keywords": [
-"3d6",
-"pair / paired / pairing",
-"d2sp³",
-"octahedral",
-"diamagnetic / no unpaired"
-],
-"q": "Use valence bond theory to explain the hybridisation, shape and magnetic behaviour of [Co(NH₃)₆]³⁺. (Atomic number of Co = 27)",
-"explain": "One mark each for hybridisation, shape and magnetic behaviour, with the configuration shown."
-},
-{
-"id": "KP26-28",
-"year": 2026,
-"qno": 28,
-"topic": "Isomerism",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "There are two geometrical isomers:\ncis: the two X ligands are next to each other (90°).\ntrans: the two X ligands are opposite each other (180°).\nThe trans isomer is optically inactive because it has a plane of symmetry. The cis isomer is optically active.",
-"keywords": [
-"cis",
-"trans",
-"trans isomer is optically inactive / plane of symmetry / trans optically inactive"
-],
-"q": "Draw the geometrical isomers of a complex [MX₂(L–L)₂], where X is monodentate and L–L is a bidentate ligand. Which isomer is optically inactive?",
-"explain": "[CoCl₂(en)₂]⁺ is the usual example.",
-"aimg": [
-"img/kar/cistrans.webp"
-]
-},
-{
-"id": "KP26-30",
-"year": 2026,
-"qno": 30,
-"topic": "Metal Carbonyls and Werner",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "(a) Octacarbonyldicobalt(0)\n(b) Two Co atoms are joined by a Co–Co bond. Each Co has three terminal CO groups, and two more CO groups bridge the two Co atoms: (CO)₃Co(μ-CO)₂Co(CO)₃\n(c) Two",
-"keywords": [
-"octacarbonyldicobalt",
-"Co-Co bond / metal-metal bond / Co–Co bond / bond",
-"three terminal / 3 terminal / terminal",
-"two / 2"
-],
-"q": "For [Co₂(CO)₈]:\n(a) write the IUPAC name\n(b) describe its structure\n(c) how many CO groups act as bridges?",
-"explain": "6 terminal + 2 bridging = 8 CO groups."
-},
-{
-"id": "KP25-03",
 "year": 2025,
-"qno": 3,
+"qno": "26",
+"type": "written",
+"marks": 3,
+"q": "State any three postulates of Werner's theory of coordination compounds.",
+"answer": "(1) Metals in coordination compounds show two types of linkages (valences): primary and secondary.\n(2) Primary valences are ionisable and are satisfied by negative ions.\n(3) Secondary valences are non-ionisable and are satisfied by neutral molecules or negative ions. Their number equals the coordination number of the metal and is fixed for a metal.\n(4) The groups bound by secondary linkages have characteristic spatial arrangements for different coordination numbers.",
+"keywords": [
+"primary and secondary/two types",
+"primary: ionisable/ionisable",
+"secondary: non-ionisable/non-ionisable",
+"coordination number/spatial arrangements/neutral molecules"
+],
+"asked": [
+[
+2025,
+"Q26"
+],
+[
+2020,
+"Q26a"
+]
+],
+"ways": [
+"2025: Any three postulates.",
+"2020: Any two postulates."
+]
+},
+{
+"id": "kp-co-K02",
+"topic": "Werner's Theory and Important Terms",
+"level": "easy",
+"year": 2022,
+"qno": "35a",
+"type": "written",
+"marks": 2,
+"q": "What are heteroleptic complexes? Give an example.",
+"answer": "Complexes in which the metal is bound to more than one kind of donor group (ligand).\nExample: [Co(NH₃)₄Cl₂]⁺",
+"keywords": [
+"more than one kind of ligand/more than one kind/more than one type/different ligands",
+"[Co(NH₃)₄Cl₂]⁺/Co/Pt/Cr/Ni"
+],
+"explain": "Homoleptic: only one kind of ligand, e.g. [Co(NH₃)₆]³⁺.",
+"asked": [
+[
+2022,
+"Q35a"
+]
+]
+},
+{
+"id": "kp-co-K03",
+"topic": "Werner's Theory and Important Terms",
+"level": "easy",
+"year": 2024,
+"qno": "30b",
+"type": "written",
+"marks": 1,
+"q": "Give an example of an ambidentate ligand.",
+"answer": "NO₂⁻ (binds through N or through O). SCN⁻ (binds through S or N) is also correct.",
+"keywords": [
+"NO₂⁻/nitrite/SCN/thiocyanate/SCN⁻"
+],
+"asked": [
+[
+2024,
+"Q30b"
+]
+]
+},
+{
+"id": "kp-co-K04",
+"topic": "Naming",
+"level": "medium",
+"year": 2025,
+"qno": "28",
+"type": "written",
+"marks": 3,
+"q": "Write the IUPAC names of:\n(a) [Co(NH₃)₅Br]SO₄\n(b) [Pt(NH₃)₂Cl₂]\n(c) K₃[Cr(C₂O₄)₃]",
+"answer": "(a) Pentaamminebromidocobalt(III) sulphate\n(b) Diamminedichloridoplatinum(II)\n(c) Potassium trioxalatochromate(III)",
+"keywords": [
+"pentaamminebromidocobalt(III) sulphate/pentaamminebromidocobalt",
+"diamminedichloridoplatinum(II)/diamminedichloridoplatinum",
+"potassium trioxalatochromate(III)/trioxalatochromate"
+],
+"explain": "Name the ligands in alphabetical order, then the metal with its oxidation state. If the complex is an anion, the metal ends in -ate.",
+"asked": [
+[
+2025,
+"Q28"
+],
+[
+2024,
+"Q6"
+],
+[
+2019,
+"Q25a"
+]
+],
+"ways": [
+"2025: Name of [Co(NH₃)₅Br]SO₄.",
+"2024: MCQ: name of [Pt(NH₃)₂Cl₂].",
+"2019: Name of K₃[Cr(C₂O₄)₃]."
+]
+},
+{
+"id": "kp-co-K05",
+"topic": "Isomerism",
+"level": "medium",
+"year": 2026,
+"qno": "28",
+"type": "written",
+"marks": 3,
+"q": "(a) Draw the cis and trans isomers of [CoCl₂(en)₂]⁺.\n(b) Which of them is optically inactive?\n(c) What is the coordination number of cobalt in this complex?",
+"answer": "(a) cis: the two Cl are next to each other (90°). trans: the two Cl are opposite each other (180°). See the drawings.\n(b) The trans isomer is optically inactive, as it has a plane of symmetry.\n(c) 6 (two Cl⁻ and two didentate en)",
+"keywords": [
+"cis: Cl next to each other/cis/adjacent",
+"trans: Cl opposite/opposite",
+"trans is optically inactive/trans isomer",
+"6/six"
+],
+"explain": "The papers print this complex without its + charge.",
+"aimg": [
+"img/kar12/cistrans.webp"
+],
+"asked": [
+[
+2026,
+"Q28"
+],
+[
+2024,
+"Q30a"
+],
+[
+2022,
+"Q33"
+]
+],
+"ways": [
+"2026: General form [MX₂(L–L)₂]: write the geometrical isomers and identify the optically inactive one.",
+"2024: Draw the geometrical isomers of the Co–en complex.",
+"2022: Draw the cis and trans isomers; give the coordination number of cobalt."
+]
+},
+{
+"id": "kp-co-K06",
+"topic": "Isomerism",
+"level": "medium",
+"year": 2025,
+"qno": "30",
+"type": "written",
+"marks": 3,
+"q": "Draw the facial (fac) and meridional (mer) isomers of [Co(NH₃)₃(NO₂)₃]. What is the coordination number of the metal ion?",
+"answer": "fac: three identical ligands occupy the corners of one octahedral face (all three are cis to each other).\nmer: three identical ligands lie in one plane passing through the metal (two of them are trans).\nCoordination number of Co = 6",
+"keywords": [
+"fac: corners of one face/face",
+"mer: one plane through the metal/plane/meridian",
+"6/six"
+],
+"aimg": [
+"img/kar12/facmer.webp"
+],
+"asked": [
+[
+2025,
+"Q30"
+],
+[
+2019,
+"Q25b"
+]
+],
+"ways": [
+"2025: Write the fac and mer structures; state the coordination number.",
+"2019: Draw the fac and mer isomers."
+]
+},
+{
+"id": "kp-co-K07",
 "topic": "Isomerism",
 "level": "easy",
+"year": 2026,
+"qno": "14",
+"type": "written",
+"marks": 2,
+"q": "(a) Which type of isomerism is shown by [Co(NH₃)₅SCN]Cl₂ and [Co(NH₃)₅NCS]Cl₂?\n(b) [Co(NH₃)₅(ONO)]Cl₂ is red. What is the colour of its linkage isomer [Co(NH₃)₅(NO₂)]Cl₂?",
+"answer": "(a) Linkage isomerism: the ambidentate ligand SCN⁻ binds through S in one and through N in the other.\n(b) Yellow",
+"keywords": [
+"linkage isomerism/linkage",
+"yellow"
+],
+"asked": [
+[
+2026,
+"Q14"
+],
+[
+2020,
+"Q26b"
+]
+],
+"ways": [
+"2026: MCQ: colour of the N-bonded isomer of the red O-bonded nitrito complex.",
+"2020: Type of isomerism in the SCN and NCS pair."
+]
+},
+{
+"id": "kp-co-K08",
+"topic": "Isomerism",
+"level": "easy",
+"year": 2025,
+"qno": "3",
 "marks": 1,
-"time": 70,
+"q": "Which of these is NOT a type of structural isomerism?",
 "options": [
-"Coordination isomerism",
 "Linkage isomerism",
 "Ionisation isomerism",
-"Geometrical isomerism"
+"Geometrical isomerism",
+"Coordination isomerism"
 ],
-"answer": 3,
-"q": "Which of these is NOT a kind of structural isomerism in coordination compounds?",
-"explain": "Geometrical isomers have the same bonds but a different arrangement in space, so this is stereoisomerism. The other three differ in which atoms or ions are bonded.\nKey idea: Look for the one that differs only in space."
+"answer": 2,
+"explain": "Geometrical and optical isomerism are types of stereoisomerism.\nKey idea: geometrical isomers have the same bonds but different arrangement in space.",
+"asked": [
+[
+2025,
+"Q3"
+]
+]
 },
 {
-"id": "KP25-10",
+"id": "kp-co-K09",
+"topic": "Valence Bond Theory",
+"level": "medium",
+"year": 2026,
+"qno": "26",
+"type": "written",
+"marks": 3,
+"q": "Using valence bond theory, explain the hybridisation, geometry and magnetic property of [Co(NH₃)₆]³⁺. (Atomic number of Co = 27)",
+"answer": "Co³⁺ is 3d⁶.\nNH₃ makes the six 3d electrons pair up in three orbitals, leaving two 3d orbitals empty.\nHybridisation: d²sp³ (two 3d, one 4s, three 4p). Six NH₃ give six lone pairs to these orbitals.\nGeometry: octahedral (inner orbital, low spin)\nMagnetic property: diamagnetic, as there is no unpaired electron.",
+"keywords": [
+"3d⁶",
+"d²sp³/d2sp³",
+"octahedral",
+"diamagnetic"
+],
+"aimg": [
+"img/kar12/vbt1.webp"
+],
+"asked": [
+[
+2026,
+"Q26"
+],
+[
+2024,
+"Q31"
+]
+],
+"ways": [
+"2026: Hybridisation, geometry and magnetic behaviour of [Co(NH₃)₆]³⁺.",
+"2024: The same complex, the same three points."
+]
+},
+{
+"id": "kp-co-K10",
+"topic": "Valence Bond Theory",
+"level": "medium",
+"year": 2022,
+"qno": "34",
+"type": "written",
+"marks": 3,
+"q": "Using valence bond theory, explain the hybridisation, geometry and magnetic property of [CoF₆]³⁻. (Atomic number of Co = 27)",
+"answer": "Co³⁺ is 3d⁶.\nF⁻ is a weak ligand, so the 3d electrons do not pair up. The outer 4d orbitals are used.\nHybridisation: sp³d² (one 4s, three 4p, two 4d)\nGeometry: octahedral (outer orbital, high spin)\nMagnetic property: paramagnetic, with four unpaired electrons.",
+"keywords": [
+"3d⁶",
+"sp³d²/sp³d2",
+"octahedral",
+"paramagnetic",
+"four unpaired/4 unpaired"
+],
+"explain": "Compare: the same Co³⁺ with NH₃ gives d²sp³ and a diamagnetic complex.",
+"aimg": [
+"img/kar12/vbt2.webp"
+],
+"asked": [
+[
+2022,
+"Q34"
+],
+[
+2020,
+"Q25"
+]
+],
+"ways": [
+"2022: Geometry, hybridisation and magnetic property of [CoF₆]³⁻.",
+"2020: The same complex, the same three points."
+]
+},
+{
+"id": "kp-co-K11",
+"topic": "Valence Bond Theory",
+"level": "medium",
+"year": 2019,
+"qno": "26",
+"type": "written",
+"marks": 3,
+"q": "Using valence bond theory, explain the hybridisation, geometry and magnetic property of [Ni(CN)₄]²⁻. (Atomic number of Ni = 28)",
+"answer": "Ni²⁺ is 3d⁸.\nCN⁻ is a strong ligand and makes the electrons pair up, leaving one 3d orbital empty.\nHybridisation: dsp² (one 3d, one 4s, two 4p)\nGeometry: square planar\nMagnetic property: diamagnetic, as there is no unpaired electron.",
+"keywords": [
+"3d⁸",
+"dsp²/dsp²",
+"square planar",
+"diamagnetic"
+],
+"aimg": [
+"img/kar12/vbt3.webp"
+],
+"asked": [
+[
+2019,
+"Q26"
+]
+]
+},
+{
+"id": "kp-co-K12",
+"topic": "Crystal Field Theory",
+"level": "medium",
 "year": 2025,
-"qno": 10,
-"topic": "Metal Carbonyls and Werner",
+"qno": "28",
+"type": "written",
+"marks": 2,
+"q": "Draw the energy level diagram for the splitting of d orbitals in an octahedral crystal field.",
+"answer": "The five d orbitals split into two sets (see the diagram):\nUpper set e_g: d(x²–y²) and d(z²), raised by 0.6 Δo\nLower set t₂g: d(xy), d(yz) and d(xz), lowered by 0.4 Δo",
+"keywords": [
+"e_g upper/eg/e g",
+"t₂g lower/t2g/t2 g",
+"Δo/0.6/0.4"
+],
+"aimg": [
+"img/kar12/split.webp"
+],
+"asked": [
+[
+2025,
+"Q28"
+],
+[
+2024,
+"Q32a"
+]
+],
+"ways": [
+"2025: Splitting diagram for the octahedral complex [Co(NH₃)₅Br]SO₄.",
+"2024: Energy level diagram for an octahedral crystal field."
+]
+},
+{
+"id": "kp-co-K13",
+"topic": "Crystal Field Theory",
 "level": "easy",
+"year": 2024,
+"qno": "32b",
+"type": "written",
 "marks": 1,
-"time": 70,
+"q": "If Δo < P, write the electronic configuration of a d⁴ ion in an octahedral complex, on the basis of crystal field theory.",
+"answer": "t₂g³ e_g¹ (the fourth electron enters e_g; the ligand is weak field and the complex is high spin)",
+"keywords": [
+"t₂g³ e_g¹/t2g3 eg1/t2g3"
+],
+"explain": "If Δo > P, the configuration is t₂g⁴ e_g⁰ (strong field, low spin).",
+"asked": [
+[
+2024,
+"Q32b"
+],
+[
+2022,
+"Q35b"
+]
+],
+"ways": [
+"2024: d⁴ configuration when Δo < P.",
+"2022: d⁴ configuration when Δo < P."
+]
+},
+{
+"id": "kp-co-K14",
+"topic": "Crystal Field Theory",
+"level": "easy",
+"year": 2024,
+"qno": "23",
+"type": "written",
+"marks": 2,
+"q": "(a) What is the spectrochemical series?\n(b) Which is more stable: [Co(en)₃]³⁺ or [Co(NH₃)₆]³⁺?",
+"answer": "(a) The arrangement of ligands in the order of increasing field strength.\n(b) [Co(en)₃]³⁺, because en is a didentate ligand and forms chelate rings.",
+"keywords": [
+"increasing field strength/field strength",
+"[Co(en)₃]³⁺/chelate/Co(en)₃"
+],
+"asked": [
+[
+2024,
+"Q23"
+]
+]
+},
+{
+"id": "kp-co-K15",
+"topic": "Stability and Metal Carbonyls",
+"level": "medium",
+"year": 2026,
+"qno": "30",
+"type": "written",
+"marks": 3,
+"q": "Give the IUPAC name and structure of [Co₂(CO)₈]. How many bridging CO groups does it have?",
+"answer": "Name: octacarbonyldicobalt(0)\nStructure: a Co–Co bond bridged by two CO groups; each Co also has three terminal CO groups (see the drawing).\nBridging CO groups = 2",
+"keywords": [
+"octacarbonyldicobalt(0)/octacarbonyldicobalt",
+"Co–Co bond/Co-Co",
+"2/two"
+],
+"aimg": [
+"img/kar12/co2co8.webp"
+],
+"asked": [
+[
+2026,
+"Q30"
+]
+]
+},
+{
+"id": "kp-co-K16",
+"topic": "Stability and Metal Carbonyls",
+"level": "easy",
+"year": 2026,
+"qno": "16",
+"marks": 1,
+"q": "What is the oxidation state of Ni in [Ni(CO)₄]?",
 "options": [
-"Tetrahedral",
-"Trigonal bipyramidal",
-"Octahedral",
-"Square pyramidal"
+"+4",
+"0",
+"+1",
+"+2"
 ],
 "answer": 1,
+"explain": "CO is a neutral ligand and the complex has no charge.\nKey idea: x + 4(0) = 0.",
+"asked": [
+[
+2026,
+"Q16"
+]
+]
+},
+{
+"id": "kp-co-K17",
+"topic": "Stability and Metal Carbonyls",
+"level": "easy",
+"year": 2025,
+"qno": "10",
+"marks": 1,
 "q": "What is the shape of pentacarbonyliron(0)?",
-"explain": "[Fe(CO)₅] has five CO ligands around Fe with dsp³ hybridisation, so it is trigonal bipyramidal.\nKey idea: The coordination number is five.",
-"traps": [
-"[Ni(CO)₄] is tetrahedral and [Cr(CO)₆] is octahedral."
+"options": [
+"Square pyramidal",
+"Trigonal bipyramidal",
+"Tetrahedral",
+"Octahedral"
+],
+"answer": 1,
+"explain": "[Fe(CO)₅] has coordination number 5 and is trigonal bipyramidal. [Ni(CO)₄] is tetrahedral and [Cr(CO)₆] is octahedral.\nKey idea: penta means five ligands.",
+"asked": [
+[
+2025,
+"Q10"
 ]
-},
-{
-"id": "KP25-26",
-"year": 2025,
-"qno": 26,
-"topic": "Metal Carbonyls and Werner",
-"level": "easy",
-"marks": 3,
-"type": "written",
-"answer": "Any three:\n(1) A metal shows two kinds of valency (linkages), primary and secondary.\n(2) Primary valencies are ionisable and are satisfied by negative ions.\n(3) Secondary valencies are non-ionisable and are satisfied by neutral molecules or negative ions. Their number equals the coordination number and is fixed for a metal.\n(4) The groups bound by secondary valencies are arranged in space in a definite way, which gives the complex its shape.",
-"keywords": [
-"primary and secondary / two kinds",
-"ionisable",
-"non-ionisable",
-"coordination number / arranged in space / definite"
-],
-"q": "Write any three postulates of Werner's theory of coordination compounds.",
-"explain": "One mark for each postulate."
-},
-{
-"id": "KP25-28",
-"year": 2025,
-"qno": 28,
-"topic": "Bonding: VBT and CFT",
-"level": "medium",
-"marks": 3,
-"type": "written",
-"answer": "(a) Pentaamminebromidocobalt(III) sulphate\n(b) The five d-orbitals split into two sets (drawn below):\nt₂g (d(xy), d(yz), d(xz)): three orbitals, lower in energy by 0.4Δₒ\ne_g (d(x²–y²), d(z²)): two orbitals, higher in energy by 0.6Δₒ\nThe gap between the sets is Δₒ.",
-"keywords": [
-"pentaamminebromidocobalt(III) / pentaamminebromidocobalt",
-"t2g / t₂g",
-"eg / e_g",
-"lower",
-"higher"
-],
-"q": "(a) Write the IUPAC name of [Co(NH₃)₅Br]SO₄.\n(b) Show how the d-orbitals split in an octahedral complex according to crystal field theory.",
-"explain": "The e_g orbitals point straight at the ligands, so they are repelled more.",
-"aimg": [
-"img/kar/split.webp"
-]
-},
-{
-"id": "KP25-30",
-"year": 2025,
-"qno": 30,
-"topic": "Isomerism",
-"level": "easy",
-"marks": 3,
-"type": "written",
-"answer": "fac: the three NH₃ ligands take the corners of one face of the octahedron; all are at 90° to each other.\nmer: the three NH₃ ligands lie around the middle (meridian) of the octahedron; two of them are opposite each other.\n(Drawn below)\nCoordination number of Co = 6",
-"keywords": [
-"fac: one face / face",
-"mer: middle / meridian / opposite each other",
-"6 / six"
-],
-"q": "Draw the facial (fac) and meridional (mer) isomers of [Co(NH₃)₃(NO₂)₃]. What is the coordination number of cobalt?",
-"explain": "This type of isomerism is seen in [Ma₃b₃] octahedral complexes.",
-"aimg": [
-"img/kar/facmer.webp"
 ]
 }
 ]
@@ -998,75 +2537,132 @@ window.KARNATAKA={
 "id": "kp-hx",
 "name": "Haloalkanes and Haloarenes",
 "topics": [
-"Elimination",
-"Grignard Reagents and Wurtz Reaction",
-"SN1 and SN2 Reactions",
 "Preparation",
 "Physical Properties",
-"Polyhalogen Compounds",
-"Optical Isomerism"
+"SN1 and SN2 Reactions",
+"Chirality and Racemic Mixtures",
+"Elimination and Reactions with Metals",
+"Haloarenes and Polyhalogen Compounds"
 ],
 "qs": [],
 "kbpyq": [
 {
-"id": "KP26-01",
-"year": 2026,
-"qno": 1,
-"topic": "Elimination",
+"id": "kp-hx-K01",
+"topic": "Preparation",
 "level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"But-1-ene",
-"Butan-2-ol",
-"1-Bromobutane",
-"But-2-ene"
+"year": 2026,
+"qno": "36a",
+"type": "written",
+"marks": 3,
+"q": "An alkyl chloride reacts with sodium iodide in dry acetone to give an alkyl iodide.\n(a) Name the reaction.\n(b) Write the general equation.\n(c) What is the role of dry acetone?\n(d) What is the IUPAC name of the product when ethyl bromide is used?",
+"answer": "(a) Finkelstein reaction\n(b) R–X + NaI → R–I + NaX (X = Cl, Br)\n(c) NaCl or NaBr does not dissolve in dry acetone. It precipitates, which drives the reaction forward.\n(d) Iodoethane",
+"keywords": [
+"Finkelstein",
+"R–X + NaI → R–I + NaX/NaI",
+"precipitates/insoluble/does not dissolve",
+"iodoethane"
 ],
-"answer": 3,
-"q": "2-Bromobutane is heated with alcoholic KOH. Which product forms in the largest amount?",
-"explain": "Alcoholic KOH removes HBr (β-elimination). H can be lost from C-1 or C-3. By Saytzeff rule the more substituted alkene, CH₃CH=CHCH₃, is the major product.\nKey idea: Saytzeff rule: the alkene with more alkyl groups on C=C is preferred.",
-"traps": [
-"Aqueous KOH would give butan-2-ol instead."
+"asked": [
+[
+2026,
+"Q36a"
+],
+[
+2024,
+"Q24"
+]
+],
+"ways": [
+"2026: Name, general equation and role of dry acetone.",
+"2024: IUPAC name of the product from ethyl bromide and NaI in dry acetone; name the reaction."
 ]
 },
 {
-"id": "KP26-11",
-"year": 2026,
-"qno": 11,
-"topic": "Grignard Reagents and Wurtz Reaction",
+"id": "kp-hx-K02",
+"topic": "Preparation",
+"level": "easy",
+"year": 2022,
+"qno": "42a",
+"type": "written",
+"marks": 2,
+"q": "Explain Swarts reaction with an example.",
+"answer": "Alkyl fluorides are made by heating an alkyl chloride or bromide with a metallic fluoride such as AgF, Hg₂F₂, CoF₂ or SbF₃.\nCH₃–Br + AgF → CH₃–F + AgBr",
+"keywords": [
+"alkyl fluoride/fluoride",
+"AgF/Hg₂F₂/SbF₃",
+"CH₃–Br + AgF → CH₃–F + AgBr/CH₃–F/AgBr"
+],
+"asked": [
+[
+2022,
+"Q42a"
+]
+]
+},
+{
+"id": "kp-hx-K03",
+"topic": "Preparation",
 "level": "medium",
-"marks": 1,
-"time": 70,
-"options": [
-"Isopropyl bromide and n-propyl bromide",
-"Isopropyl alcohol and n-propyl alcohol",
-"n-Propyl alcohol and isopropyl alcohol",
-"Propane and propane"
+"year": 2020,
+"qno": "32b",
+"type": "written",
+"marks": 3,
+"q": "Complete the reactions:\n(a) CH₃–CH=CH₂ + HI →\n(b) Chlorobenzene + HNO₃ (conc. H₂SO₄, heat) →\n(c) CH₃CH₂Br + AgCN (alcoholic) →",
+"answer": "(a) CH₃–CHI–CH₃, 2-iodopropane (Markovnikov addition)\n(b) 1-Chloro-4-nitrobenzene (major) + 1-chloro-2-nitrobenzene (minor)\n(c) CH₃CH₂–NC + AgBr (ethyl isocyanide)",
+"keywords": [
+"2-iodopropane/CH₃–CHI–CH₃",
+"1-chloro-4-nitrobenzene/para/p-chloronitrobenzene",
+"CH₃CH₂–NC/isocyanide/NC"
 ],
-"answer": 3,
-"q": "Isopropylmagnesium bromide and n-propylmagnesium bromide are each treated with water. What are the organic products, in that order?",
-"explain": "A Grignard reagent takes H from water: RMgX + H₂O → RH + Mg(OH)X. Both isopropyl and n-propyl groups become propane, CH₃CH₂CH₃.\nKey idea: RMgX takes a proton from water to give the alkane RH.",
-"traps": [
-"Water does not put –OH on carbon here."
+"explain": "Cl is ortho/para directing, so the meta product is not formed. AgCN is covalent, so N attacks and an isocyanide forms.",
+"asked": [
+[
+2020,
+"Q32b"
+]
 ]
 },
 {
-"id": "KP26-22",
-"year": 2026,
-"qno": 22,
+"id": "kp-hx-K04",
+"topic": "Physical Properties",
+"level": "medium",
+"year": 2025,
+"qno": "12",
+"marks": 1,
+"q": "What is the correct order of melting points of the isomeric dichlorobenzenes?",
+"options": [
+"para > meta > ortho",
+"ortho > meta > para",
+"meta > ortho > para",
+"para > ortho > meta"
+],
+"answer": 3,
+"explain": "The para isomer is symmetrical and fits best in the crystal lattice, so it has the highest melting point (323 K). ortho: 256 K, meta: 249 K.\nKey idea: symmetry gives better packing.",
+"asked": [
+[
+2025,
+"Q12"
+]
+]
+},
+{
+"id": "kp-hx-K05",
 "topic": "SN1 and SN2 Reactions",
 "level": "medium",
-"marks": 2,
+"year": 2026,
+"qno": "22",
 "type": "written",
-"answer": "HO⁻ attacks the carbon from the side opposite to Cl.\nTransition state: [HO···CH₃···Cl]⁻. The C–OH bond is forming while the C–Cl bond is breaking.\nCl⁻ then leaves:\nHO⁻ + CH₃Cl → [HO···CH₃···Cl]⁻ → CH₃OH + Cl⁻\nEverything happens in one step, with no intermediate, and the configuration is inverted.",
+"marks": 3,
+"q": "Write the S_N2 mechanism for the conversion of chloromethane to methanol. Mention the order of the reaction.",
+"answer": "OH⁻ attacks the carbon from the side opposite to Cl. The C–OH bond forms and the C–Cl bond breaks at the same time, in one step, through a transition state:\nHO⁻ + CH₃–Cl → [HO···CH₃···Cl]⁻ → HO–CH₃ + Cl⁻\nThe configuration is inverted.\nRate = k[CH₃Cl][OH⁻], so it is second order.",
 "keywords": [
-"opposite side / back side / backside / side opposite",
-"transition state",
-"one step / single step",
-"Cl- leaves / chloride leaves / Cl-"
+"opposite side/back side/opposite/backside",
+"transition state/one step/single step",
+"second order/order = 2/second"
 ],
-"q": "Write the S_N2 mechanism for the change of chloromethane into methanol.",
-"explain": "Show the transition state in square brackets with its charge.",
+"aimg": [
+"img/kar12/sn2.webp"
+],
 "asked": [
 [
 2026,
@@ -1074,98 +2670,337 @@ window.KARNATAKA={
 ],
 [
 2025,
-"Q35 a"
-]
-]
-},
-{
-"id": "KP26-36",
-"year": 2026,
-"qno": 36,
-"topic": "Preparation",
-"level": "medium",
-"marks": 5,
-"type": "written",
-"answer": "(a) Finkelstein reaction\nR–Cl + NaI → R–I + NaCl (in dry acetone)\nNaCl does not dissolve in dry acetone and precipitates, which drives the reaction forward.\n(b) A mixture of two enantiomers in equal amounts is a racemic modification. The rotation caused by one enantiomer is cancelled by the equal and opposite rotation of the other.",
-"keywords": [
-"Finkelstein",
-"R-Cl + NaI → R-I + NaCl / R-X + NaI / RI + NaCl / + NaI →",
-"precipitates / insoluble / does not dissolve",
-"equal amounts / equimolar / equal proportions",
-"cancelled / cancel / cancels"
+"Q35a"
 ],
-"q": "(a) An alkyl chloride reacts with NaI in dry acetone to give an alkyl iodide. Name this reaction, write the general equation and give the role of dry acetone. (3)\n(b) What is a racemic modification? Why is it optically inactive? (2)",
-"explain": "NaBr also precipitates in dry acetone, so bromides react in the same way."
+[
+2024,
+"Q37a"
+],
+[
+2022,
+"Q22"
+]
+],
+"ways": [
+"2026: S_N2 mechanism for chloromethane to methanol (2 marks).",
+"2025: The same mechanism, and mention its order (3 marks).",
+"2024: The same with \"methyl chloride to methyl alcohol\", and the order (3 marks).",
+"2022: S_N2 mechanism for chloromethane to methanol (2 marks)."
+]
 },
 {
-"id": "KP25-12",
-"year": 2025,
-"qno": 12,
-"topic": "Physical Properties",
+"id": "kp-hx-K06",
+"topic": "SN1 and SN2 Reactions",
+"level": "medium",
+"year": 2020,
+"qno": "32a",
+"type": "written",
+"marks": 3,
+"q": "Write the S_N1 mechanism for the hydrolysis of 2-bromo-2-methylpropane (tert-butyl bromide) to tert-butyl alcohol.",
+"answer": "Step 1 (slow): the C–Br bond breaks to give a planar carbocation.\n(CH₃)₃C–Br ⇌ (CH₃)₃C⁺ + Br⁻\nStep 2 (fast): OH⁻ attacks the carbocation.\n(CH₃)₃C⁺ + OH⁻ → (CH₃)₃C–OH\nThe slow step involves only the halide, so the reaction is first order.",
+"keywords": [
+"(CH₃)₃C⁺/carbocation",
+"slow",
+"(CH₃)₃C–OH/tert-butyl alcohol/fast"
+],
+"asked": [
+[
+2020,
+"Q32a"
+],
+[
+2019,
+"Q32a"
+]
+],
+"ways": [
+"2020: S_N1 mechanism for tert-butyl bromide to tert-butyl alcohol.",
+"2019: Steps in the S_N1 hydrolysis of 2-bromo-2-methylpropane."
+]
+},
+{
+"id": "kp-hx-K07",
+"topic": "SN1 and SN2 Reactions",
 "level": "easy",
+"year": 2020,
+"qno": "8",
+"type": "written",
 "marks": 1,
-"time": 70,
+"q": "S_N1 reactions of optically active alkyl halides are accompanied by racemisation. Give the reason.",
+"answer": "The carbocation formed in the slow step is planar (sp²). The nucleophile can attack it from either side with equal ease, so equal amounts of both enantiomers form.",
+"keywords": [
+"planar/sp²/sp²",
+"either side/both sides"
+],
+"asked": [
+[
+2020,
+"Q8"
+]
+]
+},
+{
+"id": "kp-hx-K08",
+"topic": "Chirality and Racemic Mixtures",
+"level": "easy",
+"year": 2026,
+"qno": "36b",
+"type": "written",
+"marks": 2,
+"q": "(a) What is a racemic mixture (racemic modification)?\n(b) Why is it optically inactive?\n(c) How is butan-2-ol shown as a racemic mixture?",
+"answer": "(a) A mixture containing equal proportions of two enantiomers.\n(b) The rotation due to one enantiomer is cancelled by the equal and opposite rotation of the other.\n(c) (±)-Butan-2-ol or dl-butan-2-ol: equal amounts of the two mirror-image forms (see the drawing).",
+"keywords": [
+"equal proportions of two enantiomers/equal amounts/equal proportions",
+"cancelled/cancels/cancel",
+"(±)-butan-2-ol/± butan-2-ol/dl-butan-2-ol"
+],
+"aimg": [
+"img/kar12/racemic.webp"
+],
+"asked": [
+[
+2026,
+"Q36b"
+],
+[
+2025,
+"Q35b"
+],
+[
+2022,
+"Q11"
+],
+[
+2019,
+"Q32c"
+]
+],
+"ways": [
+"2026: What is a racemic modification? Why is it optically inactive?",
+"2025: What is a racemic mixture? Represent butan-2-ol in that form.",
+"2022: Define racemic mixture.",
+"2019: What is a racemic mixture?"
+]
+},
+{
+"id": "kp-hx-K09",
+"topic": "Chirality and Racemic Mixtures",
+"level": "easy",
+"year": 2019,
+"qno": "32b(ii)",
+"type": "written",
+"marks": 1,
+"q": "What is the condition for a compound to be chiral?",
+"answer": "Its molecule must not be superimposable on its mirror image (for example, a molecule with one carbon joined to four different groups).",
+"keywords": [
+"non-superimposable on mirror image/not be superimposable/mirror image/four different groups"
+],
+"asked": [
+[
+2019,
+"Q32b(ii)"
+]
+]
+},
+{
+"id": "kp-hx-K10",
+"topic": "Chirality and Racemic Mixtures",
+"level": "easy",
+"year": 2024,
+"qno": "7",
+"marks": 1,
+"q": "Stereoisomers that are non-superimposable mirror images of each other are called",
 "options": [
-"ortho > meta > para",
-"para > meta > ortho",
-"para > ortho > meta",
-"meta > ortho > para"
+"anomers",
+"racemic mixtures",
+"enantiomers",
+"diastereomers"
 ],
 "answer": 2,
-"q": "Which order of melting points is correct for the dichlorobenzenes?",
-"explain": "The para isomer (323 K) is symmetrical and fits best in the crystal lattice. The ortho isomer melts at 256 K and the meta isomer at 249 K.\nKey idea: The most symmetrical isomer packs best."
+"explain": "Enantiomers rotate plane polarised light by equal amounts in opposite directions.\nKey idea: a racemic mixture is a mixture of them, not the isomers themselves.",
+"asked": [
+[
+2024,
+"Q7"
+]
+]
 },
 {
-"id": "KP25-18",
-"year": 2025,
-"qno": 18,
-"topic": "Polyhalogen Compounds",
+"id": "kp-hx-K11",
+"topic": "Elimination and Reactions with Metals",
 "level": "easy",
+"year": 2026,
+"qno": "1",
+"type": "written",
+"marks": 2,
+"q": "Give the major product when each is heated with alcoholic KOH:\n(a) 2-bromobutane\n(b) isopropyl iodide",
+"answer": "(a) But-2-ene (Saytzeff rule: the more substituted alkene is the major product)\n(b) Propene",
+"keywords": [
+"but-2-ene/2-butene",
+"propene/propylene"
+],
+"explain": "Alcoholic KOH causes β-elimination. Aqueous KOH would give the alcohol.",
+"asked": [
+[
+2026,
+"Q1"
+],
+[
+2019,
+"Q32b(i)"
+]
+],
+"ways": [
+"2026: MCQ: major product from CH₃CH₂CHBrCH₃ and alcoholic KOH. (2-Butene)",
+"2019: Product of isopropyl iodide with alcoholic KOH."
+]
+},
+{
+"id": "kp-hx-K12",
+"topic": "Elimination and Reactions with Metals",
+"level": "easy",
+"year": 2025,
+"qno": "21",
+"type": "written",
+"marks": 2,
+"q": "Explain Wurtz reaction. Write its general equation.",
+"answer": "Alkyl halides react with sodium in dry ether to give hydrocarbons with double the number of carbon atoms in the halide.\n2R–X + 2Na → R–R + 2NaX (dry ether)\nExample: 2CH₃Br + 2Na → CH₃–CH₃ + 2NaBr",
+"keywords": [
+"sodium in dry ether/dry ether",
+"double the number of carbon atoms/double",
+"2R–X + 2Na → R–R + 2NaX/R–R/2Na"
+],
+"asked": [
+[
+2025,
+"Q21"
+],
+[
+2019,
+"Q8"
+]
+],
+"ways": [
+"2025: Explain Wurtz reaction with an equation.",
+"2019: Write the general equation for the Wurtz reaction."
+]
+},
+{
+"id": "kp-hx-K13",
+"topic": "Elimination and Reactions with Metals",
+"level": "easy",
+"year": 2024,
+"qno": "19",
+"type": "written",
+"marks": 2,
+"q": "(a) What are Grignard reagents?\n(b) Write their general formula.",
+"answer": "(a) Alkyl (or aryl) magnesium halides, formed when haloalkanes react with magnesium in dry ether.\n(b) R–Mg–X",
+"keywords": [
+"alkyl magnesium halide/alkyl magnesium/magnesium halides",
+"R–Mg–X/RMgX/R Mg X"
+],
+"asked": [
+[
+2024,
+"Q19"
+],
+[
+2022,
+"Q42b"
+]
+],
+"ways": [
+"2024: Fill in the blank: common name of alkyl magnesium halide.",
+"2022: What are Grignard reagents? General formula."
+]
+},
+{
+"id": "kp-hx-K14",
+"topic": "Elimination and Reactions with Metals",
+"level": "easy",
+"year": 2026,
+"qno": "11",
 "marks": 1,
-"time": 70,
+"q": "Isopropylmagnesium bromide and n-propylmagnesium bromide are treated separately with water. The products are",
 "options": [
-"CCl₂F₂",
-"CHCl₃",
-"CHI₃",
-"CCl₄"
+"isopropyl bromide and n-propyl bromide",
+"n-propyl alcohol and isopropyl alcohol",
+"propane in both cases",
+"isopropyl alcohol and n-propyl alcohol"
 ],
-"answer": 0,
-"q": "Fill in the blank: one of the most common freons used in industry is ____.",
-"explain": "CCl₂F₂ is Freon 12. It is made from CCl₄ by the Swarts reaction and it damages the ozone layer.\nKey idea: A freon must contain both chlorine and fluorine."
+"answer": 2,
+"explain": "R–MgX + H₂O → R–H + Mg(OH)X. Both groups have three carbons, so both give propane.\nKey idea: water gives H to the alkyl group.",
+"asked": [
+[
+2026,
+"Q11"
+]
+]
 },
 {
-"id": "KP25-21",
-"year": 2025,
-"qno": 21,
-"topic": "Grignard Reagents and Wurtz Reaction",
+"id": "kp-hx-K15",
+"topic": "Haloarenes and Polyhalogen Compounds",
 "level": "easy",
-"marks": 2,
+"year": 2024,
+"qno": "37b",
 "type": "written",
-"answer": "Alkyl halides react with sodium in dry ether to give an alkane with twice the number of carbon atoms:\n2R–X + 2Na (dry ether) → R–R + 2NaX",
+"marks": 2,
+"q": "Complete the equations:\n(a) 2C₆H₅–X + 2Na (dry ether) → ? + 2NaX\n(b) CH₂=CH₂ + Br₂ (CCl₄) → ?",
+"answer": "(a) C₆H₅–C₆H₅, biphenyl (Fittig reaction)\n(b) BrCH₂–CH₂Br, 1,2-dibromoethane",
 "keywords": [
-"sodium / Na",
-"dry ether",
-"R-R / alkane / hydrocarbon"
+"biphenyl/diphenyl/C₆H₅–C₆H₅",
+"1,2-dibromoethane/BrCH₂–CH₂Br/CH₂Br"
 ],
-"q": "Explain the Wurtz reaction with an equation.",
-"explain": "Example: 2CH₃Br + 2Na → C₂H₆ + 2NaBr."
+"asked": [
+[
+2024,
+"Q37b"
+]
+]
 },
 {
-"id": "KP25-35",
+"id": "kp-hx-K16",
+"topic": "Haloarenes and Polyhalogen Compounds",
+"level": "easy",
 "year": 2025,
-"qno": 35,
-"topic": "Optical Isomerism",
-"level": "medium",
-"marks": 2,
-"type": "written",
-"answer": "A racemic mixture has the two enantiomers in equal amounts, so its optical rotation is zero.\nIt is written with dl or (±): (±)-butan-2-ol, or dl-CH₃CH(OH)CH₂CH₃",
-"keywords": [
-"equal amounts / equimolar / equal proportions",
-"zero / inactive / cancel",
-"(±)-butan-2-ol / dl / ±"
+"qno": "18",
+"marks": 1,
+"q": "Which is one of the most common freons in industrial use?",
+"options": [
+"CCl₄",
+"CHI₃",
+"CCl₂F₂",
+"CHCl₃"
 ],
-"q": "What is a racemic mixture? Show butan-2-ol as a racemic mixture.",
-"explain": "Part (a) of this 5-mark question, the S_N2 mechanism for chloromethane, is given as a separate question (2026, Q22)."
+"answer": 2,
+"explain": "CCl₂F₂ is Freon 12. It is made from CCl₄ by Swarts reaction.\nKey idea: freons contain both chlorine and fluorine.",
+"asked": [
+[
+2025,
+"Q18"
+]
+]
+},
+{
+"id": "kp-hx-K17",
+"topic": "Haloarenes and Polyhalogen Compounds",
+"level": "easy",
+"year": 2022,
+"qno": "42c",
+"type": "written",
+"marks": 1,
+"q": "Name the poisonous gas formed when chloroform is oxidised by air in the presence of light.",
+"answer": "Phosgene (carbonyl chloride), COCl₂\n2CHCl₃ + O₂ → 2COCl₂ + 2HCl",
+"keywords": [
+"phosgene/carbonyl chloride/COCl₂"
+],
+"explain": "So chloroform is stored in closed dark bottles filled to the top.",
+"asked": [
+[
+2022,
+"Q42c"
+]
+]
 }
 ]
 },
@@ -1173,199 +3008,438 @@ window.KARNATAKA={
 "id": "kp-al",
 "name": "Alcohols, Phenols and Ethers",
 "topics": [
-"Reactions of Alcohols and Phenols",
-"Acidity of Alcohols and Phenols",
-"Ethers",
-"Preparation",
-"Physical Properties"
+"Naming and Preparation",
+"Physical Properties and Acidity",
+"Reactions of Alcohols",
+"Preparation of Phenol",
+"Reactions of Phenol",
+"Ethers"
 ],
 "qs": [],
 "kbpyq": [
 {
-"id": "KP26-05",
-"year": 2026,
-"qno": 5,
-"topic": "Reactions of Alcohols and Phenols",
+"id": "kp-al-K01",
+"topic": "Naming and Preparation",
 "level": "easy",
+"year": 2022,
+"qno": "12",
+"type": "written",
 "marks": 1,
-"time": 70,
-"options": [
-"Bakelite",
-"Acetic anhydride",
-"Formalin",
-"Aspirin"
+"q": "Write the IUPAC name of CH₃–O–C₂H₅.",
+"answer": "Methoxyethane",
+"keywords": [
+"methoxyethane"
 ],
-"answer": 3,
-"q": "Salicylic acid is acetylated. The product reduces pain, inflammation and fever. What is it?",
-"explain": "Acetylation of the phenolic –OH of salicylic acid gives acetylsalicylic acid, which is aspirin.\nKey idea: The product is acetylsalicylic acid.",
-"traps": [
-"Acetic anhydride is the reagent, not the product."
+"asked": [
+[
+2022,
+"Q12"
+]
 ]
 },
 {
-"id": "KP26-15",
-"year": 2026,
-"qno": 15,
-"topic": "Acidity of Alcohols and Phenols",
+"id": "kp-al-K02",
+"topic": "Naming and Preparation",
 "level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"Statement I is wrong and statement II is right.",
-"Both statements are right.",
-"Both statements are wrong.",
-"Statement I is right and statement II is wrong."
-],
-"answer": 1,
-"fixed": true,
-"q": "Read the two statements.\nStatement I: Alcohols are acidic because the O–H bond is polar.\nStatement II: Alcohols are weaker acids than water.\nWhich choice is correct?",
-"explain": "The polar O–H bond lets alcohols lose H⁺. The alkyl group releases electrons and raises the electron density on O, so the O–H bond is less polar than in water, and alcohols are weaker acids.\nKey idea: Think about what an electron-releasing alkyl group does to the O–H bond."
-},
-{
-"id": "KP26-17",
-"year": 2026,
-"qno": 17,
-"topic": "Ethers",
-"level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"sodium alkoxide",
-"a reducing sugar",
-"sodium hydroxide in water",
-"an aldehyde"
-],
-"answer": 0,
-"q": "Fill in the blank: in Williamson's synthesis of ethers, an alkyl halide reacts with ____.",
-"explain": "R–X + R′–ONa → R–O–R′ + NaX. The alkoxide ion attacks the alkyl halide by the S_N2 path.\nKey idea: The nucleophile must bring in the second R–O group."
-},
-{
-"id": "KP26-25",
-"year": 2026,
-"qno": 25,
-"topic": "Ethers",
-"level": "medium",
-"marks": 2,
-"type": "written",
-"answer": "Friedel–Crafts acylation takes place at the ortho and para positions:\n4-methoxyacetophenone (major) and 2-methoxyacetophenone (minor). HCl is also formed.",
-"keywords": [
-"4-methoxyacetophenone / p-methoxyacetophenone / para methoxyacetophenone",
-"2-methoxyacetophenone / o-methoxyacetophenone / ortho methoxyacetophenone"
-],
-"q": "Anisole is treated with ethanoyl chloride in the presence of anhydrous AlCl₃. Name the products.",
-"explain": "–OCH₃ activates the ring and directs to ortho and para. The para product is major because it is less crowded."
-},
-{
-"id": "KP26-38",
-"year": 2026,
-"qno": 38,
-"topic": "Reactions of Alcohols and Phenols",
-"level": "medium",
-"marks": 4,
-"type": "written",
-"answer": "(a) Step 1, protonation (fast): CH₃CH₂OH + H⁺ ⇌ CH₃CH₂–OH₂⁺\nStep 2, loss of water (slow, rate-determining): CH₃CH₂–OH₂⁺ → CH₃CH₂⁺ + H₂O\nStep 3, loss of a proton: CH₃CH₂⁺ → CH₂=CH₂ + H⁺\n(b) 2,4,6-Tribromophenol (white precipitate)",
-"keywords": [
-"protonation / protonated alcohol / CH₃CH₂OH₂+",
-"carbocation / CH₃CH₂+",
-"slow / rate determining",
-"loss of a proton / CH₂=CH₂ / ethene",
-"2,4,6-tribromophenol"
-],
-"q": "(a) Write the steps in the mechanism of the acid-catalysed dehydration of ethanol to ethene. (3)\n(b) Complete the reaction: C₆H₅OH + 3Br₂ (water) → ____ + 3HBr (1)",
-"explain": "Conditions: conc. H₂SO₄ at 443 K. The original question had one more reaction in part (b), which is left out here because its drawing could not be read; so this version carries 4 marks."
-},
-{
-"id": "KP25-04",
 "year": 2025,
-"qno": 4,
-"topic": "Preparation",
-"level": "easy",
+"qno": "19",
 "marks": 1,
-"time": 70,
+"q": "In the acid catalysed hydration of an alkene, the electrophilic attack of H₃O⁺ on the alkene forms a",
 "options": [
-"An alcohol and phenol",
-"Phenol only",
-"Phenol and acetone",
-"An alcohol and acetone"
-],
-"answer": 2,
-"q": "Cumene hydroperoxide is treated with dilute acid. What is formed?",
-"explain": "C₆H₅C(CH₃)₂–O–OH (H⁺, H₂O) → C₆H₅OH + CH₃COCH₃. Acetone is a valuable second product of this method.\nKey idea: Three carbons of cumene must end up somewhere."
-},
-{
-"id": "KP25-15",
-"year": 2025,
-"qno": 15,
-"topic": "Reactions of Alcohols and Phenols",
-"level": "medium",
-"marks": 1,
-"time": 70,
-"options": [
-"X and Y boil at the same temperature.",
-"X boils at a higher temperature than Y.",
-"X boils at a lower temperature than Y.",
-"X and Y are both solids at room temperature."
-],
-"answer": 0,
-"q": "2-Methylpropan-2-ol, heated with 20% phosphoric acid, gives X. tert-Butyl alcohol, passed over hot copper at 573 K, gives Y. Which statement about their boiling points is correct?",
-"explain": "Both names stand for the same alcohol, (CH₃)₃COH. Both reactions remove water, because a tertiary alcohol cannot be dehydrogenated by copper. X and Y are both 2-methylpropene, so the boiling points are equal.\nKey idea: What does hot copper do to a TERTIARY alcohol?",
-"traps": [
-"Primary and secondary alcohols lose H₂ over hot copper; tertiary alcohols lose water."
-]
-},
-{
-"id": "KP25-19",
-"year": 2025,
-"qno": 19,
-"topic": "Preparation",
-"level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"carbocation",
 "carbanion",
 "free radical",
-"carbohydrate"
+"carbene",
+"carbocation"
 ],
-"answer": 0,
-"q": "Fill in the blank: in the acid-catalysed hydration of an alkene, electrophilic attack by H₃O⁺ on the alkene gives a ____.",
-"explain": "The alkene takes H⁺ from H₃O⁺ and forms a carbocation. Water then attacks it, and loss of H⁺ gives the alcohol.\nKey idea: A proton has been added to a neutral molecule."
+"answer": 3,
+"explain": "The alkene is protonated first: >C=C< + H₃O⁺ → H–C–C⁺ + H₂O. Water then attacks the carbocation.\nKey idea: adding H⁺ to C=C leaves a positive carbon.",
+"asked": [
+[
+2025,
+"Q19"
+]
+]
 },
 {
-"id": "KP25-25",
-"year": 2025,
-"qno": 25,
-"topic": "Physical Properties",
-"level": "easy",
-"marks": 2,
-"type": "written",
-"answer": "o-Nitrophenol is steam volatile.\nIt has intramolecular hydrogen bonding (inside the molecule), so its molecules are not held together. p-Nitrophenol has intermolecular hydrogen bonding, which joins its molecules and makes it less volatile.",
-"keywords": [
-"o-nitrophenol / ortho",
-"intramolecular hydrogen bonding / intramolecular"
-],
-"q": "o-Nitrophenol and p-nitrophenol are separated by steam distillation. Which one is steam volatile, and why?",
-"explain": "One mark for the isomer and one for the reason."
-},
-{
-"id": "KP25-39",
-"year": 2025,
-"qno": 39,
-"topic": "Reactions of Alcohols and Phenols",
+"id": "kp-al-K03",
+"topic": "Physical Properties and Acidity",
 "level": "medium",
-"marks": 5,
-"type": "written",
-"answer": "(a) Concentrated HCl and anhydrous ZnCl₂.\nA tertiary alcohol gives turbidity at once, because the alkyl chloride formed is insoluble. A primary alcohol gives no turbidity at room temperature.\n(b) An alkyl halide is treated with a sodium alkoxide:\nR–X + R′–ONa → R–O–R′ + NaX",
-"keywords": [
-"HCl",
-"ZnCl₂",
-"tertiary: at once / immediately",
-"primary: no turbidity at room temperature / no turbidity",
-"sodium alkoxide / R-ONa",
-"ether / R-O-R / NaX"
+"year": 2026,
+"qno": "15",
+"marks": 1,
+"q": "Statement I: Alcohols are acidic due to the polar nature of the O–H bond.\nStatement II: Alcohols are weaker acids than water.\nChoose the correct option.",
+"options": [
+"Statement I is correct, Statement II is wrong",
+"Statement I is wrong, Statement II is correct",
+"Both statements are correct",
+"Both statements are wrong"
 ],
-"q": "(a) What is Lucas reagent made of? How does it distinguish a primary alcohol from a tertiary alcohol? (3)\n(b) Explain how an ether is made by Williamson synthesis, with a general equation. (2)",
-"explain": "Use a primary halide in (b): a tertiary halide gives an alkene by elimination."
+"answer": 2,
+"explain": "The O–H bond is polar, so H⁺ can be released. The electron-releasing alkyl group increases the electron density on oxygen, so alcohols are weaker acids than water.\nKey idea: compare R–O–H with H–O–H.",
+"asked": [
+[
+2026,
+"Q15"
+]
+]
+},
+{
+"id": "kp-al-K04",
+"topic": "Physical Properties and Acidity",
+"level": "easy",
+"year": 2025,
+"qno": "25",
+"type": "written",
+"marks": 2,
+"q": "A mixture of o-nitrophenol and p-nitrophenol is separated by steam distillation. Which isomer is steam volatile? Why?",
+"answer": "o-Nitrophenol. It has intramolecular hydrogen bonding, so its molecules are not joined to each other. p-Nitrophenol has intermolecular hydrogen bonding, which joins its molecules together and makes it less volatile.",
+"keywords": [
+"o-nitrophenol/ortho",
+"intramolecular",
+"intermolecular"
+],
+"asked": [
+[
+2025,
+"Q25"
+]
+]
+},
+{
+"id": "kp-al-K05",
+"topic": "Reactions of Alcohols",
+"level": "medium",
+"year": 2026,
+"qno": "38a",
+"type": "written",
+"marks": 3,
+"q": "Write the steps in the mechanism of acid catalysed dehydration of ethanol to ethene.",
+"answer": "Step 1 (fast): protonation of ethanol\nCH₃CH₂–OH + H⁺ ⇌ CH₃CH₂–OH₂⁺\nStep 2 (slow): loss of water to form a carbocation\nCH₃CH₂–OH₂⁺ ⇌ CH₃CH₂⁺ + H₂O\nStep 3: loss of a proton\nCH₃CH₂⁺ ⇌ CH₂=CH₂ + H⁺",
+"keywords": [
+"protonation/protonated/CH₃CH₂–OH₂⁺",
+"carbocation/CH₃CH₂⁺",
+"slow",
+"loss of a proton/CH₂=CH₂"
+],
+"explain": "Conditions: concentrated H₂SO₄ at 443 K. Step 2 is the rate determining step. This came in five of the six papers.",
+"asked": [
+[
+2026,
+"Q38a"
+],
+[
+2024,
+"Q38a"
+],
+[
+2022,
+"Q43a"
+],
+[
+2020,
+"Q33a"
+],
+[
+2019,
+"Q33a"
+]
+],
+"ways": [
+"2026: Write the steps of the mechanism.",
+"2024: Write the steps of the mechanism.",
+"2022: Write the three steps of the mechanism.",
+"2020: Explain the mechanism.",
+"2019: Explain the mechanism."
+]
+},
+{
+"id": "kp-al-K06",
+"topic": "Reactions of Alcohols",
+"level": "easy",
+"year": 2025,
+"qno": "39a",
+"type": "written",
+"marks": 3,
+"q": "(a) What is Lucas reagent?\n(b) How does it help to distinguish primary, secondary and tertiary alcohols?",
+"answer": "(a) A mixture of concentrated HCl and anhydrous ZnCl₂.\n(b) Alcohols dissolve in it, but the alkyl chlorides formed do not, so the solution turns turbid.\nTertiary: turbidity at once\nSecondary: turbidity in about 5 minutes\nPrimary: no turbidity at room temperature",
+"keywords": [
+"conc. HCl and ZnCl₂/ZnCl₂",
+"tertiary: turbidity at once/immediately/at once",
+"primary: no turbidity at room temperature/no turbidity"
+],
+"asked": [
+[
+2025,
+"Q39a"
+],
+[
+2024,
+"Q38b"
+],
+[
+2022,
+"Q43b"
+]
+],
+"ways": [
+"2025: Composition of Lucas reagent; how it distinguishes 1° and 3° alcohols.",
+"2024: What is Lucas reagent? Which class gives no turbidity at room temperature?",
+"2022: What is Lucas reagent? Which class gives no turbidity at room temperature?"
+]
+},
+{
+"id": "kp-al-K07",
+"topic": "Reactions of Alcohols",
+"level": "medium",
+"year": 2025,
+"qno": "15",
+"marks": 1,
+"q": "2-Methylpropan-2-ol heated with 20% phosphoric acid at 358 K gives X. tert-Butyl alcohol passed over heated copper at 573 K gives Y. Which statement is correct?",
+"options": [
+"X boils at a lower temperature than Y",
+"Both X and Y are solids at room temperature",
+"X and Y have equal boiling points",
+"X boils at a higher temperature than Y"
+],
+"answer": 2,
+"explain": "2-Methylpropan-2-ol and tert-butyl alcohol are the same compound. Both reactions remove water and give 2-methylpropene, so X = Y.\nKey idea: tertiary alcohols are dehydrated, not dehydrogenated, by Cu at 573 K.",
+"asked": [
+[
+2025,
+"Q15"
+]
+]
+},
+{
+"id": "kp-al-K08",
+"topic": "Preparation of Phenol",
+"level": "medium",
+"year": 2025,
+"qno": "4",
+"type": "written",
+"marks": 3,
+"q": "How is phenol manufactured by the cumene process? Write the equations.",
+"answer": "(1) Cumene (isopropylbenzene) is oxidised by air to cumene hydroperoxide:\nC₆H₅–CH(CH₃)₂ + O₂ → C₆H₅–C(CH₃)₂–O–O–H\n(2) The hydroperoxide is treated with dilute acid to give phenol and acetone:\nC₆H₅–C(CH₃)₂–O–O–H → C₆H₅–OH + CH₃–CO–CH₃ (H⁺, H₂O)",
+"keywords": [
+"cumene hydroperoxide/hydroperoxide",
+"dilute acid/H⁺",
+"phenol/C₆H₅–OH",
+"acetone/propanone/CH₃–CO–CH₃"
+],
+"asked": [
+[
+2025,
+"Q4"
+],
+[
+2024,
+"Q39a"
+],
+[
+2022,
+"Q44a"
+]
+],
+"ways": [
+"2025: MCQ: products when cumene hydroperoxide is hydrolysed with dilute acid. (Phenol and acetone)",
+"2024: Write the equations of the cumene process.",
+"2022: How is phenol manufactured by the cumene process?"
+]
+},
+{
+"id": "kp-al-K09",
+"topic": "Preparation of Phenol",
+"level": "easy",
+"year": 2020,
+"qno": "15",
+"type": "written",
+"marks": 2,
+"q": "How is phenol prepared from aniline? Write the equation.",
+"answer": "Aniline is treated with nitrous acid (NaNO₂ + HCl) at 273–278 K to form benzenediazonium chloride. Warming the salt with water gives phenol.\nC₆H₅–NH₂ + NaNO₂ + 2HCl → C₆H₅–N₂⁺Cl⁻ + NaCl + 2H₂O\nC₆H₅–N₂⁺Cl⁻ + H₂O → C₆H₅–OH + N₂ + HCl",
+"keywords": [
+"NaNO₂ + HCl/NaNO₂",
+"273–278 K/diazonium",
+"warming with water/warm/water",
+"C₆H₅–OH/phenol"
+],
+"asked": [
+[
+2020,
+"Q15"
+]
+]
+},
+{
+"id": "kp-al-K10",
+"topic": "Reactions of Phenol",
+"level": "medium",
+"year": 2022,
+"qno": "44b",
+"type": "written",
+"marks": 2,
+"q": "Explain Kolbe's reaction with an equation.",
+"answer": "Phenol is treated with NaOH to form sodium phenoxide. This reacts with CO₂ (a weak electrophile), and acidification gives 2-hydroxybenzoic acid (salicylic acid).\nC₆H₅–OH + NaOH → C₆H₅–ONa + H₂O\nC₆H₅–ONa + CO₂, then H⁺ → o-HO–C₆H₄–COOH",
+"keywords": [
+"sodium phenoxide/C₆H₅–ONa/phenoxide",
+"CO₂",
+"salicylic acid/2-hydroxybenzoic acid"
+],
+"asked": [
+[
+2022,
+"Q44b"
+],
+[
+2019,
+"Q15"
+]
+],
+"ways": [
+"2022: Explain Kolbe's reaction with an equation.",
+"2019: Explain Kolbe's reaction with an equation."
+]
+},
+{
+"id": "kp-al-K11",
+"topic": "Reactions of Phenol",
+"level": "easy",
+"year": 2024,
+"qno": "39b",
+"type": "written",
+"marks": 1,
+"q": "Complete the equation:\nC₆H₅–OH + Zn (heat) → ? + ZnO",
+"answer": "C₆H₆ (benzene)",
+"keywords": [
+"benzene/C₆H₆"
+],
+"explain": "Zinc dust takes away the oxygen of phenol.",
+"asked": [
+[
+2024,
+"Q39b"
+]
+]
+},
+{
+"id": "kp-al-K12",
+"topic": "Reactions of Phenol",
+"level": "medium",
+"year": 2026,
+"qno": "38b",
+"type": "written",
+"marks": 2,
+"q": "Complete the equations:\n(a) Phenol + Na₂Cr₂O₇/H₂SO₄ →\n(b) Phenol + 3Br₂ (bromine water) → ? + 3HBr",
+"answer": "(a) Benzo-1,4-quinone (benzoquinone)\n(b) 2,4,6-Tribromophenol, a white precipitate",
+"keywords": [
+"benzoquinone/quinone",
+"2,4,6-tribromophenol/tribromophenol"
+],
+"asked": [
+[
+2026,
+"Q38b"
+]
+]
+},
+{
+"id": "kp-al-K13",
+"topic": "Reactions of Phenol",
+"level": "easy",
+"year": 2026,
+"qno": "5",
+"marks": 1,
+"q": "Acetylation of salicylic acid gives a compound with analgesic, anti-inflammatory and antipyretic action. It is",
+"options": [
+"bakelite",
+"formalin",
+"acetic anhydride",
+"aspirin"
+],
+"answer": 3,
+"explain": "Aspirin is acetylsalicylic acid.\nKey idea: acetic anhydride is the reagent, not the product.",
+"asked": [
+[
+2026,
+"Q5"
+]
+]
+},
+{
+"id": "kp-al-K14",
+"topic": "Ethers",
+"level": "easy",
+"year": 2026,
+"qno": "17",
+"type": "written",
+"marks": 2,
+"q": "How are ethers prepared by Williamson synthesis? Write the general equation, and the equations for (a) methoxymethane and (b) methoxyethane.",
+"answer": "An alkyl halide reacts with a sodium alkoxide to give an ether (S_N2 reaction).\nR–X + R'–ONa → R–O–R' + NaX\n(a) CH₃–Br + CH₃–ONa → CH₃–O–CH₃ + NaBr\n(b) CH₃–Br + C₂H₅–ONa → CH₃–O–C₂H₅ + NaBr",
+"keywords": [
+"alkyl halide",
+"sodium alkoxide/alkoxide",
+"R–X + R'–ONa → R–O–R' + NaX/NaX/NaBr",
+"CH₃–O–CH₃",
+"CH₃–O–C₂H₅"
+],
+"asked": [
+[
+2026,
+"Q17"
+],
+[
+2025,
+"Q39b"
+],
+[
+2024,
+"Q39c"
+],
+[
+2019,
+"Q33b"
+]
+],
+"ways": [
+"2026: Fill in the blank: an alkyl halide reacts with ? to give an ether. (Sodium alkoxide)",
+"2025: General equation of Williamson synthesis.",
+"2024: Williamson's reaction for methoxymethane.",
+"2019: Methoxyethane by Williamson's synthesis."
+]
+},
+{
+"id": "kp-al-K15",
+"topic": "Ethers",
+"level": "medium",
+"year": 2026,
+"qno": "25",
+"type": "written",
+"marks": 2,
+"q": "Give the products when anisole reacts, in the presence of anhydrous AlCl₃, with:\n(a) CH₃Cl\n(b) CH₃COCl (ethanoyl chloride)",
+"answer": "Friedel–Crafts reaction. –OCH₃ is ortho/para directing.\n(a) 4-Methoxytoluene (major) + 2-methoxytoluene (minor), i.e. p- and o-methylanisole\n(b) 4-Methoxyacetophenone (major) + 2-methoxyacetophenone (minor)",
+"keywords": [
+"ortho and para/ortho/o- and p-/p- and o-",
+"4-methoxytoluene/methylanisole/methoxytoluene",
+"4-methoxyacetophenone/methoxyacetophenone"
+],
+"asked": [
+[
+2026,
+"Q25"
+],
+[
+2024,
+"Q8"
+],
+[
+2020,
+"Q33b"
+]
+],
+"ways": [
+"2026: Products with ethanoyl chloride and anhydrous AlCl₃.",
+"2024: MCQ: anisole in the presence of anhydrous AlCl₃ (ortho- and para-methylanisoles).",
+"2020: How does anisole react with methyl chloride?"
+]
 }
 ]
 },
@@ -1373,169 +3447,629 @@ window.KARNATAKA={
 "id": "kp-ald",
 "name": "Aldehydes, Ketones and Carboxylic Acids",
 "topics": [
-"Preparation and Uses",
-"Physical Properties and Acidity",
-"Aldol, Cannizzaro and Haloform Reactions",
-"Carboxylic Acid Reactions",
-"Naming and Structure",
-"Nucleophilic Addition"
+"Naming and Physical Properties",
+"Preparation of Aldehydes and Ketones",
+"Nucleophilic Addition",
+"Reduction, Oxidation and Tests",
+"Cannizzaro and Haloform Reactions",
+"Carboxylic Acids",
+"Word Problems (A to E)"
 ],
 "qs": [],
 "kbpyq": [
 {
-"id": "KP26-04",
-"year": 2026,
-"qno": 4,
-"topic": "Preparation and Uses",
+"id": "kp-ald-K01",
+"topic": "Naming and Physical Properties",
 "level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"Milk",
-"Vinegar",
-"Red ant",
-"Butter"
-],
-"answer": 1,
-"q": "Acetic acid is the main acid of which natural source?",
-"explain": "Vinegar is a dilute solution of acetic acid; its name comes from the Latin acetum (vinegar).\nKey idea: Match the Latin name acetum with its source.",
-"traps": [
-"Red ants give formic acid, butter gives butyric acid and sour milk gives lactic acid."
-]
-},
-{
-"id": "KP26-19",
-"year": 2026,
-"qno": 19,
-"topic": "Physical Properties and Acidity",
-"level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"pungent",
-"pleasant",
-"fruity",
-"rose-like"
-],
-"answer": 0,
-"q": "Fill in the blank: the lower aldehydes have a ____ smell.",
-"explain": "Lower aldehydes such as methanal and ethanal have sharp, pungent smells. As the molecules get larger, the smell becomes less sharp and more fragrant.\nKey idea: Think of the smell of formalin."
-},
-{
-"id": "KP26-39",
-"year": 2026,
-"qno": 39,
-"topic": "Aldol, Cannizzaro and Haloform Reactions",
-"level": "hard",
-"marks": 5,
-"type": "written",
-"answer": "C₃H₄ is propyne, CH₃–C≡CH.\nA = CH₃COCH₃ (propanone)\nB = CHI₃ (iodoform)\nC = CH₃COONa (sodium ethanoate)\nD = (CH₃)₂C=CH–CO–CH₃ (4-methylpent-3-en-2-one)\nE = CH₄ (methane)",
-"keywords": [
-"CH₃COCH₃ / propanone / acetone",
-"CHI₃ / iodoform",
-"CH₃COONa / sodium acetate / sodium ethanoate",
-"4-methylpent-3-en-2-one / mesityl oxide",
-"CH₄ / methane"
-],
-"q": "C₃H₄ adds water in the presence of H₂SO₄ and HgSO₄ to give A.\nSodium hypoiodite (NaOI) oxidises A to B and C.\nA, heated with Ba(OH)₂, gives D after loss of water.\nC, heated with NaOH and CaO (3 : 1), gives E.\nWrite the structures of A, B, C, D and E.",
-"explain": "Steps: hydration of an alkyne gives a ketone; the haloform reaction gives CHI₃ and a sodium salt; aldol condensation gives D; decarboxylation with soda lime gives E."
-},
-{
-"id": "KP26-40",
-"year": 2026,
-"qno": 40,
-"topic": "Carboxylic Acid Reactions",
-"level": "medium",
-"marks": 5,
-"type": "written",
-"answer": "(a) A carboxylic acid with an α-hydrogen reacts with Cl₂ or Br₂ and a little red phosphorus to give an α-halo acid:\nR–CH₂–COOH + X₂ (red P, then H₂O) → R–CH(X)–COOH + HX\n(b) C₆H₅CH₃ + CrO₂Cl₂ (in CS₂) → chromium complex; then H₃O⁺ gives C₆H₅CHO. This is the Etard reaction.\n(c) Dry hydrogen chloride gas",
-"keywords": [
-"red phosphorus / red P",
-"α-halo acid / alpha halo / R-CH(X)-COOH",
-"CrO₂Cl₂ / chromyl chloride",
-"Etard",
-"dry hydrogen chloride / dry HCl / HCl gas"
-],
-"q": "(a) Explain the Hell–Volhard–Zelinsky reaction with an equation. (2)\n(b) Write the equation for the conversion of toluene into benzaldehyde with chromyl chloride. Name the reaction. (2)\n(c) Which gas is used to help ethylene glycol add to aldehydes and ketones? (1)",
-"explain": "Acids without an α-hydrogen, such as benzoic acid, do not give the HVZ reaction."
-},
-{
-"id": "KP25-07",
 "year": 2025,
-"qno": 7,
-"topic": "Naming and Structure",
-"level": "easy",
+"qno": "7",
 "marks": 1,
-"time": 70,
+"q": "What is the IUPAC name of CH₃–CHBr–CH₂–CHO?",
 "options": [
-"3-Bromobutyraldehyde",
 "2-Bromopropanaldehyde",
 "3-Bromobutanal",
+"3-Bromobutyraldehyde",
 "2-Bromobutanal"
 ],
-"answer": 2,
-"q": "What is the IUPAC name of CH₃–CH(Br)–CH₂–CHO?",
-"explain": "The chain has four carbons and –CHO is C-1, so the parent is butanal. Br is on C-3: 3-bromobutanal.\nKey idea: Start numbering from the –CHO carbon.",
-"traps": [
-"3-Bromobutyraldehyde is not an IUPAC name."
+"answer": 1,
+"explain": "Number from the –CHO carbon: C-1 is CHO, and Br is on C-3 of a four-carbon chain. 3-Bromobutyraldehyde is not an IUPAC name.\nKey idea: CHO is always carbon 1.",
+"asked": [
+[
+2025,
+"Q7"
+]
 ]
 },
 {
-"id": "KP25-11",
-"year": 2025,
-"qno": 11,
-"topic": "Physical Properties and Acidity",
+"id": "kp-ald-K02",
+"topic": "Naming and Physical Properties",
 "level": "medium",
+"year": 2025,
+"qno": "11",
 "marks": 1,
-"time": 70,
+"q": "Compounds A and B are heated under the same conditions. A starts to boil after B. If B is acetone, A can be",
 "options": [
-"Propanal",
-"Propan-1-ol",
-"Methoxyethane",
-"n-Butane"
+"n-butane",
+"propan-1-ol",
+"propanal",
+"methoxyethane"
 ],
 "answer": 1,
-"q": "A and B are heated in the same way, and A starts to boil after B. B is acetone. Which compound could A be?",
-"explain": "A must boil at a higher temperature than acetone (329 K). Propan-1-ol (370 K) has hydrogen bonds between its molecules. Propanal (322 K), methoxyethane (281 K) and butane (273 K) all boil below acetone.\nKey idea: Look for the compound with hydrogen bonds between its molecules."
+"explain": "A has a higher boiling point than acetone. Only propan-1-ol has intermolecular hydrogen bonding, so it boils highest (370 K; acetone 329 K).\nKey idea: look for O–H.",
+"asked": [
+[
+2025,
+"Q11"
+]
+]
 },
 {
-"id": "KP25-37",
+"id": "kp-ald-K03",
+"topic": "Naming and Physical Properties",
+"level": "easy",
+"year": 2026,
+"qno": "19",
+"marks": 1,
+"q": "Lower aldehydes have a sharp odour that is",
+"options": [
+"sweet",
+"pungent",
+"pleasant",
+"fruity"
+],
+"answer": 1,
+"explain": "As the size of the molecule increases, the odour becomes less pungent and more fragrant.\nKey idea: think of formaldehyde.",
+"asked": [
+[
+2026,
+"Q19"
+]
+]
+},
+{
+"id": "kp-ald-K04",
+"topic": "Preparation of Aldehydes and Ketones",
+"level": "easy",
 "year": 2025,
-"qno": 37,
+"qno": "37b",
+"type": "written",
+"marks": 2,
+"q": "Explain Rosenmund reduction with an equation, using benzoyl chloride as an example.",
+"answer": "An acyl chloride (acid chloride) is hydrogenated over palladium on barium sulphate to give an aldehyde.\nC₆H₅–COCl + H₂ → C₆H₅–CHO + HCl (Pd–BaSO₄)",
+"keywords": [
+"acyl chloride/acid chloride/C₆H₅–COCl",
+"Pd–BaSO₄/palladium",
+"C₆H₅–CHO/benzaldehyde/aldehyde"
+],
+"asked": [
+[
+2025,
+"Q37b"
+],
+[
+2020,
+"Q34a"
+]
+],
+"ways": [
+"2025: Explain Rosenmund reduction with an equation.",
+"2020: Convert benzoyl chloride to benzaldehyde and name the reaction."
+]
+},
+{
+"id": "kp-ald-K05",
+"topic": "Preparation of Aldehydes and Ketones",
+"level": "medium",
+"year": 2026,
+"qno": "40b",
+"type": "written",
+"marks": 2,
+"q": "How is toluene converted into benzaldehyde using chromyl chloride? Write the equation and name the reaction.",
+"answer": "Etard reaction. Chromyl chloride (CrO₂Cl₂) in CS₂ oxidises the methyl group to a chromium complex, which gives benzaldehyde on hydrolysis.\nC₆H₅–CH₃ + CrO₂Cl₂ → C₆H₅–CH(OCrOHCl₂)₂ (in CS₂)\nC₆H₅–CH(OCrOHCl₂)₂ + H₃O⁺ → C₆H₅–CHO",
+"keywords": [
+"Etard",
+"CrO₂Cl₂/chromyl chloride",
+"CS₂/chromium complex",
+"H₃O⁺/hydrolysis"
+],
+"asked": [
+[
+2026,
+"Q40b"
+],
+[
+2022,
+"Q45b"
+]
+],
+"ways": [
+"2026: Toluene to benzaldehyde with chromyl chloride; name the reaction.",
+"2022: Identify the reagents: X (CrO₂Cl₂) and Y (H₃O⁺)."
+]
+},
+{
+"id": "kp-ald-K06",
+"topic": "Preparation of Aldehydes and Ketones",
+"level": "easy",
+"year": 2019,
+"qno": "34a",
+"type": "written",
+"marks": 2,
+"q": "How does benzene react with acetyl chloride in the presence of anhydrous AlCl₃? Give the equation.",
+"answer": "Friedel–Crafts acylation gives acetophenone.\nC₆H₆ + CH₃COCl → C₆H₅–CO–CH₃ + HCl (anhydrous AlCl₃)",
+"keywords": [
+"acetophenone/C₆H₅–CO–CH₃",
+"HCl"
+],
+"asked": [
+[
+2019,
+"Q34a"
+]
+]
+},
+{
+"id": "kp-ald-K07",
 "topic": "Nucleophilic Addition",
 "level": "medium",
-"marks": 5,
+"year": 2025,
+"qno": "37a",
 "type": "written",
-"answer": "(a) Step 1: the base makes the nucleophile: HCN + OH⁻ ⇌ CN⁻ + H₂O\nStep 2 (slow): CN⁻ attacks the carbonyl carbon and gives a tetrahedral alkoxide ion: R2C=O + CN⁻ → R2C(CN)–O⁻\nStep 3: the alkoxide takes a proton: R2C(CN)–O⁻ + H⁺ → R2C(OH)CN, a cyanohydrin\n(b) An acyl chloride is reduced by hydrogen over palladium on barium sulphate to give an aldehyde:\nR–COCl + H₂ (Pd–BaSO₄) → R–CHO + HCl",
+"marks": 3,
+"q": "Write the mechanism of the addition of HCN to a carbonyl group in the presence of a base.",
+"answer": "Step 1: the base produces the strong nucleophile CN⁻\nHCN + OH⁻ ⇌ CN⁻ + H₂O\nStep 2: CN⁻ attacks the carbonyl carbon to give a tetrahedral intermediate\n>C=O + CN⁻ ⇌ >C(CN)–O⁻\nStep 3: the intermediate takes up a proton to give a cyanohydrin\n>C(CN)–O⁻ + H⁺ → >C(CN)–OH",
 "keywords": [
-"CN- / cyanide ion",
-"attacks the carbonyl carbon / tetrahedral / alkoxide",
-"cyanohydrin",
-"acyl chloride / RCOCl / acid chloride",
-"Pd / BaSO₄ / palladium",
-"aldehyde / RCHO"
+"CN⁻/nucleophile",
+"tetrahedral intermediate/tetrahedral/intermediate",
+"cyanohydrin/>C(CN)–OH"
 ],
-"q": "(a) Write the mechanism of the addition of HCN to a carbonyl group in the presence of a base. (3)\n(b) Explain the Rosenmund reduction with an equation. (2)",
-"explain": "BaSO₄ partly poisons the catalyst, so the aldehyde is not reduced further to an alcohol."
+"explain": "The reaction with pure HCN is very slow, so a base is used as catalyst.",
+"asked": [
+[
+2025,
+"Q37a"
+]
+]
 },
 {
-"id": "KP25-40",
-"year": 2025,
-"qno": 40,
-"topic": "Aldol, Cannizzaro and Haloform Reactions",
-"level": "hard",
-"marks": 5,
+"id": "kp-ald-K08",
+"topic": "Nucleophilic Addition",
+"level": "easy",
+"year": 2024,
+"qno": "10",
+"marks": 1,
+"q": "When a nucleophile attacks a carbonyl carbon, the hybridisation of that carbon changes from",
+"options": [
+"sp² to sp³",
+"sp to sp²",
+"sp³ to sp²",
+"sp to sp³"
+],
+"answer": 0,
+"explain": "The planar sp² carbon becomes a tetrahedral sp³ carbon in the alkoxide intermediate.\nKey idea: three groups become four.",
+"asked": [
+[
+2024,
+"Q10"
+]
+]
+},
+{
+"id": "kp-ald-K09",
+"topic": "Nucleophilic Addition",
+"level": "easy",
+"year": 2022,
+"qno": "13",
 "type": "written",
-"answer": "A = CH₃OH (CH₄O), methanol\nB = CH₃COOCH₃ (C₃H₆O₂), methyl ethanoate\nC = HCHO (CH₂O), methanal\nD = HCOOH (CH₂O₂), methanoic acid\nE = H₃PO₃, phosphorous acid",
+"marks": 1,
+"q": "Aldehydes are more reactive than ketones towards nucleophilic addition. Give one reason.",
+"answer": "Steric reason: a ketone has two large groups that hinder the nucleophile, while an aldehyde has only one.\n(Electronic reason, also correct: two alkyl groups reduce the positive charge on the carbonyl carbon more than one does.)",
 "keywords": [
-"CH₃OH / CH₄O / methanol",
-"CH₃COOCH₃ / C₃H₆O₂ / methyl acetate / methyl ethanoate",
-"HCHO / CH₂O / methanal / formaldehyde",
-"HCOOH / CH₂O₂ / methanoic acid / formic acid",
+"steric/two alkyl groups/hinder/less positive/bulky/two large groups"
+],
+"asked": [
+[
+2022,
+"Q13"
+]
+]
+},
+{
+"id": "kp-ald-K10",
+"topic": "Nucleophilic Addition",
+"level": "easy",
+"year": 2024,
+"qno": "40a",
+"type": "written",
+"marks": 2,
+"q": "How does methanal react with hydroxylamine? Give the equation.",
+"answer": "Methanal gives methanal oxime (formaldoxime) with loss of water.\nHCHO + NH₂OH → CH₂=N–OH + H₂O",
+"keywords": [
+"oxime/formaldoxime",
+"CH₂=N–OH/H₂C=N–OH"
+],
+"asked": [
+[
+2024,
+"Q40a"
+]
+]
+},
+{
+"id": "kp-ald-K11",
+"topic": "Nucleophilic Addition",
+"level": "easy",
+"year": 2026,
+"qno": "40c",
+"type": "written",
+"marks": 1,
+"q": "Name the gas used to promote the nucleophilic addition of ethylene glycol to aldehydes and ketones.",
+"answer": "Dry hydrogen chloride (HCl) gas",
+"keywords": [
+"HCl/hydrogen chloride"
+],
+"explain": "Dry HCl protonates the carbonyl oxygen. The product is a cyclic acetal or ketal.",
+"asked": [
+[
+2026,
+"Q40c"
+]
+]
+},
+{
+"id": "kp-ald-K12",
+"topic": "Reduction, Oxidation and Tests",
+"level": "medium",
+"year": 2024,
+"qno": "40b",
+"type": "written",
+"marks": 3,
+"q": "The >C=O group of aldehydes and ketones can be reduced to >CH₂.\n(a) Name the reaction that uses zinc amalgam and concentrated HCl, and write the equation.\n(b) Identify A and B:\nCH₃–CO–CH₃ + H₂N–NH₂ → A + H₂O\nA + KOH/ethylene glycol, heat → B + N₂",
+"answer": "(a) Clemmensen reduction\n>C=O → >CH₂ + H₂O (Zn–Hg, conc. HCl)\n(b) Wolff–Kishner reduction\nA = (CH₃)₂C=N–NH₂, propanone hydrazone\nB = CH₃–CH₂–CH₃, propane",
+"keywords": [
+"Clemmensen",
+">CH₂/CH₂",
+"hydrazone/(CH₃)₂C=N–NH₂",
+"propane/CH₃–CH₂–CH₃"
+],
+"asked": [
+[
+2024,
+"Q40b"
+],
+[
+2020,
+"Q9"
+],
+[
+2019,
+"Q34c"
+]
+],
+"ways": [
+"2024: Wolff–Kishner: identify A and B from acetone and hydrazine.",
+"2020: Clemmensen: identify the product of >C=O with Zn–Hg and HCl.",
+"2019: Name the reagent used in Clemmensen reduction."
+]
+},
+{
+"id": "kp-ald-K13",
+"topic": "Reduction, Oxidation and Tests",
+"level": "easy",
+"year": 2024,
+"qno": "40c",
+"type": "written",
+"marks": 1,
+"q": "Name any one reagent used to distinguish between an aldehyde and a ketone.",
+"answer": "Tollens' reagent (aldehydes give a silver mirror; ketones do not). Fehling's reagent is also correct for aliphatic aldehydes.",
+"keywords": [
+"Tollens/Fehling/ammoniacal silver nitrate"
+],
+"asked": [
+[
+2024,
+"Q40c"
+]
+]
+},
+{
+"id": "kp-ald-K14",
+"topic": "Cannizzaro and Haloform Reactions",
+"level": "medium",
+"year": 2022,
+"qno": "45a",
+"type": "written",
+"marks": 3,
+"q": "What is Cannizzaro reaction? Write the equations for (a) benzaldehyde and (b) formaldehyde with concentrated alkali on heating.",
+"answer": "Aldehydes that have no α-hydrogen undergo self oxidation and reduction (disproportionation) on heating with concentrated alkali. One molecule is reduced to the alcohol and another is oxidised to the acid salt.\n(a) 2C₆H₅–CHO + NaOH → C₆H₅–CH₂OH + C₆H₅–COONa\n(b) 2HCHO + KOH → CH₃OH + HCOOK",
+"keywords": [
+"no α-hydrogen/α-hydrogen/alpha hydrogen",
+"self oxidation and reduction/disproportionation",
+"C₆H₅–CH₂OH/benzyl alcohol",
+"C₆H₅–COONa/sodium benzoate",
+"CH₃OH/methanol",
+"HCOOK/potassium formate/HCOONa"
+],
+"asked": [
+[
+2022,
+"Q45a"
+],
+[
+2020,
+"Q16"
+],
+[
+2019,
+"Q16"
+]
+],
+"ways": [
+"2022: How does formaldehyde react with concentrated alkali on heating? Name the reaction.",
+"2020: Explain Cannizzaro reaction with benzaldehyde.",
+"2019: Benzaldehyde with concentrated NaOH: equation and name."
+]
+},
+{
+"id": "kp-ald-K15",
+"topic": "Cannizzaro and Haloform Reactions",
+"level": "medium",
+"year": 2024,
+"qno": "25",
+"type": "written",
+"marks": 2,
+"q": "Explain haloform reaction with an equation.",
+"answer": "Aldehydes and ketones with at least one CH₃–CO– group (methyl ketones) are oxidised by sodium hypohalite (NaOX) to the sodium salt of an acid with one carbon less. The methyl group is converted to haloform, CHX₃.\nR–CO–CH₃ + 3NaOX → R–COONa + CHX₃ + 2NaOH",
+"keywords": [
+"CH₃–CO–/methyl ketone/methyl group",
+"NaOX/sodium hypohalite/NaOI",
+"R–COONa/sodium salt",
+"CHX₃/haloform/CHI₃"
+],
+"asked": [
+[
+2024,
+"Q25"
+],
+[
+2020,
+"Q34c"
+]
+],
+"ways": [
+"2024: Explain haloform reaction with an equation.",
+"2020: Complete: R–CO–CH₃ with NaOX."
+]
+},
+{
+"id": "kp-ald-K16",
+"topic": "Carboxylic Acids",
+"level": "easy",
+"year": 2024,
+"qno": "41a",
+"type": "written",
+"marks": 2,
+"q": "Write the general equation for the preparation of a carboxylic acid from a Grignard reagent. What acid do you get from methylmagnesium iodide and dry ice?",
+"answer": "Grignard reagents react with solid CO₂ (dry ice) to give a salt, which gives the acid on hydrolysis with a mineral acid.\nR–Mg–X + O=C=O → R–COO–MgX (dry ether)\nR–COO–MgX + H₃O⁺ → R–COOH\nCH₃–MgI gives CH₃–COOH, ethanoic acid.",
+"keywords": [
+"dry ice/CO₂",
+"R–COOMgX/R–COO–MgX",
+"H₃O⁺/hydrolysis",
+"R–COOH",
+"ethanoic acid/acetic acid"
+],
+"asked": [
+[
+2024,
+"Q41a"
+],
+[
+2020,
+"Q34b"
+]
+],
+"ways": [
+"2024: Methyl magnesium iodide with dry ice, then hydrolysis: equation and IUPAC name of the acid A.",
+"2020: General equation for a carboxylic acid from a Grignard reagent."
+]
+},
+{
+"id": "kp-ald-K17",
+"topic": "Carboxylic Acids",
+"level": "medium",
+"year": 2026,
+"qno": "40a",
+"type": "written",
+"marks": 3,
+"q": "Which carboxylic acids undergo Hell–Volhard–Zelinsky (HVZ) reaction? Explain with an equation.",
+"answer": "Acids that have an α-hydrogen. They react with Cl₂ or Br₂ in the presence of a small amount of red phosphorus, and the α-H is replaced by halogen.\nR–CH₂–COOH + X₂ → R–CHX–COOH + HX (red P, then H₂O; X = Cl, Br)\nExample: CH₃–COOH + Cl₂ → ClCH₂–COOH + HCl",
+"keywords": [
+"α-hydrogen/alpha hydrogen",
+"red phosphorus/red P",
+"α-halocarboxylic acid/R–CHX–COOH/ClCH₂–COOH"
+],
+"asked": [
+[
+2026,
+"Q40a"
+],
+[
+2022,
+"Q46a"
+]
+],
+"ways": [
+"2026: Explain HVZ reaction with an equation.",
+"2022: Which acids undergo HVZ? Explain with an example."
+]
+},
+{
+"id": "kp-ald-K18",
+"topic": "Carboxylic Acids",
+"level": "medium",
+"year": 2024,
+"qno": "41b",
+"type": "written",
+"marks": 3,
+"q": "Which is the stronger acid in each pair? Give the reason.\n(a) Acetic acid or monochloroacetic acid\n(b) Formic acid or acetic acid",
+"answer": "(a) Monochloroacetic acid. Cl withdraws electrons (–I effect) and stabilises the carboxylate ion.\n(b) Formic acid. The CH₃ group of acetic acid releases electrons (+I effect), which destabilises its carboxylate ion, so acetic acid is weaker.",
+"keywords": [
+"monochloroacetic acid/chloroacetic",
+"withdraws electrons/electron withdrawing/–I/-I",
+"formic acid/formic",
+"releases electrons/electron releasing/+I"
+],
+"asked": [
+[
+2024,
+"Q41b"
+],
+[
+2022,
+"Q46b"
+]
+],
+"ways": [
+"2024: Acetic acid or monochloroacetic acid: which is more acidic, and why?",
+"2022: Formic acid or acetic acid: which is weaker, and why?"
+]
+},
+{
+"id": "kp-ald-K19",
+"topic": "Carboxylic Acids",
+"level": "easy",
+"year": 2019,
+"qno": "34b",
+"type": "written",
+"marks": 2,
+"q": "(a) Write the general equation for esterification.\n(b) Name the product formed when benzoic acid is heated with ammonia.",
+"answer": "(a) R–COOH + R'–OH ⇌ R–COO–R' + H₂O (conc. H₂SO₄ or dry HCl gas)\n(b) Benzamide, C₆H₅–CONH₂ (through ammonium benzoate, which loses water)",
+"keywords": [
+"R–COO–R'/ester",
+"H₂O/water",
+"benzamide/C₆H₅–CONH₂"
+],
+"asked": [
+[
+2019,
+"Q34b"
+]
+]
+},
+{
+"id": "kp-ald-K20",
+"topic": "Carboxylic Acids",
+"level": "easy",
+"year": 2019,
+"qno": "9",
+"type": "written",
+"marks": 1,
+"q": "Name the reagent A:\nR–COOH + A → R–CH₂OH",
+"answer": "Lithium aluminium hydride, LiAlH₄ (in ether, then H₃O⁺). Diborane, B₂H₆, is also correct.",
+"keywords": [
+"LiAlH₄/lithium aluminium hydride/B₂H₆/diborane"
+],
+"explain": "NaBH₄ does not reduce the –COOH group.",
+"asked": [
+[
+2019,
+"Q9"
+]
+]
+},
+{
+"id": "kp-ald-K21",
+"topic": "Carboxylic Acids",
+"level": "easy",
+"year": 2024,
+"qno": "11",
+"marks": 1,
+"q": "The decarboxylating reagent (soda lime) is a mixture of",
+"options": [
+"alcoholic KOH + H₂O₂",
+"conc. HCl + ZnCl₂",
+"NaOH + CaO",
+"NaOH + CO₂"
+],
+"answer": 2,
+"explain": "Heating the sodium salt of an acid with NaOH + CaO (3 : 1) gives a hydrocarbon with one carbon less.\nKey idea: conc. HCl + ZnCl₂ is Lucas reagent.",
+"asked": [
+[
+2024,
+"Q11"
+]
+]
+},
+{
+"id": "kp-ald-K22",
+"topic": "Carboxylic Acids",
+"level": "easy",
+"year": 2026,
+"qno": "4",
+"marks": 1,
+"q": "The main source of acetic acid is",
+"options": [
+"butter",
+"milk",
+"vinegar",
+"red ants"
+],
+"answer": 2,
+"explain": "Acetic acid is the main constituent of vinegar. Formic acid was obtained from red ants, and butyric acid from butter.\nKey idea: acetum is the Latin word for vinegar.",
+"asked": [
+[
+2026,
+"Q4"
+]
+]
+},
+{
+"id": "kp-ald-K23",
+"topic": "Word Problems (A to E)",
+"level": "hard",
+"year": 2026,
+"qno": "39",
+"type": "written",
+"marks": 5,
+"q": "An organic compound C₃H₄ reacts with water in the presence of H₂SO₄ and HgSO₄ to give A. A on oxidation with sodium hypoiodite gives B and C. A on heating with Ba(OH)₂, followed by loss of water, gives D. C on heating with NaOH and CaO (3 : 1) gives E. Write the structures of A, B, C, D and E.",
+"answer": "C₃H₄ is propyne, CH₃–C≡CH.\nA = CH₃–CO–CH₃ (propanone): hydration of propyne\nB = CHI₃ (iodoform)\nC = CH₃–COONa (sodium acetate)\nD = (CH₃)₂C=CH–CO–CH₃ (4-methylpent-3-en-2-one): aldol condensation of propanone\nE = CH₄ (methane): decarboxylation of sodium acetate",
+"keywords": [
+"CH₃–CO–CH₃/acetone/propanone",
+"CHI₃/iodoform",
+"CH₃–COONa/sodium acetate",
+"(CH₃)₂C=CH–CO–CH₃/4-methylpent-3-en-2-one/mesityl oxide",
+"CH₄/methane"
+],
+"asked": [
+[
+2026,
+"Q39"
+]
+]
+},
+{
+"id": "kp-ald-K24",
+"topic": "Word Problems (A to E)",
+"level": "hard",
+"year": 2025,
+"qno": "40",
+"type": "written",
+"marks": 5,
+"q": "An organic compound A reacts with ethanoic acid in the presence of HCl gas to give an ester B. A is oxidised by CrO₃ in an anhydrous medium to C. C is heated with concentrated KOH and then acidified, giving A and D. Three moles of D react with PCl₃ to give three moles of HCOCl and E. D is reduced back to A by LiAlH₄. Write the molecular formulas of A, B, C, D and E.",
+"answer": "HCOCl comes from HCOOH, so D is formic acid and all of them have a one-carbon unit.\nA = CH₄O (CH₃OH, methanol)\nB = C₃H₆O₂ (CH₃COOCH₃, methyl ethanoate)\nC = CH₂O (HCHO, methanal), which undergoes Cannizzaro reaction with KOH\nD = CH₂O₂ (HCOOH, methanoic acid)\nE = H₃PO₃ (phosphorous acid)\n3HCOOH + PCl₃ → 3HCOCl + H₃PO₃",
+"keywords": [
+"CH₃OH/methanol/CH₄O",
+"CH₃COOCH₃/methyl ethanoate/methyl acetate/C₃H₆O₂",
+"HCHO/methanal/formaldehyde/CH₂O",
+"HCOOH/methanoic acid/formic acid",
 "H₃PO₃"
 ],
-"q": "Compound A reacts with ethanoic acid (HCl catalyst) to give an ester B.\nCrO₃ oxidises A to C.\nC, heated with conc. KOH and then treated with dilute HCl, gives A and D.\nThree moles of D react with PCl₃ to give three moles of HCOCl and one mole of E.\nLiAlH₄, followed by hydrolysis, reduces D to A.\nWrite the molecular formulas of A, B, C, D and E.",
-"explain": "The clue is HCOCl: it comes from HCOOH, so D is methanoic acid. C has no α-hydrogen, so it gives the Cannizzaro reaction."
+"asked": [
+[
+2025,
+"Q40"
+]
+]
 }
 ]
 },
@@ -1543,132 +4077,369 @@ window.KARNATAKA={
 "id": "kp-am",
 "name": "Amines",
 "topics": [
-"Diazonium Salts",
-"Basic Strength",
+"Structure and Naming",
 "Preparation",
-"Classification and Structure"
+"Basic Strength",
+"Reactions of Amines",
+"Diazonium Salts"
 ],
 "qs": [],
 "kbpyq": [
 {
-"id": "KP26-06",
-"year": 2026,
-"qno": 6,
-"topic": "Diazonium Salts",
+"id": "kp-am-K01",
+"topic": "Structure and Naming",
 "level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"Electrophilic substitution",
-"Nucleophilic substitution",
-"Hydrogenation",
-"Halogenation"
+"year": 2022,
+"qno": "47c",
+"type": "written",
+"marks": 2,
+"q": "Write the IUPAC names of:\n(a) trimethylamine, (CH₃)₃N\n(b) (CH₃)₂N–C₂H₅",
+"answer": "(a) N,N-Dimethylmethanamine\n(b) N,N-Dimethylethanamine",
+"keywords": [
+"N,N-dimethylmethanamine/dimethylmethanamine",
+"N,N-dimethylethanamine/dimethylethanamine"
 ],
-"answer": 0,
-"q": "Benzenediazonium chloride reacts with phenol to give p-hydroxyazobenzene. What type of reaction is this?",
-"explain": "The diazonium ion C₆H₅N₂⁺ is a weak electrophile. It attacks the electron-rich para position of phenol and replaces H. This is a coupling reaction.\nKey idea: Ask which species is electron-poor here."
+"asked": [
+[
+2022,
+"Q47c"
+],
+[
+2020,
+"Q35a"
+],
+[
+2019,
+"Q35b(ii)"
+]
+],
+"ways": [
+"2022: IUPAC name of trimethylamine.",
+"2020: IUPAC name from the formula (CH₃)₂N–CH₃ (the same compound).",
+"2019: IUPAC name of (CH₃)₂N–C₂H₅."
+]
 },
 {
-"id": "KP26-09",
-"year": 2026,
-"qno": 9,
-"topic": "Basic Strength",
+"id": "kp-am-K02",
+"topic": "Structure and Naming",
 "level": "easy",
+"year": 2025,
+"qno": "6",
 "marks": 1,
-"time": 70,
+"q": "What is the hybridisation of the nitrogen atom in trimethylamine?",
 "options": [
-"–NO₂",
-"–Br",
-"–NH₂",
-"–COOH"
+"dsp²",
+"sp³",
+"sp²",
+"sp"
 ],
-"answer": 2,
-"q": "Which group at the para position makes aniline a stronger base?",
-"explain": "–NH₂ releases electrons to the ring by resonance (+R), so the lone pair on the other N is more available. –NO₂ and –COOH pull electrons away, and –Br also lowers the basicity (–I effect).\nKey idea: Electron-releasing groups raise the basic strength."
+"answer": 1,
+"explain": "N has three bond pairs and one lone pair. The shape is pyramidal.\nKey idea: four electron pairs mean sp³.",
+"asked": [
+[
+2025,
+"Q6"
+]
+]
 },
 {
-"id": "KP26-37",
-"year": 2026,
-"qno": 37,
+"id": "kp-am-K03",
 "topic": "Preparation",
 "level": "medium",
-"marks": 5,
+"year": 2026,
+"qno": "37a",
 "type": "written",
-"answer": "(a) Phthalimide + KOH → potassium phthalimide + H₂O\nPotassium phthalimide + CH₃X → N-methylphthalimide + KX\nN-methylphthalimide + 2NaOH(aq) → sodium phthalate + CH₃NH₂\n(b) A primary amine, heated with chloroform and ethanolic KOH, gives a foul-smelling isocyanide (carbylamine):\nR–NH₂ + CHCl₃ + 3KOH → R–NC + 3KCl + 3H₂O",
+"marks": 3,
+"q": "Write the equations for the preparation of methanamine by Gabriel phthalimide synthesis.",
+"answer": "(1) Phthalimide + KOH (ethanolic) → potassium phthalimide + H₂O\nC₆H₄(CO)₂NH + KOH → C₆H₄(CO)₂N⁻K⁺ + H₂O\n(2) Heating with methyl halide gives N-methylphthalimide\nC₆H₄(CO)₂N⁻K⁺ + CH₃–X → C₆H₄(CO)₂N–CH₃ + KX\n(3) Alkaline hydrolysis gives methanamine\nC₆H₄(CO)₂N–CH₃ + 2NaOH(aq) → C₆H₄(COONa)₂ + CH₃–NH₂",
 "keywords": [
-"potassium phthalimide",
-"N-methylphthalimide / CH₃X / CH₃Br / CH₃I",
-"CH₃NH₂ / methanamine",
-"CHCl₃ / chloroform",
-"isocyanide / carbylamine / R-NC"
+"potassium phthalimide/K⁺",
+"N-methylphthalimide/C₆H₄(CO)₂N–CH₃",
+"alkaline hydrolysis/NaOH",
+"CH₃–NH₂/methanamine"
 ],
-"q": "(a) Write the equations for making methanamine by the Gabriel phthalimide synthesis. (3)\n(b) Explain the carbylamine reaction with a general equation. (2)",
-"explain": "Only primary amines give the carbylamine reaction, so it is used as a test for them.",
+"explain": "It gives only primary amines. Aniline cannot be made this way, as aryl halides do not react with potassium phthalimide.",
 "asked": [
 [
 2026,
-"Q37 (part b)"
+"Q37a"
+],
+[
+2024,
+"Q42a"
+]
+],
+"ways": [
+"2026: Equations for methanamine by Gabriel phthalimide synthesis.",
+"2024: The same question, word for word."
+]
+},
+{
+"id": "kp-am-K04",
+"topic": "Preparation",
+"level": "easy",
+"year": 2022,
+"qno": "47b",
+"type": "written",
+"marks": 2,
+"q": "How is aniline prepared from nitrobenzene? Write the equation.",
+"answer": "By reduction, with H₂ over Pd in ethanol, or with a metal in acid (Sn + HCl or Fe + HCl).\nC₆H₅–NO₂ + 3H₂ → C₆H₅–NH₂ + 2H₂O (Pd, ethanol)",
+"keywords": [
+"reduction/reduced/H₂",
+"Pd/Sn + HCl/Fe + HCl/Ni/Pt",
+"C₆H₅–NH₂ + 2H₂O/C₆H₅–NH₂"
+],
+"asked": [
+[
+2022,
+"Q47b"
+],
+[
+2020,
+"Q35b"
+]
+],
+"ways": [
+"2022: How is aniline prepared from nitrobenzene?",
+"2020: Explain how aniline is prepared from nitrobenzene."
+]
+},
+{
+"id": "kp-am-K05",
+"topic": "Preparation",
+"level": "medium",
+"year": 2025,
+"qno": "9",
+"marks": 1,
+"q": "Statement I: Ammonolysis of alkyl halides has the disadvantage of giving a mixture of primary, secondary and tertiary amines and a quaternary ammonium salt.\nStatement II: In ammonolysis, a tertiary amine is the major product when a large excess of ammonia is used.\nChoose the correct option.",
+"options": [
+"Statement I is correct, Statement II is incorrect",
+"Statement I is incorrect, Statement II is correct",
+"Both statements are correct",
+"Both statements are incorrect"
+],
+"answer": 0,
+"explain": "With a large excess of ammonia the primary amine is the major product.\nKey idea: more NH₃ means the halide meets NH₃ more often than it meets the amine.",
+"asked": [
+[
+2025,
+"Q9"
+]
+]
+},
+{
+"id": "kp-am-K06",
+"topic": "Basic Strength",
+"level": "medium",
+"year": 2026,
+"qno": "9",
+"type": "written",
+"marks": 2,
+"q": "Arrange methylamine, ammonia and aniline in decreasing order of basic strength. Give the reason.",
+"answer": "CH₃NH₂ > NH₃ > C₆H₅NH₂\nIn CH₃NH₂ the electron-releasing CH₃ group increases the electron density on N, so the lone pair is more available.\nIn aniline the lone pair on N is in conjugation with the benzene ring (resonance), so it is less available.",
+"keywords": [
+"CH₃NH₂ > NH₃ > C₆H₅NH₂/CH₃NH₂",
+"electron-releasing/releases electrons/+I",
+"resonance/conjugation/delocalised"
+],
+"explain": "Substituted anilines: electron-releasing groups (–NH₂, –OCH₃, –CH₃) increase basic strength; electron-withdrawing groups (–NO₂, –COOH, –Br) decrease it.",
+"asked": [
+[
+2026,
+"Q9"
 ],
 [
 2025,
-"Q38 a"
+"Q38c"
+],
+[
+2019,
+"Q35a"
 ]
+],
+"ways": [
+"2026: MCQ: which para group makes aniline more basic? (–NH₂, as it releases electrons)",
+"2025: Aryl amines or ammonia: which is more basic? (Ammonia)",
+"2019: CH₃NH₂ or C₆H₅NH₂: which is the stronger base, and why?"
 ]
 },
 {
-"id": "KP25-06",
-"year": 2025,
-"qno": 6,
-"topic": "Classification and Structure",
+"id": "kp-am-K07",
+"topic": "Reactions of Amines",
 "level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"sp³",
-"sp²",
-"sp",
-"dsp²"
+"year": 2026,
+"qno": "37b",
+"type": "written",
+"marks": 2,
+"q": "Explain carbylamine reaction with a general equation. What is the main product when aniline is used?",
+"answer": "Aliphatic and aromatic primary amines, on heating with chloroform and ethanolic KOH, form foul-smelling isocyanides (carbylamines).\nR–NH₂ + CHCl₃ + 3KOH → R–NC + 3KCl + 3H₂O (heat)\nAniline gives phenyl isocyanide, C₆H₅–NC.",
+"keywords": [
+"primary amine/primary amines",
+"CHCl₃/chloroform",
+"KOH",
+"R–NC/isocyanide",
+"C₆H₅–NC/phenyl isocyanide"
 ],
-"answer": 0,
-"q": "What is the hybridisation of nitrogen in trimethylamine?",
-"explain": "N has three σ bonds and one lone pair: four electron pairs, so sp³. The shape is pyramidal and the C–N–C angle is about 108°.\nKey idea: Count the σ bonds and the lone pair on N."
+"explain": "Secondary and tertiary amines do not give this reaction, so it is a test for primary amines.",
+"asked": [
+[
+2026,
+"Q37b"
+],
+[
+2025,
+"Q38a"
+],
+[
+2022,
+"Q47a"
+],
+[
+2019,
+"Q35b(i)"
+]
+],
+"ways": [
+"2026: Illustrate carbylamine reaction with a general equation.",
+"2025: Describe carbylamine reaction with an equation.",
+"2022: Explain carbylamine reaction with an equation.",
+"2019: Main product when aniline is heated with chloroform and alcoholic KOH."
+]
 },
 {
-"id": "KP25-09",
-"year": 2025,
-"qno": 9,
-"topic": "Preparation",
+"id": "kp-am-K08",
+"topic": "Reactions of Amines",
 "level": "medium",
-"marks": 1,
-"time": 70,
-"options": [
-"Statement I is wrong and statement II is right.",
-"Both statements are right.",
-"Both statements are wrong.",
-"Statement I is right and statement II is wrong."
+"year": 2024,
+"qno": "12",
+"type": "written",
+"marks": 3,
+"q": "(a) How is aniline converted into 4-bromoaniline? Write the steps.\n(b) How is the –NH₂ group of aniline protected when p-nitroaniline is to be the major product?",
+"answer": "(a) (1) Acetylation: C₆H₅–NH₂ + (CH₃CO)₂O → C₆H₅–NHCOCH₃ (acetanilide, in pyridine)\n(2) Bromination: Br₂ in CH₃COOH gives p-bromoacetanilide (major)\n(3) Hydrolysis with H⁺ or OH⁻ gives 4-bromoaniline\n(b) By acetylation with acetic anhydride, followed by nitration and hydrolysis.",
+"keywords": [
+"acetylation/acetic anhydride/acetanilide",
+"Br₂ in CH₃COOH/Br₂/bromination",
+"hydrolysis"
 ],
-"answer": 3,
-"fixed": true,
-"q": "Read the two statements about the ammonolysis of alkyl halides.\nStatement I: It gives a mixture of primary, secondary and tertiary amines and a quaternary ammonium salt.\nStatement II: With a large excess of ammonia, the tertiary amine is the main product.\nWhich choice is correct?",
-"explain": "The amine formed is itself a nucleophile and reacts again, so a mixture forms. With a large excess of ammonia, the halide mostly meets NH₃, so the PRIMARY amine is the main product.\nKey idea: With a lot of NH₃ present, what is the halide most likely to meet?"
+"explain": "Without protection, aniline and bromine water give 2,4,6-tribromoaniline.",
+"asked": [
+[
+2024,
+"Q12"
+],
+[
+2020,
+"Q35c"
+]
+],
+"ways": [
+"2024: MCQ: how is –NH₂ protected while making p-nitroaniline? (Acetylation)",
+"2020: Equation for converting aniline to 4-bromoaniline."
+]
 },
 {
-"id": "KP25-38",
-"year": 2025,
-"qno": 38,
+"id": "kp-am-K09",
+"topic": "Reactions of Amines",
+"level": "medium",
+"year": 2022,
+"qno": "23",
+"type": "written",
+"marks": 2,
+"q": "Complete the equation:\n? + HNO₂ (NaNO₂ + HCl) → [CH₃–N₂⁺Cl⁻], then + H₂O → CH₃OH + ? + HCl",
+"answer": "CH₃–NH₂ + HNO₂ → [CH₃–N₂⁺Cl⁻]\n[CH₃–N₂⁺Cl⁻] + H₂O → CH₃OH + N₂ + HCl\nThe blanks are CH₃–NH₂ (methanamine) and N₂.",
+"keywords": [
+"CH₃–NH₂/methylamine/methanamine",
+"N₂/nitrogen"
+],
+"asked": [
+[
+2022,
+"Q23"
+]
+]
+},
+{
+"id": "kp-am-K10",
+"topic": "Reactions of Amines",
+"level": "easy",
+"year": 2024,
+"qno": "13",
+"marks": 1,
+"q": "Which reagents are used to separate a mixture of methylamine and dimethylamine?",
+"options": [
+"CHCl₃ and KOH",
+"CHCl₃ and HCl",
+"C₆H₅SO₂Cl and KOH",
+"C₆H₅SO₂Cl and HCl"
+],
+"answer": 2,
+"explain": "Hinsberg's method: the sulphonamide of a primary amine dissolves in alkali, and that of a secondary amine does not.\nKey idea: C₆H₅SO₂Cl is Hinsberg's reagent.",
+"asked": [
+[
+2024,
+"Q13"
+]
+]
+},
+{
+"id": "kp-am-K11",
 "topic": "Diazonium Salts",
 "level": "easy",
-"marks": 3,
+"year": 2025,
+"qno": "38b",
 "type": "written",
-"answer": "(a) Aniline is treated with nitrous acid, made in the mixture from NaNO₂ and HCl, at 273–278 K (diazotisation):\nC₆H₅NH₂ + NaNO₂ + 2HCl → C₆H₅N₂⁺Cl⁻ + NaCl + 2H₂O\n(b) Ammonia",
+"marks": 2,
+"q": "How is aniline converted into benzenediazonium chloride? Write the equation.",
+"answer": "Aniline is treated with nitrous acid (NaNO₂ + HCl) at 273–278 K. This is called diazotisation.\nC₆H₅–NH₂ + NaNO₂ + 2HCl → C₆H₅–N₂⁺Cl⁻ + NaCl + 2H₂O",
 "keywords": [
-"NaNO₂",
-"HCl",
-"273-278 K / 273",
-"ammonia / NH₃"
+"NaNO₂/nitrous acid",
+"273–278 K/273",
+"C₆H₅–N₂⁺Cl⁻/diazonium"
 ],
-"q": "(a) How is aniline changed into benzenediazonium chloride? Write the equation. (2)\n(b) Which is the stronger base, an aryl amine or ammonia? (1)",
-"explain": "In aryl amines the lone pair on N is spread into the ring by resonance, so it is less available. The original question had one more part (carbylamine reaction); see 2026, Q37."
+"asked": [
+[
+2025,
+"Q38b"
+],
+[
+2024,
+"Q20"
+]
+],
+"ways": [
+"2025: Convert aniline to benzenediazonium chloride, with an equation.",
+"2024: Fill in the blank: formula of benzenediazonium chloride."
+]
+},
+{
+"id": "kp-am-K12",
+"topic": "Diazonium Salts",
+"level": "medium",
+"year": 2026,
+"qno": "6",
+"type": "written",
+"marks": 2,
+"q": "Explain the coupling reaction of benzenediazonium chloride with phenol, using an equation. What type of reaction is it?",
+"answer": "Benzenediazonium chloride reacts with phenol in alkaline medium. The para position of phenol is coupled with the diazonium salt to form p-hydroxyazobenzene (orange dye).\nC₆H₅–N₂⁺Cl⁻ + C₆H₅–OH → C₆H₅–N=N–C₆H₄–OH + HCl (OH⁻)\nIt is an electrophilic substitution reaction.",
+"keywords": [
+"p-hydroxyazobenzene/hydroxyazobenzene",
+"C₆H₅–N=N–C₆H₄–OH/orange dye",
+"electrophilic substitution/electrophilic"
+],
+"asked": [
+[
+2026,
+"Q6"
+],
+[
+2024,
+"Q42b"
+]
+],
+"ways": [
+"2026: MCQ: type of reaction when p-hydroxyazobenzene forms.",
+"2024: Explain the coupling reaction with phenol."
+]
 }
 ]
 },
@@ -1676,68 +4447,496 @@ window.KARNATAKA={
 "id": "kp-bio",
 "name": "Biomolecules",
 "topics": [
+"Monosaccharides and Disaccharides",
+"Polysaccharides",
+"Amino Acids and Proteins",
+"Enzymes",
 "Vitamins",
-"Carbohydrates",
 "Nucleic Acids",
-"Proteins and Amino Acids",
-"Enzymes and Hormones"
+"Hormones"
 ],
 "qs": [],
 "kbpyq": [
 {
-"id": "KP26-07",
-"year": 2026,
-"qno": 7,
-"topic": "Vitamins",
-"level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"Vitamin D",
-"Vitamin A",
-"Vitamin C",
-"Vitamin B₁₂"
+"id": "kp-bio-K01",
+"topic": "Monosaccharides and Disaccharides",
+"level": "medium",
+"year": 2022,
+"qno": "48a",
+"type": "written",
+"marks": 2,
+"q": "Write the Haworth structure of maltose.",
+"answer": "Maltose has two α-D-glucose units joined by an oxygen bridge between C-1 of one unit and C-4 of the other (α-1,4-glycosidic linkage). See the structure.",
+"keywords": [
+"α-D-glucose/glucose",
+"C-1 and C-4/1,4/C₁"
 ],
-"answer": 0,
-"q": "A doctor tells a 50-year-old woman to spend more time in sunlight and to eat fish and egg yolk. Which vitamin is she probably short of?",
-"explain": "Vitamin D is made in the skin in sunlight and is found in fish and egg yolk. Lack of it causes rickets in children and osteomalacia (soft bones, joint pain) in adults.\nKey idea: Only one vitamin is made in the body with the help of sunlight."
-},
-{
-"id": "KP26-18",
-"year": 2026,
-"qno": 18,
-"topic": "Carbohydrates",
-"level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"reducing",
-"non-reducing",
-"invert",
-"polymeric"
+"aimg": [
+"img/kar12/maltose.webp"
 ],
-"answer": 0,
-"q": "Fill in the blank: sugars that reduce Fehling's solution and Tollens' reagent are called ____ sugars.",
-"explain": "These sugars have a free aldehyde or ketone group (or a hemiacetal that can open to give one). All monosaccharides, and maltose and lactose, are reducing sugars.\nKey idea: The name tells you what the sugar does to the reagent.",
-"traps": [
-"Sucrose is a common non-reducing sugar."
+"asked": [
+[
+2022,
+"Q48a"
+],
+[
+2019,
+"Q35c"
+]
+],
+"ways": [
+"2022: Haworth structure of maltose.",
+"2019: Haworth structure of maltose."
 ]
 },
 {
-"id": "KP26-24",
+"id": "kp-bio-K02",
+"topic": "Monosaccharides and Disaccharides",
+"level": "medium",
+"year": 2024,
+"qno": "43a",
+"type": "written",
+"marks": 2,
+"q": "Write the Haworth structure of sucrose.",
+"answer": "Sucrose has α-D-glucose and β-D-fructose joined between C-1 of glucose and C-2 of fructose. See the structure.",
+"keywords": [
+"α-D-glucose/glucose",
+"β-D-fructose/fructose",
+"C-1 and C-2/C₁"
+],
+"explain": "Both reducing groups are used in the bond, so sucrose is a non-reducing sugar.",
+"aimg": [
+"img/kar12/sucrose.webp"
+],
+"asked": [
+[
+2024,
+"Q43a"
+]
+]
+},
+{
+"id": "kp-bio-K03",
+"topic": "Monosaccharides and Disaccharides",
+"level": "easy",
 "year": 2026,
-"qno": 24,
+"qno": "18",
+"marks": 1,
+"q": "Carbohydrates that reduce Fehling's solution and Tollens' reagent are called",
+"options": [
+"polysaccharides",
+"nucleotides",
+"reducing sugars",
+"non-reducing sugars"
+],
+"answer": 2,
+"explain": "All monosaccharides, and disaccharides such as maltose and lactose, are reducing sugars.\nKey idea: the name tells what they do to the reagent.",
+"asked": [
+[
+2026,
+"Q18"
+]
+]
+},
+{
+"id": "kp-bio-K04",
+"topic": "Monosaccharides and Disaccharides",
+"level": "easy",
+"year": 2026,
+"qno": "35a",
+"type": "written",
+"marks": 2,
+"q": "Name the two monosaccharides obtained on the hydrolysis of lactose.",
+"answer": "Glucose and galactose (β-D-glucose and β-D-galactose)",
+"keywords": [
+"glucose",
+"galactose"
+],
+"asked": [
+[
+2026,
+"Q35a"
+]
+]
+},
+{
+"id": "kp-bio-K05",
+"topic": "Monosaccharides and Disaccharides",
+"level": "medium",
+"year": 2020,
+"qno": "36a",
+"type": "written",
+"marks": 3,
+"q": "Write the reactions which show that glucose:\n(a) has a straight chain of six carbon atoms\n(b) has five –OH groups",
+"answer": "(a) On prolonged heating with HI, glucose gives n-hexane:\nHOCH₂–(CHOH)₄–CHO + HI → CH₃–(CH₂)₄–CH₃\n(b) Acetylation with acetic anhydride gives glucose pentaacetate:\nHOCH₂–(CHOH)₄–CHO + 5(CH₃CO)₂O → CH₃COOCH₂–(CHOCOCH₃)₄–CHO + 5CH₃COOH",
+"keywords": [
+"HI",
+"n-hexane/hexane",
+"acetic anhydride",
+"pentaacetate"
+],
+"asked": [
+[
+2020,
+"Q36a"
+]
+]
+},
+{
+"id": "kp-bio-K06",
+"topic": "Polysaccharides",
+"level": "easy",
+"year": 2025,
+"qno": "36a",
+"type": "written",
+"marks": 2,
+"q": "Write any two differences between amylose and amylopectin.",
+"answer": "Amylose:\n(1) Soluble in water\n(2) Long unbranched chain of α-D-glucose units (C₁–C₄ linkage)\nAmylopectin:\n(1) Insoluble in water\n(2) Branched chain (C₁–C₄ linkage in the chain, C₁–C₆ at the branches)\n(Amylose is 15–20% of starch and amylopectin is 80–85%.)",
+"keywords": [
+"soluble in water/water soluble/soluble",
+"insoluble",
+"unbranched",
+"branched"
+],
+"asked": [
+[
+2025,
+"Q36a"
+]
+]
+},
+{
+"id": "kp-bio-K07",
+"topic": "Polysaccharides",
+"level": "easy",
+"year": 2022,
+"qno": "48b",
+"type": "written",
+"marks": 2,
+"q": "What are polysaccharides? Give an example.",
+"answer": "Carbohydrates that give a large number of monosaccharide units on hydrolysis.\nExample: starch (also cellulose, glycogen).",
+"keywords": [
+"large number of monosaccharide units/large number/many monosaccharide",
+"starch/cellulose/glycogen"
+],
+"asked": [
+[
+2022,
+"Q48b"
+]
+]
+},
+{
+"id": "kp-bio-K08",
+"topic": "Polysaccharides",
+"level": "easy",
+"year": 2024,
+"qno": "14",
+"marks": 1,
+"q": "Which carbohydrate is stored in the animal body and is also known as animal starch?",
+"options": [
+"Sucrose",
+"Glycogen",
+"Cellulose",
+"Starch"
+],
+"answer": 1,
+"explain": "Glycogen is present in the liver, muscles and brain. Its structure is like amylopectin but more highly branched.\nKey idea: starch in plants, glycogen in animals.",
+"asked": [
+[
+2024,
+"Q14"
+]
+]
+},
+{
+"id": "kp-bio-K09",
+"topic": "Amino Acids and Proteins",
+"level": "easy",
+"year": 2026,
+"qno": "35b",
+"type": "written",
+"marks": 3,
+"q": "(a) What are essential and non-essential amino acids?\n(b) Name the naturally occurring α-amino acid that is optically inactive.",
+"answer": "(a) Essential amino acids cannot be made in the body and must be obtained through the diet, e.g. valine, leucine.\nNon-essential amino acids can be made in the body, e.g. glycine, alanine.\n(b) Glycine, H₂N–CH₂–COOH (it has no chiral carbon)",
+"keywords": [
+"cannot be synthesised in the body/cannot be made/obtained through diet",
+"can be synthesised in the body/can be made",
+"glycine"
+],
+"asked": [
+[
+2026,
+"Q35b"
+],
+[
+2025,
+"Q23"
+],
+[
+2024,
+"Q43b(i)"
+]
+],
+"ways": [
+"2026: What are non-essential amino acids? Name the optically inactive α-amino acid.",
+"2025: The same two points in other words.",
+"2024: What are essential amino acids?"
+]
+},
+{
+"id": "kp-bio-K10",
+"topic": "Amino Acids and Proteins",
+"level": "easy",
+"year": 2024,
+"qno": "43b(ii)",
+"type": "written",
+"marks": 2,
+"q": "What are fibrous proteins? Name the fibrous protein present in hair.",
+"answer": "Proteins in which the polypeptide chains run parallel and are held together by hydrogen and disulphide bonds, giving a fibre-like structure. They are generally insoluble in water.\nHair contains keratin. (Myosin in muscles is another example.)",
+"keywords": [
+"parallel chains/parallel",
+"hydrogen and disulphide bonds/disulphide/fibre-like/insoluble in water",
+"keratin"
+],
+"asked": [
+[
+2024,
+"Q43b(ii)"
+],
+[
+2022,
+"Q49a"
+]
+],
+"ways": [
+"2024: Give an example of a fibrous protein.",
+"2022: What are fibrous proteins? Name the protein in hair."
+]
+},
+{
+"id": "kp-bio-K11",
+"topic": "Amino Acids and Proteins",
+"level": "easy",
+"year": 2019,
+"qno": "36b",
+"type": "written",
+"marks": 2,
+"q": "(a) What is a peptide linkage?\n(b) How many peptide bonds are there in a tetrapeptide?",
+"answer": "(a) The amide bond –CO–NH– formed between the –COOH group of one amino acid and the –NH₂ group of another, with loss of water.\n(b) Three",
+"keywords": [
+"–CO–NH–/amide/CO–NH",
+"three/3"
+],
+"explain": "A chain of n amino acids has n – 1 peptide bonds.",
+"asked": [
+[
+2019,
+"Q36b"
+]
+]
+},
+{
+"id": "kp-bio-K12",
+"topic": "Amino Acids and Proteins",
+"level": "easy",
+"year": 2020,
+"qno": "36b",
+"type": "written",
+"marks": 2,
+"q": "What is denaturation of proteins? Give an example.",
+"answer": "When a protein in its native form is subjected to a change in temperature or pH, its hydrogen bonds are disturbed. The globules unfold, the helix uncoils and the protein loses its biological activity. The secondary and tertiary structures are destroyed, but the primary structure remains intact.\nExamples: coagulation of egg white on boiling; curdling of milk.",
+"keywords": [
+"change in temperature or pH/temperature/pH",
+"loses biological activity/biological activity",
+"egg white/egg/curdling of milk/milk"
+],
+"asked": [
+[
+2020,
+"Q36b"
+]
+]
+},
+{
+"id": "kp-bio-K13",
+"topic": "Enzymes",
+"level": "easy",
+"year": 2024,
+"qno": "9",
+"marks": 1,
+"q": "Which enzyme catalyses the conversion of glucose to ethanol?",
+"options": [
+"Invertase",
+"Maltase",
+"Sucrase",
+"Zymase"
+],
+"answer": 3,
+"explain": "Zymase, present in yeast, converts glucose and fructose into ethanol and CO₂. Invertase converts sucrose to glucose and fructose.\nKey idea: zymase is the last step of fermentation.",
+"asked": [
+[
+2024,
+"Q9"
+]
+]
+},
+{
+"id": "kp-bio-K14",
+"topic": "Enzymes",
+"level": "easy",
+"year": 2025,
+"qno": "36c",
+"type": "written",
+"marks": 1,
+"q": "Name the enzyme that catalyses the hydrolysis of maltose into glucose.",
+"answer": "Maltase",
+"keywords": [
+"maltase"
+],
+"explain": "Enzymes are usually named after the compound they act on.",
+"asked": [
+[
+2025,
+"Q36c"
+]
+]
+},
+{
+"id": "kp-bio-K15",
+"topic": "Vitamins",
+"level": "easy",
+"year": 2026,
+"qno": "7",
+"type": "written",
+"marks": 3,
+"q": "Name the vitamin whose deficiency causes:\n(a) rickets and osteomalacia (more sunlight, fish and egg yolk are advised)\n(b) cheilosis (cracks at the corners of the mouth)\n(c) pernicious anaemia",
+"answer": "(a) Vitamin D\n(b) Vitamin B₂ (riboflavin)\n(c) Vitamin B₁₂",
+"keywords": [
+"vitamin D/D",
+"vitamin B₂/B₂/riboflavin",
+"vitamin B₁₂/B₁₂"
+],
+"asked": [
+[
+2026,
+"Q7"
+],
+[
+2024,
+"Q15"
+],
+[
+2019,
+"Q10"
+]
+],
+"ways": [
+"2026: MCQ: a 50-year-old woman is advised sunlight, fish and egg yolk. Which vitamin is low?",
+"2024: MCQ: vitamin deficiency that causes cheilosis.",
+"2019: Vitamin deficiency that causes pernicious anaemia."
+]
+},
+{
+"id": "kp-bio-K16",
+"topic": "Vitamins",
+"level": "easy",
+"year": 2022,
+"qno": "48c",
+"type": "written",
+"marks": 2,
+"q": "(a) Give an example of a water soluble vitamin.\n(b) Name one vitamin that is stored in the liver and adipose tissues.",
+"answer": "(a) Vitamin C (B group vitamins are also water soluble)\n(b) Vitamin A (also D, E or K, the fat soluble vitamins)",
+"keywords": [
+"vitamin C/vitamin B/C/B",
+"vitamin A/vitamin D/vitamin E/vitamin K/A/D/E/K"
+],
+"asked": [
+[
+2022,
+"Q48c"
+],
+[
+2020,
+"Q10"
+]
+],
+"ways": [
+"2022: Vitamin stored in the liver and adipose tissues.",
+"2020: Example of a water soluble vitamin."
+]
+},
+{
+"id": "kp-bio-K17",
+"topic": "Vitamins",
+"level": "medium",
+"year": 2025,
+"qno": "1",
+"marks": 1,
+"q": "Which statement about vitamins is INCORRECT?",
+"options": [
+"Plants can produce vitamins",
+"Vitamin deficiency causes diseases",
+"Most vitamins contain amino groups",
+"Excess intake of vitamins is harmful"
+],
+"answer": 2,
+"explain": "The name came from \"vital amines\", but later work showed that most vitamins do not contain amino groups, so the \"e\" was dropped.\nKey idea: vitamine became vitamin.",
+"asked": [
+[
+2025,
+"Q1"
+]
+]
+},
+{
+"id": "kp-bio-K18",
 "topic": "Nucleic Acids",
 "level": "easy",
-"marks": 2,
+"year": 2024,
+"qno": "43c",
 "type": "written",
-"answer": "Any two of: adenine, guanine and cytosine.",
+"marks": 2,
+"q": "(a) Which nitrogenous base is present in DNA but not in RNA?\n(b) Which sugar is present in DNA?",
+"answer": "(a) Thymine (RNA has uracil in its place)\n(b) Deoxyribose (β-D-2-deoxyribose)",
 "keywords": [
-"adenine / guanine",
-"cytosine / guanine"
+"thymine",
+"2-deoxyribose/deoxyribose"
 ],
+"asked": [
+[
+2024,
+"Q43c"
+],
+[
+2022,
+"Q49c"
+],
+[
+2020,
+"Q36c"
+]
+],
+"ways": [
+"2024: Base present in DNA but not in RNA.",
+"2022: Base present only in DNA.",
+"2020: Sugar present in DNA."
+]
+},
+{
+"id": "kp-bio-K19",
+"topic": "Nucleic Acids",
+"level": "easy",
+"year": 2026,
+"qno": "24",
+"type": "written",
+"marks": 2,
 "q": "Name any two nitrogenous bases that are present in both DNA and RNA.",
-"explain": "Thymine is found only in DNA and uracil only in RNA.",
+"answer": "Adenine (A) and guanine (G). Cytosine (C) is also common to both.",
+"keywords": [
+"adenine",
+"guanine/cytosine"
+],
 "asked": [
 [
 2026,
@@ -1745,95 +4944,1218 @@ window.KARNATAKA={
 ],
 [
 2025,
-"Q36 b"
+"Q36b"
 ]
+],
+"ways": [
+"2026: Two bases found in both DNA and RNA.",
+"2025: List two bases common to RNA and DNA."
 ]
 },
 {
-"id": "KP26-35",
-"year": 2026,
-"qno": 35,
-"topic": "Proteins and Amino Acids",
+"id": "kp-bio-K20",
+"topic": "Hormones",
 "level": "easy",
-"marks": 5,
+"year": 2024,
+"qno": "26",
 "type": "written",
-"answer": "(a) β-D-Galactose and β-D-glucose\n(b) Amino acids that the body can make are non-essential amino acids. Glycine is optically inactive.\n(c) Epinephrine (norepinephrine is also correct)",
+"marks": 2,
+"q": "Name two hormones that regulate the glucose level in blood.",
+"answer": "Insulin (lowers the glucose level) and glucagon (raises it).",
 "keywords": [
-"galactose / β-D-galactose",
-"glucose / β-D-glucose",
-"body can make / synthesised in the body / made in the body / body can synthesise",
-"glycine",
-"epinephrine / norepinephrine / adrenaline"
+"insulin",
+"glucagon"
 ],
-"q": "(a) Which two monosaccharides are formed when lactose is hydrolysed? (2)\n(b) What are non-essential amino acids? Name the α-amino acid that is optically inactive. (2)\n(c) Name a hormone that brings about responses to external stimuli. (1)",
-"explain": "Glycine, H₂N–CH₂–COOH, has two H atoms on the α-carbon, so that carbon is not chiral.",
+"asked": [
+[
+2024,
+"Q26"
+],
+[
+2022,
+"Q49b"
+],
+[
+2019,
+"Q36c"
+]
+],
+"ways": [
+"2024: Two hormones that regulate glucose in blood.",
+"2022: Two hormones that regulate glucose in blood.",
+"2019: Name the hormone that regulates blood sugar (1 mark)."
+]
+},
+{
+"id": "kp-bio-K21",
+"topic": "Hormones",
+"level": "easy",
+"year": 2026,
+"qno": "35c",
+"type": "written",
+"marks": 2,
+"q": "(a) Name the hormone that mediates responses to external stimuli.\n(b) Which metabolism is controlled by glucocorticoids?",
+"answer": "(a) Epinephrine (norepinephrine is also correct)\n(b) Carbohydrate metabolism",
+"keywords": [
+"epinephrine/norepinephrine/adrenaline",
+"carbohydrate"
+],
 "asked": [
 [
 2026,
-"Q35 (part b)"
+"Q35c"
 ],
 [
 2025,
-"Q23"
+"Q20"
 ]
-]
-},
-{
-"id": "KP25-01",
-"year": 2025,
-"qno": 1,
-"topic": "Vitamins",
-"level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"Taking too much of some vitamins is harmful.",
-"Most vitamins contain amino groups.",
-"Plants can make almost all vitamins.",
-"Lack of a vitamin causes a particular disease."
 ],
-"answer": 1,
-"q": "Which statement about vitamins is NOT correct?",
-"explain": "The name came from 'vital amine', but later work showed that most vitamins do not contain amino groups. The final 'e' was therefore dropped.\nKey idea: Think about where the word vitamin came from."
-},
-{
-"id": "KP25-20",
-"year": 2025,
-"qno": 20,
-"topic": "Enzymes and Hormones",
-"level": "easy",
-"marks": 1,
-"time": 70,
-"options": [
-"carbohydrates",
-"vitamins",
-"nucleic acids",
-"minerals only"
-],
-"answer": 0,
-"q": "Fill in the blank: glucocorticoids are hormones that control the metabolism of ____.",
-"explain": "Glucocorticoids, made in the adrenal cortex, control carbohydrate metabolism, reduce inflammation and take part in reactions to stress.\nKey idea: The first part of the name, 'gluco', is a clue.",
-"traps": [
-"Mineralocorticoids control the water and salt excreted by the kidney."
+"ways": [
+"2026: Hormone that mediates responses to external stimuli.",
+"2025: Fill in the blank: glucocorticoids control which metabolism?"
+]
+}
 ]
 },
 {
-"id": "KP25-36",
-"year": 2025,
-"qno": 36,
-"topic": "Carbohydrates",
-"level": "easy",
-"marks": 3,
+"id": "kp-old",
+"name": "Old Syllabus (not in the current book)",
+"topics": [
+"Solid State",
+"Surface Chemistry",
+"Isolation of Elements",
+"p-Block: Groups 15 and 16",
+"p-Block: Groups 17 and 18",
+"Polymers",
+"Chemistry in Everyday Life"
+],
+"qs": [],
+"kbpyq": [
+{
+"id": "kp-old-K01",
+"topic": "Solid State",
+"level": "medium",
+"year": 2022,
+"qno": "16",
 "type": "written",
-"answer": "(a) Amylose is soluble in water, makes up about 15–20% of starch and is a long unbranched chain with C₁–C₄ glycosidic links.\nAmylopectin is insoluble in water, makes up about 80–85% of starch and is a branched chain, with C₁–C₆ links at the branches.\n(b) Maltase",
+"marks": 3,
+"q": "Calcium crystallises in a face centred cubic lattice with edge length 0.556 nm. Calculate the density of the metal.\n(Atomic mass = 40 g mol⁻¹, N_A = 6.022 × 10²³ mol⁻¹)",
+"answer": "fcc: Z = 4, a = 0.556 nm = 5.56 × 10⁻⁸ cm\nd = ZM/(a³ N_A)\n= (4 × 40)/((5.56 × 10⁻⁸)³ × 6.022 × 10²³)\n= 160/103.5\n= 1.55 g cm⁻³",
 "keywords": [
-"amylose: soluble / 15-20% / soluble",
-"amylose: unbranched / unbranched",
-"amylopectin: branched / branched",
-"maltase"
+"Z = 4/4",
+"d = ZM ÷ a³N_A/ZM",
+"1.55/1.546/1.54"
 ],
-"q": "(a) Give two differences between amylose and amylopectin. (2)\n(b) Name the enzyme that hydrolyses maltose to glucose. (1)",
-"explain": "The original question had one more part (two bases common to DNA and RNA); see 2026, Q24."
+"explain": "Try the 2022 version: fcc, a = 556 pm, d = 1.55 g cm⁻³. Find the atomic mass. Answer: M = 40.1 g mol⁻¹.\nTry the 2019 version: Li is bcc, a = 352 pm, atomic mass 7. Answer: Z = 2, d = 0.53 g cm⁻³.",
+"asked": [
+[
+2022,
+"Q16"
+],
+[
+2020,
+"Q27b"
+],
+[
+2019,
+"Q11"
+]
+],
+"ways": [
+"2022: Turned around: atomic mass of an fcc element from edge 556 pm and density 1.55 g cm⁻³.",
+"2020: Density of calcium (fcc, 0.556 nm).",
+"2019: Density of lithium (bcc, 352 pm)."
+]
+},
+{
+"id": "kp-old-K02",
+"topic": "Solid State",
+"level": "easy",
+"year": 2022,
+"qno": "36b",
+"type": "written",
+"marks": 2,
+"q": "Calculate the number of particles (atoms) per unit cell in a body centred cubic (bcc) lattice.",
+"answer": "Corners: 8 × 1/8 = 1 atom\nBody centre: 1 × 1 = 1 atom\nTotal = 2 atoms per unit cell",
+"keywords": [
+"corners give 1 atom/corners/corner",
+"body centre",
+"2/two"
+],
+"asked": [
+[
+2022,
+"Q36b"
+],
+[
+2020,
+"Q11"
+]
+],
+"ways": [
+"2022: Number of atoms per bcc unit cell.",
+"2020: Number of particles per bcc unit cell."
+]
+},
+{
+"id": "kp-old-K03",
+"topic": "Solid State",
+"level": "medium",
+"year": 2020,
+"qno": "27a",
+"type": "written",
+"marks": 3,
+"q": "Calculate the packing efficiency of a face centred cubic (fcc) lattice.",
+"answer": "Let edge = a and radius = r. Spheres touch along the face diagonal.\n4r = √2 a, so a = 2√2 r\nVolume of cube = a³ = 16√2 r³\nfcc has 4 spheres: volume = 4 × (4/3)πr³ = (16/3)πr³\nPacking efficiency = [(16/3)πr³/(16√2 r³)] × 100 = 74%",
+"keywords": [
+"a = 2√2 r/4r = √2 a/face diagonal",
+"4 spheres/four spheres/4 ×",
+"74"
+],
+"asked": [
+[
+2020,
+"Q27a"
+],
+[
+2019,
+"Q27a"
+]
+],
+"ways": [
+"2020: Packing efficiency in fcc.",
+"2019: Packing efficiency in fcc."
+]
+},
+{
+"id": "kp-old-K04",
+"topic": "Solid State",
+"level": "medium",
+"year": 2022,
+"qno": "36a",
+"type": "written",
+"marks": 3,
+"q": "Calculate the packing efficiency of a simple cubic lattice.",
+"answer": "Spheres touch along the edge: a = 2r\nVolume of cube = a³ = 8r³\nOne sphere per unit cell: volume = (4/3)πr³\nPacking efficiency = [(4/3)πr³/(8r³)] × 100 = 52.4%",
+"keywords": [
+"a = 2r/2r",
+"one sphere/8r³",
+"52.4/52.36/52"
+],
+"asked": [
+[
+2022,
+"Q36a"
+]
+]
+},
+{
+"id": "kp-old-K05",
+"topic": "Solid State",
+"level": "easy",
+"year": 2022,
+"qno": "1",
+"type": "written",
+"marks": 1,
+"q": "Name the type of crystalline solid that is an insulator in the solid state but conducts electricity in aqueous solution.",
+"answer": "Ionic solid",
+"keywords": [
+"ionic"
+],
+"explain": "In the solid the ions cannot move. In water they are free to move.",
+"asked": [
+[
+2022,
+"Q1"
+]
+]
+},
+{
+"id": "kp-old-K06",
+"topic": "Solid State",
+"level": "easy",
+"year": 2019,
+"qno": "27b",
+"type": "written",
+"marks": 2,
+"q": "What is Frenkel defect? What is its effect on the density of the solid?",
+"answer": "The smaller ion (usually the cation) is displaced from its normal site to an interstitial site.\nThe density does not change, as no ion leaves the crystal.",
+"keywords": [
+"displaced to interstitial site/interstitial",
+"density does not change/not change/no change/unchanged/same"
+],
+"asked": [
+[
+2019,
+"Q27b"
+]
+]
+},
+{
+"id": "kp-old-K07",
+"topic": "Surface Chemistry",
+"level": "easy",
+"year": 2022,
+"qno": "7",
+"type": "written",
+"marks": 1,
+"q": "Give one example of heterogeneous catalysis.",
+"answer": "Haber process: N₂(g) + 3H₂(g) → 2NH₃(g) with Fe(s) as catalyst",
+"keywords": [
+"Haber/Fe/Ni/Pt/V₂O₅"
+],
+"asked": [
+[
+2022,
+"Q7"
+],
+[
+2020,
+"Q31c"
+]
+],
+"ways": [
+"2022: One example of heterogeneous catalysis.",
+"2020: Example of heterogeneous catalysis."
+]
+},
+{
+"id": "kp-old-K08",
+"topic": "Surface Chemistry",
+"level": "easy",
+"year": 2020,
+"qno": "5",
+"type": "written",
+"marks": 2,
+"q": "(a) What is shape-selective catalysis?\n(b) Name the zeolite catalyst that converts alcohols into gasoline (petrol).\n(c) Why are zeolites good shape-selective catalysts?",
+"answer": "(a) A catalytic reaction that depends on the pore structure of the catalyst and the size of the reactant and product molecules.\n(b) ZSM-5\n(c) Their structure is like a honeycomb, with pores of molecular size.",
+"keywords": [
+"pore structure/pores/pore",
+"ZSM-5/ZSM",
+"honeycomb"
+],
+"asked": [
+[
+2020,
+"Q5"
+],
+[
+2019,
+"Q31a"
+]
+],
+"ways": [
+"2020: Why are zeolites good shape-selective catalysts?",
+"2019: Define shape-selective catalysis; zeolite that converts alcohols to gasoline."
+]
+},
+{
+"id": "kp-old-K09",
+"topic": "Surface Chemistry",
+"level": "easy",
+"year": 2022,
+"qno": "41b",
+"type": "written",
+"marks": 2,
+"q": "(a) Write the expression for Freundlich adsorption isotherm.\n(b) For what value of 1/n is adsorption independent of pressure?",
+"answer": "(a) x/m = k p¹⁄ⁿ (n > 1), or log(x/m) = log k + (1/n) log p\n(b) 1/n = 0; then x/m = constant",
+"keywords": [
+"Freundlich equation/x m",
+"1 ÷ n = 0/0"
+],
+"asked": [
+[
+2022,
+"Q41b"
+],
+[
+2019,
+"Q31c"
+]
+],
+"ways": [
+"2022: Expression, and the value of 1/n when adsorption does not depend on pressure.",
+"2019: Write the expression."
+]
+},
+{
+"id": "kp-old-K10",
+"topic": "Surface Chemistry",
+"level": "easy",
+"year": 2022,
+"qno": "6",
+"type": "written",
+"marks": 1,
+"q": "What is meant by selectivity of a catalyst?",
+"answer": "The ability of a catalyst to direct a reaction to give a particular product.\nExample: CO + 3H₂ gives CH₄ with Ni, while CO + 2H₂ gives CH₃OH with Cu/ZnO–Cr₂O₃.",
+"keywords": [
+"particular product"
+],
+"asked": [
+[
+2022,
+"Q6"
+]
+]
+},
+{
+"id": "kp-old-K11",
+"topic": "Surface Chemistry",
+"level": "medium",
+"year": 2022,
+"qno": "41a",
+"type": "written",
+"marks": 3,
+"q": "Give three differences between lyophilic and lyophobic colloids.",
+"answer": "Lyophilic:\n(1) Solvent loving; formed by simply mixing with the liquid\n(2) Reversible\n(3) Quite stable, not easily coagulated\nLyophobic:\n(1) Solvent hating; need special methods\n(2) Irreversible\n(3) Unstable; need stabilising agents",
+"keywords": [
+"solvent loving/liquid loving/simply mixing",
+"reversible",
+"irreversible",
+"stable"
+],
+"asked": [
+[
+2022,
+"Q41a"
+]
+]
+},
+{
+"id": "kp-old-K12",
+"topic": "Surface Chemistry",
+"level": "easy",
+"year": 2020,
+"qno": "31a",
+"type": "written",
+"marks": 2,
+"q": "Write a note on dialysis.",
+"answer": "Dialysis removes dissolved substances (ions and small molecules) from a colloidal solution by diffusion through a suitable membrane. The colloid is kept in a membrane bag suspended in flowing water. Ions and small molecules pass out, and the pure colloid stays in the bag.",
+"keywords": [
+"diffusion through a membrane/membrane",
+"ions and small molecules/ions"
+],
+"asked": [
+[
+2020,
+"Q31a"
+]
+]
+},
+{
+"id": "kp-old-K13",
+"topic": "Surface Chemistry",
+"level": "easy",
+"year": 2020,
+"qno": "31b",
+"type": "written",
+"marks": 2,
+"q": "What are the signs of ΔH, ΔS and ΔG during adsorption?",
+"answer": "All three are negative. Heat is released (ΔH < 0), the gas molecules lose freedom of movement (ΔS < 0), and the process is spontaneous (ΔG < 0).",
+"keywords": [
+"negative"
+],
+"asked": [
+[
+2020,
+"Q31b"
+]
+]
+},
+{
+"id": "kp-old-K14",
+"topic": "Surface Chemistry",
+"level": "easy",
+"year": 2019,
+"qno": "5",
+"type": "written",
+"marks": 1,
+"q": "Which has the higher enthalpy of adsorption: physisorption or chemisorption?",
+"answer": "Chemisorption (80–240 kJ mol⁻¹), as chemical bonds are formed. Physisorption: 20–40 kJ mol⁻¹.",
+"keywords": [
+"chemisorption"
+],
+"asked": [
+[
+2019,
+"Q5"
+]
+]
+},
+{
+"id": "kp-old-K15",
+"topic": "Surface Chemistry",
+"level": "easy",
+"year": 2019,
+"qno": "31b",
+"type": "written",
+"marks": 2,
+"q": "What is peptisation? Give an example.",
+"answer": "Converting a freshly prepared precipitate into a colloidal sol by shaking it with the dispersion medium and a small amount of electrolyte.\nExample: fresh Fe(OH)₃ precipitate shaken with a little FeCl₃ solution gives a ferric hydroxide sol.",
+"keywords": [
+"precipitate into a colloidal sol/precipitate",
+"electrolyte",
+"Fe(OH)₃/ferric hydroxide/FeCl₃"
+],
+"asked": [
+[
+2019,
+"Q31b"
+]
+]
+},
+{
+"id": "kp-old-K16",
+"topic": "Isolation of Elements",
+"level": "medium",
+"year": 2022,
+"qno": "26",
+"type": "written",
+"marks": 3,
+"q": "In the extraction of aluminium by electrolysis (Hall–Héroult process):\n(a) Write the overall cell reaction.\n(b) What is the role of cryolite, Na₃AlF₆?\n(c) At which electrode is aluminium deposited?",
+"answer": "(a) 2Al₂O₃ + 3C → 4Al + 3CO₂\n(b) It lowers the melting point of the mixture and brings conductivity.\n(c) At the cathode",
+"keywords": [
+"2Al₂O₃ + 3C → 4Al + 3CO₂/4Al",
+"lowers the melting point/melting point",
+"conductivity",
+"cathode"
+],
+"asked": [
+[
+2022,
+"Q26"
+],
+[
+2019,
+"Q19a"
+]
+],
+"ways": [
+"2022: Overall reaction, role of Na₃AlF₆ and the electrode where Al deposits.",
+"2019: Overall cell reaction and role of cryolite."
+]
+},
+{
+"id": "kp-old-K17",
+"topic": "Isolation of Elements",
+"level": "easy",
+"year": 2022,
+"qno": "8",
+"type": "written",
+"marks": 2,
+"q": "(a) Name the method used to concentrate sulphide ores.\n(b) What is the role of the depressant NaCN in this method?",
+"answer": "(a) Froth flotation\n(b) NaCN prevents ZnS from coming to the froth but allows PbS to come with the froth, so the two sulphides are separated.",
+"keywords": [
+"froth flotation",
+"prevents ZnS from coming to the froth/ZnS",
+"PbS"
+],
+"asked": [
+[
+2022,
+"Q8"
+],
+[
+2019,
+"Q6"
+]
+],
+"ways": [
+"2022: Method used to concentrate a sulphide ore.",
+"2019: Role of the depressant NaCN in froth flotation."
+]
+},
+{
+"id": "kp-old-K18",
+"topic": "Isolation of Elements",
+"level": "easy",
+"year": 2019,
+"qno": "19b",
+"type": "written",
+"marks": 1,
+"q": "Name the metal refined by Mond's process.",
+"answer": "Nickel",
+"keywords": [
+"nickel/Ni"
+],
+"explain": "Ni + 4CO → Ni(CO)₄ → Ni + 4CO",
+"asked": [
+[
+2019,
+"Q19b"
+]
+]
+},
+{
+"id": "kp-old-K19",
+"topic": "Isolation of Elements",
+"level": "easy",
+"year": 2022,
+"qno": "20",
+"type": "written",
+"marks": 2,
+"q": "What is the role of coke in the extraction of zinc from zinc oxide? Write the equation.",
+"answer": "Coke is the reducing agent.\nZnO + C → Zn + CO (at 1673 K)",
+"keywords": [
+"reducing agent/reduces",
+"ZnO + C → Zn + CO/Zn + CO"
+],
+"asked": [
+[
+2022,
+"Q20"
+]
+]
+},
+{
+"id": "kp-old-K20",
+"topic": "Isolation of Elements",
+"level": "medium",
+"year": 2020,
+"qno": "19",
+"type": "written",
+"marks": 3,
+"q": "Write the equations involved in the leaching of alumina from bauxite.",
+"answer": "(1) Al₂O₃(s) + 2NaOH(aq) + 3H₂O(l) → 2Na[Al(OH)₄](aq)\n(2) With CO₂ gas: 2Na[Al(OH)₄](aq) + 2CO₂(g) → Al₂O₃·xH₂O(s) + 2NaHCO₃(aq)\n(3) Al₂O₃·xH₂O(s) → Al₂O₃(s) + xH₂O(g) (1470 K)",
+"keywords": [
+"2Na[Al(OH)₄]/Na[Al(OH)₄]",
+"CO₂",
+"Al₂O₃"
+],
+"asked": [
+[
+2020,
+"Q19"
+]
+]
+},
+{
+"id": "kp-old-K21",
+"topic": "Isolation of Elements",
+"level": "easy",
+"year": 2020,
+"qno": "6",
+"type": "written",
+"marks": 1,
+"q": "Why is scrap iron preferred to scrap zinc for reducing low grade copper ores (leach solutions)?",
+"answer": "Zinc is more reactive and reduces copper faster, but iron is much cheaper, so using iron scrap is more economical.",
+"keywords": [
+"cheaper/cheap/economical"
+],
+"asked": [
+[
+2020,
+"Q6"
+]
+]
+},
+{
+"id": "kp-old-K22",
+"topic": "p-Block: Groups 15 and 16",
+"level": "easy",
+"year": 2022,
+"qno": "28",
+"type": "written",
+"marks": 3,
+"q": "Complete the equations:\n(a) SO₂ + H₂O →\n(b) Na₂SO₃ + H₂O + SO₂ →\n(c) CaO + H₂O →\n(d) Na₂SO₃ + 2HCl → 2NaCl + H₂O + ?",
+"answer": "(a) H₂SO₃\n(b) 2NaHSO₃\n(c) Ca(OH)₂\n(d) SO₂",
+"keywords": [
+"H₂SO₃",
+"2NaHSO₃/NaHSO₃",
+"Ca(OH)₂",
+"SO₂"
+],
+"asked": [
+[
+2022,
+"Q28"
+],
+[
+2019,
+"Q22(ii)"
+]
+],
+"ways": [
+"2022: Complete the three equations (a), (b) and (c).",
+"2019: Complete: Na₂SO₃ with 2HCl."
+]
+},
+{
+"id": "kp-old-K23",
+"topic": "p-Block: Groups 15 and 16",
+"level": "easy",
+"year": 2019,
+"qno": "20",
+"type": "written",
+"marks": 3,
+"q": "Write the balanced equations and the conditions for the manufacture of ammonia by Haber process.",
+"answer": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔfH° = –46.1 kJ mol⁻¹\nPressure: 200 atm (200 × 10⁵ Pa)\nTemperature: about 700 K\nCatalyst: iron oxide with small amounts of K₂O and Al₂O₃\nFlow: N₂ + H₂ → compressor → catalyst chamber → cooling → liquid NH₃ (unreacted gases are recycled)",
+"keywords": [
+"N₂ + 3H₂/3H₂(g)",
+"200 atm/200",
+"700 K/700",
+"iron oxide/iron"
+],
+"asked": [
+[
+2019,
+"Q20"
+]
+]
+},
+{
+"id": "kp-old-K24",
+"topic": "p-Block: Groups 15 and 16",
+"level": "medium",
+"year": 2022,
+"qno": "27",
+"type": "written",
+"marks": 3,
+"q": "Write the balanced equations, with conditions, for the manufacture of nitric acid by Ostwald's process.",
+"answer": "(1) 4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g) (Pt/Rh gauge, 500 K, 9 bar)\n(2) 2NO(g) + O₂(g) ⇌ 2NO₂(g)\n(3) 3NO₂(g) + H₂O(l) → 2HNO₃(aq) + NO(g)",
+"keywords": [
+"4NH₃ + 5O₂/5O₂(g)",
+"Pt/Rh/platinum",
+"2NO + O₂/2NO₂",
+"3NO₂ + H₂O/2HNO₃"
+],
+"asked": [
+[
+2022,
+"Q27"
+]
+]
+},
+{
+"id": "kp-old-K25",
+"topic": "p-Block: Groups 15 and 16",
+"level": "easy",
+"year": 2020,
+"qno": "20",
+"type": "written",
+"marks": 3,
+"q": "Mention any three anomalous properties of nitrogen.",
+"answer": "Any three:\n(1) It is a gas; the other elements of group 15 are solids.\n(2) It is diatomic (N≡N), while the others form molecules such as P₄.\n(3) It forms pπ–pπ multiple bonds with itself, C and O.\n(4) It cannot expand its octet, as it has no d orbitals. Its maximum covalency is 4.",
+"keywords": [
+"diatomic/N≡N/gas",
+"pπ–pπ/multiple bonds",
+"no d orbitals/d orbitals"
+],
+"explain": "Reasons: small size, high electronegativity, high ionisation enthalpy and absence of d orbitals.",
+"asked": [
+[
+2020,
+"Q20"
+]
+]
+},
+{
+"id": "kp-old-K26",
+"topic": "p-Block: Groups 15 and 16",
+"level": "medium",
+"year": 2020,
+"qno": "21",
+"type": "written",
+"marks": 3,
+"q": "In the manufacture of sulphuric acid by contact process, write:\n(a) the equation, with conditions, for the oxidation of SO₂ to SO₃\n(b) the equation for the formation of oleum",
+"answer": "(a) 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) (V₂O₅ catalyst, 720 K, 2 bar)\n(b) SO₃ + H₂SO₄ → H₂S₂O₇ (oleum)",
+"keywords": [
+"2SO₂ + O₂/2SO₃",
+"V₂O₅",
+"720 K/2 bar/720",
+"H₂S₂O₇"
+],
+"asked": [
+[
+2020,
+"Q21"
+]
+]
+},
+{
+"id": "kp-old-K27",
+"topic": "p-Block: Groups 15 and 16",
+"level": "easy",
+"year": 2019,
+"qno": "21",
+"type": "written",
+"marks": 3,
+"q": "(a) H₂O shows hydrogen bonding but H₂S does not. Why?\n(b) Concentrated H₂SO₄ is a good dehydrating agent. Why?\n(c) Give the structure of sulphurous acid, H₂SO₃.",
+"answer": "(a) Oxygen is small and highly electronegative. Sulphur is larger and less electronegative.\n(b) It has a strong affinity for water.\n(c) S is bonded to one =O and two –OH groups and has one lone pair (pyramidal). See the drawing.",
+"keywords": [
+"electronegative/electronegativity",
+"affinity for water",
+"pyramidal/two –OH/lone pair"
+],
+"aimg": [
+"img/kar12/h2so3.webp"
+],
+"asked": [
+[
+2019,
+"Q21"
+]
+]
+},
+{
+"id": "kp-old-K28",
+"topic": "p-Block: Groups 17 and 18",
+"level": "easy",
+"year": 2020,
+"qno": "22a",
+"type": "written",
+"marks": 3,
+"q": "Complete the equations:\n(a) NH₃ + 3Cl₂ (excess) → ? + 3HCl\n(b) Cl₂ + F₂ (equal volumes, 437 K) → ?\n(c) Br₂ + 3F₂ (diluted with water vapour) → ?",
+"answer": "(a) NCl₃\n(b) 2ClF\n(c) 2BrF₃",
+"keywords": [
+"NCl₃",
+"2ClF/ClF",
+"2BrF₃/BrF₃"
+],
+"explain": "The 2020 paper is shown online with 473 K; NCERT gives 437 K for ClF.",
+"asked": [
+[
+2020,
+"Q22a"
+],
+[
+2019,
+"Q22"
+]
+],
+"ways": [
+"2020: NH₃ with excess Cl₂, and Cl₂ with F₂.",
+"2019: NH₃ with excess Cl₂, and Br₂ with 3F₂."
+]
+},
+{
+"id": "kp-old-K29",
+"topic": "p-Block: Groups 17 and 18",
+"level": "easy",
+"year": 2022,
+"qno": "29",
+"type": "written",
+"marks": 3,
+"q": "(a) How is chlorine prepared in the laboratory using KMnO₄?\n(b) Chlorine water loses its yellow colour on standing. Why?",
+"answer": "(a) By the action of HCl on potassium permanganate:\n2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 8H₂O + 5Cl₂\n(b) HCl and HOCl are formed:\nCl₂ + H₂O → HCl + HOCl",
+"keywords": [
+"2KMnO₄ + 16HCl/16HCl/5Cl₂",
+"HCl and HOCl/HOCl"
+],
+"asked": [
+[
+2022,
+"Q29"
+]
+]
+},
+{
+"id": "kp-old-K30",
+"topic": "p-Block: Groups 17 and 18",
+"level": "easy",
+"year": 2020,
+"qno": "22b",
+"type": "written",
+"marks": 1,
+"q": "Write the structure of perchloric acid, HClO₄.",
+"answer": "Cl is bonded to three =O and one –OH group (tetrahedral). See the drawing.",
+"keywords": [
+"three =O/three/one –OH/tetrahedral"
+],
+"aimg": [
+"img/kar12/hclo4.webp"
+],
+"asked": [
+[
+2020,
+"Q22b"
+]
+]
+},
+{
+"id": "kp-old-K31",
+"topic": "p-Block: Groups 17 and 18",
+"level": "easy",
+"year": 2022,
+"qno": "9",
+"type": "written",
+"marks": 1,
+"q": "Which noble gas has the lowest boiling point?",
+"answer": "Helium (4.2 K)",
+"keywords": [
+"helium/He"
+],
+"asked": [
+[
+2022,
+"Q9"
+]
+]
+},
+{
+"id": "kp-old-K32",
+"topic": "p-Block: Groups 17 and 18",
+"level": "easy",
+"year": 2019,
+"qno": "7",
+"type": "written",
+"marks": 1,
+"q": "Name the noble gas with valence shell configuration ns²np⁶ that has no d orbitals in its valence shell.",
+"answer": "Neon (2s² 2p⁶)",
+"keywords": [
+"neon/Ne"
+],
+"asked": [
+[
+2019,
+"Q7"
+]
+]
+},
+{
+"id": "kp-old-K33",
+"topic": "p-Block: Groups 17 and 18",
+"level": "easy",
+"year": 2020,
+"qno": "7",
+"type": "written",
+"marks": 1,
+"q": "Complete the equation:\nXeF₆ + H₂O → ? + 2HF",
+"answer": "XeOF₄",
+"keywords": [
+"XeOF₄"
+],
+"asked": [
+[
+2020,
+"Q7"
+]
+]
+},
+{
+"id": "kp-old-K34",
+"topic": "p-Block: Groups 17 and 18",
+"level": "medium",
+"year": 2022,
+"qno": "21",
+"type": "written",
+"marks": 2,
+"q": "How do xenon fluorides react with fluoride ion donors such as NaF? Give the equation.",
+"answer": "They form fluoroanions.\nXeF₆ + MF → M⁺[XeF₇]⁻ (M = Na, K, Rb or Cs)\nWith NaF: XeF₆ + NaF → Na⁺[XeF₇]⁻",
+"keywords": [
+"fluoroanions/anions/anion",
+"[XeF₇]⁻/XeF₇"
+],
+"asked": [
+[
+2022,
+"Q21"
+]
+]
+},
+{
+"id": "kp-old-K35",
+"topic": "Polymers",
+"level": "easy",
+"year": 2022,
+"qno": "50a",
+"type": "written",
+"marks": 3,
+"q": "Name the monomers of:\n(a) Nylon-6,6\n(b) Nylon-6\n(c) PVC\n(d) Neoprene",
+"answer": "(a) Hexamethylenediamine and adipic acid\n(b) Caprolactam\n(c) Vinyl chloride\n(d) Chloroprene (2-chlorobuta-1,3-diene)",
+"keywords": [
+"hexamethylenediamine",
+"adipic acid",
+"caprolactam",
+"vinyl chloride",
+"chloroprene"
+],
+"asked": [
+[
+2022,
+"Q50a"
+],
+[
+2020,
+"Q37a"
+],
+[
+2019,
+"Q37b"
+]
+],
+"ways": [
+"2022: Two monomers of Nylon-6,6.",
+"2020: Monomers of PVC, neoprene and nylon-6.",
+"2019: Monomers of Nylon-6,6."
+]
+},
+{
+"id": "kp-old-K36",
+"topic": "Polymers",
+"level": "easy",
+"year": 2022,
+"qno": "50b",
+"type": "written",
+"marks": 2,
+"q": "Explain vulcanisation of rubber.",
+"answer": "Raw rubber is heated with sulphur and an additive at 373 K to 415 K. Sulphur forms cross-links at the reactive sites of the double bonds, so the rubber becomes stiffer.",
+"keywords": [
+"sulphur",
+"373 K to 415 K/373/heated",
+"cross-links/cross links"
+],
+"asked": [
+[
+2022,
+"Q50b"
+],
+[
+2020,
+"Q37b"
+]
+],
+"ways": [
+"2022: Explain vulcanisation of rubber.",
+"2020: Explain vulcanisation of rubber."
+]
+},
+{
+"id": "kp-old-K37",
+"topic": "Polymers",
+"level": "easy",
+"year": 2022,
+"qno": "14",
+"type": "written",
+"marks": 1,
+"q": "What are copolymers?",
+"answer": "Polymers made by the polymerisation of two or more different monomers, e.g. Buna-S.",
+"keywords": [
+"two or more different monomers/different monomers/two different"
+],
+"asked": [
+[
+2022,
+"Q14"
+]
+]
+},
+{
+"id": "kp-old-K38",
+"topic": "Polymers",
+"level": "easy",
+"year": 2019,
+"qno": "37a",
+"type": "written",
+"marks": 2,
+"q": "How is Buna-N prepared? Give the equation.",
+"answer": "By copolymerisation of buta-1,3-diene and acrylonitrile in the presence of a peroxide catalyst.\nn CH₂=CH–CH=CH₂ + n CH₂=CH–CN → –[CH₂–CH=CH–CH₂–CH₂–CH(CN)]n–",
+"keywords": [
+"buta-1,3-diene/butadiene",
+"acrylonitrile/CH₂=CH–CN"
+],
+"asked": [
+[
+2019,
+"Q37a"
+]
+]
+},
+{
+"id": "kp-old-K39",
+"topic": "Polymers",
+"level": "easy",
+"year": 2019,
+"qno": "37c",
+"type": "written",
+"marks": 1,
+"q": "What are thermosetting polymers?",
+"answer": "Cross-linked or heavily branched polymers that undergo extensive cross-linking on heating and become infusible. They cannot be reused, e.g. bakelite.",
+"keywords": [
+"cross-linked/cross-linking",
+"infusible/cannot be reused/bakelite"
+],
+"asked": [
+[
+2019,
+"Q37c"
+]
+]
+},
+{
+"id": "kp-old-K40",
+"topic": "Polymers",
+"level": "easy",
+"year": 2022,
+"qno": "50c",
+"type": "written",
+"marks": 1,
+"q": "Name the biodegradable polymer used in making orthopaedic devices.",
+"answer": "PHBV: poly(β-hydroxybutyrate-co-β-hydroxyvalerate)",
+"keywords": [
+"PHBV/hydroxybutyrate"
+],
+"asked": [
+[
+2022,
+"Q50c"
+]
+]
+},
+{
+"id": "kp-old-K41",
+"topic": "Chemistry in Everyday Life",
+"level": "easy",
+"year": 2022,
+"qno": "24",
+"type": "written",
+"marks": 2,
+"q": "(a) What are analgesics?\n(b) Give one example each of a narcotic and a non-narcotic analgesic.",
+"answer": "(a) Medicines that reduce or remove pain without causing impairment of consciousness or other disturbances of the nervous system.\n(b) Narcotic: morphine. Non-narcotic: aspirin.",
+"keywords": [
+"reduce pain/pain",
+"morphine/codeine/heroin",
+"aspirin/paracetamol"
+],
+"asked": [
+[
+2022,
+"Q24"
+],
+[
+2020,
+"Q17a"
+],
+[
+2019,
+"Q18(ii)"
+]
+],
+"ways": [
+"2022: What are analgesics? One narcotic example.",
+"2020: Example of a non-narcotic analgesic.",
+"2019: Example of a narcotic analgesic."
+]
+},
+{
+"id": "kp-old-K42",
+"topic": "Chemistry in Everyday Life",
+"level": "easy",
+"year": 2020,
+"qno": "17b",
+"type": "written",
+"marks": 2,
+"q": "(a) What is the role of saccharin in food?\n(b) Why is the use of aspartame limited to cold foods and soft drinks?",
+"answer": "(a) It is an artificial sweetening agent (it has no food value and is useful for diabetic persons).\n(b) Aspartame is unstable at cooking temperature.",
+"keywords": [
+"artificial sweetening agent/sweetening/sweetener",
+"unstable at cooking temperature/unstable"
+],
+"asked": [
+[
+2020,
+"Q17b"
+],
+[
+2019,
+"Q17(ii)"
+]
+],
+"ways": [
+"2020: Why is aspartame limited to cold foods and soft drinks?",
+"2019: Role of saccharin in food."
+]
+},
+{
+"id": "kp-old-K43",
+"topic": "Chemistry in Everyday Life",
+"level": "easy",
+"year": 2020,
+"qno": "18",
+"type": "written",
+"marks": 3,
+"q": "(a) What are anionic detergents? Give an example.\n(b) Why are detergents with straight hydrocarbon chains preferred to those with branched chains?",
+"answer": "(a) Sodium salts of sulphonated long chain alcohols or hydrocarbons, in which the anionic part does the cleansing. Example: sodium dodecylbenzenesulphonate or sodium lauryl sulphate.\n(b) Straight chains are easily broken down by bacteria (biodegradable), so they do not pollute water.",
+"keywords": [
+"sulphonated",
+"sodium dodecylbenzenesulphonate/sodium lauryl sulphate/lauryl",
+"biodegradable/bacteria"
+],
+"asked": [
+[
+2020,
+"Q18"
+],
+[
+2019,
+"Q17(i)"
+]
+],
+"ways": [
+"2020: Why straight chain detergents are preferred; one example.",
+"2019: What are anionic detergents?"
+]
+},
+{
+"id": "kp-old-K44",
+"topic": "Chemistry in Everyday Life",
+"level": "easy",
+"year": 2019,
+"qno": "18(i)",
+"type": "written",
+"marks": 1,
+"q": "Give one example of an antifertility drug.",
+"answer": "Norethindrone (also ethynylestradiol, novestrol)",
+"keywords": [
+"norethindrone/ethynylestradiol/novestrol"
+],
+"asked": [
+[
+2019,
+"Q18(i)"
+]
+]
+},
+{
+"id": "kp-old-K45",
+"topic": "Chemistry in Everyday Life",
+"level": "easy",
+"year": 2022,
+"qno": "15",
+"type": "written",
+"marks": 1,
+"q": "Mention the role of sodium benzoate in food.",
+"answer": "It is a food preservative. It prevents spoilage due to the growth of microbes.",
+"keywords": [
+"preservative/preserve"
+],
+"asked": [
+[
+2022,
+"Q15"
+]
+]
+},
+{
+"id": "kp-old-K46",
+"topic": "Chemistry in Everyday Life",
+"level": "easy",
+"year": 2022,
+"qno": "25",
+"type": "written",
+"marks": 2,
+"q": "Why does soap not work in hard water?",
+"answer": "Hard water contains Ca²⁺ and Mg²⁺ ions. They react with soap to form insoluble calcium and magnesium soaps, which separate as scum and do not clean.\n2C₁₇H₃₅COONa + CaCl₂ → (C₁₇H₃₅COO)₂Ca + 2NaCl",
+"keywords": [
+"Ca²⁺ and Mg²⁺/calcium/Ca²⁺",
+"insoluble/scum"
+],
+"asked": [
+[
+2022,
+"Q25"
+]
+]
 }
 ]
 }
