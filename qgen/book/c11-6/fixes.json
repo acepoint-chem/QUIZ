@@ -1,0 +1,50 @@
+[
+ {
+  "id": "c11-6-E30",
+  "old": "Solving, x = 0.618 × 10⁻⁷ mol L⁻¹.",
+  "new": "Write x = y × 10⁻⁷. Then (1 + y) × y = 1, so y² + y – 1 = 0.\ny = (–1 + √5) ÷ 2 = (–1 + 2.236) ÷ 2 = 0.618\nx = 0.618 × 10⁻⁷ mol L⁻¹",
+  "field": "answer"
+ },
+ {
+  "id": "c11-6-S17",
+  "old": "x = [OH⁻] = 9.5 × 10⁻⁸ M",
+  "new": "x = [–10⁻⁸ + √(10⁻¹⁶ + 4 × 10⁻¹⁴)] ÷ 2 = (–1 + 20.02) × 10⁻⁸ ÷ 2\nx = [OH⁻] = 9.5 × 10⁻⁸ M",
+  "field": "answer"
+ },
+ {
+  "id": "c11-6-S18",
+  "old": "(a) α = 0.12 (the negative root is rejected)",
+  "new": "(a) α = [–0.016 + √(0.000256 + 0.064)] ÷ 2 = (–0.016 + 0.253) ÷ 2\nα = 0.12 (the negative root is rejected)",
+  "field": "answer"
+ },
+ {
+  "id": "c11-6-N64",
+  "old": "x = 1.10 × 10⁻² M",
+  "new": "x = [–0.00135 + √(0.00000182 + 0.00054)] ÷ 2 = (–0.00135 + 0.02328) ÷ 2\nx = 1.10 × 10⁻² M",
+  "field": "answer"
+ },
+ {
+  "id": "c11-6-N52",
+  "old": "Counting the OH⁻ from water changes the pH only in the second decimal place.",
+  "new": "Counting the OH⁻ from water changes the pH by only about 0.005.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-6-N09",
+  "old": "0.087 mol of NO and 0.0437 mol of Br₂ are mixed in a closed vessel at constant temperature.",
+  "new": "A sealed vessel, kept at one temperature, is filled with 0.087 mol NO and 0.0437 mol Br₂.",
+  "field": "q"
+ },
+ {
+  "id": "c11-6-E49",
+  "old": "Reason (R): Acetic acid is a weak acid and NH₄OH is a weak base.",
+  "new": "Reason (R): NH₄OH is a weak base, and CH₃COOH is a weak acid.",
+  "field": "q"
+ },
+ {
+  "id": "c11-6-E21",
+  "old": "Which names can be used for this temperature?",
+  "new": "Which standard names does this fixed point of the substance have?",
+  "field": "q"
+ }
+]
