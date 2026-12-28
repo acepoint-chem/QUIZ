@@ -10,7 +10,8 @@ def lev(a,b):
     return p[-1]
 def miss(text,k):
     n=' '+norm(text)+' '; W=n.split()
-    ok=lambda w: any(x==w or ((t:=2 if len(w)>=9 else 1 if len(w)>=5 else 0) and abs(len(x)-len(w))<=t and lev(x,w)<=t) for x in W)
+    near=lambda x,w: not re.search(r'(ol|al|one|[aey]ne|oic|amine|amide|ate|ite|ide|yl|molecular)$',w) or (x[-3:]==w[-3:] and x[:5]==w[:5])
+    ok=lambda w: any(x==w or ((t:=2 if len(w)>=9 else 1 if len(w)>=5 else 0) and abs(len(x)-len(w))<=t and near(x,w) and lev(x,w)<=t) for x in W)
     alts=[a.strip() for a in k.split('/') if a.strip()]
     return not any((an:=norm(a)) and (' '+an+' ' in n or all(ok(w) for w in an.split())) for a in alts)
 if __name__=='__main__':

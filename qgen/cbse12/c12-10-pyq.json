@@ -1,0 +1,3202 @@
+[
+ {
+  "id": "c12-10-R01",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Glucose: Reactions and Open Chain Structure",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens when glucose reacts with bromine water? Write the equation. What does it prove about glucose?",
+  "answer": "Glucose is oxidised to gluconic acid, a carboxylic acid with six carbon atoms.\nCHO–(CHOH)₄–CH₂OH + Br₂ water → COOH–(CHOH)₄–CH₂OH\nBromine water is a mild oxidising agent, so this shows that the carbonyl group of glucose is an aldehydic group.",
+  "marks": 2,
+  "keywords": [
+   "gluconic acid",
+   "aldehydic/aldehyde"
+  ],
+  "explain": "The six carbon atoms stay together: a ketone would not give an acid with the same number of carbon atoms.",
+  "ways": [
+   "MCQ: what does glucose give with Br₂ water? Gluconic acid. (2025 Compartment)",
+   "How do you confirm that the carbonyl group of glucose is an aldehyde? (2026, 2025)",
+   "Which functional group is detected by Br₂ water? The aldehyde group. (2024)",
+   "Assertion–Reason: Br₂ water oxidises glucose to gluconic acid; the open chain has no carbonyl group. A is true, R is false. (2026)",
+   "Assertion–Reason: Br₂ water oxidises glucose to a six-carbon acid; glucose has a ketonic group. A is true, R is false. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R02",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Amino Acids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the difference between essential and non-essential amino acids?",
+  "answer": "Essential amino acids cannot be synthesised in the body and must be obtained through diet, e.g. valine, leucine.\nNon-essential amino acids can be synthesised in the body, e.g. glycine, alanine.",
+  "marks": 2,
+  "keywords": [
+   "cannot be synthesised in the body/cannot be synthesised/not synthesised/cannot be made/not made/not produced/cannot be produced",
+   "through diet/diet/food",
+   "can be synthesised/can be made/made in the body/produced in the body/synthesised in the body"
+  ],
+  "explain": "'Non-essential' does not mean useless. It only means that food need not supply it.",
+  "ways": [
+   "Define essential amino acids. (2026, 2025, 2024, 2023)",
+   "Define non-essential amino acids. (2026, 2024)"
+  ]
+ },
+ {
+  "id": "c12-10-R03",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Proteins: Structure and Denaturation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a peptide linkage?",
+  "answer": "The amide linkage (–CO–NH–) formed when the –COOH group of one amino acid combines with the –NH₂ group of another amino acid, with loss of a water molecule.",
+  "marks": 1,
+  "keywords": [
+   "-CO-NH-/CO-NH/CONH/CO NH/amide",
+   "amino acid"
+  ],
+  "explain": "A chain of n amino acids has n – 1 peptide bonds.",
+  "ways": [
+   "MCQ or one word: which bond joins the α-amino acids in proteins? Peptide bond. (2026, 2025, 2024, 2023)",
+   "How is this linkage represented? –CO–NH–. (2026 Compartment)",
+   "Assertion–Reason: proteins are α-amino acids joined by peptide bonds; a tetrapeptide has 4 amino acids and 4 peptide bonds. A is true, R is false: it has 3 peptide bonds. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R04",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Nucleic Acids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the difference between a nucleoside and a nucleotide?",
+  "answer": "Nucleoside = nitrogenous base + pentose sugar.\nNucleotide = nitrogenous base + pentose sugar + phosphate group. The phosphate is linked to the 5′-position of the sugar.",
+  "marks": 1,
+  "keywords": [
+   "base + pentose sugar/base + sugar/base",
+   "phosphate/phosphoric"
+  ],
+  "explain": "Nucleotide has a 't', like phosphaTe.",
+  "ways": [
+   "Define nucleotide. (2026, 2025, 2024)",
+   "MCQ: what is a nucleotide composed of? Nitrogenous base, pentose sugar and phosphoric acid. (2024)"
+  ]
+ },
+ {
+  "id": "c12-10-R05",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Glucose: Reactions and Open Chain Structure",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens when D-glucose is heated for a long time with HI? Write the equation. What does this tell about the structure of glucose?",
+  "answer": "n-Hexane is formed.\nCHO–(CHOH)₄–CH₂OH + HI (heat) → CH₃–CH₂–CH₂–CH₂–CH₂–CH₃\nIt shows that all the six carbon atoms of glucose are linked in a straight chain.",
+  "marks": 2,
+  "keywords": [
+   "n-Hexane/hexane",
+   "straight chain/unbranched/one chain/single chain"
+  ],
+  "explain": "HI removes every oxygen atom, so only the carbon skeleton is left to look at.",
+  "ways": [
+   "MCQ: what does glucose give with HI? n-Hexane. (2025 Compartment, 2023)",
+   "How do you show that all six carbon atoms of glucose are in a straight chain? Prolonged heating with HI gives n-hexane. (2026, 2025, 2023)",
+   "Write the reaction of glucose with HI. (2026, 2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R06",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Amino Acids",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a zwitter ion? Why do amino acids show amphoteric behaviour?",
+  "answer": "In water, the –COOH group of an amino acid loses a proton and the –NH₂ group accepts it. The dipolar ion formed, ⁺H₃N–CHR–COO⁻, is the zwitter ion; it has both a positive and a negative charge but is neutral as a whole.\nIn this form an amino acid reacts with acids (–COO⁻ accepts H⁺) and with bases (–NH₃⁺ gives H⁺), so it is amphoteric.",
+  "marks": 2,
+  "keywords": [
+   "dipolar ion/dipolar",
+   "positive and a negative charge/positive and negative",
+   "reacts with acids and with bases/acids and bases"
+  ],
+  "explain": "The zwitter ion also explains why amino acids are crystalline solids that dissolve in water.",
+  "ways": [
+   "What is the zwitter ionic form of an amino acid? A dipolar ion with both a positive and a negative charge. (2024)",
+   "Why do amino acids behave like salts? They exist as zwitter ions. (2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R07",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Glucose: Reactions and Open Chain Structure",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How can you show with hydroxylamine that glucose has a carbonyl group? Write the equation.",
+  "answer": "Glucose reacts with hydroxylamine to form an oxime, which confirms the carbonyl group (>C=O).\nCHO–(CHOH)₄–CH₂OH + NH₂OH → CH(=N–OH)–(CHOH)₄–CH₂OH + H₂O",
+  "marks": 2,
+  "keywords": [
+   "oxime",
+   "carbonyl"
+  ],
+  "explain": "This test does not tell an aldehyde from a ketone. Bromine water does that.",
+  "ways": [
+   "What happens when glucose reacts with hydroxylamine? Write the equation. (2026, 2025, 2024, 2023)",
+   "How do you explain the presence of a carbonyl group in glucose? It gives an oxime with NH₂OH, or a cyanohydrin with HCN. (2026)"
+  ]
+ },
+ {
+  "id": "c12-10-R08",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Glucose: Reactions and Open Chain Structure",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "What is formed when glucose reacts with concentrated nitric acid? Write the equation. Which group in glucose is shown by this reaction?",
+  "answer": "Saccharic acid, a dicarboxylic acid, is formed.\nCHO–(CHOH)₄–CH₂OH + HNO₃ → COOH–(CHOH)₄–COOH\nGluconic acid also gives saccharic acid with HNO₃. This shows that glucose has a primary alcoholic group (–CH₂OH).",
+  "marks": 2,
+  "keywords": [
+   "saccharic acid/glucaric acid",
+   "primary alcoholic/primary alcohol/CH₂OH"
+  ],
+  "explain": "Br₂ water changes only one end (–CHO); HNO₃ changes both ends of the chain.",
+  "ways": [
+   "MCQ: what does glucose give with nitric acid? Saccharic acid. (2025 Compartment)",
+   "How do you explain the presence of a primary alcoholic group in glucose? (2026)",
+   "Write the product of glucose with conc. HNO₃. (2026, 2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R09",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Glucose: Reactions and Open Chain Structure",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "How will you confirm that glucose has five –OH groups attached to different carbon atoms? Write the equation.",
+  "answer": "Glucose reacts with acetic anhydride to form glucose pentaacetate, so it has five –OH groups. The pentaacetate is stable, so the five –OH groups must be on different carbon atoms.\nCHO–(CHOH)₄–CH₂OH + 5(CH₃CO)₂O → CHO–(CHOCOCH₃)₄–CH₂OCOCH₃ + 5CH₃COOH",
+  "marks": 2,
+  "keywords": [
+   "acetic anhydride/(CH₃CO)₂O",
+   "pentaacetate",
+   "stable/different carbon"
+  ],
+  "explain": "Two –OH groups on one carbon atom would lose water and make the molecule unstable.",
+  "ways": [
+   "Write the reaction of glucose with (CH₃CO)₂O. (2026, 2025, 2024)",
+   "Which group is confirmed by acetic anhydride? The –OH groups, five in number. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R10",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Proteins: Structure and Denaturation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "What is meant by denaturation of a protein? Give one example.",
+  "answer": "When a native protein is subjected to a physical change such as change in temperature, or a chemical change such as change in pH, its hydrogen bonds are disturbed. The globules unfold, the helix uncoils and the protein loses its biological activity. This is denaturation.\nExample: coagulation of egg white on boiling (or curdling of milk).",
+  "marks": 2,
+  "keywords": [
+   "temperature/heat/heating/pH",
+   "loses its biological activity/biological activity/loses its function/biologically inactive",
+   "egg white/egg/curdling/curd"
+  ],
+  "explain": "Milk curdles because bacteria form lactic acid, which changes the pH.",
+  "ways": [
+   "MCQ: which are examples of denaturation: coagulation of egg white, curdling of milk, clotting of blood? The first two. (2025)",
+   "Define denatured protein with an example. (2026 Compartment, 2025)"
+  ]
+ },
+ {
+  "id": "c12-10-R11",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Glucose: Reactions and Open Chain Structure",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the reaction of glucose with hydrogen cyanide. The presence of which group is confirmed by it?",
+  "answer": "CHO–(CHOH)₄–CH₂OH + HCN → CH(OH)(CN)–(CHOH)₄–CH₂OH\nGlucose cyanohydrin is formed. It confirms the presence of a carbonyl group (>C=O).",
+  "marks": 2,
+  "keywords": [
+   "cyanohydrin",
+   "carbonyl"
+  ],
+  "explain": "HCN adds across the C=O of C-1, so the product has seven carbon atoms.",
+  "ways": [
+   "Write the reaction of glucose with HCN. (2026, 2025, 2024, 2023)",
+   "Which group is confirmed by this reaction? The carbonyl group. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R12",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Proteins: Structure and Denaturation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Write two differences between fibrous and globular proteins. Give one example of each.",
+  "answer": "Fibrous proteins: the polypeptide chains run parallel and are held together by hydrogen and disulphide bonds, giving a fibre-like structure. They are generally insoluble in water. Example: keratin (or myosin).\nGlobular proteins: the polypeptide chains coil around to give a spherical shape. They are usually soluble in water. Example: insulin (or albumin).",
+  "marks": 2,
+  "keywords": [
+   "run parallel/parallel",
+   "spherical/coil",
+   "insoluble in water/insoluble",
+   "keratin/myosin",
+   "insulin/albumin"
+  ],
+  "explain": "Fibrous proteins build (hair, wool, silk, muscles); globular proteins mostly do jobs in solution.",
+  "ways": [
+   "Give one example each. Fibrous: keratin or myosin. Globular: insulin or albumin. (2025, 2024)",
+   "Which bonds hold the polypeptide chains together in fibrous proteins? Hydrogen and disulphide bonds. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R13",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Nucleic Acids",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write two structural differences between DNA and RNA.",
+  "answer": "Any two:\n(1) DNA is a double-stranded helix; RNA is single-stranded.\n(2) The sugar in DNA is 2-deoxyribose; in RNA it is ribose.\n(3) DNA has the base thymine; RNA has uracil in its place.",
+  "marks": 2,
+  "keywords": [
+   "double-stranded/double",
+   "single-stranded/single",
+   "deoxyribose/thymine",
+   "ribose/uracil"
+  ],
+  "explain": "If the question says 'structural', do not write functions such as heredity or protein synthesis.",
+  "ways": [
+   "Write one structural difference. (2026, 2024)",
+   "Give one similarity and one difference. Similarity: both are nucleic acids (polymers of nucleotides). (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R14",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Nucleic Acids",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Which bonds hold the two strands of DNA together? Why are the two strands complementary but not identical?",
+  "answer": "Hydrogen bonds between the bases hold the two strands together.\nThese bonds form only between specific pairs of bases: adenine with thymine, and cytosine with guanine. So the order of bases in one strand fixes the order in the other.",
+  "marks": 2,
+  "keywords": [
+   "Hydrogen bonds/hydrogen/H-bonds/H bonds",
+   "specific pairs/specific/fixed pairs/only with",
+   "adenine with thymine/adenine/A with T/A-T/A=T",
+   "cytosine with guanine/guanine/C with G/G with C/G-C/G≡C"
+  ],
+  "explain": "A and T are joined by two hydrogen bonds; G and C by three.",
+  "ways": [
+   "What type of bonds hold the DNA double helix together? Hydrogen bonds. (2024)",
+   "Assertion–Reason: the two strands of DNA are complementary because hydrogen bonds form between specific pairs of bases. Both true, and R explains A. (2026)"
+  ]
+ },
+ {
+  "id": "c12-10-R15",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Cyclic Structure and Anomers",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What are anomers? Explain with glucose as the example.",
+  "answer": "Anomers are cyclic isomers of a sugar that differ only in the configuration of the –OH group at the anomeric carbon: C-1 in aldoses, C-2 in ketoses.\nExample: α-D-glucose and β-D-glucose differ only at C-1.",
+  "marks": 2,
+  "keywords": [
+   "configuration",
+   "C-1/anomeric carbon",
+   "α-D-glucose and β-D-glucose/D-glucose"
+  ],
+  "explain": "α and β forms are not mirror images of each other, so they are not enantiomers.",
+  "ways": [
+   "MCQ: α-D-glucose and β-D-glucose differ in what? The configuration at C-1. (2025)",
+   "Name the isomers of glucose whose ring forms differ only in the configuration of –OH at C-1. Anomers: α-D-glucose and β-D-glucose. (2024)"
+  ]
+ },
+ {
+  "id": "c12-10-R16",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Disaccharides and Polysaccharides",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a glycosidic linkage?",
+  "answer": "The oxide linkage (–O–) that joins two monosaccharide units through an oxygen atom. It is formed by the loss of a water molecule.",
+  "marks": 1,
+  "keywords": [
+   "oxide linkage/oxygen atom/oxygen",
+   "two monosaccharide/monosaccharide"
+  ],
+  "explain": "Look for the C–O–C bridge between two sugar rings.",
+  "ways": [
+   "Name the linkage that joins monosaccharide units in polysaccharides. Glycosidic linkage. (2026, 2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R17",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Disaccharides and Polysaccharides",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the hydrolysis products of:\n(a) sucrose\n(b) lactose\n(c) maltose",
+  "answer": "(a) Sucrose → D-(+)-glucose + D-(–)-fructose\n(b) Lactose → D-glucose + D-galactose\n(c) Maltose → D-glucose + D-glucose (two molecules of glucose)",
+  "marks": 2,
+  "keywords": [
+   "fructose",
+   "galactose",
+   "two molecules of glucose/D-glucose + D-glucose/glucose + glucose/two glucose/2 glucose/glucose and glucose/only glucose"
+  ],
+  "explain": "Glucose is present in all three. Only the second unit changes.",
+  "ways": [
+   "MCQ: maltose is made up of which units? Glucose and glucose. (2024)",
+   "MCQ: which gives glucose and fructose? Sucrose. (2023)",
+   "MCQ: which gives glucose and galactose? Lactose. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R18",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Disaccharides and Polysaccharides",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is invert sugar? Why does the sign of rotation change when sucrose is hydrolysed?",
+  "answer": "The mixture of glucose and fructose formed by hydrolysis of sucrose is called invert sugar.\nSucrose is dextrorotatory. It gives dextrorotatory glucose (+52.5°) and laevorotatory fructose (–92.4°). The laevorotation of fructose is larger, so the mixture is laevorotatory: the sign changes from (+) to (–).",
+  "marks": 2,
+  "keywords": [
+   "glucose and fructose",
+   "laevorotation of fructose is larger/laevorotation of fructose/laevorotatory",
+   "changes from (+) to (-)/sign changes/dextrorotatory"
+  ],
+  "explain": "The 2025 paper called sucrose itself invert sugar. Strictly, the product mixture is the invert sugar.",
+  "ways": [
+   "Define invert sugar. (2026, 2025, 2024)",
+   "MCQ: what is the hydrolysis of sucrose called? Inversion. (2023)",
+   "Sucrose is dextrorotatory but the mixture after hydrolysis is laevorotatory. Why? (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R19",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Nucleic Acids",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "What products are formed when a nucleotide from DNA containing thymine is hydrolysed?",
+  "answer": "2-Deoxyribose (the pentose sugar), phosphoric acid and thymine (the base).",
+  "marks": 1,
+  "keywords": [
+   "2-deoxyribose/deoxyribose",
+   "phosphoric acid/phosphoric",
+   "thymine"
+  ],
+  "explain": "For RNA the sugar would be ribose, and thymine would not be present.",
+  "ways": [
+   "What products are formed when DNA is hydrolysed? 2-Deoxyribose, phosphoric acid and nitrogenous bases. (2025)",
+   "A nucleotide of DNA containing adenine: 2-deoxyribose, phosphoric acid and adenine. (2024 Compartment)",
+   "MCQ: two components of DNA are β-D-2-deoxyribose and a heterocyclic base. What is the third? Phosphoric acid. (2024)"
+  ]
+ },
+ {
+  "id": "c12-10-R20",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Why can vitamin C not be stored in our body? Name the disease caused by its deficiency.",
+  "answer": "Vitamin C is water soluble. It is readily excreted in urine, so it cannot be stored and must be supplied regularly in the diet.\nIts deficiency causes scurvy.",
+  "marks": 2,
+  "keywords": [
+   "water soluble/water-soluble/soluble in water/dissolves in water",
+   "excreted in urine/urine/excreted",
+   "scurvy"
+  ],
+  "explain": "Vitamin B₁₂ is the exception: it is water soluble but can be stored.",
+  "ways": [
+   "Why must water soluble vitamins be taken regularly in diet? They are excreted in urine and cannot be stored. (2024, 2023)",
+   "Assertion–Reason: vitamin C cannot be stored; it is water soluble and is excreted in urine. Both true, and R explains A. (2025, 2024)",
+   "Assertion–Reason: vitamin C cannot be stored; it is fat soluble and is excreted in urine. A is true, R is false. (2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R21",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Disaccharides and Polysaccharides",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write two differences between amylose and amylopectin.",
+  "answer": "Any two:\n(1) Amylose is a long unbranched chain; amylopectin is a branched chain.\n(2) Amylose has C-1 to C-4 glycosidic linkages only; amylopectin has C-1 to C-4 linkages and C-1 to C-6 linkages at the branches.\n(3) Amylose is soluble in water; amylopectin is insoluble.\n(4) Amylose is 15–20% of starch; amylopectin is 80–85%.",
+  "marks": 2,
+  "keywords": [
+   "unbranched/linear/C-1 to C-4",
+   "branched/C-1 to C-6",
+   "soluble/15-20%/linkages"
+  ],
+  "explain": "Both are polymers of α-D-glucose. The 2023 paper printed 'amylase', which is an enzyme; amylose was meant.",
+  "ways": [
+   "Which part of starch is an unbranched polymer of α-D-(+)-glucose? Give one feature. Amylose; it is water soluble. (2026 Compartment)",
+   "Which part of starch is a branched polymer? Give one feature. Amylopectin; it is insoluble in water. (2026 Compartment)",
+   "MCQ: which linkage joins the glucose units in amylose? C-1 to C-4, α linkage. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R22",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Classification of Carbohydrates",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) What are reducing sugars?\n(b) What must be present in the structure of a sugar for it to be reducing?",
+  "answer": "(a) Carbohydrates that reduce Fehling's solution and Tollens' reagent are called reducing sugars.\n(b) A free aldehydic or ketonic group, that is, one that is not used up in the glycosidic linkage.",
+  "marks": 2,
+  "keywords": [
+   "Fehling's solution/Fehling/Tollens",
+   "free aldehydic or ketonic group/free aldehydic/aldehydic"
+  ],
+  "explain": "All monosaccharides are reducing, whether they are aldoses (glucose) or ketoses (fructose).",
+  "ways": [
+   "Define reducing sugar. (2026, 2024, 2023 Compartment)",
+   "What structural feature marks a reducing sugar? A free aldehydic or ketonic group. (2024)",
+   "Assertion–Reason: all monosaccharides are reducing sugars; they reduce Fehling's and Tollens' reagents. Both true, and R explains A. (2023 Compartment)",
+   "Assertion–Reason: fructose is a reducing sugar; it does not reduce Fehling's solution and Tollens' reagent. A is true, R is false. (2024)"
+  ]
+ },
+ {
+  "id": "c12-10-R23",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Classification of Carbohydrates",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "What are polysaccharides? Which of these is a polysaccharide: sucrose, glucose, cellulose, fructose?",
+  "answer": "Carbohydrates that give a large number of monosaccharide units on hydrolysis are called polysaccharides. Cellulose is the polysaccharide.",
+  "marks": 1,
+  "keywords": [
+   "large number of monosaccharide units/large number/many monosaccharide",
+   "Cellulose"
+  ],
+  "explain": "Starch, cellulose and glycogen are the three to remember. They are not sweet, so they are called non-sugars.",
+  "ways": [
+   "MCQ: identify the polysaccharide among fructose, maltose, glucose and cellulose. Cellulose. (2026)",
+   "MCQ: maltose, glucose, cellulose or sucrose? Cellulose. (2025)",
+   "Pick the polysaccharide: sucrose, glucose, starch, fructose. Starch. (2024)"
+  ]
+ },
+ {
+  "id": "c12-10-R24",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Cyclic Structure and Anomers",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Glucose pentaacetate does not react with hydroxylamine. What does this indicate?",
+  "answer": "It indicates the absence of a free –CHO group in glucose pentaacetate. So glucose must exist in a cyclic form, in which the –CHO group is used up.",
+  "marks": 1,
+  "keywords": [
+   "absence of a free -CHO group/absence of free/no free/not free/does not have a free/not have free/without free"
+  ],
+  "explain": "Glucose itself does form an oxime with NH₂OH. Only the pentaacetate does not.",
+  "ways": [
+   "How will you prove that the cyclic structure of glucose has no free –CHO group? Its pentaacetate does not react with hydroxylamine. (2026)",
+   "Assertion–Reason: glucose pentaacetate does not react with NH₂OH; this shows a free –CHO group. A is true, R is false. (2026)",
+   "Assertion–Reason: the same A; this shows the absence of a free –CHO group. Both true, and R explains A. (2026)"
+  ]
+ },
+ {
+  "id": "c12-10-R25",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Disaccharides and Polysaccharides",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the difference between a peptide linkage and a glycosidic linkage?",
+  "answer": "Peptide linkage: an amide linkage (–CO–NH–) that joins two amino acids.\nGlycosidic linkage: an oxide linkage (–O–) that joins two monosaccharide units.",
+  "marks": 1,
+  "keywords": [
+   "amide/-CO-NH-/CO-NH/CONH/CO NH",
+   "amino acids",
+   "oxide/oxygen/-O-",
+   "monosaccharide"
+  ],
+  "explain": "For full marks, name the group and say what it joins."
+ },
+ {
+  "id": "c12-10-R26",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Proteins: Structure and Denaturation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the primary structure of a protein? How is it different from the secondary structure?",
+  "answer": "Primary structure: the specific sequence in which amino acids are linked with each other in the polypeptide chain.\nSecondary structure: the shape in which a long polypeptide chain can exist, such as α-helix or β-pleated sheet.",
+  "marks": 1,
+  "keywords": [
+   "specific sequence/sequence",
+   "shape/helix/folding/coiling"
+  ],
+  "explain": "A change of just one amino acid in the sequence makes a different protein.",
+  "ways": [
+   "MCQ: what is the specific sequence of amino acids in a protein called? Primary structure. (2026, 2024)",
+   "Give one difference between the primary and secondary structure. (2025 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R27",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Proteins: Structure and Denaturation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the effect of denaturation on the structure of a protein?",
+  "answer": "The secondary and tertiary structures are destroyed, but the primary structure remains intact.",
+  "marks": 1,
+  "keywords": [
+   "secondary and tertiary",
+   "primary structure remains intact/primary"
+  ],
+  "explain": "The peptide bonds are not broken, so the sequence of amino acids stays the same.",
+  "ways": [
+   "Which structures of a protein lose their biological activity on denaturation? Secondary and tertiary. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R28",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "q": "Scurvy (bleeding gums) is caused by the deficiency of which vitamin?",
+  "options": [
+   "Vitamin A",
+   "Vitamin D",
+   "Vitamin B₆",
+   "Vitamin C"
+  ],
+  "answer": 3,
+  "explain": "Vitamin C is found in citrus fruits, amla and green leafy vegetables. Its lack causes bleeding gums.\nKey idea: Think of citrus fruits.",
+  "marks": 1,
+  "ways": [
+   "Name the disease caused by deficiency of vitamin C. Scurvy. (2026 Compartment, 2024)",
+   "Options vitamin B₁, vitamin B₂, ascorbic acid, glutamic acid: ascorbic acid, which is vitamin C. (2025)"
+  ]
+ },
+ {
+  "id": "c12-10-R29",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Nucleic Acids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What are nucleic acids? Name their building units.",
+  "answer": "Nucleic acids are long chain polymers of nucleotides, found in the nucleus of the cell and responsible for heredity. The two types are DNA and RNA.\nBuilding units: nucleotides.",
+  "marks": 1,
+  "keywords": [
+   "nucleotides"
+  ],
+  "explain": "Do not write 'nucleosides': the phosphate group is needed to join the units.",
+  "ways": [
+   "MCQ: nucleic acids are polymers of which units? Nucleotides. (2026, 2024)"
+  ]
+ },
+ {
+  "id": "c12-10-R30",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Classification of Carbohydrates",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the sugar present in sugarcane. Is it a reducing sugar? Give the reason.",
+  "answer": "Sucrose. It is a non-reducing sugar.\nReason: the reducing groups of glucose (C-1) and fructose (C-2) are both used in forming the glycosidic linkage, so there is no free aldehydic or ketonic group.",
+  "marks": 2,
+  "keywords": [
+   "Sucrose",
+   "non-reducing/non reducing/not a reducing/not reducing",
+   "both used in the glycosidic linkage/glycosidic linkage/no free aldehydic"
+  ],
+  "explain": "Maltose and lactose have one free reducing end, so they are reducing sugars.",
+  "ways": [
+   "MCQ: which sugar is non-reducing: glucose, sucrose, lactose or maltose? Sucrose. (2026, 2023)",
+   "Assertion–Reason: sucrose is non-reducing; it has a free aldehydic group. A is true, R is false. (2026 Compartment)",
+   "Assertion–Reason: sucrose is non-reducing; it has a glycosidic linkage. Both true, but R does not explain A: lactose also has this linkage and is reducing. (2023 Compartment)",
+   "Name the sugar in sugarcane. Is it reducing? Sucrose; no. (2026)"
+  ]
+ },
+ {
+  "id": "c12-10-R31",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Classification of Carbohydrates",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "What are disaccharides? Sort these sugars into monosaccharides and disaccharides: fructose, lactose, glucose, maltose, galactose, sucrose.",
+  "answer": "Disaccharides give two monosaccharide molecules on hydrolysis.\nMonosaccharides: fructose, glucose, galactose.\nDisaccharides: lactose, maltose, sucrose.",
+  "marks": 2,
+  "keywords": [
+   "two monosaccharide molecules/two monosaccharide",
+   "fructose, glucose, galactose",
+   "lactose, maltose, sucrose"
+  ],
+  "explain": "Learn the three common disaccharides; most other simple sugars in the syllabus are monosaccharides.",
+  "ways": [
+   "Define disaccharides. (2024)",
+   "Which is a disaccharide: glucose, lactose, amylose or fructose? Lactose. (2025)",
+   "Sort fructose, sucrose, lactose and galactose. Mono: fructose, galactose. Di: sucrose, lactose. (2024)"
+  ]
+ },
+ {
+  "id": "c12-10-R32",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Disaccharides and Polysaccharides",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Which polysaccharide is called animal starch? Why is it called so? Name one organ in which it is stored.",
+  "answer": "Glycogen. It is the storage carbohydrate of the animal body, and its structure is similar to amylopectin, a part of starch.\nIt is present in the liver (also in muscles and brain).",
+  "marks": 2,
+  "keywords": [
+   "Glycogen",
+   "similar to amylopectin/amylopectin/stored in animal/animal body",
+   "liver/muscles/brain"
+  ],
+  "explain": "Glycogen is more highly branched than amylopectin. When the body needs glucose, enzymes break glycogen down.",
+  "ways": [
+   "How are carbohydrates stored in the animal body? Name one organ. As glycogen, in the liver. (2023)",
+   "How are carbohydrates used as food storage molecules in plants and animals? Starch in plants, glycogen in animals. (2026 Compartment)",
+   "How is glycogen different from starch? Glycogen is stored in animals and starch in plants. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R33",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Proteins: Structure and Denaturation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the two common types of secondary structure of proteins.",
+  "answer": "α-Helix and β-pleated sheet structures.",
+  "marks": 1,
+  "keywords": [
+   "α-Helix/helix",
+   "β-pleated sheet/pleated"
+  ],
+  "explain": "Both arise from folding of the chain by hydrogen bonds between >C=O and –NH– groups of the peptide bonds.",
+  "ways": [
+   "MCQ: α-helix refers to which structure of proteins? Secondary structure. (2025)",
+   "MCQ: β-pleated sheet refers to which structure of proteins? Secondary structure. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R34",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Name two fat soluble vitamins and two water soluble vitamins.",
+  "answer": "Fat soluble: vitamins A, D, E and K (any two).\nWater soluble: vitamins B and C.",
+  "marks": 1,
+  "keywords": [
+   "A, D, E and K/vitamin A/vitamin D/vitamin E/vitamin K",
+   "B and C/vitamin B/vitamin C"
+  ],
+  "explain": "Memory aid: 'KEDA' dissolves in fat; the rest (B group and C) dissolve in water.",
+  "ways": [
+   "MCQ: which is water soluble: vitamin K, A, B or D? Vitamin B. (2026)",
+   "MCQ: which is water soluble: vitamin A, D, E or C? Vitamin C. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R35",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "q": "Pernicious anaemia is caused by the deficiency of which vitamin?",
+  "options": [
+   "Vitamin B₁",
+   "Vitamin B₂",
+   "Vitamin B₁₂",
+   "Vitamin B₆"
+  ],
+  "answer": 2,
+  "explain": "Vitamin B₁₂ is needed to make red blood cells with enough haemoglobin. It is found in meat, fish, egg and curd.\nKey idea: This vitamin contains a metal ion.",
+  "marks": 1,
+  "ways": [
+   "Name the disease caused by deficiency of vitamin B₁₂. Pernicious anaemia. (2026 Compartment)",
+   "Name the vitamin whose deficiency causes pernicious anaemia. Vitamin B₁₂. (2025, 2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R36",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Nucleic Acids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "q": "Which base is present in DNA but not in RNA?",
+  "options": [
+   "Thymine",
+   "Adenine",
+   "Guanine",
+   "Cytosine"
+  ],
+  "answer": 0,
+  "explain": "DNA has A, G, C and T. RNA has A, G, C and U.\nKey idea: Three bases are common to both; only the fourth one changes.",
+  "traps": [
+   "Uracil is the opposite case: it is in RNA but not in DNA."
+  ],
+  "marks": 1,
+  "ways": [
+   "Name the base found in RNA but not in DNA. Uracil. (2025, 2023 Compartment)",
+   "Thymine and uracil: which is in DNA and which is in RNA? Thymine in DNA, uracil in RNA. (2024)",
+   "Assertion–Reason: uracil is present in DNA; DNA undergoes self-replication. A is false, R is true. (2024)",
+   "Assertion–Reason: uracil is present in RNA; RNA undergoes self-replication. A is true, R is false. (2024)"
+  ]
+ },
+ {
+  "id": "c12-10-R37",
+  "year": 2025,
+  "paper": "Visually impaired Compartment",
+  "topic": "Proteins: Structure and Denaturation",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "q": "Which force keeps the α-helix structure of a protein stable?",
+  "options": [
+   "Peptide bonds",
+   "van der Waals forces",
+   "Hydrogen bonds",
+   "Disulphide bonds"
+  ],
+  "answer": 2,
+  "explain": "The –NH– group of each amino acid is hydrogen bonded to the >C=O group of an amino acid in the next turn of the helix.\nKey idea: Look for a weak attraction between –NH– and >C=O groups.",
+  "traps": [
+   "Peptide bonds join the amino acids in the chain. They do not hold the coil in shape."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: α-helix is a structural feature of sucrose, starch, polypeptides or nucleotides? Polypeptides. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R38",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "q": "Which vitamin plays an important role in the clotting of blood?",
+  "options": [
+   "Vitamin A",
+   "Vitamin K",
+   "Vitamin E",
+   "Vitamin D"
+  ],
+  "answer": 1,
+  "explain": "Deficiency of vitamin K increases the time blood takes to clot. Green leafy vegetables are a source.\nKey idea: 'Koagulation' gives the letter.",
+  "marks": 1,
+  "ways": [
+   "Name the vitamin responsible for coagulation of blood. Vitamin K. (2025)",
+   "Name the vitamin whose deficiency increases blood clotting time. Vitamin K. (2024)"
+  ]
+ },
+ {
+  "id": "c12-10-R39",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Classification of Carbohydrates",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What are oligosaccharides? Give one example.",
+  "answer": "Carbohydrates that give two to ten monosaccharide units on hydrolysis are called oligosaccharides. Example: sucrose (or maltose, lactose).",
+  "marks": 1,
+  "keywords": [
+   "two to ten/2 to 10/2-10/2 10",
+   "sucrose/maltose/lactose"
+  ],
+  "explain": "In 2023 none of the options said 'two to ten', so CBSE accepted 3 to 9, 4 to 10 and 3 to 10.",
+  "ways": [
+   "MCQ: how many monosaccharide units do oligosaccharides give on hydrolysis? Two to ten; the paper's options were 3 to 9, 4 to 10, more than 10 and 3 to 10. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R40",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Cyclic Structure and Anomers",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "q": "Which is the anomeric carbon in the ring structure of fructose?",
+  "options": [
+   "C-1",
+   "C-2",
+   "C-3",
+   "C-5"
+  ],
+  "answer": 1,
+  "explain": "The anomeric carbon is the carbon atom that was the carbonyl carbon in the open chain. In fructose, a ketose, this is C-2.\nKey idea: Find the C=O carbon of the open chain form.",
+  "traps": [
+   "In glucose, an aldose, the anomeric carbon is C-1. Read the name of the sugar carefully."
+  ],
+  "marks": 1,
+  "ways": [
+   "Which is the anomeric carbon in the ring structure of glucose? C-1. (2023)",
+   "In the ring drawing of a glucose molecule with numbered carbon atoms, which number is the anomeric carbon? 1, the carbon atom joined to both the ring oxygen and an –OH group. (2025)"
+  ]
+ },
+ {
+  "id": "c12-10-R41",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Disaccharides and Polysaccharides",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the basic structural difference between starch and cellulose?",
+  "answer": "Starch is a polymer of α-D-glucose units. Cellulose is a straight chain polymer of β-D-glucose units.",
+  "marks": 1,
+  "keywords": [
+   "Starch is a polymer of α/starch",
+   "α-D-glucose/α-glucose/alpha/D glucose",
+   "β-D-glucose/β-glucose/beta/D glucose"
+  ],
+  "explain": "We cannot digest cellulose, although it is also made only of glucose.",
+  "ways": [
+   "MCQ: which carbohydrate gives only β-glucose on hydrolysis? Cellulose. (2026)"
+  ]
+ },
+ {
+  "id": "c12-10-R42",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Nucleic Acids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Which linkage joins two nucleotides?",
+  "answer": "Phosphodiester linkage. It is formed between the 5′ and 3′ carbon atoms of the pentose sugars of two nucleotides.",
+  "marks": 1,
+  "keywords": [
+   "Phosphodiester"
+  ],
+  "explain": "Three linkages to keep apart: glycosidic (sugars), peptide (amino acids), phosphodiester (nucleotides).",
+  "ways": [
+   "MCQ: nucleotides are joined together by which linkage? Phosphodiester linkage. (2025)",
+   "Give the difference between a peptide linkage and a phosphodiester linkage. Peptide: –CO–NH–, joins two amino acids. Phosphodiester: joins two nucleotides. (2026)"
+  ]
+ },
+ {
+  "id": "c12-10-R43",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "q": "Rickets, a bone deformity in children, is caused by the deficiency of which vitamin?",
+  "options": [
+   "Vitamin D",
+   "Vitamin A",
+   "Vitamin B₁",
+   "Vitamin C"
+  ],
+  "answer": 0,
+  "explain": "Lack of vitamin D gives rickets in children and osteomalacia (soft bones) in adults.\nKey idea: Our skin makes this vitamin in sunlight.",
+  "marks": 1,
+  "ways": [
+   "Name the disease caused by lack of vitamin D. Rickets in children, osteomalacia in adults. (2025 Compartment)",
+   "Which vitamin deficiency causes bone deformities in children? Vitamin D. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R44",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Glucose: Reactions and Open Chain Structure",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "In the name D-(+)-glucose, what do 'D' and '(+)' stand for?",
+  "answer": "'D' stands for the configuration of the molecule. '(+)' stands for its dextrorotatory nature.",
+  "marks": 1,
+  "keywords": [
+   "configuration",
+   "dextrorotatory"
+  ],
+  "explain": "D and L say nothing about the direction of rotation: D-fructose is laevorotatory, D-(–)-fructose.",
+  "ways": [
+   "Assertion–Reason: D-(+)-glucose is dextrorotatory; (+) shows dextrorotation and D shows the configuration. Both true, and R explains A. (2026)",
+   "Assertion–Reason: D-(+)-glucose is dextrorotatory; the symbol D shows that it is dextrorotatory. A is true, R is false. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R45",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Cyclic Structure and Anomers",
+  "level": "hard",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Draw the six-membered ring (Haworth) structures of α-D-glucose and β-D-glucose in your notebook. Then answer in words for α-D-glucose: which atoms make the ring, and is the –OH on C-1 on the same side of the ring as the –CH₂OH group or on the opposite side?",
+  "answer": "Ring: five carbon atoms (C-1 to C-5) and one oxygen atom between C-5 and C-1.\n–CH₂OH on C-5: above the ring.\n–OH on C-2: below; on C-3: above; on C-4: below.\n–OH on C-1 in α-D-glucose: below the ring, on the side opposite to –CH₂OH. This is the only place where β-D-glucose differs: its –OH on C-1 is above the ring.\nA hydrogen atom takes the other position on each carbon.",
+  "marks": 1,
+  "keywords": [
+   "one oxygen atom/oxygen/five carbon",
+   "opposite to -CH₂OH/opposite/other side/different side"
+  ],
+  "explain": "α = –OH at C-1 on the side opposite to –CH₂OH; β = on the same side.",
+  "ways": [
+   "Draw the ring structure of α-D-(+)-glucose. Same ring, –OH at C-1 below the plane. (2026)",
+   "Draw the ring structure of β-D-glucopyranose. –OH at C-1 above the plane. (2025)",
+   "MCQ: pick α-D-glucose from four drawings: the pyranose ring with –CH₂OH on C-5 above the ring and –OH on C-1 below it. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R46",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Disaccharides and Polysaccharides",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "q": "Which carbohydrate gives only glucose on hydrolysis?",
+  "options": [
+   "Sucrose",
+   "Lactose",
+   "Fructose",
+   "Starch"
+  ],
+  "answer": 3,
+  "explain": "Starch is a polymer of α-glucose, so it gives only glucose. Sucrose also gives fructose, and lactose also gives galactose. Fructose is a monosaccharide and is not hydrolysed.\nKey idea: Think of what each carbohydrate is built from.",
+  "traps": [
+   "Maltose, cellulose and glycogen also give only glucose."
+  ],
+  "marks": 1,
+  "ways": [
+   "Options maltose, sucrose, lactose, galactose: maltose. (2026, 2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R47",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Amino Acids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the difference between acidic and basic amino acids?",
+  "answer": "Acidic amino acids have more carboxyl (–COOH) groups than amino (–NH₂) groups.\nBasic amino acids have more amino groups than carboxyl groups.",
+  "marks": 1,
+  "keywords": [
+   "more carboxyl/more -COOH/more COOH/more acidic groups",
+   "more amino/more -NH₂/more NH₂/more basic groups"
+  ],
+  "explain": "Equal numbers make the amino acid neutral. Aspartic acid is acidic and lysine is basic.",
+  "ways": [
+   "Define acidic amino acids. They have more –COOH groups than –NH₂ groups. (2025)"
+  ]
+ },
+ {
+  "id": "c12-10-R48",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Proteins: Structure and Denaturation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "q": "Proteins are polymers of which units?",
+  "options": [
+   "Nucleotides",
+   "α-Amino acids",
+   "Monosaccharides",
+   "Amines"
+  ],
+  "answer": 1,
+  "explain": "α-Amino acids join through peptide bonds to form proteins, and complete hydrolysis of proteins gives them back.\nKey idea: The monomer has two groups that can react with each other.",
+  "marks": 1,
+  "ways": [
+   "What do all proteins give on hydrolysis? α-Amino acids. (2024)",
+   "Name the building units of proteins and of nucleic acids. α-Amino acids and nucleotides. (2026)"
+  ]
+ },
+ {
+  "id": "c12-10-R49",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Proteins: Structure and Denaturation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Explain the β-pleated sheet structure of proteins. How is it different from the α-helix?",
+  "answer": "β-Pleated sheet: the peptide chains are stretched out to nearly maximum extension, laid side by side, and held together by intermolecular hydrogen bonds.\nα-Helix: one polypeptide chain is twisted into a right-handed screw and is held by intramolecular hydrogen bonds.",
+  "marks": 2,
+  "keywords": [
+   "stretched out/side by side",
+   "intermolecular hydrogen bonds/intermolecular",
+   "intramolecular hydrogen bonds/intramolecular"
+  ],
+  "explain": "Within one chain = intra (helix); between chains = inter (sheet).",
+  "ways": [
+   "Write one difference between α-helix and β-pleated sheet. (2025 Compartment, 2023)",
+   "Explain the β-pleated sheet structure of proteins. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R50",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "q": "Which disease is caused by the deficiency of vitamin B₁?",
+  "options": [
+   "Cheilosis (cracks at the corners of the mouth)",
+   "Convulsions",
+   "Beri-beri",
+   "Muscular weakness"
+  ],
+  "answer": 2,
+  "explain": "Vitamin B₁ (thiamine) deficiency gives beri-beri, with loss of appetite and retarded growth.\nKey idea: Each vitamin of the B group has its own disease.",
+  "traps": [
+   "Cheilosis is due to B₂, convulsions to B₆ and muscular weakness to vitamin E."
+  ],
+  "marks": 1,
+  "ways": [
+   "Name the disease caused by deficiency of vitamin B₁. Beri-beri. (2026 Compartment)",
+   "The deficiency of vitamin B causes rickets, muscular weakness, scurvy or beri-beri? Beri-beri. (2023)"
+  ]
+ },
+ {
+  "id": "c12-10-R51",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "The deficiency of which vitamin causes xerophthalmia and night blindness? Give two sources of this vitamin.",
+  "answer": "Vitamin A. Sources: fish liver oil and carrots (also butter and milk).",
+  "marks": 2,
+  "keywords": [
+   "Vitamin A",
+   "fish liver oil/carrots/butter/milk"
+  ],
+  "explain": "Xerophthalmia is the hardening of the cornea of the eye.",
+  "ways": [
+   "Name the disease caused by deficiency of vitamin A. Xerophthalmia or night blindness. (2026)",
+   "MCQ: night blindness is caused by the deficiency of which vitamin? Vitamin A. (2024)"
+  ]
+ },
+ {
+  "id": "c12-10-R52",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Glucose: Reactions and Open Chain Structure",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "q": "Which statement about glucose is not true?",
+  "options": [
+   "It gives the 2,4-DNP test",
+   "It is an aldohexose",
+   "It is present in pyranose form",
+   "It gives n-hexane on heating with HI"
+  ],
+  "answer": 0,
+  "explain": "Glucose exists mostly in the cyclic hemiacetal form, so it does not give the 2,4-DNP test or Schiff's test.\nKey idea: Some usual aldehyde tests fail with glucose.",
+  "traps": [
+   "Glucose does reduce Tollens' and Fehling's reagents, so do not say that all aldehyde tests fail."
+  ],
+  "marks": 1,
+  "ways": [
+   "Which statement about glucose is not true: it is an aldohexose; it gives n-hexane with HI; it exists in furanose form; it does not give Schiff's test? 'It exists in furanose form': its ring is a pyranose. (2025)"
+  ]
+ },
+ {
+  "id": "c12-10-R53",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Nucleic Acids",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Mention two important functions of nucleic acids.",
+  "answer": "(1) DNA stores genetic information and passes characters from one generation to the next (heredity).\n(2) Nucleic acids carry out protein synthesis in the cell: RNA molecules make the proteins, but the message for them is present in DNA.",
+  "marks": 2,
+  "keywords": [
+   "genetic information/heredity/hereditary/genetic/characters",
+   "protein synthesis/protein"
+  ],
+  "explain": "DNA can copy itself (self-duplication) during cell division, so both daughter cells get the same DNA.",
+  "ways": [
+   "Write two functions of DNA. (2024 Compartment)",
+   "Write one important function of nucleic acids. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R54",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Vitamin B₁₂ is a coordination compound. Which metal ion does it contain? What is its other name?",
+  "answer": "It contains the cobalt ion, Co³⁺. Its other name is cyanocobalamine.",
+  "marks": 1,
+  "keywords": [
+   "Co³⁺/cobalt",
+   "cyanocobalamine/cyanocobalamin"
+  ],
+  "explain": "The name tells the story: cyano + cobalt + amine.",
+  "ways": [
+   "MCQ: vitamin B₁₂ is a complex of which ion: Fe²⁺, Mg²⁺, Co³⁺ or Cu²⁺? Co³⁺. (2026)",
+   "MCQ: what is vitamin B₁₂ also called? Cyanocobalamine. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R55",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Nucleic Acids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Name any two bases that are common to both DNA and RNA.",
+  "answer": "Any two of adenine, guanine and cytosine.",
+  "marks": 1,
+  "keywords": [
+   "adenine/guanine",
+   "guanine/cytosine"
+  ],
+  "explain": "Adenine and guanine are purines; cytosine, thymine and uracil are pyrimidines.",
+  "ways": [
+   "Name any two bases present in DNA. Any two of A, G, C, T. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R56",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Nucleic Acids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the three types of RNA molecules.",
+  "answer": "Messenger RNA (m-RNA), ribosomal RNA (r-RNA) and transfer RNA (t-RNA).",
+  "marks": 1,
+  "keywords": [
+   "messenger/m-RNA/mRNA",
+   "ribosomal/r-RNA/rRNA",
+   "transfer/t-RNA/tRNA"
+  ],
+  "explain": "All three work together in protein synthesis."
+ },
+ {
+  "id": "c12-10-R57",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Classification of Carbohydrates",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "What are monosaccharides?",
+  "answer": "Carbohydrates that cannot be hydrolysed further to give a simpler unit of polyhydroxy aldehyde or ketone. Examples: glucose and fructose.",
+  "marks": 1,
+  "keywords": [
+   "cannot be hydrolysed/not hydrolysed/cannot be broken",
+   "simpler unit/simpler/smaller"
+  ],
+  "explain": "About 20 monosaccharides are known to occur in nature."
+ },
+ {
+  "id": "c12-10-R58",
+  "year": 2025,
+  "paper": "56/6",
+  "topic": "Cyclic Structure and Anomers",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "q": "The pyranose ring of glucose is formed by a reaction between groups on which two carbon atoms?",
+  "options": [
+   "C-1 and C-2",
+   "C-1 and C-3",
+   "C-1 and C-5",
+   "C-1 and C-4"
+  ],
+  "answer": 2,
+  "explain": "The –OH group at C-5 adds to the –CHO group at C-1. This gives a six-membered ring of five carbon atoms and one oxygen atom.\nKey idea: A pyranose ring has six members, and one of them is oxygen.",
+  "marks": 1,
+  "ways": [
+   "Which groups of glucose form the cyclic hemiacetal? The aldehyde group and the –OH group at C-5. (2024)",
+   "The furanose ring of fructose is formed between which carbon atoms? C-2 and C-5. (2025)"
+  ]
+ },
+ {
+  "id": "c12-10-R59",
+  "year": 2025,
+  "paper": "56/7",
+  "topic": "Disaccharides and Polysaccharides",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How are the two glucose units joined in maltose? Why is maltose a reducing sugar?",
+  "answer": "C-1 of one α-D-glucose unit is linked to C-4 of the other glucose unit.\nC-1 of the second glucose unit is not used in the linkage. This ring can open in solution to give a free aldehydic group, so maltose is reducing.",
+  "marks": 2,
+  "keywords": [
+   "C-1 of one / linked to C-4/C-4",
+   "free aldehydic group/free aldehyde/free"
+  ],
+  "explain": "In sucrose both reducing carbon atoms are locked in the linkage. In maltose only one is.",
+  "ways": [
+   "Assertion–Reason: maltose is reducing because one of its two glucose units can open to give a free –CHO group in solution. Both true, and R explains A. (2025)",
+   "Assertion–Reason: maltose is reducing; C-1 of one glucose is linked to C-4 of the other. Both true, but R does not explain A. (2024 Compartment)",
+   "Assertion–Reason: maltose is a non-reducing sugar; same R. A is false, R is true. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-10-R60",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Proteins: Structure and Denaturation",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a native protein? How is it different from a denatured protein?",
+  "answer": "Native protein: a protein found in a biological system with a unique three-dimensional structure and biological activity.\nIn a denatured protein the three-dimensional structure is destroyed and the biological activity is lost.",
+  "marks": 1,
+  "keywords": [
+   "three-dimensional structure/three dimensional/3-dimensional/3 dimensional/3D/3-D",
+   "biological activity"
+  ],
+  "explain": "The two still have the same primary structure.",
+  "ways": [
+   "Define native protein. (2025)"
+  ]
+ },
+ {
+  "id": "c12-10-R61",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/7"
+   ]
+  ],
+  "type": "written",
+  "q": "Can vitamins D and K be stored in our body? Give the reason.",
+  "answer": "Yes. Vitamins D and K are fat soluble, so they are not excreted in urine. They are stored in the liver and adipose (fat storing) tissues.",
+  "marks": 1,
+  "keywords": [
+   "Yes/can be stored/stored",
+   "fat soluble/fat-soluble/soluble in fat/dissolve in fat"
+  ],
+  "explain": "Because they are stored, taking too much of these vitamins can be harmful.",
+  "ways": [
+   "Assertion–Reason: vitamin D cannot be stored in our body; it is fat soluble and is not excreted in urine. A is false, R is true. (2025)",
+   "Assertion–Reason: vitamin K can be stored in our body; it is water soluble. A is true, R is false. (2025)"
+  ]
+ },
+ {
+  "id": "c12-10-R62",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Cyclic Structure and Anomers",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ]
+  ],
+  "q": "Which fact about glucose cannot be explained by its open chain structure?",
+  "options": [
+   "It gives n-hexane on long heating with HI",
+   "It gives an oxime with hydroxylamine",
+   "It gives gluconic acid with bromine water",
+   "It exists in two crystalline forms, α and β"
+  ],
+  "answer": 3,
+  "explain": "The α and β forms differ in the position of –OH at C-1. This is possible only in a ring, where C-1 is a chiral carbon atom.\nKey idea: Three of these reactions were used to build the open chain structure.",
+  "marks": 1
+ },
+ {
+  "id": "c12-10-R63",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Amino Acids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ]
+  ],
+  "q": "Which two functional groups are present in amino acids?",
+  "options": [
+   "–COOH and –NH₂",
+   "–NH₂ and –OH",
+   "–OH and –COOH",
+   "–NH₂ and –SO₃H"
+  ],
+  "answer": 0,
+  "explain": "An amino acid has an amino group and a carboxyl group, as its name says.\nKey idea: Split the name into its two words.",
+  "marks": 1
+ },
+ {
+  "id": "c12-10-R64",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ]
+  ],
+  "q": "The deficiency of which vitamin makes red blood cells more fragile and causes muscular weakness?",
+  "options": [
+   "Vitamin D",
+   "Vitamin K",
+   "Vitamin A",
+   "Vitamin E"
+  ],
+  "answer": 3,
+  "explain": "Vitamin E deficiency increases the fragility of red blood cells and causes muscular weakness. Vegetable oils like sunflower oil are a source.\nKey idea: This fat soluble vitamin comes from vegetable oils.",
+  "marks": 1
+ },
+ {
+  "id": "c12-10-R65",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Classification of Carbohydrates",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write any two functions of carbohydrates in living things.",
+  "answer": "Any two:\n(1) They give energy; glucose is an instant source of energy.\n(2) They store energy: starch in plants and glycogen in animals.\n(3) Structure: cellulose forms the cell wall of plants.",
+  "marks": 2,
+  "keywords": [
+   "energy",
+   "store/storage/cell wall"
+  ],
+  "explain": "Honey is given for instant energy because its sugars are already monosaccharides."
+ },
+ {
+  "id": "c12-10-R66",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Amino Acids",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Which naturally occurring α-amino acid is not optically active? Why? Which configuration do most natural amino acids have?",
+  "answer": "Glycine (NH₂–CH₂–COOH). Its α-carbon carries two hydrogen atoms, so it is not a chiral carbon. In all the others the α-carbon is asymmetric.\nMost natural amino acids have L-configuration.",
+  "marks": 1,
+  "keywords": [
+   "Glycine",
+   "not a chiral/not chiral/achiral/no chiral/two hydrogen/2 hydrogen/not asymmetric/no asymmetric",
+   "L-configuration"
+  ],
+  "explain": "Optical activity comes from the chiral α-carbon, not from the L-configuration.",
+  "ways": [
+   "Assertion–Reason: all natural α-amino acids except glycine are optically active; most of them have L-configuration. Both true, but R does not explain A. (2025)"
+  ]
+ },
+ {
+  "id": "c12-10-R67",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Amino Acids",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are the melting points of α-amino acids higher than those of the corresponding carboxylic acids?",
+  "answer": "Amino acids exist as zwitter ions (dipolar ions). The electrostatic attraction between these ions is strong, as in salts, so more heat is needed to melt them. Carboxylic acids are held only by weaker hydrogen bonds.",
+  "marks": 1,
+  "keywords": [
+   "zwitter ions/zwitter/zwitterions/zwitterion/dipolar",
+   "electrostatic attraction/electrostatic/strong"
+  ],
+  "explain": "Salt-like behaviour also makes amino acids soluble in water."
+ },
+ {
+  "id": "c12-10-R68",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the hormone that keeps the glucose level of blood within a narrow limit.",
+  "answer": "Insulin. It is released when the blood glucose level rises quickly, and it brings the level down.",
+  "marks": 1,
+  "keywords": [
+   "Insulin"
+  ],
+  "explain": "Glucagon does the opposite: it raises the blood glucose level. The two work together."
+ },
+ {
+  "id": "c12-10-R69",
+  "year": 2024,
+  "paper": "56/4",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "q": "Which acid is vitamin C?",
+  "options": [
+   "Saccharic acid",
+   "Ascorbic acid",
+   "Gluconic acid",
+   "Benzoic acid"
+  ],
+  "answer": 1,
+  "explain": "Vitamin C is ascorbic acid. Saccharic and gluconic acids are oxidation products of glucose.\nKey idea: The name means 'against scurvy'.",
+  "marks": 1
+ },
+ {
+  "id": "c12-10-R70",
+  "year": 2024,
+  "paper": "56/5",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the other name of vitamin B₆?",
+  "answer": "Pyridoxine.",
+  "marks": 1,
+  "keywords": [
+   "Pyridoxine"
+  ],
+  "explain": "B₁ is thiamine, B₂ is riboflavin, B₁₂ is cyanocobalamine. Lack of B₆ causes convulsions."
+ },
+ {
+  "id": "c12-10-R71",
+  "year": 2024,
+  "paper": "Visually impaired",
+  "topic": "Vitamins, Enzymes and Hormones",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What are enzymes?",
+  "answer": "Enzymes are biocatalysts: they increase the rate of biochemical reactions in living systems. Almost all enzymes are globular proteins.",
+  "marks": 1,
+  "keywords": [
+   "biocatalysts/biological catalysts/catalysts",
+   "rate/speed"
+  ],
+  "explain": "Each enzyme is very specific: maltase works only on maltose."
+ },
+ {
+  "id": "c12-10-R72",
+  "year": 2023,
+  "paper": "56/4",
+  "topic": "Proteins: Structure and Denaturation",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Name any two forces that stabilise the secondary and tertiary structures of proteins.",
+  "answer": "Any two: hydrogen bonds, disulphide linkages, van der Waals forces, electrostatic forces of attraction.",
+  "marks": 1,
+  "keywords": [
+   "hydrogen bonds/hydrogen/H-bonds/disulphide/van der Waals/electrostatic",
+   "disulphide linkages/disulphide/disulfide/van der Waals/electrostatic"
+  ],
+  "explain": "The peptide bond is not in this list: it holds the primary structure."
+ },
+ {
+  "id": "c12-10-R73",
+  "year": 2023,
+  "paper": "56/5",
+  "topic": "Nucleic Acids",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Which two units, repeated again and again, make the backbone of a nucleic acid strand? Where are the bases attached?",
+  "answer": "Pentose sugar and phosphate units, one after the other, make the backbone. A nitrogenous base is attached to each sugar unit.",
+  "marks": 1,
+  "keywords": [
+   "sugar and phosphate/sugar",
+   "phosphate",
+   "attached to each sugar/attached to sugar/sugar"
+  ],
+  "explain": "The 2023 paper counted the base as part of the backbone and the CBSE key accepted it. In the NCERT chain diagram the bases hang from the sugar–phosphate chain.",
+  "ways": [
+   "Assertion–Reason: the backbone of DNA and RNA is a chain of heterocyclic base, pentose sugar and phosphate; nucleotides and nucleosides differ mainly in the phosphate group. CBSE key: both true, but R does not explain A. (2023)"
+  ]
+ }
+]

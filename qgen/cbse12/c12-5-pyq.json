@@ -1,0 +1,3742 @@
+[
+ {
+  "id": "c12-5-R01",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "q": "What is the coordination number (secondary valency) of Fe in [Fe(C₂O₄)₃]³⁻?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Each oxalate ion is didentate and forms two bonds: 3 × 2 = 6.\nKey idea: Count donor atoms, not ligands.",
+  "traps": [
+   "en (ethane-1,2-diamine) and oxalate each count as two."
+  ],
+  "marks": 1,
+  "ways": [
+   "Co in [Co(en)₃]³⁺: 6. (2026, 2024, 2023) Co in [Co(en)₃]₂(SO₄)₃: 6. (2026)",
+   "Co in [Co(en)₂Cl₂]⁺: 6. (2026, 2024, 2023) Pt in [Pt(en)₂Cl₂]²⁺: 6. (2026)",
+   "Co in [Co(NH₃)₅(NO₂)]²⁺: 6. (2026) Co in [Co(NH₃)₄Cl₂]⁺: 6. (2024)",
+   "Co in [Co(NH₃)₆]Cl₃: 6. (2025 Compartment) Co in [Co(NH₃)₅Cl]Cl₂: 6. (2023 Compartment)",
+   "Cr in [Cr(NH₃)₃Cl₃]: 6. (2026 Compartment)",
+   "Ag in [Ag(NH₃)₂]Cl: 2. (2023)",
+   "Primary and secondary valences of Co in [Co(en)₃]Cl₃: 3 and 6. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R02",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "IUPAC Nomenclature",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the IUPAC names:\n(a) [CoBr₂(en)₂]⁺\n(b) [PtCl₂(en)₂]SO₄\n(c) [Co(en)₃]₂(SO₄)₃",
+  "answer": "(a) Dibromidobis(ethane-1,2-diamine)cobalt(III) ion\n(b) Dichloridobis(ethane-1,2-diamine)platinum(IV) sulphate\n(c) Tris(ethane-1,2-diamine)cobalt(III) sulphate",
+  "marks": 3,
+  "keywords": [
+   "dibromidobis(ethane-1,2-diamine)cobalt(III)/dibromidobis(ethane-1,2-diamine) cobalt(III)",
+   "dichloridobis(ethane-1,2-diamine)platinum(IV)/dichloridobis(ethane-1,2-diamine) platinum(IV)",
+   "tris(ethane-1,2-diamine)cobalt(III)/tris(ethane-1,2-diamine) cobalt(III)"
+  ],
+  "explain": "Use bis and tris (not di and tri) for ethane-1,2-diamine, because its name already has a number word in it.",
+  "ways": [
+   "[Co(en)₂Cl₂]⁺: dichloridobis(ethane-1,2-diamine)cobalt(III) ion. (2023)",
+   "[PtCl₂(en)₂]²⁺: dichloridobis(ethane-1,2-diamine)platinum(IV) ion. (2025, 2024, 2023)",
+   "[PtCl₂(en)₂](NO₃)₂: dichloridobis(ethane-1,2-diamine)platinum(IV) nitrate. (2024)",
+   "[CrCl₂(en)₂]Cl: dichloridobis(ethane-1,2-diamine)chromium(III) chloride. (2025)",
+   "[Fe(en)₂Cl₂]⁺: dichloridobis(ethane-1,2-diamine)iron(III) ion. With Cl⁻ outside it is the chloride. (2025)",
+   "[CoCl₂(en)₂]SO₄: dichloridobis(ethane-1,2-diamine)cobalt(IV) sulphate. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R03",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Ligands and Basic Terms",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What is an ambidentate ligand? Give one example.",
+  "answer": "It is a unidentate ligand that has two different donor atoms, and either of the two can bond to the metal.\nExample: NO₂⁻ (bonds through N or O) or SCN⁻ (bonds through S or N).",
+  "marks": 1,
+  "keywords": [
+   "two different donor atoms",
+   "either of the two/either/one at a time",
+   "NO₂⁻/SCN⁻/CN⁻"
+  ],
+  "explain": "Only one of the two donor atoms bonds at a time.",
+  "ways": [
+   "What type of ligand has two different donor atoms? Ambidentate. (2025 Compartment)",
+   "MCQ: which is ambidentate: CO, NO₂⁻, NH₃ or H₂O? NO₂⁻. (2023, 2023 Compartment)",
+   "MCQ: which is ambidentate: CO, SCN⁻, NH₃ or H₂O? SCN⁻. (2024)",
+   "Assertion–Reason: linkage isomerism arises with ambidentate ligands; an ambidentate ligand has two same donor atoms. A is true, R is false: the donor atoms are different. (2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R04",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "IUPAC Nomenclature",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the IUPAC names:\n(a) K₃[Fe(CN)₆]\n(b) K₂[PdCl₄]\n(c) K₂[Zn(OH)₄]\n(d) (NH₄)₂[CoF₄]",
+  "answer": "(a) Potassium hexacyanidoferrate(III)\n(b) Potassium tetrachloridopalladate(II)\n(c) Potassium tetrahydroxidozincate(II)\n(d) Ammonium tetrafluoridocobaltate(II)",
+  "marks": 4,
+  "keywords": [
+   "potassium hexacyanidoferrate(III)/potassium hexacyanido ferrate(III)",
+   "potassium tetrachloridopalladate(II)/potassium tetrachlorido palladate(II)",
+   "potassium tetrahydroxidozincate(II)/potassium tetrahydroxido zincate(II)",
+   "ammonium tetrafluoridocobaltate(II)/ammonium tetrafluorido cobaltate(II)"
+  ],
+  "explain": "Negative ligands end in -ido: cyanido, chlorido, hydroxido, fluorido.",
+  "ways": [
+   "[NiCl₄]²⁻: tetrachloridonickelate(II) ion. (2022 Compartment)",
+   "[Ni(CN)₄]²⁻: tetracyanidonickelate(II) ion. (2025) K₂[Ni(CN)₄]: potassium tetracyanidonickelate(II). (2023 Compartment)",
+   "[PtCl₄]²⁻: tetrachloridoplatinate(II) ion. (2025)",
+   "[Zn(OH)₄]²⁻: tetrahydroxidozincate(II) ion. (2024)",
+   "K₂[NiCl₄]: potassium tetrachloridonickelate(II). (2023)",
+   "K₄[Mn(CN)₆]: potassium hexacyanidomanganate(II). (2024 Compartment)",
+   "Na[Ag(CN)₂]: sodium dicyanidoargentate(I). (2026)"
+  ]
+ },
+ {
+  "id": "c12-5-R05",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Crystal Field Theory",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "What is crystal field splitting energy?",
+  "answer": "It is the energy difference between the two sets of d orbitals, t₂g and eg, that form when ligands approach the metal ion and split the degenerate d orbitals.\nIt is written Δ_o for octahedral and Δ_t for tetrahedral complexes.",
+  "marks": 1,
+  "keywords": [
+   "energy difference/difference/energy required",
+   "t₂g and eg",
+   "degenerate d orbitals/d orbitals"
+  ],
+  "explain": "Degenerate means having the same energy. Without ligands all five d orbitals are degenerate."
+ },
+ {
+  "id": "c12-5-R06",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Crystal Field Theory",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Using crystal field theory, write the electronic configuration of a d⁴ ion in an octahedral field when (a) Δ_o < P and (b) Δ_o > P.",
+  "answer": "(a) Δ_o < P: t₂g³ eg¹. The fourth electron goes to eg (weak field, high spin).\n(b) Δ_o > P: t₂g⁴ eg⁰. The fourth electron pairs up in t₂g (strong field, low spin).",
+  "marks": 2,
+  "keywords": [
+   "t₂g³ eg¹/t₂g 3 eg 1/t₂g³eg¹",
+   "t₂g⁴ eg⁰/t₂g⁴/t₂g 4 eg 0/t₂g⁴eg⁰/t₂g 4"
+  ],
+  "explain": "P is the energy needed to pair two electrons in one orbital. The electron takes the cheaper way.",
+  "ways": [
+   "Is the d⁴ complex with Δ_o < P high spin or low spin? High spin. (2024)",
+   "Only the case Δ_o < P: t₂g³ eg¹. (2026, 2024, 2024 Compartment, 2022)",
+   "Only the case Δ_o > P: t₂g⁴ eg⁰. (2026, 2025, 2024, 2024 Compartment, 2023, 2022)"
+  ]
+ },
+ {
+  "id": "c12-5-R07",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Crystal Field Theory",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "On the basis of crystal field theory, write the electronic configuration of a d⁵ ion in an octahedral field when (a) Δ_o > P and (b) Δ_o < P.",
+  "answer": "(a) Δ_o > P: t₂g⁵ eg⁰ (strong field, low spin, 1 unpaired electron)\n(b) Δ_o < P: t₂g³ eg² (weak field, high spin, 5 unpaired electrons)",
+  "marks": 2,
+  "keywords": [
+   "t₂g⁵ eg⁰/t₂g⁵/t₂g 5 eg 0/t₂g⁵eg⁰/t₂g 5",
+   "t₂g³ eg²/t₂g 3 eg 2/t₂g³eg²"
+  ],
+  "explain": "Check the total: the two powers must add up to 5.",
+  "ways": [
+   "Only the case Δ_o < P: t₂g³ eg². (2026, 2025, 2025 Compartment, 2024, 2023, 2022)",
+   "Only the case Δ_o > P: t₂g⁵ eg⁰. (2025, 2023, 2022)",
+   "Write the configuration of the central metal in K₄[Mn(CN)₆]: Mn²⁺ is 3d⁵ and CN⁻ is a strong field ligand, so t₂g⁵ eg⁰. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R08",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Using valence bond theory, explain the hybridisation, geometry and magnetic behaviour of [Ni(CO)₄].\n(Atomic number of Ni = 28)",
+  "answer": "Ni is in the zero oxidation state: 3d⁸ 4s². CO is a strong field ligand and pushes the 4s electrons into 3d, giving 3d¹⁰.\nThe empty 4s and three 4p orbitals mix: sp³ hybridisation, tetrahedral geometry.\nNo unpaired electron: diamagnetic",
+  "marks": 2,
+  "keywords": [
+   "sp³/sp 3",
+   "tetrahedral",
+   "diamagnetic"
+  ],
+  "explain": "Nickel is Ni(0) here, not Ni²⁺. Start from the 10 outer electrons.",
+  "ways": [
+   "Predict the hybridisation only: sp³. (2025)",
+   "Write the geometry and magnetic behaviour: tetrahedral, diamagnetic. (2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R09",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "IUPAC Nomenclature",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the IUPAC names:\n(a) [Co(NH₃)₅(ONO)]²⁺\n(b) [Co(NH₃)₄Cl(NO₂)]Cl\n(c) [Pt(NH₃)₂Cl(NO₂)]",
+  "answer": "(a) Pentaamminenitrito-O-cobalt(III) ion\n(b) Tetraamminechloridonitrito-N-cobalt(III) chloride\n(c) Diamminechloridonitrito-N-platinum(II)",
+  "marks": 3,
+  "keywords": [
+   "pentaamminenitrito-O-cobalt(III)/pentaamminenitrito-O cobalt(III)",
+   "tetraamminechloridonitrito-N-cobalt(III) chloride/tetraamminechloridonitrito-N cobalt(III) chloride",
+   "diamminechloridonitrito-N-platinum(II)/diamminechloridonitrito-N platinum(II)"
+  ],
+  "explain": "The donor atom is written first in the formula: NO₂ means nitrito-N, ONO means nitrito-O.",
+  "ways": [
+   "[Co(NH₃)₄Cl(ONO)]Cl: tetraamminechloridonitrito-O-cobalt(III) chloride. (2024)",
+   "[Cr(NH₃)₄Cl(ONO)]⁺: tetraamminechloridonitrito-O-chromium(III) ion. (2025) As the nitrate [Cr(NH₃)₄(ONO)Cl]NO₃: tetraamminechloridonitrito-O-chromium(III) nitrate. (2026)",
+   "[Pt(NH₃)₂Cl(ONO)]: diamminechloridonitrito-O-platinum(II). (2025)",
+   "MCQ: [Co(NH₃)₅(NO₂)]Cl₂ is pentaamminenitrito-N-cobalt(III) chloride; [Co(NH₃)₅(ONO)]Cl₂ is pentaamminenitrito-O-cobalt(III) chloride. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R10",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "IUPAC Nomenclature",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the IUPAC names:\n(a) K₃[Cr(C₂O₄)₃]\n(b) K₃[Fe(C₂O₄)₃]",
+  "answer": "(a) Potassium trioxalatochromate(III)\n(b) Potassium trioxalatoferrate(III)",
+  "marks": 2,
+  "keywords": [
+   "potassium trioxalatochromate(III)/potassium trioxalato chromate(III)",
+   "potassium trioxalatoferrate(III)/potassium trioxalato ferrate(III)"
+  ],
+  "explain": "When the complex ion is negative, the metal name ends in -ate; iron becomes ferrate.",
+  "ways": [
+   "K₃[Co(C₂O₄)₃]: potassium trioxalatocobaltate(III). (2023 Compartment)",
+   "K₃[Al(C₂O₄)₃]: potassium trioxalatoaluminate(III). (2023)",
+   "[Cr(C₂O₄)₃]³⁻: trioxalatochromate(III) ion. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R11",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2022,
+    "56/2"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Using valence bond theory, give the hybridisation, shape and magnetic behaviour of [Co(NH₃)₆]³⁺. Is it a high spin or a low spin complex?\n(Atomic number of Co = 27)",
+  "answer": "Co³⁺: 3d⁶. NH₃ makes the six 3d electrons pair up, so two 3d orbitals become empty.\nHybridisation: d²sp³\nShape: octahedral\nNo unpaired electron: diamagnetic\nIt is a low spin (inner orbital) complex.",
+  "marks": 3,
+  "keywords": [
+   "d²sp³/d 2sp 3",
+   "octahedral",
+   "diamagnetic",
+   "low spin"
+  ],
+  "explain": "d²sp³ means inner 3d orbitals are used; sp³d² means outer 4d orbitals are used.",
+  "ways": [
+   "Is [Co(NH₃)₆]³⁺ an inner or outer orbital complex? Inner: it uses 3d orbitals (d²sp³). (2024)",
+   "Write only the hybridisation and magnetic character: d²sp³, diamagnetic. (2026 Compartment, 2025, 2022)",
+   "The same for [Co(ox)₃]³⁻: oxalate pairs up the electrons of Co³⁺, so d²sp³, diamagnetic. (2022 Compartment)",
+   "MCQ: which hybridisation goes with a low spin complex: sp³d, sp³, sp³d² or d²sp³? d²sp³. (2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R12",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "IUPAC Nomenclature",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the formulas:\n(a) Hexaamminecobalt(III) chloride\n(b) Pentaamminechloridocobalt(III) chloride\n(c) Pentaamminecarbonatocobalt(III) chloride\n(d) Pentaamminenitrito-N-cobalt(III) ion",
+  "answer": "(a) [Co(NH₃)₆]Cl₃\n(b) [Co(NH₃)₅Cl]Cl₂\n(c) [Co(NH₃)₅(CO₃)]Cl\n(d) [Co(NH₃)₅(NO₂)]²⁺",
+  "marks": 4,
+  "keywords": [
+   "[Co(NH₃)₆]Cl₃",
+   "[Co(NH₃)₅Cl]Cl₂/[CoCl(NH₃)₅]Cl₂",
+   "[Co(NH₃)₅(CO₃)]Cl/[Co(NH₃)₅CO₃]Cl/[Co(CO₃)(NH₃)₅]Cl",
+   "[Co(NH₃)₅(NO₂)]²⁺/[Co(NH₃)₅NO₂]²⁺/[Co(NO₂)(NH₃)₅]²⁺"
+  ],
+  "explain": "First find the charge on the complex ion, then add enough Cl⁻ to balance it. In (c): +3 – 2 = +1, so one Cl⁻.",
+  "ways": [
+   "Hexaammineplatinum(II) chloride: [Pt(NH₃)₆]Cl₂. (2022) Hexaammineplatinum(IV) chloride: [Pt(NH₃)₆]Cl₄. (2024)",
+   "Hexaamminenickel(II) chloride: [Ni(NH₃)₆]Cl₂. (2026 Compartment)",
+   "Write the IUPAC name of [Co(NH₃)₅(CO₃)]Cl: pentaamminecarbonatocobalt(III) chloride. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R13",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "Isomerism",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What type of isomerism is shown by [Co(NH₃)₅Cl]SO₄ and [Co(NH₃)₅SO₄]Cl? Why?",
+  "answer": "Ionisation isomerism.\nThe ligand and the counter ion have changed places, so the two compounds give different ions in solution: SO₄²⁻ from the first and Cl⁻ from the second.",
+  "marks": 1,
+  "keywords": [
+   "ionisation isomerism/ionization isomerism/ionisation",
+   "different ions"
+  ],
+  "explain": "Swap the ion outside the bracket with a ligand inside, and you have the ionisation isomer.",
+  "ways": [
+   "MCQ: [Co(NH₃)₅Br]SO₄ and [Co(NH₃)₅SO₄]Br: ionisation isomerism. (2023, 2023 Compartment)",
+   "MCQ: [Co(NH₃)₅(NO₃)]SO₄ and [Co(NH₃)₅(SO₄)]NO₃: ionisation isomerism. (2026 Compartment, 2023)",
+   "[Cr(H₂O)₅Br]SO₄ shows ionisation isomerism with [Cr(H₂O)₅SO₄]Br. (2023)",
+   "[Co(NH₃)₅Br]SO₄ alone: ionisation isomerism. (2025 Compartment)",
+   "Write the IUPAC name of the ionisation isomer of [Co(NH₃)₅(SO₄)]Cl: pentaamminechloridocobalt(III) sulphate. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R14",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Isomerism",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "What type of isomerism is shown by [Co(NH₃)₅(NO₂)]²⁺ and [Co(NH₃)₅(ONO)]²⁺? Why?",
+  "answer": "Linkage isomerism.\nNO₂⁻ is an ambidentate ligand. It bonds to Co through N in the first complex and through O in the second.",
+  "marks": 1,
+  "keywords": [
+   "linkage isomerism/linkage",
+   "ambidentate",
+   "through N/N",
+   "through O/O"
+  ],
+  "explain": "In NCERT, the red form of [Co(NH₃)₅(NO₂)]Cl₂ is bonded through O and the yellow form through N.",
+  "ways": [
+   "MCQ: which shows linkage isomerism: [Co(NH₃)₃Cl₃], [Co(NH₃)₅(CO₃)]Cl, [Co(NH₃)₅NO₂](NO₃)₂ or [Co(en)₃]Cl₃? [Co(NH₃)₅NO₂](NO₃)₂. (2023)",
+   "MCQ: which shows linkage isomerism: [Co(NH₃)₅Cl]²⁺, [Co(NH₃)₄Cl₂]Br₂, [Co(H₂O)₆]³⁺ or [Co(NH₃)₅(ONO)]²⁺? [Co(NH₃)₅(ONO)]²⁺. (2025)",
+   "MCQ: which ligand can show linkage isomerism: NH₃, SO₄²⁻, NO₂⁻ or C₂O₄²⁻? NO₂⁻. (2024)",
+   "[Co(NH₃)₅(SCN)]²⁺: linkage isomerism. (2025 Compartment)",
+   "Name the isomerism shown when an ambidentate ligand is attached to the metal. Linkage. Example of the ligand: CN⁻, NO₂⁻ or SCN⁻. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R15",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Crystal Field Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are low spin tetrahedral complexes rarely formed?",
+  "answer": "In tetrahedral complexes the crystal field splitting energy is small (Δ_t < P). It is not large enough to force the electrons to pair up, so the complexes are high spin.",
+  "marks": 1,
+  "keywords": [
+   "splitting energy is small/small/low/less than pairing energy",
+   "pair up/pairing"
+  ],
+  "explain": "Δ_t is only 4/9 of Δ_o for the same metal, ligands and distances.",
+  "ways": [
+   "Assertion–Reason: low spin tetrahedral complexes are rarely observed; the splitting energy is less than the pairing energy in tetrahedral complexes. Both true, and R explains A. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R16",
+  "year": 2024,
+  "paper": "56/5",
+  "topic": "IUPAC Nomenclature",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2022,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the IUPAC names:\n(a) [Co(NH₃)₆]Cl₃\n(b) [Co(NH₃)₅Cl]Cl₂\n(c) [Pt(NH₃)₆]Cl₄\n(d) [Ni(NH₃)₆]Cl₂",
+  "answer": "(a) Hexaamminecobalt(III) chloride\n(b) Pentaamminechloridocobalt(III) chloride\n(c) Hexaammineplatinum(IV) chloride\n(d) Hexaamminenickel(II) chloride",
+  "marks": 3,
+  "keywords": [
+   "hexaamminecobalt(III) chloride/hexaammine cobalt(III) chloride",
+   "pentaamminechloridocobalt(III) chloride/pentaamminechlorido cobalt(III) chloride",
+   "hexaammineplatinum(IV) chloride/hexaammine platinum(IV) chloride",
+   "hexaamminenickel(II) chloride/hexaammine nickel(II) chloride"
+  ],
+  "explain": "Do not write 'trichloride' or 'dichloride': the oxidation number already tells how many Cl⁻ are outside."
+ },
+ {
+  "id": "c12-5-R17",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Ligands and Basic Terms",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Differentiate between homoleptic and heteroleptic complexes. Give one example of each.",
+  "answer": "Homoleptic: the metal is bound to only one kind of donor group (ligand), e.g. [Co(NH₃)₆]³⁺.\nHeteroleptic: the metal is bound to more than one kind of donor group (ligand), e.g. [Co(NH₃)₄Cl₂]⁺.",
+  "marks": 2,
+  "keywords": [
+   "only one kind/one kind",
+   "more than one kind/more than one"
+  ],
+  "explain": "Look only inside the bracket. The Cl⁻ in [Cr(H₂O)₆]Cl₃ is not a ligand.",
+  "ways": [
+   "What are homoleptic complexes? (2022) What are heteroleptic complexes? Give an example. (2023, 2022)",
+   "MCQ: which is heteroleptic: [Co(NH₃)₆]³⁺, [Cr(NH₃)₆]³⁺, [Ni(H₂O)₆]²⁺ or [Co(NH₃)₄Cl₂]⁺? [Co(NH₃)₄Cl₂]⁺. (2026)",
+   "Which is heteroleptic and why: [Co(NH₃)₆]³⁺ or [Co(NH₃)₄Cl₂]⁺? [Co(NH₃)₄Cl₂]⁺, because the metal is bound to two kinds of ligands. (2024)",
+   "Assertion–Reason: [Cr(H₂O)₆]Cl₃ and [Fe(H₂O)₆]Cl₃ are homoleptic because all the ligands on the metal are the same. Both true, and R explains A. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R18",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2022,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Explain the hybridisation, geometry and magnetic character of [NiCl₄]²⁻ using valence bond theory.\n(Atomic number of Ni = 28)",
+  "answer": "Ni²⁺: 3d⁸. Cl⁻ is a weak field ligand and cannot pair the two unpaired 3d electrons, so no 3d orbital is free.\nOne 4s and three 4p orbitals mix: sp³ hybridisation, tetrahedral geometry.\nTwo unpaired electrons: paramagnetic",
+  "marks": 2,
+  "keywords": [
+   "sp³/sp 3",
+   "tetrahedral",
+   "paramagnetic",
+   "two unpaired electrons/2 unpaired electrons/unpaired electrons"
+  ],
+  "explain": "sp³ does not tell you the magnetic behaviour: [Ni(CO)₄] is also sp³ but diamagnetic.",
+  "ways": [
+   "MCQ: the geometry of the paramagnetic complex [NiCl₄]²⁻ is tetrahedral. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R19",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Crystal Field Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "On the basis of crystal field theory, explain the violet colour of [Ti(H₂O)₆]³⁺.\n(Atomic number of Ti = 22)",
+  "answer": "Ti³⁺ is 3d¹, so its one electron is in t₂g (t₂g¹ eg⁰).\nThe electron absorbs light of the blue-green region and jumps to the eg level (t₂g⁰ eg¹). This is a d–d transition.\nThe light that is not absorbed makes the complex look violet.",
+  "marks": 2,
+  "keywords": [
+   "one electron/unpaired electron/3d¹/d¹/3d 1/d 1",
+   "d–d transition/t₂g⁰ eg¹/d-d transition/t₂g 0 eg 1/t₂g⁰eg¹",
+   "absorbs light/absorbs"
+  ],
+  "explain": "The colour seen is the complementary colour of the light absorbed.",
+  "ways": [
+   "Why is [Ni(H₂O)₆]²⁺ coloured? It has unpaired d electrons, so d–d transition is possible. (2026)",
+   "Why is [Sc(H₂O)₆]³⁺ colourless? Sc³⁺ is d⁰: no electron for a d–d transition. (2026, 2022)",
+   "Why is [Ti(H₂O)₆]⁴⁺ colourless? Ti⁴⁺ is d⁰, so no d–d transition. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R20",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Stability, Metal Carbonyls and Applications",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What is meant by the chelate effect? Give an example.",
+  "answer": "When a didentate or polydentate ligand binds a metal ion through two or more donor atoms and forms a ring, the complex is more stable than a similar complex with unidentate ligands. This extra stability is called the chelate effect.\nExample: [Co(en)₃]³⁺ is more stable than [Co(NH₃)₆]³⁺.",
+  "marks": 2,
+  "keywords": [
+   "didentate or polydentate/polydentate/didentate",
+   "ring",
+   "more stable/stability",
+   "[Co(en)₃]³⁺"
+  ],
+  "explain": "Five- and six-membered chelate rings are usually the most stable.",
+  "ways": [
+   "Why are chelate complexes more stable than complexes with unidentate ligands? Ring formation gives stronger metal–ligand binding. (2022)",
+   "How does the chelate effect change the stability of a complex? It increases the stability. (2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R21",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Stability, Metal Carbonyls and Applications",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Which complex is more stable, [Co(en)₃]³⁺ or [Co(NH₃)₆]³⁺? Why?",
+  "answer": "[Co(en)₃]³⁺ is more stable.\nen is a didentate ligand and forms rings with Co³⁺ (chelate effect). NH₃ is unidentate and forms no ring.",
+  "marks": 1,
+  "keywords": [
+   "[Co(en)₃]³⁺",
+   "chelate effect/didentate/rings"
+  ],
+  "explain": "In such pairs, look for the chelating ligand: en, C₂O₄²⁻ or EDTA⁴⁻.",
+  "ways": [
+   "[Fe(H₂O)₆]³⁺ or [Fe(C₂O₄)₃]³⁻? [Fe(C₂O₄)₃]³⁻. (2022) [Fe(NH₃)₆]³⁺ or [Fe(C₂O₄)₃]³⁻? [Fe(C₂O₄)₃]³⁻. (2022)",
+   "[CoF₆]³⁻ or [Co(C₂O₄)₃]³⁻? [Co(C₂O₄)₃]³⁻. (2024, 2022) [CoF₆]³⁻ or [Co(en)₃]³⁺? [Co(en)₃]³⁺. (2022)",
+   "Assertion–Reason: [Co(en)₃]³⁺ is more stable than [Co(CN)₆]³⁻; ethane-1,2-diamine is a chelating ligand. CBSE key: both true, and R explains A. By measured stability constants, [Co(CN)₆]³⁻ is in fact the more stable one. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R22",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Ligands and Basic Terms",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Name a hexadentate ligand and describe its structure.",
+  "answer": "Ethylenediaminetetraacetate ion, EDTA⁴⁻.\nStructure: (⁻OOC–CH₂)₂N–CH₂–CH₂–N(CH₂–COO⁻)₂\nIt bonds through 2 nitrogen atoms and 4 oxygen atoms.",
+  "marks": 1,
+  "keywords": [
+   "EDTA⁴⁻/EDTA",
+   "2 nitrogen/two nitrogen/2 N",
+   "4 oxygen/four oxygen/4 O"
+  ],
+  "explain": "EDTA forms stable complexes with Ca²⁺ and Mg²⁺, so it is used to measure the hardness of water.",
+  "ways": [
+   "Define a polydentate ligand with an example. Several donor atoms are present in one ligand, e.g. EDTA⁴⁻. (2026)",
+   "MCQ: EDTA⁴⁻ is a polydentate ligand. (2024)",
+   "MCQ: which is polydentate: NH₃, H₂N–CH₂–CH₂–NH₂, EDTA⁴⁻ or C₂O₄²⁻? EDTA⁴⁻. (2023)",
+   "Assertion–Reason: EDTA is hexadentate; it has 2 N and 4 O donor atoms. Both true, and R explains A. (2023)",
+   "Assertion–Reason: EDTA is used to find the hardness of water; EDTA is a bidentate ligand. A is true, R is false: it is hexadentate. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R23",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Ligands and Basic Terms",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a chelate complex? Give one example.",
+  "answer": "A complex in which a didentate or polydentate ligand bonds to a single metal ion through two or more donor atoms and forms a ring.\nExample: [Co(en)₃]³⁺ or [Co(ox)₃]³⁻.",
+  "marks": 1,
+  "keywords": [
+   "didentate or polydentate/didentate/polydentate",
+   "ring/single metal ion",
+   "[Co(en)₃]³⁺/[Co(ox)₃]³⁻"
+  ],
+  "explain": "One en ligand with Co makes a five-membered ring: Co, N, C, C, N.",
+  "ways": [
+   "MCQ: which ligand forms a chelate complex: C₂O₄²⁻, Cl⁻, NO₂⁻ or NH₃? C₂O₄²⁻. (2024) Ammonia, water, NO₂⁻ or oxalate ion? Oxalate ion. (2026)",
+   "MCQ: which is a chelate complex: [Co(NH₃)₆]³⁺, [Co(en)₃]³⁺, [Co(NH₃)₄Cl₂]⁺ or [CoF₆]³⁻? [Co(en)₃]³⁺. (2023)",
+   "Define a chelate ligand. A di- or polydentate ligand that uses two or more donor atoms at the same time to bind one metal ion. (2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R24",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Isomerism",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What type of isomerism is shown by [Co(en)₃]Cl₃? Give the reason.",
+  "answer": "Optical isomerism.\nThe ion [Co(en)₃]³⁺ has no plane of symmetry, so its mirror image cannot be superimposed on it. It exists as d and l forms.",
+  "marks": 1,
+  "keywords": [
+   "optical isomerism/optical",
+   "mirror image/non-superimposable/plane of symmetry"
+  ],
+  "explain": "All three ligands are the same, so there are no cis and trans forms.",
+  "ways": [
+   "MCQ: [Co(en)₃]³⁺ shows optical isomerism. (2023 Compartment)",
+   "Draw the isomers. Two mirror-image forms, d and l: in each, three en rings join six corners of the octahedron, turned like a propeller in opposite directions. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R25",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Predict the hybridisation, geometry and magnetic character of [Ni(CN)₄]²⁻.\n(Atomic number of Ni = 28)",
+  "answer": "Ni²⁺: 3d⁸. CN⁻ is a strong field ligand and pairs up the two unpaired electrons, so one 3d orbital becomes empty.\nHybridisation: dsp²\nGeometry: square planar\nNo unpaired electron: diamagnetic",
+  "marks": 2,
+  "keywords": [
+   "dsp²/dsp 2",
+   "square planar",
+   "diamagnetic"
+  ],
+  "explain": "dsp² uses one 3d, one 4s and two 4p orbitals: four orbitals for four ligands.",
+  "ways": [
+   "MCQ: the geometry of the diamagnetic complex [Ni(CN)₄]²⁻ is square planar. (2024 Compartment)",
+   "Write the hybridisation and geometry: dsp², square planar. (2022)"
+  ]
+ },
+ {
+  "id": "c12-5-R26",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Isomerism",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Describe the geometrical isomers of [Co(en)₂Cl₂]⁺. Which one is optically inactive, and why?",
+  "answer": "The complex is octahedral.\ncis isomer: the two Cl are next to each other (90°).\ntrans isomer: the two Cl are opposite each other (180°), and the two en rings lie in one plane around Co.\nThe trans isomer is optically inactive. It has a plane of symmetry, so its mirror image is superimposable on it.",
+  "marks": 3,
+  "keywords": [
+   "cis",
+   "trans",
+   "trans isomer is optically inactive/inactive",
+   "plane of symmetry/superimposable"
+  ],
+  "explain": "For M(en)₂X₂ remember: cis is optically active, trans is not. With Co³⁺ the charge of this ion is 1+.",
+  "ways": [
+   "Draw the geometrical isomers of [PtCl₂(en)₂]²⁺: cis (Cl–Pt–Cl 90°) and trans (Cl–Pt–Cl 180°). (2024, 2023)",
+   "Draw the geometrical isomer of [Pt(en)₂Cl₂]²⁺ that is optically inactive: trans, with the two Cl opposite. (2025)",
+   "Why is trans-[Co(en)₂Cl₂]⁺ optically inactive? It has a plane of symmetry, so its mirror image is superimposable. (2025)",
+   "Draw the possible isomers of [Co(en)₂Cl₂]⁺: trans, and cis as a d and l pair. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R27",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Crystal Field Theory",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the spectrochemical series? Write the difference between a weak field ligand and a strong field ligand.",
+  "answer": "Spectrochemical series: the arrangement of ligands in increasing order of field strength.\nWeak field ligand: small splitting, Δ_o < P, no pairing, forms high spin complexes, e.g. Cl⁻, F⁻.\nStrong field ligand: large splitting, Δ_o > P, electrons pair up, forms low spin complexes, e.g. CN⁻, CO.",
+  "marks": 2,
+  "keywords": [
+   "increasing order of field strength/field strength",
+   "small splitting/high spin/no pairing",
+   "large splitting/low spin/electrons pair up"
+  ],
+  "explain": "The series is found by experiment, from the light absorbed by complexes with different ligands.",
+  "ways": [
+   "How does the strength of the ligand affect the spin of the complex? Strong field: electrons pair up, low spin. Weak field: no pairing, high spin. (2025)",
+   "How can Δ_o and P tell a strong field ligand from a weak field ligand? Strong: Δ_o > P. Weak: Δ_o < P. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R28",
+  "year": 2024,
+  "paper": "56/3",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the hybridisation, shape and magnetic character of [CoF₆]³⁻.\n(Atomic number of Co = 27)",
+  "answer": "Co³⁺: 3d⁶. F⁻ is a weak field ligand and does not pair up the electrons, so outer 4d orbitals are used.\nHybridisation: sp³d²\nShape: octahedral\nFour unpaired electrons: paramagnetic (high spin)",
+  "marks": 3,
+  "keywords": [
+   "sp³d²/sp 3d 2",
+   "octahedral",
+   "paramagnetic"
+  ],
+  "explain": "Same Co³⁺ ion as in [Co(NH₃)₆]³⁺. Only the strength of the ligand is different.",
+  "ways": [
+   "Is [CoF₆]³⁻ diamagnetic or paramagnetic, and why? Paramagnetic: F⁻ does not pair the electrons, so unpaired electrons are present. (2024)",
+   "Which is the high spin complex: [CoF₆]³⁻ or [Co(C₂O₄)₃]³⁻? [CoF₆]³⁻. (2024)",
+   "Write only the hybridisation and magnetic behaviour: sp³d², paramagnetic. (2023, 2023 Compartment, 2022)"
+  ]
+ },
+ {
+  "id": "c12-5-R29",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Write two differences between the primary and secondary valences of a metal in a coordination compound.",
+  "answer": "(1) Primary valences are ionisable; secondary valences are non-ionisable.\n(2) Primary valences are satisfied by negative ions; secondary valences are satisfied by neutral molecules or negative ions.\nAlso: primary valence = oxidation state (non-directional); secondary valence = coordination number (fixed for a metal, decides the shape).",
+  "marks": 2,
+  "keywords": [
+   "ionisable",
+   "non-ionisable",
+   "negative ions",
+   "neutral molecules"
+  ],
+  "explain": "Primary valence goes with the oxidation state, secondary valence with the coordination number.",
+  "ways": [
+   "MCQ: which statement about primary valences is right? They are satisfied by negative ions. (2026)",
+   "MCQ: which statement about secondary valences is wrong? That they are ionisable. (2026 Compartment)",
+   "MCQ: which statement agrees with Werner's theory? Primary valences are ionisable. (2025)",
+   "Write one difference between primary and secondary valence. Primary is ionisable, secondary is non-ionisable. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R30",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "q": "In which of these does the central atom have the oxidation state +3?",
+  "options": [
+   "K₂[Ni(CN)₄]",
+   "K₄[Fe(CN)₆]",
+   "[Fe(C₂O₄)₃]³⁻",
+   "[Cu(NH₃)₄]²⁺"
+  ],
+  "answer": 2,
+  "explain": "Fe + 3(–2) = –3, so Fe is +3. The others are Ni +2, Fe +2 and Cu +2.\nKey idea: Metal charge + ligand charges = charge on the complex.",
+  "traps": [
+   "NH₃, H₂O, CO and en are neutral, so they add 0."
+  ],
+  "marks": 1,
+  "ways": [
+   "Co in [Co(en)₃]₂(SO₄)₃: +3. Co in [Co(NH₃)₅(ONO)]SO₄: +3. Pt in [Pt(en)₂Cl₂]²⁺: +4. (2026)",
+   "Find the coordination number and oxidation state of the metal: Cr in Na₃[Cr(C₂O₄)₃] is 6 and +3; Co in [Co(H₂O)(CN)(en)₂]²⁺ is 6 and +3. (2024)",
+   "Fe in [Fe(CO)₅]: 0. (2023)",
+   "Co in [Co(NH₃)₄(H₂O)₂]Cl₃: +3. (2023 Compartment)",
+   "Which has the central atom in +4 state: K₂[Ni(CN)₄], [Cu(NH₃)₄]²⁺, [Pt(NH₃)₂Cl₂] or [Pt(en)₂Cl₂]²⁺? [Pt(en)₂Cl₂]²⁺. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R31",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "IUPAC Nomenclature",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the IUPAC names:\n(a) [Co(NH₃)₄(H₂O)Cl]Cl₂\n(b) [CrCl₂(H₂O)₄]Cl\n(c) [Cr(NH₃)₃(H₂O)₃]Cl₃\n(d) [Co(NH₃)₄(H₂O)Br]SO₄",
+  "answer": "(a) Tetraammineaquachloridocobalt(III) chloride\n(b) Tetraaquadichloridochromium(III) chloride\n(c) Triamminetriaquachromium(III) chloride\n(d) Tetraammineaquabromidocobalt(III) sulphate",
+  "marks": 4,
+  "keywords": [
+   "tetraammineaquachloridocobalt(III) chloride/tetraammineaquachlorido cobalt(III) chloride",
+   "tetraaquadichloridochromium(III) chloride/tetraaquadichlorido chromium(III) chloride",
+   "triamminetriaquachromium(III) chloride/triamminetriaqua chromium(III) chloride",
+   "tetraammineaquabromidocobalt(III) sulphate/tetraammineaquabromidocobalt(III) sulfate/tetraammineaquabromido cobalt(III) sulphate/tetraammineaquabromido cobalt(III) sulfate"
+  ],
+  "explain": "Ligands go in alphabetical order (ammine, aqua, bromido, chlorido). Ignore di, tri, tetra while ordering."
+ },
+ {
+  "id": "c12-5-R32",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/2"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the hybridisation and magnetic behaviour of [FeF₆]³⁻.\n(Atomic number of Fe = 26)",
+  "answer": "Fe³⁺: 3d⁵. F⁻ is a weak field ligand, so the five electrons stay unpaired and outer 4d orbitals are used.\nHybridisation: sp³d²\nMagnetic behaviour: paramagnetic (5 unpaired electrons)",
+  "marks": 2,
+  "keywords": [
+   "sp³d²/sp 3d 2",
+   "paramagnetic"
+  ],
+  "explain": "With d⁵ and a weak ligand, every 3d orbital has one electron, so no 3d orbital is empty."
+ },
+ {
+  "id": "c12-5-R33",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Explain why [Co(NH₃)₆]³⁺ is an inner orbital complex but [Ni(NH₃)₆]²⁺ is an outer orbital complex.\n(Atomic numbers: Co = 27, Ni = 28)",
+  "answer": "Co³⁺ is 3d⁶. NH₃ pairs up the electrons and leaves two 3d orbitals empty, so it forms d²sp³ with inner 3d orbitals.\nNi²⁺ is 3d⁸. Pairing can empty only one 3d orbital, but two are needed. So it uses outer 4d orbitals: sp³d².",
+  "marks": 2,
+  "keywords": [
+   "d²sp³/d 2sp 3",
+   "sp³d²/sp 3d 2",
+   "two 3d orbitals/3d orbitals",
+   "outer 4d orbitals/4d orbitals"
+  ],
+  "explain": "The ligand is the same, so here the number of d electrons decides.",
+  "ways": [
+   "Find the shape and hybridisation of [Ni(NH₃)₆]²⁺: octahedral, sp³d². (2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R34",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Explain why [Fe(CN)₆]³⁻ is an inner orbital complex whereas [FeF₆]³⁻ is an outer orbital complex.\n(Atomic number of Fe = 26)",
+  "answer": "Fe³⁺ is 3d⁵ in both.\n[Fe(CN)₆]³⁻: CN⁻ is a strong field ligand and pairs up the electrons. Two 3d orbitals become empty: d²sp³, inner orbital.\n[FeF₆]³⁻: F⁻ is a weak field ligand and does not pair the electrons. Outer 4d orbitals are used: sp³d², outer orbital.",
+  "marks": 2,
+  "keywords": [
+   "strong field",
+   "weak field",
+   "d²sp³/d 2sp 3",
+   "sp³d²/sp 3d 2"
+  ],
+  "explain": "Inner orbital = (n–1)d orbitals used; outer orbital = nd orbitals used.",
+  "ways": [
+   "The same with [Fe(CN)₆]³⁻ and [Fe(H₂O)₆]³⁺: H₂O is a weak ligand, so sp³d², outer orbital. (2024)",
+   "Why is [Fe(H₂O)₆]³⁺ strongly paramagnetic but [Fe(CN)₆]³⁻ weakly paramagnetic? With H₂O, 5 unpaired electrons stay; with CN⁻, pairing leaves only 1. (2026)",
+   "For [FeF₆]³⁻ and [Fe(CN)₆]⁴⁻ write the hybridisation, the inner or outer orbital type and the magnetic behaviour. [FeF₆]³⁻: sp³d², outer, paramagnetic. [Fe(CN)₆]⁴⁻: d²sp³, inner, diamagnetic. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R35",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "Stability, Metal Carbonyls and Applications",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "q": "Which of these complexes is the most stable?",
+  "options": [
+   "[FeCl₆]³⁻",
+   "[Fe(NH₃)₆]³⁺",
+   "[Fe(H₂O)₆]³⁺",
+   "[Fe(C₂O₄)₃]³⁻"
+  ],
+  "answer": 3,
+  "explain": "Oxalate is a didentate ligand and forms rings with Fe³⁺. This chelate effect makes the complex the most stable of the four.\nKey idea: Find the ligand that can hold the metal at two points.",
+  "traps": [
+   "This rule is safe only when the other ligands are ordinary unidentate ones such as Cl⁻, H₂O and NH₃."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ with [Fe(CN)₆]³⁻, [Fe(CO)₅], [Fe(C₂O₄)₃]³⁻ and [Fe(H₂O)₆]³⁺: CBSE key is [Fe(C₂O₄)₃]³⁻ because of chelation. By measured stability constants, [Fe(CN)₆]³⁻ is in fact more stable. (2024 Compartment, 2023)",
+   "MCQ with [Pt(NH₃)₂Cl₂], [Ag(NH₃)₂]Cl, [Pt(en)₂Cl₂]²⁺ and K₄[Fe(CN)₆]: CBSE key is [Pt(en)₂Cl₂]²⁺, the only chelate. (2024 Compartment)",
+   "MCQ with a nitrosyl cyanide complex, K₃[Fe(CN)₆], [Cr(NH₃)₆]³⁺ and Na₂[Ni(EDTA)]: CBSE key is Na₂[Ni(EDTA)], the only chelate. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R36",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Isomerism",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the type of isomerism shown by [Co(NH₃)₆][Cr(CN)₆] and write the formula of its isomer.",
+  "answer": "Coordination isomerism.\nIsomer: [Cr(NH₃)₆][Co(CN)₆]\nThe ligands are exchanged between the two metal ions.",
+  "marks": 1,
+  "keywords": [
+   "coordination isomerism/coordination",
+   "[Cr(NH₃)₆][Co(CN)₆]"
+  ],
+  "explain": "It is possible only when both the cation and the anion are complex ions.",
+  "ways": [
+   "MCQ: [Co(NH₃)₆][Cr(CN)₆] and [Cr(NH₃)₆][Co(CN)₆]: coordination isomerism. (2023)",
+   "Name the isomerism only. (2025, 2025 Compartment, 2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R37",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Ligands and Basic Terms",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the difference between a double salt and a complex?",
+  "answer": "A double salt dissociates completely into simple ions in water, e.g. Mohr's salt.\nA complex does not dissociate completely into simple ions: the complex ion stays together, e.g. K₄[Fe(CN)₆] gives K⁺ and [Fe(CN)₆]⁴⁻, not Fe²⁺ and CN⁻.",
+  "marks": 1,
+  "keywords": [
+   "dissociates completely/completely",
+   "simple ions",
+   "complex ion stays together/does not dissociate"
+  ],
+  "explain": "Both are stable solids made from simple salts. The difference appears only in water.",
+  "ways": [
+   "Define a double salt with an example. A salt of two or more stable compounds in a fixed ratio that breaks up fully into simple ions in water, e.g. Mohr's salt, FeSO₄·(NH₄)₂SO₄·6H₂O. (2026)"
+  ]
+ },
+ {
+  "id": "c12-5-R38",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "Ligands and Basic Terms",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the difference between a didentate (bidentate) ligand and an ambidentate ligand? Give one example of each.",
+  "answer": "Didentate ligand: bonds to the same metal through two donor atoms at the same time, e.g. ethane-1,2-diamine (en) or C₂O₄²⁻.\nAmbidentate ligand: has two different donor atoms but bonds through only one of them at a time, e.g. NO₂⁻ or SCN⁻.",
+  "marks": 2,
+  "keywords": [
+   "two donor atoms at the same time/two donor atoms",
+   "two different donor atoms/different donor atoms",
+   "only one/one of them"
+  ],
+  "explain": "Didentate forms two bonds, ambidentate forms only one bond.",
+  "ways": [
+   "Explain didentate and ambidentate ligands with one example each. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R39",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "IUPAC Nomenclature",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "q": "What is the correct IUPAC name of [Pt(NH₃)₂Cl₂]?",
+  "options": [
+   "Diamminedichloridoplatinum(IV)",
+   "Dichloridodiammineplatinum(II)",
+   "Diamminedichloridoplatinum(II)",
+   "Dichloridodiammineplatinum(IV)"
+  ],
+  "answer": 2,
+  "explain": "The complex is neutral: x + 0 + 2(–1) = 0, so Pt is +2. Ammine comes before chlorido in alphabetical order.\nKey idea: Check two things: the order of ligands and the oxidation state.",
+  "traps": [
+   "With charge 2+ on the same complex, Pt becomes +4."
+  ],
+  "marks": 1,
+  "ways": [
+   "[Pt(NH₃)₂Cl₂]²⁺: diamminedichloridoplatinum(IV) ion. (2025, 2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R40",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Explain the hybridisation, geometry and magnetic behaviour of [Fe(CN)₆]³⁻ using valence bond theory.\n(Atomic number of Fe = 26)",
+  "answer": "Fe³⁺: 3d⁵. CN⁻ is a strong field ligand and pairs up the electrons, so two 3d orbitals become empty.\nHybridisation: d²sp³\nGeometry: octahedral\nOne unpaired electron is left: paramagnetic",
+  "marks": 2,
+  "keywords": [
+   "d²sp³/d 2sp 3",
+   "octahedral",
+   "paramagnetic",
+   "one unpaired electron/1 unpaired electron"
+  ],
+  "explain": "Five electrons can never all pair up, so a d⁵ complex is always paramagnetic.",
+  "ways": [
+   "Write the oxidation state and hybridisation of Fe in [Fe(CN)₆]³⁻: +3, d²sp³. (2026)",
+   "Predict its geometry and magnetic nature: octahedral, paramagnetic. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R41",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "[NiCl₄]²⁻ is paramagnetic while [Ni(CO)₄] is diamagnetic, though both are tetrahedral. Why?\n(Atomic number of Ni = 28)",
+  "answer": "In [NiCl₄]²⁻, Ni is +2 (3d⁸). Cl⁻ is a weak field ligand and does not pair the electrons, so two unpaired electrons remain: paramagnetic.\nIn [Ni(CO)₄], Ni is zero (3d⁸ 4s²). CO is a strong field ligand and pairs up all the electrons (3d¹⁰): diamagnetic.",
+  "marks": 2,
+  "keywords": [
+   "Cl⁻ is a weak field ligand/weak field",
+   "CO is a strong field ligand/strong field",
+   "unpaired electrons/unpaired"
+  ],
+  "explain": "Write three things for each complex: oxidation state, ligand strength, unpaired electrons."
+ },
+ {
+  "id": "c12-5-R42",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Crystal Field Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "A solution of [Ni(H₂O)₆]²⁺ is green but a solution of [Ni(CN)₄]²⁻ is colourless. Explain.\n(Atomic number of Ni = 28)",
+  "answer": "Ni²⁺ is 3d⁸ in both.\nH₂O is a weak field ligand, so two unpaired electrons remain. They absorb visible light by d–d transition, and the solution looks green.\nCN⁻ is a strong field ligand and pairs up the electrons. There is no unpaired electron and no d–d transition in visible light, so the solution is colourless.",
+  "marks": 2,
+  "keywords": [
+   "weak field",
+   "strong field",
+   "unpaired electrons",
+   "d–d transition/d-d transition"
+  ],
+  "explain": "[Ni(H₂O)₆]²⁺ absorbs red light, so it looks green, the complementary colour.",
+  "ways": [
+   "The same with [Ni(H₂O)₆]²⁺ (green) and [Ni(CO)₄] (colourless): CO pairs all electrons (3d¹⁰), so no d–d transition. (2023)",
+   "Why is [CoF₆]³⁻ coloured but [Ni(CN)₄]²⁻ colourless? [CoF₆]³⁻ has 4 unpaired electrons and shows d–d transition; [Ni(CN)₄]²⁻ has none. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R43",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "IUPAC Nomenclature",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the IUPAC name of [Co(H₂O)(CN)(en)₂]²⁺.",
+  "answer": "Aquacyanidobis(ethane-1,2-diamine)cobalt(III) ion\nCheck: x + 0 – 1 + 0 = +2, so Co is +3.",
+  "marks": 1,
+  "keywords": [
+   "aquacyanidobis(ethane-1,2-diamine)cobalt(III)/aquacyanidobis(ethane-1,2-diamine) cobalt(III)"
+  ],
+  "explain": "The name begins with aqua, then cyanido, then ethane-1,2-diamine: a, c, e."
+ },
+ {
+  "id": "c12-5-R44",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Crystal Field Theory",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "q": "How is the crystal field splitting energy of a tetrahedral field (Δ_t) related to that of an octahedral field (Δ_o) for the same metal and ligands?",
+  "options": [
+   "Δ_t = (4/9) Δ_o",
+   "Δ_t = (9/4) Δ_o",
+   "Δ_t = (3/4) Δ_o",
+   "Δ_t = 2 Δ_o"
+  ],
+  "answer": 0,
+  "explain": "A tetrahedral complex has fewer ligands and they do not point directly at the d orbitals, so the splitting is smaller: 4/9 of Δ_o.\nKey idea: The tetrahedral splitting is always the smaller one.",
+  "marks": 1,
+  "ways": [
+   "Write the relation between Δ_t and Δ_o: Δ_t = (4/9) Δ_o. (2025 Compartment, 2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R45",
+  "year": 2024,
+  "paper": "Visually impaired Compartment",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "How many ions does [Pt(NH₃)₆]Cl₄ give in solution? Show the ionisation.",
+  "answer": "[Pt(NH₃)₆]Cl₄ → [Pt(NH₃)₆]⁴⁺ + 4Cl⁻\nNumber of ions = 1 + 4 = 5",
+  "marks": 1,
+  "keywords": [
+   "5"
+  ],
+  "explain": "The complex ion stays together and counts as one ion.",
+  "ways": [
+   "[Co(NH₃)₆]Cl₂: 3 ions. (2022)",
+   "[PtCl₂(NH₃)₄]Cl₂: 3 ions. (2022)",
+   "MCQ: [Ni(NH₃)₆]Cl₂: 3 ions. (2023)",
+   "[Cr(NH₃)₆]Cl₂: 3 ions. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R46",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "IUPAC Nomenclature",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the IUPAC name of [Ag(NH₃)₂][Ag(CN)₂].",
+  "answer": "Diamminesilver(I) dicyanidoargentate(I)",
+  "marks": 1,
+  "keywords": [
+   "diamminesilver(I) dicyanidoargentate(I)/diammine silver(I) dicyanido argentate(I)"
+  ],
+  "explain": "Here the cation and the anion are both complex ions. Name the cation first; only the anion takes -ate."
+ },
+ {
+  "id": "c12-5-R47",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "IUPAC Nomenclature",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the formulas:\n(a) Dichloridobis(ethane-1,2-diamine)cobalt(III) ion\n(b) Dichloridobis(ethane-1,2-diamine)platinum(IV) nitrate",
+  "answer": "(a) [CoCl₂(en)₂]⁺\n(b) [PtCl₂(en)₂](NO₃)₂\nHere en = ethane-1,2-diamine, H₂N–CH₂–CH₂–NH₂.",
+  "marks": 2,
+  "keywords": [
+   "[CoCl₂(en)₂]⁺/[Co(en)₂Cl₂]⁺",
+   "[PtCl₂(en)₂](NO₃)₂/[Pt(en)₂Cl₂](NO₃)₂"
+  ],
+  "explain": "Pt is +4 and the two Cl⁻ take away 2, so the cation is 2+ and needs two NO₃⁻ ions."
+ },
+ {
+  "id": "c12-5-R48",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Isomerism",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Give a chemical test to show that [Co(NH₃)₅SO₄]Cl and [Co(NH₃)₅Cl]SO₄ are ionisation isomers.",
+  "answer": "Add AgNO₃ solution: [Co(NH₃)₅SO₄]Cl gives a white precipitate of AgCl; [Co(NH₃)₅Cl]SO₄ does not.\nOr add BaCl₂ solution: [Co(NH₃)₅Cl]SO₄ gives a white precipitate of BaSO₄; [Co(NH₃)₅SO₄]Cl does not.",
+  "marks": 1,
+  "keywords": [
+   "AgNO₃/BaCl₂",
+   "white precipitate",
+   "AgCl/BaSO₄"
+  ],
+  "explain": "Only the ion outside the bracket is free, so only that ion gives a test.",
+  "ways": [
+   "Assertion–Reason: [Co(NH₃)₅SO₄]Cl gives a white precipitate with AgNO₃; it dissociates to give Cl⁻ and SO₄²⁻ ions. A is true, R is false: SO₄ is inside the bracket and is not set free. (2024 Compartment, 2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R49",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Isomerism",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What type of isomerism is shown by the square planar complex [Pt(NH₃)(H₂O)Cl₂]? Describe the isomers.",
+  "answer": "Geometrical (cis–trans) isomerism.\ncis: the two Cl are next to each other (90°).\ntrans: the two Cl are opposite each other (180°).",
+  "marks": 1,
+  "keywords": [
+   "geometrical isomerism/geometrical/cis-trans",
+   "cis",
+   "trans"
+  ],
+  "explain": "Square planar MA2B₂ and MA2BC types both show cis–trans isomerism.",
+  "ways": [
+   "MCQ: [Pt(NH₃)₂Cl₂] shows geometrical isomerism. (2023 Compartment)",
+   "[Pt(NH₃)₂Cl₂]: geometrical (cis–trans) isomerism. (2026)"
+  ]
+ },
+ {
+  "id": "c12-5-R50",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Isomerism",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Describe the structures of the optical isomers of [PtCl₂(en)₂]²⁺.",
+  "answer": "Only the cis form is optically active.\nIn it the two Cl are next to each other (90°) and the two en rings take the other four positions.\nIt has no plane of symmetry, so there are two non-superimposable mirror images: the d form and the l form.",
+  "marks": 2,
+  "keywords": [
+   "cis",
+   "two Cl next to each other/next to each other",
+   "mirror images",
+   "d form/l form/d and l"
+  ],
+  "explain": "Draw one cis structure, put a mirror line beside it, and draw the reflection.",
+  "ways": [
+   "Is there an optical isomer of [Fe(en)₂Cl₂]Cl? Yes, the cis form exists as a d and l pair. (2025)",
+   "Draw the geometrical isomer of [CoCl₂(en)₂]⁺ that is optically active: cis, with the two Cl next to each other. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R51",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Stability, Metal Carbonyls and Applications",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Name two coordination compounds that are important in biological systems. Which metal does each contain?",
+  "answer": "Any two:\nHaemoglobin: iron (carries oxygen in blood)\nChlorophyll: magnesium (photosynthesis)\nVitamin B₁₂: cobalt (prevents pernicious anaemia)",
+  "marks": 1,
+  "keywords": [
+   "haemoglobin/chlorophyll/vitamin B₁₂",
+   "iron/magnesium/cobalt"
+  ],
+  "explain": "Memory line: Fe in blood, Mg in leaves, Co in B₁₂.",
+  "ways": [
+   "Write the role of coordination compounds in biological systems with an example: chlorophyll (a complex of Mg) helps in photosynthesis, haemoglobin (Fe) carries oxygen. (2023)",
+   "MCQ: vitamin B₁₂ is a complex of which ion? Co³⁺. (2026)"
+  ]
+ },
+ {
+  "id": "c12-5-R52",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "PtCl₄·2KCl does not give a precipitate of AgCl with AgNO₃ solution. Write the structural formula and IUPAC name of the complex.",
+  "answer": "No AgCl means there is no free Cl⁻ ion: all the Cl are inside the bracket.\nFormula: K₂[PtCl₆]\nName: potassium hexachloridoplatinate(IV)",
+  "marks": 2,
+  "keywords": [
+   "K₂[PtCl₆]",
+   "potassium hexachloridoplatinate(IV)/potassium hexachlorido platinate(IV)"
+  ],
+  "explain": "Total Cl = 4 + 2 = 6, and the two K⁺ ions balance the 2– charge.",
+  "ways": [
+   "PdCl₂·2KCl gives no AgCl with AgNO₃. Formula and name? K₂[PdCl₄], potassium tetrachloridopalladate(II). (2025)",
+   "PtCl₂·2NH₃ does not react with AgNO₃. What is its formula? [Pt(NH₃)₂Cl₂]. (2025, 2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R53",
+  "year": 2025,
+  "paper": "56/6",
+  "topic": "Isomerism",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ]
+  ],
+  "q": "Which complex shows geometrical isomerism?",
+  "options": [
+   "[Co(NH₃)₆]³⁺",
+   "[Co(NH₃)₄Cl₂]⁺",
+   "[Co(NH₃)₅Cl]²⁺",
+   "[Co(NH₃)₅(ONO)]²⁺"
+  ],
+  "answer": 1,
+  "explain": "The two Cl can be next to each other (cis) or opposite (trans). In the others, all positions of the ligand are the same.\nKey idea: Check if two like ligands can sit in different relative positions.",
+  "traps": [
+   "Octahedral MA5B has only one arrangement."
+  ],
+  "marks": 1,
+  "ways": [
+   "[CoCl₂(en)₂]⁺ shows geometrical isomerism: Cl atoms cis or trans. (2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R54",
+  "year": 2025,
+  "paper": "56/6",
+  "topic": "Isomerism",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "q": "Which complex ion is not optically active?",
+  "options": [
+   "trans-[Co(en)₂Cl₂]⁺",
+   "cis-[Co(en)₂Cl₂]⁺",
+   "[Co(ox)₃]³⁻",
+   "[Co(en)₃]³⁺"
+  ],
+  "answer": 0,
+  "explain": "The trans form has a plane of symmetry, so its mirror image is the same as itself. The other three have no plane of symmetry.\nKey idea: Look for a plane of symmetry.",
+  "traps": [
+   "Having didentate ligands is not enough: the arrangement matters."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: optical isomerism is not shown by which one: trans-[Co(en)₂Cl₂]⁺, cis-[Co(en)₂Cl₂]⁺, [Cr(ox)₃]³⁻ or [Cr(en)₃]³⁺? The trans form. (2023)",
+   "Assertion–Reason: trans-[CrCl₂(ox)₂]³⁻ shows optical isomerism; optical isomerism is common in octahedral complexes with didentate ligands. A is false, R is true. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R55",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the hybridisation and magnetic behaviour of [Fe(CN)₆]⁴⁻.\n(Atomic number of Fe = 26)",
+  "answer": "Fe²⁺: 3d⁶. CN⁻ pairs up all six electrons in three 3d orbitals, so two 3d orbitals become empty.\nHybridisation: d²sp³\nNo unpaired electron: diamagnetic",
+  "marks": 2,
+  "keywords": [
+   "d²sp³/d 2sp 3",
+   "diamagnetic"
+  ],
+  "explain": "Check the charge: 4– means Fe²⁺ (d⁶), 3– means Fe³⁺ (d⁵).",
+  "ways": [
+   "Why is [Fe(CN)₆]³⁻ weakly paramagnetic but [Fe(CN)₆]⁴⁻ diamagnetic? Fe³⁺ (3d⁵) keeps one unpaired electron after pairing; in Fe²⁺ (3d⁶) all electrons are paired. (2022)"
+  ]
+ },
+ {
+  "id": "c12-5-R56",
+  "year": 2024,
+  "paper": "56/1",
+  "topic": "IUPAC Nomenclature",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the formula of potassium tetrahydroxidozincate(II).",
+  "answer": "Zn²⁺ with 4 OH⁻ gives the ion [Zn(OH)₄]²⁻, so two K⁺ are needed.\nFormula: K₂[Zn(OH)₄]",
+  "marks": 1,
+  "keywords": [
+   "K₂[Zn(OH)₄]"
+  ],
+  "explain": "The ending -ate tells you that the complex ion is negative.",
+  "ways": [
+   "Tetrahydroxidozincate(II) ion: [Zn(OH)₄]²⁻. (2022)"
+  ]
+ },
+ {
+  "id": "c12-5-R57",
+  "year": 2024,
+  "paper": "56/5",
+  "topic": "Isomerism",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "q": "Which isomerism is shown by [Cr(H₂O)₆]Cl₃, [Cr(H₂O)₅Cl]Cl₂·H₂O and [Cr(H₂O)₄Cl₂]Cl·2H₂O?",
+  "options": [
+   "Linkage isomerism",
+   "Geometrical isomerism",
+   "Ionisation isomerism",
+   "Hydrate isomerism"
+  ],
+  "answer": 3,
+  "explain": "They differ in how many water molecules are bonded to Cr and how many are free in the crystal.\nKey idea: See what happens to the H₂O molecules from one formula to the next.",
+  "traps": [
+   "Hydrate isomerism is also called solvate isomerism when the solvent is water."
+  ],
+  "marks": 1,
+  "ways": [
+   "[Cr(H₂O)₆]Cl₃ and [Cr(H₂O)₅Cl]Cl₂·H₂O: hydrate (solvate) isomerism. (2024)",
+   "MCQ: how many hydrate isomers are possible for CrCl₃·6H₂O: six, four, three or two? CBSE key: three, the ones known: [Cr(H₂O)₆]Cl₃, [Cr(H₂O)₅Cl]Cl₂·H₂O and [Cr(H₂O)₄Cl₂]Cl·2H₂O. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R58",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Samples of CrCl₃·6H₂O can give (a) three, (b) two or (c) one mole of AgCl per mole of compound with excess AgNO₃ solution. Write the structural formula of the coordination compound in each case.",
+  "answer": "The secondary valency of Cr is 6 in every case. The number of moles of AgCl is the number of Cl⁻ ions outside the bracket.\n(a) [Cr(H₂O)₆]Cl₃\n(b) [Cr(H₂O)₅Cl]Cl₂·H₂O\n(c) [Cr(H₂O)₄Cl₂]Cl·2H₂O",
+  "marks": 3,
+  "keywords": [
+   "[Cr(H₂O)₆]Cl₃",
+   "[Cr(H₂O)₅Cl]Cl₂·H₂O/[CrCl(H₂O)₅]Cl₂·H₂O",
+   "[Cr(H₂O)₄Cl₂]Cl·2H₂O/[CrCl₂(H₂O)₄]Cl·2H₂O"
+  ],
+  "explain": "When a Cl⁻ moves into the bracket, one H₂O moves out, so the total stays 6 ligands.",
+  "ways": [
+   "CrCl₃·4H₂O gives 1 mole of AgCl per mole. Write the structural formula and the secondary valency of Cr. [Cr(H₂O)₄Cl₂]Cl and 6. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R59",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "One mole of CoCl₃·6NH₃ gives 3 moles of AgCl with excess AgNO₃ solution. Write the structural formula, IUPAC name, hybridisation and magnetic behaviour of the complex.\n(Atomic number of Co = 27)",
+  "answer": "Formula: [Co(NH₃)₆]Cl₃, because all three Cl⁻ ions are outside the bracket.\nName: hexaamminecobalt(III) chloride\nCo³⁺ is 3d⁶. NH₃ pairs up the electrons, so two 3d orbitals become empty: hybridisation d²sp³.\nNo unpaired electron: diamagnetic.",
+  "marks": 3,
+  "keywords": [
+   "[Co(NH₃)₆]Cl₃",
+   "hexaamminecobalt(III) chloride/hexaammine cobalt(III) chloride",
+   "d²sp³/d 2sp 3",
+   "diamagnetic"
+  ],
+  "explain": "Write 'ammine' with double m for NH₃ as a ligand.",
+  "ways": [
+   "Write its structural formula, IUPAC name and hybridisation only. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R60",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Ligands and Basic Terms",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a didentate ligand? Give one example.",
+  "answer": "A ligand that bonds to the metal atom or ion through two donor atoms.\nExample: ethane-1,2-diamine, H₂N–CH₂–CH₂–NH₂, or oxalate ion, C₂O₄²⁻.",
+  "marks": 1,
+  "keywords": [
+   "two donor atoms",
+   "ethane-1,2-diamine/oxalate/C₂O₄²⁻/en"
+  ],
+  "explain": "Denticity = number of donor atoms that bond to the metal at the same time.",
+  "ways": [
+   "What is a unidentate ligand? It bonds through a single donor atom, e.g. NH₃, H₂O or Cl⁻. (2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R61",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Isomerism",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "How many geometrical isomers are possible for (a) [Cr(C₂O₄)₃]³⁻ and (b) [Co(NH₃)₃Cl₃]? Explain.",
+  "answer": "(a) Zero. All three ligands are the same and didentate, so only one arrangement is possible (it shows optical isomerism).\n(b) Two:\nfacial (fac): the three Cl are at the corners of one face of the octahedron;\nmeridional (mer): the three Cl lie around the meridian of the octahedron.",
+  "marks": 2,
+  "keywords": [
+   "zero/nil/no/0",
+   "two/2",
+   "facial/fac",
+   "meridional/mer"
+  ],
+  "explain": "fac and mer isomers appear only in octahedral MA3B₃ complexes.",
+  "ways": [
+   "Name the isomerism of [Co(NH₃)₃(NO₂)₃] and describe the isomers. Geometrical: facial (three NO₂ at the corners of one face) and meridional (three NO₂ around the middle of the octahedron). (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R62",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Isomerism",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is geometrical isomerism not possible in tetrahedral complexes that have two different types of unidentate ligands?",
+  "answer": "In a tetrahedron all four positions are next to each other. The relative positions of the ligands around the metal are the same in every arrangement, so cis and trans forms are not possible.",
+  "marks": 1,
+  "keywords": [
+   "relative positions/all four positions are next to each other/equivalent/adjacent",
+   "cis and trans"
+  ],
+  "explain": "Square planar MA2B₂ has neighbouring and opposite corners, so it does show cis–trans isomerism."
+ },
+ {
+  "id": "c12-5-R63",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "[Ni(CN)₄]²⁻ is square planar and diamagnetic, but [NiCl₄]²⁻ is tetrahedral and paramagnetic. Explain. Which one is the inner orbital complex?\n(Atomic number of Ni = 28)",
+  "answer": "Ni is +2 (3d⁸) in both.\n[Ni(CN)₄]²⁻: CN⁻ is a strong field ligand and pairs the electrons. One 3d orbital is free, so dsp²: square planar, diamagnetic.\n[NiCl₄]²⁻: Cl⁻ is a weak field ligand and cannot pair the electrons. So sp³: tetrahedral, two unpaired electrons, paramagnetic.\n[Ni(CN)₄]²⁻ is the inner orbital complex because it uses a 3d orbital.",
+  "marks": 3,
+  "keywords": [
+   "dsp²/dsp 2",
+   "sp³/sp 3",
+   "strong field",
+   "weak field",
+   "[Ni(CN)₄]²⁻ is the inner orbital complex/inner orbital"
+  ],
+  "explain": "The metal ion is the same in both; the ligand decides everything here.",
+  "ways": [
+   "For both ions write the hybridisation, the inner or outer orbital type and the magnetic behaviour. [NiCl₄]²⁻: sp³, outer, paramagnetic. [Ni(CN)₄]²⁻: dsp², inner, diamagnetic. (2026)"
+  ]
+ },
+ {
+  "id": "c12-5-R64",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "[Co(NH₃)₆]³⁺ is diamagnetic whereas [CoF₆]³⁻ is paramagnetic. Explain.\n(Atomic number of Co = 27)",
+  "answer": "Co³⁺ is 3d⁶ in both.\nNH₃ acts as a strong field ligand and pairs up all the electrons: no unpaired electron, so diamagnetic.\nF⁻ is a weak field ligand and cannot cause pairing: 4 unpaired electrons, so paramagnetic.",
+  "marks": 2,
+  "keywords": [
+   "NH₃ acts as a strong field ligand/strong field",
+   "F⁻ is a weak field ligand/weak field",
+   "no unpaired electron",
+   "4 unpaired electrons/four unpaired electrons/unpaired electrons"
+  ],
+  "explain": "Name the ligand strength and the number of unpaired electrons to get both marks."
+ },
+ {
+  "id": "c12-5-R65",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "[Fe(H₂O)₆]²⁺ is paramagnetic whereas [Fe(CO)₅] is diamagnetic. Explain.\n(Atomic number of Fe = 26)",
+  "answer": "[Fe(H₂O)₆]²⁺: Fe²⁺ is 3d⁶. H₂O is a weak field ligand and the electrons do not pair up, so 4 unpaired electrons remain: paramagnetic.\n[Fe(CO)₅]: Fe is zero (3d⁶ 4s²). CO is a strong field ligand and pairs up all the electrons: diamagnetic.",
+  "marks": 2,
+  "keywords": [
+   "weak field",
+   "strong field",
+   "pairs up/paired/pairing",
+   "unpaired electrons"
+  ],
+  "explain": "In metal carbonyls such as [Fe(CO)₅] the metal is in the zero oxidation state.",
+  "ways": [
+   "Explain the hybridisation, shape and magnetic property of [Fe(H₂O)₆]²⁺: sp³d², octahedral, paramagnetic with 4 unpaired electrons. (2025)"
+  ]
+ },
+ {
+  "id": "c12-5-R66",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Crystal Field Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "In an octahedral crystal field, which d orbitals rise in energy when the ligands approach the metal ion? Give the reason.",
+  "answer": "The d(x²–y²) and d(z²) orbitals (the eg set).\nThe ligands approach along the x, y and z axes. These two orbitals point along the axes towards the ligands, so their electrons are repelled more.\nThe d(xy), d(yz) and d(xz) orbitals lie between the axes and are repelled less.",
+  "marks": 2,
+  "keywords": [
+   "d(x²–y²)/x2-y2/eg",
+   "d(z²)/z2/eg",
+   "along the axes/axes",
+   "repelled more/repelled/repulsion"
+  ],
+  "explain": "In a tetrahedral field the order is reversed: the t₂ set is higher.",
+  "ways": [
+   "MCQ: which d orbitals are repelled more in an octahedral field? d(x²–y²) and d(z²). (2026)",
+   "MCQ: which d orbitals are repelled more in a tetrahedral field? d(xy), d(yz) and d(xz). (2026)"
+  ]
+ },
+ {
+  "id": "c12-5-R67",
+  "year": 2025,
+  "paper": "56/7",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/2"
+   ]
+  ],
+  "q": "Excess AgNO₃ solution is added to one mole of [Co(NH₃)₄Cl₂]Cl. How many moles of AgCl are precipitated?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "explain": "Only the one Cl⁻ outside the bracket is free to react. The two Cl inside are bonded to Co.\nKey idea: Look at what is written outside the square bracket.",
+  "traps": [
+   "The Cl inside the bracket is not ionised, so it gives no AgCl."
+  ],
+  "marks": 1,
+  "ways": [
+   "Moles of AgCl from one mole of [Co(NH₃)₃Cl₃]: 0. (2025)",
+   "Moles of AgCl from one mole of [Co(NH₃)₆]Cl₃: 3. (2025)",
+   "MCQ: which complex is non-ionisable: [Co(NH₃)₃Cl₃], [Co(NH₃)₄Cl₂]Cl, [Co(NH₃)₅Cl]Cl₂ or [Co(NH₃)₆]Cl₃? [Co(NH₃)₃Cl₃]. (2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R68",
+  "year": 2025,
+  "paper": "56/5",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Arrange in increasing order of the conductivity of their solutions, with a reason: [Cr(NH₃)₅Cl]Cl₂, [Cr(NH₃)₃Cl₃], [Cr(NH₃)₆]Cl₃",
+  "answer": "[Cr(NH₃)₃Cl₃] < [Cr(NH₃)₅Cl]Cl₂ < [Cr(NH₃)₆]Cl₃\nThey give 0, 3 and 4 ions in solution. More ions → higher conductivity, so the neutral complex conducts least.",
+  "marks": 1,
+  "keywords": [
+   "[Cr(NH₃)₃Cl₃] < [Cr(NH₃)₅Cl]Cl₂ < [Cr(NH₃)₆]Cl₃",
+   "0, 3 and 4 ions/0, 3, 4/zero, three, four/conducts least/non-electrolyte/no ions",
+   "more ions/greater number of ions/number of ions/higher conductivity"
+  ],
+  "explain": "[Cr(NH₃)₃Cl₃] is neutral with no ion outside, so it is a non-electrolyte."
+ },
+ {
+  "id": "c12-5-R69",
+  "year": 2025,
+  "paper": "56/7",
+  "topic": "Isomerism",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the IUPAC name of the linkage isomer of [Co(NH₃)₅(NO₂)]Cl₂.",
+  "answer": "In the isomer the ligand bonds through O: [Co(NH₃)₅(ONO)]Cl₂.\nName: pentaamminenitrito-O-cobalt(III) chloride",
+  "marks": 1,
+  "keywords": [
+   "pentaamminenitrito-O-cobalt(III) chloride/pentaamminenitrito-O cobalt(III) chloride"
+  ],
+  "explain": "Read the question twice: it asks for the name of the isomer, not of the given compound (nitrito-N)."
+ },
+ {
+  "id": "c12-5-R70",
+  "year": 2025,
+  "paper": "56/5",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is [Ni(CN)₄]²⁻ square planar while [Ni(CO)₄] is tetrahedral, though both are diamagnetic?\n(Atomic number of Ni = 28)",
+  "answer": "[Ni(CN)₄]²⁻: Ni is +2 (3d⁸). CN⁻ pairs the electrons and leaves one 3d orbital empty, so the hybridisation is dsp²: square planar.\n[Ni(CO)₄]: Ni is zero. CO pushes the 4s electrons into 3d, giving 3d¹⁰. No 3d orbital is empty, so the hybridisation is sp³: tetrahedral.\nBoth have no unpaired electron, so both are diamagnetic.",
+  "marks": 2,
+  "keywords": [
+   "dsp²/dsp 2",
+   "sp³/sp 3",
+   "zero/0",
+   "+2/Ni²⁺/3d⁸/3d 8"
+  ],
+  "explain": "The oxidation state of Ni is the real difference: +2 against 0.",
+  "ways": [
+   "Both are diamagnetic, but one is tetrahedral and the other square planar. Explain. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R71",
+  "year": 2025,
+  "paper": "Visually impaired",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "[Cr(NH₃)₆]³⁺ is paramagnetic while [Ni(CN)₄]²⁻ is diamagnetic. Explain why.\n(Atomic numbers: Cr = 24, Ni = 28)",
+  "answer": "Cr³⁺ is 3d³. The three electrons are in three different orbitals (t₂g³), so there are 3 unpaired electrons: paramagnetic.\nNi²⁺ is 3d⁸. CN⁻ is a strong field ligand and pairs up the electrons: no unpaired electron, diamagnetic.",
+  "marks": 2,
+  "keywords": [
+   "3 unpaired electrons/three unpaired electrons",
+   "strong field",
+   "no unpaired electron"
+  ],
+  "explain": "With d³, even a strong ligand cannot cause pairing because three t₂g orbitals are available."
+ },
+ {
+  "id": "c12-5-R72",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ]
+  ],
+  "q": "Which species is diamagnetic? (Atomic numbers: Fe = 26, Co = 27, Ni = 28)",
+  "options": [
+   "[NiCl₄]²⁻",
+   "[Fe(CN)₆]³⁻",
+   "[Ni(CN)₄]²⁻",
+   "[CoF₆]³⁻"
+  ],
+  "answer": 2,
+  "explain": "In [Ni(CN)₄]²⁻, CN⁻ pairs up all eight 3d electrons. Unpaired electrons in the others: [NiCl₄]²⁻ 2, [Fe(CN)₆]³⁻ 1, [CoF₆]³⁻ 4.\nKey idea: An odd number of d electrons can never be diamagnetic.",
+  "traps": [
+   "CN⁻ in the formula is not enough: [Fe(CN)₆]³⁻ still has one unpaired electron."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: Co³⁺ is diamagnetic in which case: octahedral with a strong field ligand, octahedral with a weak field ligand, square planar or tetrahedral? Octahedral with a strong field ligand (t₂g⁶). (2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R73",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Crystal Field Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How many unpaired electrons are there in octahedral complexes of Fe³⁺ with (a) a strong field ligand and (b) a weak field ligand? Use crystal field theory.\n(Atomic number of Fe = 26)",
+  "answer": "Fe³⁺ is 3d⁵.\n(a) Strong field: Δ_o > P, t₂g⁵ eg⁰: 1 unpaired electron\n(b) Weak field: Δ_o < P, t₂g³ eg²: 5 unpaired electrons",
+  "marks": 2,
+  "keywords": [
+   "t₂g⁵/t₂g 5",
+   "1 unpaired electron/one unpaired electron",
+   "t₂g³ eg²/t₂g 3 eg 2/t₂g³eg²",
+   "5 unpaired electrons/five unpaired electrons"
+  ],
+  "explain": "Fe loses its two 4s electrons first, then one 3d electron.",
+  "ways": [
+   "Write the configurations of Fe³⁺ in an octahedral complex: strong field t₂g⁵ eg⁰, weak field t₂g³ eg². (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R74",
+  "year": 2025,
+  "paper": "56/6",
+  "topic": "Crystal Field Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens to the colour of [Ti(H₂O)₆]Cl₃ when it is heated? Give the reason.",
+  "answer": "It becomes colourless. On heating, water (the ligand) is lost. Without the ligand there is no crystal field splitting, so no d–d transition can take place.",
+  "marks": 1,
+  "keywords": [
+   "colourless",
+   "water is lost/lost/removed/without the ligand/absence of ligand",
+   "no crystal field splitting/splitting"
+  ],
+  "explain": "Anhydrous CuSO₄ is white for the same reason; CuSO₄·5H₂O is blue."
+ },
+ {
+  "id": "c12-5-R75",
+  "year": 2024,
+  "paper": "56/3",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "One mole of CoCl₃·4NH₃ gives one mole of AgCl with AgNO₃ solution. Find the secondary valency of Co. Show how you get it.",
+  "answer": "One mole of AgCl means only one Cl⁻ is outside the bracket, so two Cl are inside.\nFormula: [Co(NH₃)₄Cl₂]Cl\nSecondary valency = 4 NH₃ + 2 Cl = 6",
+  "marks": 2,
+  "keywords": [
+   "[Co(NH₃)₄Cl₂]Cl/[CoCl₂(NH₃)₄]Cl",
+   "6"
+  ],
+  "explain": "Secondary valency = (Cl inside) + (neutral ligands inside). Do not count the Cl outside.",
+  "ways": [
+   "NiCl₂·4NH₃ gives 2 moles of AgCl per mole: secondary valency of Ni is 4. (2024)",
+   "CoCl₃·5NH₃ gives 2 moles of AgCl per mole: secondary valency of Co is 6. (2024)"
+  ]
+ },
+ {
+  "id": "c12-5-R76",
+  "year": 2024,
+  "paper": "56/4",
+  "topic": "Isomerism",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Describe the structures of the geometrical isomers of [Pt(NH₃)₂Cl₂].",
+  "answer": "The complex is square planar with Pt at the centre.\ncis isomer: the two Cl are at neighbouring corners (90° apart), and the two NH₃ are also neighbours.\ntrans isomer: the two Cl are at opposite corners (180° apart), and the two NH₃ are also opposite.",
+  "marks": 2,
+  "keywords": [
+   "square planar",
+   "cis",
+   "trans",
+   "opposite",
+   "neighbouring corners/neighbouring/neighbours/adjacent"
+  ],
+  "explain": "In your drawing, keep like ligands on the same side for cis and across the metal for trans.",
+  "ways": [
+   "The same for [Pt(NH₃)₂Cl₂]²⁺: cis (Cl next to each other) and trans (Cl opposite). (2024)",
+   "The same for [MnBr₂Cl₂]²⁻. Marking scheme: cis and trans square planar forms. In fact Mn²⁺ with Br⁻ and Cl⁻ is tetrahedral, and a tetrahedral complex has no geometrical isomers. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R77",
+  "year": 2024,
+  "paper": "56/3",
+  "topic": "Crystal Field Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Arrange in increasing order of crystal field splitting energy (Δ_o), with the reason: [Co(NH₃)₆]³⁺, [CoF₆]³⁻, [Co(CN)₆]³⁻",
+  "answer": "[CoF₆]³⁻ < [Co(NH₃)₆]³⁺ < [Co(CN)₆]³⁻\nThe metal ion is the same, so Δ_o depends on ligand strength: F⁻ < NH₃ < CN⁻.\nF⁻ is the weakest ligand (smallest splitting) and CN⁻ is the strongest (largest splitting).",
+  "marks": 1,
+  "keywords": [
+   "[CoF₆]³⁻ < [Co(NH₃)₆]³⁺ < [Co(CN)₆]³⁻",
+   "CN⁻ is the strongest/CN⁻ strong/cyanide strongest/cyanide strong/largest splitting",
+   "F⁻ is the weakest/F⁻ weak/fluoride weakest/fluoride weak/smallest splitting"
+  ],
+  "explain": "Part of the series to remember: Cl⁻ < F⁻ < H₂O < NH₃ < en < CN⁻ < CO.",
+  "ways": [
+   "MCQ: highest excitation energy among [Co(H₂O)₆]³⁺, [Co(NH₃)₆]³⁺, [Co(CN)₆]³⁻ and [CoCl₆]³⁻: [Co(CN)₆]³⁻. (2024 Compartment)",
+   "MCQ: lowest excitation energy in the same list: [CoCl₆]³⁻. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-5-R78",
+  "year": 2023,
+  "paper": "56/3",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "One mole of the coordination compound NiCl₂·6H₂O gives 2 moles of AgCl with AgNO₃ solution. Write (a) the structural formula of the complex, (b) the secondary valency of Ni, (c) its IUPAC name.",
+  "answer": "Two Cl⁻ ions are free, so both are outside the bracket.\n(a) [Ni(H₂O)₆]Cl₂\n(b) 6\n(c) Hexaaquanickel(II) chloride",
+  "marks": 3,
+  "keywords": [
+   "[Ni(H₂O)₆]Cl₂",
+   "6",
+   "hexaaquanickel(II) chloride/hexaaqua nickel(II) chloride"
+  ],
+  "explain": "Moles of AgCl = number of Cl⁻ ions outside the square bracket.",
+  "ways": [
+   "Write only the structural formula and the secondary valency of Ni. [Ni(H₂O)₆]Cl₂ and 6. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R79",
+  "year": 2023,
+  "paper": "56/3",
+  "topic": "Ligands and Basic Terms",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Which of these cannot act as a ligand, and why? OH⁻, NH₄⁺, CH₃NH₂, H₂O",
+  "answer": "NH₄⁺. A ligand must have a lone pair of electrons to donate to the metal. The N atom in NH₄⁺ has no lone pair.",
+  "marks": 1,
+  "keywords": [
+   "NH₄⁺/ammonium",
+   "no lone pair/lone pair"
+  ],
+  "explain": "In NH₄⁺ the lone pair of NH₃ is already used to bond with H⁺.",
+  "ways": [
+   "MCQ: which species is not expected to be a ligand: CO, NH₄⁺, NH₃ or H₂O? NH₄⁺. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R80",
+  "year": 2023,
+  "paper": "56/1",
+  "topic": "IUPAC Nomenclature",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "q": "What is the formula of iron(III) hexacyanidoferrate(II)?",
+  "options": [
+   "Fe₄[Fe(CN)₆]₃",
+   "Fe₂[Fe(CN)₆]₃",
+   "Fe[Fe(CN)₆]",
+   "Fe₃[Fe(CN)₆]₂"
+  ],
+  "answer": 0,
+  "explain": "The cation is Fe³⁺ and the anion is [Fe(CN)₆]⁴⁻. To balance 3+ and 4–, take 4 cations and 3 anions.\nKey idea: Find the two charges first, then cross them.",
+  "traps": [
+   "The anion has Fe in the +2 state, so its charge is +2 – 6 = –4."
+  ],
+  "marks": 1,
+  "ways": [
+   "Write the formula of iron(III) hexacyanidoferrate(II): Fe₄[Fe(CN)₆]₃. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R81",
+  "year": 2023,
+  "paper": "56/5",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Calculate the spin only magnetic moment of [CoF₆]³⁻.\n(Atomic number of Co = 27)",
+  "answer": "Co³⁺ is 3d⁶. F⁻ is a weak field ligand, so there is no pairing beyond the first pair: n = 4 unpaired electrons.\nμ = √[n(n + 2)] = √(4 × 6) = √24 = 4.90 BM",
+  "marks": 2,
+  "keywords": [
+   "n = 4/4 unpaired electrons",
+   "4.90/4.9/4.89"
+  ],
+  "explain": "First decide if the ligand is weak or strong, then count n. The formula comes last.",
+  "ways": [
+   "[FeF₆]³⁻: n = 5, μ = 5.92 BM. (2022)",
+   "[Fe(H₂O)₆]²⁺: n = 4, μ = 4.90 BM. (2022)",
+   "MCQ: magnetic moment of [NiCl₄]²⁻: n = 2, μ = 2.82 BM. (2023)"
+  ]
+ },
+ {
+  "id": "c12-5-R82",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Werner's Theory and Coordination Number",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Define coordination number.",
+  "answer": "It is the number of ligand donor atoms to which the metal atom or ion is directly bonded.",
+  "marks": 1,
+  "keywords": [
+   "donor atoms",
+   "directly bonded/bonded"
+  ],
+  "explain": "In [Co(en)₃]³⁺ it is 6, not 3, because en has two donor atoms."
+ },
+ {
+  "id": "c12-5-R83",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "IUPAC Nomenclature",
+  "level": "hard",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the formula of mercury(I) tetrathiocyanato-S-cobaltate(III).",
+  "answer": "Hg[Co(SCN)₄]\nThe ligand is SCN⁻ bonded through S. Co³⁺ with 4 SCN⁻ gives the ion [Co(SCN)₄]⁻, which needs one Hg(I).",
+  "marks": 1,
+  "keywords": [
+   "Hg[Co(SCN)₄]"
+  ],
+  "explain": "This is the simplest formula, as in NCERT and the CBSE marking scheme. The mercury(I) ion really exists as Hg₂²⁺, so the full formula is Hg₂[Co(SCN)₄]₂."
+ },
+ {
+  "id": "c12-5-R84",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Isomerism",
+  "level": "hard",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ]
+  ],
+  "q": "How many stereoisomers are possible for [Co(en)₂Cl₂]Cl?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explain": "There is one trans form (optically inactive), and the cis form exists as a d and l pair: 1 + 2 = 3.\nKey idea: Count geometrical isomers first, then the mirror images of each.",
+  "traps": [
+   "Do not stop at cis and trans: the cis form counts twice."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-5-R85",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Valence Bond Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the oxidation state and hybridisation of the central metal in (a) [Fe(H₂O)₆]³⁺ and (b) [Cr(NH₃)₆]³⁺.\n(Atomic numbers: Cr = 24, Fe = 26)",
+  "answer": "(a) Fe is +3 (3d⁵). H₂O does not pair up the electrons: sp³d².\n(b) Cr is +3 (3d³). Two 3d orbitals are already empty: d²sp³.",
+  "marks": 2,
+  "keywords": [
+   "+3/Fe³⁺/Cr³⁺",
+   "sp³d²/sp 3d 2",
+   "d²sp³/d 2sp 3"
+  ],
+  "explain": "Cr³⁺ always has two empty 3d orbitals, so no pairing is needed for d²sp³."
+ },
+ {
+  "id": "c12-5-R86",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Crystal Field Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Using crystal field theory, write the electronic configuration of the central metal ion in (a) [CoF₆]³⁻ and (b) [Co(NH₃)₆]³⁺.\n(Atomic number of Co = 27)",
+  "answer": "Co³⁺ is 3d⁶ in both.\n(a) F⁻ is a weak field ligand: t₂g⁴ eg²\n(b) NH₃ pairs up the electrons: t₂g⁶ eg⁰",
+  "marks": 1,
+  "keywords": [
+   "t₂g⁴ eg²/t₂g 4 eg 2/t₂g⁴eg²",
+   "t₂g⁶ eg⁰/t₂g⁶/t₂g 6 eg 0/t₂g⁶eg⁰/t₂g 6"
+  ],
+  "explain": "t₂g⁴ eg² has 4 unpaired electrons; t₂g⁶ has none."
+ },
+ {
+  "id": "c12-5-R87",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Stability, Metal Carbonyls and Applications",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the formula of Wilkinson catalyst and one use of it.",
+  "answer": "Formula: [(Ph₃P)₃RhCl]\nUse: catalyst for the hydrogenation of alkenes",
+  "marks": 1,
+  "keywords": [
+   "[(Ph₃P)₃RhCl]/[RhCl(PPh₃)₃]/[Rh(PPh₃)₃Cl]",
+   "hydrogenation of alkenes/hydrogenation"
+  ],
+  "explain": "Ph₃P is triphenylphosphine; the metal is rhodium in the +1 state."
+ },
+ {
+  "id": "c12-5-R88",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Stability, Metal Carbonyls and Applications",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ]
+  ],
+  "q": "Which chelating ligand is used to treat lead poisoning?",
+  "options": [
+   "Oxalate ion",
+   "EDTA",
+   "Dimethylglyoxime",
+   "Ethane-1,2-diamine"
+  ],
+  "answer": 1,
+  "explain": "EDTA forms a stable complex with lead, which is then removed from the body.\nKey idea: The best remover grips the metal at the most points.",
+  "traps": [
+   "Dimethylglyoxime is used to test for Ni²⁺, not as a medicine."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-5-R89",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Valence Bond Theory",
+  "level": "hard",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "For the complex [Fe(en)₂Cl₂]Cl give:\n(a) the oxidation number of iron\n(b) the hybridisation and shape\n(c) the magnetic behaviour\n(d) whether it has an optical isomer; if yes, describe it\n(e) the IUPAC name\n(Atomic number of Fe = 26)",
+  "answer": "(a) x + 0 – 2 = +1, so Fe is +3\n(b) d²sp³, octahedral\n(c) Paramagnetic: 3d⁵ has one unpaired electron after pairing\n(d) Yes. The cis isomer (two Cl next to each other) has a non-superimposable mirror image.\n(e) Dichloridobis(ethane-1,2-diamine)iron(III) chloride",
+  "marks": 5,
+  "keywords": [
+   "+3/Fe³⁺",
+   "d²sp³/d 2sp 3",
+   "octahedral",
+   "paramagnetic",
+   "cis",
+   "dichloridobis(ethane-1,2-diamine)iron(III) chloride/dichloridobis(ethane-1,2-diamine) iron(III) chloride"
+  ],
+  "explain": "The trans isomer has a plane of symmetry, so it has no optical isomer."
+ },
+ {
+  "id": "c12-5-R90",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Valence Bond Theory",
+  "level": "hard",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Co²⁺ is easily oxidised to Co³⁺ in the presence of a strong field ligand. Why?\n(Atomic number of Co = 27)",
+  "answer": "Co²⁺ is d⁷. With a strong field ligand it becomes t₂g⁶ eg¹, with one electron in the high energy eg level. This electron is lost easily.\nCo³⁺ is then d⁶ with the stable, completely filled t₂g⁶ configuration.",
+  "marks": 1,
+  "keywords": [
+   "d⁷/3d⁷/t₂g⁶ eg¹/d 7/3d 7/t₂g 6 eg 1/t₂g⁶eg¹",
+   "d⁶/3d⁶/d 6/3d 6",
+   "t₂g⁶/stable/t₂g 6"
+  ],
+  "explain": "Without a strong ligand, Co²⁺ is the more stable ion in water."
+ },
+ {
+  "id": "c12-5-R91",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Crystal Field Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Arrange [Co(CN)₆]³⁻, [Co(NH₃)₆]³⁺ and [Cu(H₂O)₄]²⁺ in increasing order of the wavelength of light absorbed. Give the reason.\nColour of light absorbed: [Co(CN)₆]³⁻ ultraviolet, [Co(NH₃)₆]³⁺ blue, [Cu(H₂O)₄]²⁺ red.",
+  "answer": "[Co(CN)₆]³⁻ (310 nm) < [Co(NH₃)₆]³⁺ (475 nm) < [Cu(H₂O)₄]²⁺ (600 nm)\nUltraviolet light has the shortest wavelength and red light the longest.\nA larger crystal field splitting means that more energy is absorbed, so the wavelength is shorter (E = hc/λ). CN⁻ is the strongest ligand here, so [Co(CN)₆]³⁻ absorbs the shortest wavelength.",
+  "marks": 1,
+  "keywords": [
+   "[Co(CN)₆]³⁻ < [Co(NH₃)₆]³⁺ < [Cu(H₂O)₄]²⁺",
+   "ultraviolet light has the shortest wavelength/ultraviolet shortest/UV shortest/CN⁻ strongest/310",
+   "larger crystal field splitting/larger splitting/more energy/higher energy"
+  ],
+  "explain": "Energy and wavelength run in opposite directions, so the order of Δ is the reverse. The wavelengths are the values in the NCERT table."
+ },
+ {
+  "id": "c12-5-R92",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Stability, Metal Carbonyls and Applications",
+  "level": "hard",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "CO is a stronger complexing agent than NH₃. Why?",
+  "answer": "NH₃ forms only a σ bond with the metal.\nCO forms a σ bond by donating the lone pair of C, and also a π bond: the metal gives d electrons back into the empty π* orbital of CO. This synergic effect makes the metal–CO bond stronger.",
+  "marks": 1,
+  "keywords": [
+   "σ bond/sigma/CO forms a σ bond",
+   "π bond/pi/also a π bond",
+   "synergic effect/synergic"
+  ],
+  "explain": "Back-donation is possible only when the ligand has an empty orbital of the right kind. NH₃ has none."
+ },
+ {
+  "id": "c12-5-R93",
+  "year": 2023,
+  "paper": "Visually impaired",
+  "topic": "Stability, Metal Carbonyls and Applications",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "How are coordination compounds useful in the extraction of metals? Give an example.",
+  "answer": "Some metals are taken out of the ore as a soluble complex.\nExample: gold combines with cyanide in the presence of oxygen and water to form [Au(CN)₂]⁻. Zinc is then added, and it displaces the gold as metal.",
+  "marks": 1,
+  "keywords": [
+   "complex",
+   "gold/silver",
+   "cyanide/[Au(CN)₂]⁻",
+   "zinc"
+  ],
+  "explain": "Silver is extracted in the same way, through [Ag(CN)₂]⁻."
+ }
+]

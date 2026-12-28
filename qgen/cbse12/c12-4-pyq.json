@@ -1,0 +1,3969 @@
+[
+ {
+  "id": "c12-4-R01",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Catalysts, Complexes, Interstitial Compounds and Alloys",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do transition metals and their compounds act as good catalysts?",
+  "answer": "Any one:\n(1) They show variable oxidation states, so they can form intermediates and give a new path with lower activation energy.\n(2) They can form complexes.\n(3) They provide a large surface area on which reactants are adsorbed.",
+  "marks": 1,
+  "keywords": [
+   "variable oxidation states / complexes / surface area/variable oxidation/variable/complexes/complex/surface area/multiple oxidation states"
+  ],
+  "explain": "Examples: V₂O₅ in the Contact process, finely divided Fe in the Haber process.",
+  "ways": [
+   "MCQ: which property lets transition metals act as catalysts? Variable oxidation states. (2025, 2024, 2023)",
+   "Why does vanadium pentoxide, V₂O₅, act as a catalyst? Vanadium shows variable oxidation states (+5 and +4). (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R02",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Electronic Configuration and Transition Elements",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are zinc, cadmium and mercury not regarded as transition elements?",
+  "answer": "Zn, Cd and Hg have completely filled d-orbitals (d¹⁰) in the ground state and also in their common oxidation state, +2. A transition element must have partly filled d-orbitals in the atom or in one of its ions.",
+  "marks": 2,
+  "keywords": [
+   "completely filled d-orbitals/completely filled/fully filled/d¹⁰",
+   "ground state/atom/atoms/elemental/metallic state/neutral",
+   "oxidation state/oxidation states/ions/ion/+2"
+  ],
+  "explain": "Write both parts: the atom and its ion. One part alone does not get full marks.",
+  "ways": [
+   "MCQ: which is not a transition metal: Sc, Ag, Hg or Cu? Hg. (2026)",
+   "Assertion–Reason: Zn, Cd and Hg are not transition elements; their d-orbitals are completely filled in the ground state and in the common oxidation state. Both true, and R explains A. (2026, 2025, 2023)",
+   "Why is Cu a transition element but Zn is not? Cu²⁺ is 3d⁹ (partly filled); Zn and Zn²⁺ are both 3d¹⁰. (2024)",
+   "Why is Sc a transition element but Zn is not? Sc is 3d¹; Zn is 3d¹⁰ in the atom and in Zn²⁺. (2025, 2022)",
+   "MCQ: ions of Zn, Cd and Hg have completely filled d-orbitals, so they do not behave like transition metals. (2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R03",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is lanthanoid contraction? What is its cause? Write two consequences.",
+  "answer": "It is the steady decrease in the atomic and ionic radii of the lanthanoids as the atomic number increases (La to Lu).\nCause: 4f-electrons shield one another poorly from the nucleus, so the effective nuclear charge increases.\nConsequences (any two):\n(1) The 4d and 5d elements of a group have almost the same radii, e.g. Zr and Hf.\n(2) Lanthanoids are difficult to separate from one another.\n(3) The hydroxides M(OH)₃ become less basic from La to Lu.",
+  "marks": 3,
+  "keywords": [
+   "decrease in atomic and ionic radii/decrease in atomic radii/decrease in size/radii",
+   "poor shielding/shield one another poorly/shielding/shield/poorly",
+   "4d and 5d/Zr and Hf/same radii/similar radii",
+   "difficult to separate/separation/separate/less basic"
+  ],
+  "explain": "Asked almost every year. Learn the definition and two consequences by heart.",
+  "ways": [
+   "What causes the contraction in size of lanthanoids? The poor shielding effect of 4f-electrons. (2024)",
+   "MCQ: lanthanoid contraction is due to an increase in effective nuclear charge. (2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R04",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is the E°(Cu²⁺/Cu) value positive (+0.34 V)?",
+  "answer": "Copper has a high enthalpy of atomisation (ΔaH°) and a low enthalpy of hydration (ΔhydH°). The energy needed to change Cu(s) to Cu²⁺(aq) is not balanced by the hydration energy released.",
+  "marks": 1,
+  "keywords": [
+   "high enthalpy of atomisation/enthalpy of atomisation/atomisation/atomization/sublimation",
+   "low enthalpy of hydration/enthalpy of hydration/hydration"
+  ],
+  "explain": "Cu is the only 3d metal with a positive E°(M²⁺/M).",
+  "ways": [
+   "Which 3d element has a positive E°(M²⁺/M), and why? Cu. (2023)",
+   "Assertion–Reason: E°(Cu²⁺/Cu) is +0.34 V; it is due to low ΔhydH° and high ΔaH°. Both true, and R explains A. (2026, 2023)",
+   "Why does copper not displace hydrogen from acids? Its E° is positive, so it is less reactive than hydrogen. (2022)",
+   "Assertion–Reason: Cu cannot liberate H₂ from dilute mineral acids; Cu has a positive electrode potential. Both true, and R explains A. (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R05",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Atomic Size, Melting Point and Atomisation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/4"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Which element of the 3d series has the lowest enthalpy of atomisation, and why?",
+  "answer": "Zinc. Its 3d-orbitals are completely filled (3d¹⁰), so it has no unpaired electrons for metallic bonding. The metallic bonding is weak.",
+  "marks": 2,
+  "keywords": [
+   "zinc/Zn",
+   "no unpaired electrons/completely filled/fully filled/3d¹⁰/d¹⁰/no unpaired/paired",
+   "weak metallic bonding/weak"
+  ],
+  "explain": "If Zn is not in the list, look for Mn next.",
+  "ways": [
+   "MCQ: which 3d element has the lowest enthalpy of atomisation: Sc, Cr, Cu or Zn? Zn. (2024)",
+   "MCQ: which has the lowest enthalpy of atomisation among Cr, V, Mn and Fe? Mn: its half-filled 3d⁵ gives weaker metallic bonding. (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R06",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How is potassium permanganate prepared from pyrolusite ore (MnO₂)? Write the equations.",
+  "answer": "Step 1: MnO₂ is fused with KOH in the presence of air (or KNO₃). Dark green potassium manganate is formed.\n2MnO₂ + 4KOH + O₂ → 2K₂MnO₄ + 2H₂O\nStep 2: the manganate ion disproportionates in neutral or acidic solution and gives permanganate.\n3MnO₄²⁻ + 4H⁺ → 2MnO₄⁻ + MnO₂ + 2H₂O",
+  "marks": 2,
+  "keywords": [
+   "KOH/4KOH/4 KOH",
+   "K₂MnO₄/2K₂MnO₄/potassium manganate/manganate/2 K₂MnO₄",
+   "2MnO₄⁻/KMnO₄/permanganate/MnO₄⁻/2 MnO₄⁻"
+  ],
+  "explain": "In industry, step 2 is electrolytic oxidation in alkaline solution: MnO₄²⁻ → MnO₄⁻ + e⁻.",
+  "ways": [
+   "MCQ: what forms when MnO₂ is fused with KOH in air? K₂MnO₄. (2024)",
+   "How is potassium manganate prepared from pyrolusite ore? Step 1 only. (2025)",
+   "Complete: 2MnO₂ + 4KOH + O₂ → 2K₂MnO₄ + 2H₂O (2026, 2023)",
+   "A black-brown solid (A) fused with KOH in air gives a dark green compound (B), which on electrolytic oxidation in alkaline medium gives a dark purple compound (C). A = MnO₂, B = K₂MnO₄, C = KMnO₄. (2026)",
+   "Pyrolusite + KOH in air gives dark green A, which gives purple B in acidic medium. A = K₂MnO₄, B = KMnO₄. (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R07",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Zr and Hf have almost the same atomic radii and similar properties. Why?",
+  "answer": "It is because of lanthanoid contraction. Between Zr and Hf the 4f-orbitals get filled. The 4f-electrons shield poorly, so the size decreases and this cancels the increase in size expected from the 4d to the 5d series.",
+  "marks": 1,
+  "keywords": [
+   "lanthanoid contraction",
+   "4f/shield poorly/poor shielding"
+  ],
+  "explain": "Radii: Zr 160 pm, Hf 159 pm.",
+  "ways": [
+   "Assertion–Reason: separation of Zr and Hf is difficult; they have almost the same radii because of lanthanoid contraction. Both true, and R explains A. (2026, 2024)",
+   "Assertion–Reason: Zr and Hf have almost identical radii; they show similar properties. Both true, but R does not explain A. (2023)",
+   "Assertion–Reason: separation of Zr and Hf is difficult because they lie in the same group. A is true, but the correct reason is lanthanoid contraction. (2026)",
+   "Assertion–Reason: separation of Zr and Hf is difficult; Zr and Hf are radioactive. A is true, R is false. (2024)",
+   "Why do the 4d and 5d series resemble each other more than they resemble the 3d series? The same reason. (2026, 2022)",
+   "How does lanthanoid contraction affect the radii of the second and third transition series? They become almost the same. (2024)"
+  ]
+ },
+ {
+  "id": "c12-4-R08",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Atomic Size, Melting Point and Atomisation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/4"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do transition metals have high enthalpies of atomisation?",
+  "answer": "They have a large number of unpaired electrons. Both (n–1)d and ns electrons take part in metallic bonding, so the interatomic attraction is strong and more energy is needed to separate the atoms.",
+  "marks": 1,
+  "keywords": [
+   "unpaired electrons/(n–1)d and ns electrons/d electrons",
+   "strong metallic bonding/metallic bonding/interatomic attraction/metallic bond/metallic bonds/interatomic forces/interatomic"
+  ],
+  "explain": "More unpaired electrons → stronger metallic bonding → higher enthalpy of atomisation.",
+  "ways": [
+   "Assertion–Reason: transition metals have high enthalpy of atomisation; more unpaired electrons result in weak metallic bonding. A is true, R is false: the bonding is strong. (2023)",
+   "Assertion–Reason: transition metals have high enthalpy of atomisation because they have low melting points. A is true, R is false. (2024)"
+  ]
+ },
+ {
+  "id": "c12-4-R09",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Which element of the 3d series shows the largest number of oxidation states? Give the reason.",
+  "answer": "Manganese, from +2 to +7. Its configuration is 3d⁵ 4s²: it has the maximum number of unpaired d-electrons, and all seven outer electrons can take part in bonding.",
+  "marks": 2,
+  "keywords": [
+   "manganese/Mn",
+   "3d⁵ 4s²/unpaired electrons/unpaired/seven"
+  ],
+  "explain": "Elements near the middle of the series show the most states; those at the ends show few.",
+  "ways": [
+   "MCQ: which shows the maximum number of oxidation states: Sc, Cr, Mn or Fe? Mn. (2026, 2025, 2024)",
+   "Why does manganese show the highest oxidation state of +7 in the 3d series? It can use all its 3d⁵ 4s² electrons. (2023)",
+   "Assertion–Reason: the highest oxidation state of Mn is +7 in the 3d series; transition metals show variable oxidation states. Both true, but R does not explain A. (2026, 2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R10",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "The E°(Mn²⁺/Mn) value (–1.18 V) is highly negative compared with neighbouring elements. Why?",
+  "answer": "Mn loses two electrons to form Mn²⁺, which has an extra stable half-filled 3d⁵ configuration. So Mn is oxidised to Mn²⁺ easily.",
+  "marks": 1,
+  "keywords": [
+   "Mn²⁺",
+   "half-filled/half filled/3d⁵/d⁵"
+  ],
+  "explain": "Highly negative E°(M²⁺/M) means M²⁺ forms easily.",
+  "ways": [
+   "Assertion–Reason: E°(Mn²⁺/Mn) is highly negative because Mn²⁺ is very stable with a half-filled 3d⁵ configuration. Both true, and R explains A. (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R11",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Which element of the 3d series is a strong reducing agent in the +2 oxidation state, and why?",
+  "answer": "Chromium. Cr²⁺ (3d⁴) loses one electron easily to form Cr³⁺ (3d³), which is more stable because its t₂g level is half-filled.",
+  "marks": 1,
+  "keywords": [
+   "chromium/Cr/Cr²⁺",
+   "Cr³⁺",
+   "t₂g/half-filled/half filled/3d³/more stable/t₂g³/d³/stable"
+  ],
+  "explain": "t₂g is the set of three lower-energy d-orbitals of the ion in water. In Cr³⁺ each of them holds one electron, so the set is half-filled.",
+  "ways": [
+   "Why is Cr²⁺ a strong reducing agent? The same reason. (2023, 2022)"
+  ]
+ },
+ {
+  "id": "c12-4-R12",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is the Cu⁺ ion not stable in aqueous solution?",
+  "answer": "Cu⁺ undergoes disproportionation in water:\n2Cu⁺(aq) → Cu²⁺(aq) + Cu(s)\nCu²⁺ is more stable because its hydration enthalpy is much more negative, and this makes up for the second ionisation enthalpy of copper.",
+  "marks": 2,
+  "keywords": [
+   "disproportionation/disproportionates",
+   "2Cu⁺/Cu²⁺/2 Cu⁺",
+   "hydration enthalpy/hydration/enthalpy of hydration"
+  ],
+  "explain": "Disproportionation: the same species is both oxidised and reduced. Cu⁺ is 3d¹⁰, but in water hydration matters more than the filled d-shell.",
+  "ways": [
+   "Which is more stable in water, Cu₂Cl₂ or CuCl₂? CuCl₂. (2024)",
+   "Which is the most stable oxidation state of Cu, and why? +2, because of the high hydration enthalpy of Cu²⁺. (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R13",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Magnetic Properties and Colour",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Sc³⁺ is colourless in aqueous solution whereas Ti³⁺ is coloured. Why?\n(Atomic numbers: Sc = 21, Ti = 22)",
+  "answer": "Sc³⁺ is 3d⁰: it has no d-electron, so no d–d transition is possible.\nTi³⁺ is 3d¹: its one unpaired electron absorbs visible light and shows a d–d transition.",
+  "marks": 2,
+  "keywords": [
+   "3d⁰/d⁰/no unpaired/no d-electron",
+   "3d¹/d¹/one unpaired/unpaired electron/unpaired",
+   "d–d transition/d-d transition/d–d/d-d"
+  ],
+  "explain": "[Ti(H₂O)₆]³⁺ is purple.",
+  "ways": [
+   "Which out of Ti⁴⁺, Cr³⁺ and V³⁺ is colourless, and why? Ti⁴⁺: it is 3d⁰. (2024, 2022)",
+   "[Ti(H₂O)₆]⁴⁺ is colourless: Ti⁴⁺ is 3d⁰. (2023 Compartment)",
+   "Salts of Sc³⁺ are white: no unpaired d-electron. (2025 Compartment)",
+   "Which 3d element is colourless in the +3 state? Sc. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-4-R14",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the transition element of the 3d series that does not show variable oxidation states. Give the reason.",
+  "answer": "Scandium. It loses three electrons (3d¹ 4s²) and forms Sc³⁺, which has the stable noble gas configuration of argon. So it shows only +3.",
+  "marks": 2,
+  "keywords": [
+   "scandium/Sc",
+   "noble gas configuration/noble gas/3d⁰/d⁰/argon/inert gas"
+  ],
+  "explain": "Zn also shows only one state (+2), but it is not a transition element.",
+  "ways": [
+   "MCQ: which does not show variable oxidation states: Fe, Cu, Mn or Sc? Sc. (2026, 2025, 2024, 2023)",
+   "Which 3d element shows only the +3 oxidation state? Sc. (2024)"
+  ]
+ },
+ {
+  "id": "c12-4-R15",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Magnetic Properties and Colour",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Cu²⁺ salts are coloured while Zn²⁺ salts are white. Give the reason.",
+  "answer": "Cu²⁺ is 3d⁹: it has one unpaired electron, which shows a d–d transition by absorbing visible light.\nZn²⁺ is 3d¹⁰: it has no unpaired electron, so no d–d transition is possible.",
+  "marks": 2,
+  "keywords": [
+   "3d⁹/d⁹/one unpaired/unpaired electron",
+   "3d¹⁰/d¹⁰/no unpaired/completely filled/fully filled",
+   "d–d transition/d-d transition/d–d/d-d"
+  ],
+  "explain": "Anhydrous CuSO₄ is white; the blue colour needs water around Cu²⁺.",
+  "ways": [
+   "Cu²⁺ is coloured while Cu⁺ is colourless in water: Cu²⁺ is 3d⁹; Cu⁺ is 3d¹⁰. (2026, 2022 Compartment)",
+   "Zn²⁺ salts are colourless while Ni²⁺ salts are coloured: Ni²⁺ is 3d⁸ with two unpaired electrons. (2023)",
+   "Why is ZnSO₄ white? Zn²⁺ is 3d¹⁰. (2023 Compartment)",
+   "Out of Cu²⁺, Zn²⁺, Fe²⁺ and Co²⁺, which is colourless in water? Zn²⁺. (2025 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-4-R16",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the effect of increasing the pH of a solution of potassium dichromate? Write the ionic equation.",
+  "answer": "The orange colour changes to yellow. In alkaline medium, dichromate ions change to chromate ions:\nCr₂O₇²⁻ + 2OH⁻ → 2CrO₄²⁻ + H₂O\nOn adding acid the change is reversed: 2CrO₄²⁻ + 2H⁺ → Cr₂O₇²⁻ + H₂O",
+  "marks": 2,
+  "keywords": [
+   "yellow",
+   "chromate/CrO₄²⁻/2CrO₄²⁻/2 CrO₄²⁻",
+   "2OH⁻/alkaline/OH⁻/2 OH⁻"
+  ],
+  "explain": "Cr stays +6 in both ions, so this is not a redox reaction.",
+  "ways": [
+   "Complete: Cr₂O₇²⁻ + 2OH⁻ → 2CrO₄²⁻ + H₂O. (2023)",
+   "What happens when sodium chromate is acidified? It turns from yellow to orange as sodium dichromate forms. (2024)",
+   "MCQ: into what does Cr₂O₇²⁻ change in alkaline medium? CrO₄²⁻. (2026) And CrO₄²⁻ in acidic medium? Cr₂O₇²⁻. (2026)",
+   "MCQ: yellow potassium chromate turns orange in a dirty test tube. What was in the tube? HCl solution. (2025)",
+   "MCQ: in which medium does dichromate change to chromate? Basic. (2024)",
+   "Which oxoanion of chromium is stable in (a) acidic, (b) basic medium? (a) Cr₂O₇²⁻; (b) CrO₄²⁻. (2026, 2025 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-4-R17",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do actinoids show a wide range of oxidation states?",
+  "answer": "The 5f, 6d and 7s orbitals have comparable energies, so electrons from all three can take part in bonding.",
+  "marks": 1,
+  "keywords": [
+   "5f, 6d and 7s/5f 6d 7s/5f",
+   "comparable energies/similar energies/comparable/similar/nearly the same"
+  ],
+  "explain": "In lanthanoids the 4f electrons are deep inside, so they mostly show only +3.",
+  "ways": [
+   "MCQ or assertion–reason with this reason: comparable energies of 5f, 6d and 7s orbitals. Both true, and R explains A. (2026, 2025)",
+   "Assertion–Reason: actinoids show a wide range of oxidation states; actinoids are radioactive. Both true, but R does not explain A. (2026, 2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R18",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2022,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is the E° value of the Mn³⁺/Mn²⁺ couple (+1.57 V) much more positive than that of Cr³⁺/Cr²⁺?",
+  "answer": "Mn³⁺ (3d⁴) gains an electron easily and becomes Mn²⁺, which has a stable half-filled 3d⁵ configuration. Cr³⁺ is itself very stable (3d³, half-filled t₂g level), so it is not reduced easily to Cr²⁺.",
+  "marks": 1,
+  "keywords": [
+   "Mn²⁺",
+   "half-filled/half filled/3d⁵/d⁵",
+   "Cr³⁺/3d³"
+  ],
+  "explain": "High positive E° means the ion on the left is easily reduced.",
+  "ways": [
+   "Why is it more positive than E°(Fe³⁺/Fe²⁺)? Mn²⁺ (3d⁵) is more stable than Mn³⁺; for iron it is Fe³⁺ that is 3d⁵. (2026, 2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R19",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens when KMnO₄ is heated to 513 K? Write the equation.",
+  "answer": "It decomposes to potassium manganate, manganese dioxide and oxygen:\n2KMnO₄ → K₂MnO₄ + MnO₂ + O₂",
+  "marks": 1,
+  "keywords": [
+   "K₂MnO₄/potassium manganate",
+   "MnO₂/manganese dioxide",
+   "O₂/oxygen"
+  ],
+  "explain": "Heat is written over the arrow. Check: Mn goes from +7 to +6 and +4, and O goes from –2 to 0."
+ },
+ {
+  "id": "c12-4-R20",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "hard",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the ionic equations for the reaction of permanganate ions with iodide ions (a) in acidic medium, (b) in neutral or faintly alkaline medium.",
+  "answer": "(a) Acidic: iodine is formed.\n2MnO₄⁻ + 10I⁻ + 16H⁺ → 2Mn²⁺ + 5I₂ + 8H₂O\n(b) Faintly alkaline: iodate is formed.\n2MnO₄⁻ + I⁻ + H₂O → 2MnO₂ + IO₃⁻ + 2OH⁻",
+  "marks": 2,
+  "keywords": [
+   "5I₂/I₂/iodine/5 I₂",
+   "2Mn²⁺/Mn²⁺/2 Mn²⁺",
+   "IO₃⁻/iodate",
+   "2MnO₂/MnO₂/2 MnO₂"
+  ],
+  "explain": "Mn²⁺ forms in acid (5 electrons), MnO₂ in alkaline medium (3 electrons).",
+  "ways": [
+   "MCQ: to what does alkaline KMnO₄ oxidise iodide? IO₃⁻. (2025, 2023)",
+   "Complete: 2MnO₄⁻ + H₂O + I⁻ → 2MnO₂ + 2OH⁻ + IO₃⁻ (2025, 2024)",
+   "Complete: 2MnO₄⁻ + 10I⁻ + 16H⁺ → 2Mn²⁺ + 8H₂O + 5I₂ (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R21",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is actinoid contraction greater from element to element than lanthanoid contraction?",
+  "answer": "5f-electrons shield the nuclear charge more poorly than 4f-electrons do. So the effective nuclear charge increases more from one actinoid to the next, and the size decreases more.",
+  "marks": 1,
+  "keywords": [
+   "5f/5f-electrons",
+   "poor shielding/more poorly/poorly/shielding/shield"
+  ],
+  "explain": "5f-orbitals spread out further from the nucleus than 4f-orbitals, so they shield less.",
+  "ways": [
+   "Assertion–Reason: actinoid contraction is greater from element to element; actinoids show a wide range of oxidation states. Both true, but R does not explain A. (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R22",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Atomic Size, Melting Point and Atomisation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "In a 3d-series graph of melting points, chromium has the highest value and manganese has a much lower one. Explain.",
+  "answer": "Cr is 3d⁵ 4s¹: it has six unpaired electrons, and all of them take part in metallic bonding. So its metallic bonding is the strongest.\nMn has a stable half-filled 3d⁵ configuration. Its d-electrons are held more tightly and take less part in bonding, so its metallic bonding is weaker.",
+  "marks": 2,
+  "keywords": [
+   "unpaired electrons/six unpaired/more unpaired",
+   "strong metallic bonding/strongest/metallic bonding",
+   "half-filled/half filled/3d⁵/d⁵",
+   "weaker/weak"
+  ],
+  "explain": "Tc in the 4d series also falls below its neighbours.",
+  "ways": [
+   "Which 3d element has the highest melting point, and why? Cr: it has the most unpaired electrons. (2025, 2023, 2022 Compartment)",
+   "MCQ: how does the melting point of transition metals change with atomic number along a series? It first increases, then decreases. (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R23",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "q": "Which transition metal shows both +1 and +2 oxidation states?",
+  "options": [
+   "Mn",
+   "Zn",
+   "Sc",
+   "Cu"
+  ],
+  "answer": 3,
+  "explain": "Cu is 3d¹⁰ 4s¹. Losing the 4s electron gives Cu⁺ (3d¹⁰); losing one more gives Cu²⁺ (3d⁹). Zn shows only +2 and Sc only +3.\nKey idea: Look for one lone electron outside a filled d-shell.",
+  "marks": 1,
+  "ways": [
+   "Which 3d metal shows the +1 oxidation state most often, and why? Cu, because losing one electron leaves a stable 3d¹⁰ configuration. (2024, 2022)"
+  ]
+ },
+ {
+  "id": "c12-4-R24",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Out of Cr³⁺, V³⁺ and Mn³⁺, which is the strongest oxidising agent? Give the reason.\n(Atomic numbers: V = 23, Cr = 24, Mn = 25)",
+  "answer": "Mn³⁺. It is 3d⁴ and gains one electron easily to form Mn²⁺, which has a stable half-filled 3d⁵ configuration.",
+  "marks": 1,
+  "keywords": [
+   "Mn³⁺",
+   "Mn²⁺/gains one electron/gain one electron",
+   "half-filled/half filled/3d⁵/d⁵"
+  ],
+  "explain": "An oxidising agent is itself reduced, so ask which ion wants one more electron.",
+  "ways": [
+   "Out of Cr³⁺ and Mn³⁺, which is the stronger oxidising agent, and why? Mn³⁺. (2026, 2024)",
+   "MCQ: which is a strong oxidising agent in water: Zn²⁺, Mn²⁺, Mn³⁺ or Cr²⁺? Mn³⁺. (2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R25",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Magnetic Properties and Colour",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do transition metals generally form coloured compounds?",
+  "answer": "Their ions have unpaired electrons in d-orbitals. An electron absorbs light of a certain energy from the visible region and jumps from a lower to a higher d-orbital (d–d transition). The colour seen is complementary to the light absorbed.",
+  "marks": 1,
+  "keywords": [
+   "unpaired electrons/unpaired/partly filled/partially filled",
+   "d–d transition/d-d transition/d d transition/d–d/d-d"
+  ],
+  "explain": "No unpaired d-electron (d⁰ or d¹⁰) → usually colourless."
+ },
+ {
+  "id": "c12-4-R26",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Cr²⁺ and Mn³⁺ both have the d⁴ configuration, but Cr²⁺ is strongly reducing while Mn³⁺ is strongly oxidising. Why?",
+  "answer": "Cr²⁺ loses one electron: d⁴ → d³. Cr³⁺ is stable because its t₂g level is half-filled, so Cr²⁺ is a reducing agent.\nMn³⁺ gains one electron: d⁴ → d⁵. Mn²⁺ is stable because its 3d level is half-filled, so Mn³⁺ is an oxidising agent.",
+  "marks": 2,
+  "keywords": [
+   "Cr³⁺",
+   "t₂g/d³/3d³/t₂g³",
+   "Mn²⁺",
+   "half-filled/half filled/3d⁵/d⁵"
+  ],
+  "explain": "One goes down to d³, the other goes up to d⁵."
+ },
+ {
+  "id": "c12-4-R27",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Electronic Configuration and Transition Elements",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Define transition elements. Write two characteristics of transition elements.",
+  "answer": "Transition elements are elements that have incompletely filled d-orbitals in the ground state or in any one of their oxidation states.\nCharacteristics (any two):\n(1) They show variable oxidation states.\n(2) They form coloured compounds.\n(3) They form complex compounds.\n(4) They and their compounds act as catalysts.",
+  "marks": 3,
+  "keywords": [
+   "incompletely filled d-orbitals/incompletely filled/partly filled/partially filled/incomplete",
+   "any oxidation state/oxidation states/oxidation state/ions",
+   "variable oxidation states / coloured / complex / catalysts/variable/coloured/complex/complexes/catalysts/catalytic/paramagnetic"
+  ],
+  "explain": "Do not define them as 'elements of groups 3–12': group 12 does not fit.",
+  "ways": [
+   "What are transition elements? (2026)",
+   "Define transition elements. Which d-block elements may not be regarded as transition elements? Zn, Cd and Hg. (2022)"
+  ]
+ },
+ {
+  "id": "c12-4-R28",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is the highest oxidation state of a transition metal shown in its oxoanions (negative ions that contain oxygen, such as MnO₄⁻)?",
+  "answer": "Oxygen is highly electronegative and small, and it can form multiple bonds with the metal atom. This stabilises the high oxidation state, as in MnO₄⁻ (Mn is +7).",
+  "marks": 1,
+  "keywords": [
+   "multiple bonds/multiple bond/double bonds"
+  ],
+  "explain": "Fluorine can form only one bond per atom: the highest fluoride of Mn is MnF₄, but the highest oxide is Mn₂O₇.",
+  "ways": [
+   "Assertion–Reason: transition metals show their highest oxidation state with oxygen; oxygen can form multiple bonds to metals. Both true, and R explains A. (2026, 2023)",
+   "Why does Mn show +7 with oxygen but only +4 with fluorine? Oxygen forms multiple bonds with Mn; fluorine forms only single bonds. (2023)",
+   "Why is oxygen better than fluorine at stabilising high oxidation states? The same reason. (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R29",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Magnetic Properties and Colour",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "q": "Which ion has the highest magnetic moment?\n(Atomic numbers: Cr = 24, Fe = 26, Co = 27, Ni = 28)",
+  "options": [
+   "Fe²⁺",
+   "Co²⁺",
+   "Cr³⁺",
+   "Ni²⁺"
+  ],
+  "answer": 0,
+  "explain": "Unpaired electrons: Fe²⁺ (3d⁶) 4, Co²⁺ (3d⁷) 3, Cr³⁺ (3d³) 3, Ni²⁺ (3d⁸) 2. More unpaired electrons mean a higher magnetic moment.\nKey idea: Count unpaired electrons; there is no need to calculate μ.",
+  "traps": [
+   "More d-electrons does not mean more unpaired electrons: after d⁵ they pair up."
+  ],
+  "marks": 1,
+  "ways": [
+   "Which of the same four ions has the lowest magnetic moment? Ni²⁺, n = 2. (2024 Compartment)",
+   "Highest among Ti³⁺, Cr³⁺, Mn²⁺ and Ni²⁺: Mn²⁺, n = 5. (2025)",
+   "Maximum unpaired d-electrons among Fe³⁺, V³⁺, Ti³⁺ and Sc³⁺: Fe³⁺, n = 5. (2023)",
+   "Which is more paramagnetic, Mn²⁺ or Ti²⁺? Mn²⁺ (n = 5; Ti²⁺ has n = 2). (2026)",
+   "Number of unpaired electrons: Cr³⁺ 3 (2023); V³⁺ 2 and Ti³⁺ 1 (2022 Compartment)."
+  ]
+ },
+ {
+  "id": "c12-4-R30",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How does acidified potassium permanganate react with Fe²⁺ ions? Write the ionic equation.",
+  "answer": "It oxidises Fe²⁺ (green) to Fe³⁺ (yellow):\nMnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O",
+  "marks": 1,
+  "keywords": [
+   "Mn²⁺",
+   "5Fe³⁺/Fe³⁺/5 Fe³⁺",
+   "4H₂O/4 H₂O"
+  ],
+  "explain": "MnO₄⁻ takes 5 electrons and each Fe²⁺ gives one, so the ratio is 1 : 5.",
+  "ways": [
+   "KMnO₄ is an oxidising agent in acidic medium. Write an ionic equation to support this. MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-4-R31",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "Atomic Size, Melting Point and Atomisation",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are Zn, Cd and Hg soft metals with low melting points?",
+  "answer": "Their d-orbitals are completely filled, so there are no unpaired d-electrons for metallic bonding. The metallic bonds are weak.",
+  "marks": 1,
+  "keywords": [
+   "completely filled/no unpaired/fully filled/d¹⁰/paired/3d¹⁰",
+   "weak metallic bonding/metallic bonds are weak/weak"
+  ],
+  "explain": "Hg is the only one of the three that is a liquid at room temperature.",
+  "ways": [
+   "Why are the melting and boiling points of Zn, Cd and Hg low? The same reason. (2024)",
+   "Chromium is hard but zinc is soft: Cr has six unpaired electrons and strong metallic bonding; Zn has none. (2022)",
+   "MCQ: which has the lowest melting point: Fe, Mn, Zn or Cu? Zn. (2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R32",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do transition metals show variable oxidation states?",
+  "answer": "The energies of the (n–1)d and ns orbitals are nearly the same, so electrons of both orbitals can take part in bonding.",
+  "marks": 1,
+  "keywords": [
+   "(n–1)d and ns/ns and (n–1)d/d and s/d electrons",
+   "similar energy/nearly the same/comparable/similar/take part in bonding/energy difference/small difference/almost same/equal energy"
+  ],
+  "explain": "Different numbers of d-electrons can be used, so there are several states."
+ },
+ {
+  "id": "c12-4-R33",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Magnetic Properties and Colour",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "q": "In which pair are both ions coloured in aqueous solution?\n(Atomic numbers: Cu = 29, Ti = 22, Co = 27, Fe = 26)",
+  "options": [
+   "Cu⁺ and Ti⁴⁺",
+   "Ti⁴⁺ and Co²⁺",
+   "Co²⁺ and Fe²⁺",
+   "Cu⁺ and Fe²⁺"
+  ],
+  "answer": 2,
+  "explain": "Co²⁺ is 3d⁷ and Fe²⁺ is 3d⁶, so both have unpaired d-electrons. Cu⁺ is 3d¹⁰ and Ti⁴⁺ is 3d⁰; both are colourless.\nKey idea: Cross out every ion that is d⁰ or d¹⁰.",
+  "marks": 1,
+  "ways": [
+   "Which out of Sc³⁺, Fe³⁺ and Zn²⁺ is coloured, and why? Fe³⁺ (3d⁵). (2024)",
+   "Which is colourless: Sc³⁺, Fe³⁺, Cr³⁺ or Co³⁺? Sc³⁺. (2025)",
+   "Which is not coloured: Cu⁺, Ni²⁺, Co²⁺ or V³⁺? Cu⁺. (2025)",
+   "Which of Cu⁺, Sc³⁺, Fe²⁺, Ti³⁺ and Zn²⁺ are coloured? Fe²⁺ and Ti³⁺. (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R34",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Catalysts, Complexes, Interstitial Compounds and Alloys",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do transition metals form alloys easily?",
+  "answer": "They have nearly the same atomic sizes (radii), so atoms of one metal can easily take the place of atoms of another in the crystal lattice.",
+  "marks": 1,
+  "keywords": [
+   "similar atomic size/same atomic size/atomic sizes/similar atomic radii/radii/similar size/same size"
+  ],
+  "explain": "Alloys form easily when the metallic radii differ by less than about 15%.",
+  "ways": [
+   "MCQ: which property lets transition metals form alloys? Similar atomic radii. (2026, 2024)"
+  ]
+ },
+ {
+  "id": "c12-4-R35",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Name a member of the lanthanoid series which shows (a) the +4 oxidation state, (b) the +2 oxidation state.",
+  "answer": "(a) Cerium, Ce (terbium, Tb, is also correct)\n(b) Europium, Eu (ytterbium, Yb, is also correct)",
+  "marks": 1,
+  "keywords": [
+   "cerium/Ce/terbium/Tb/praseodymium/Pr",
+   "europium/Eu/ytterbium/Yb/samarium/Sm"
+  ],
+  "explain": "Ce⁴⁺ is 4f⁰, Tb⁴⁺ and Eu²⁺ are 4f⁷, and Yb²⁺ is 4f¹⁴: empty, half-filled or full.",
+  "ways": [
+   "MCQ: the most common oxidation states of cerium are +3 and +4. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-4-R36",
+  "year": 2025,
+  "paper": "Visually impaired Compartment",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "q": "Which oxidation state is the most common and stable for all lanthanoids?",
+  "options": [
+   "+2",
+   "+4",
+   "+3",
+   "+6"
+  ],
+  "answer": 2,
+  "explain": "All lanthanoids show +3. A few also show +2 (Eu, Yb) or +4 (Ce, Tb), but they tend to go back to +3.\nKey idea: One state is shared by every member from La to Lu.",
+  "marks": 1
+ },
+ {
+  "id": "c12-4-R37",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Electronic Configuration and Transition Elements",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Name two elements of the 3d series that show anomalous electronic configurations. Write the configurations.",
+  "answer": "Chromium: [Ar] 3d⁵ 4s¹\nCopper: [Ar] 3d¹⁰ 4s¹\nHalf-filled and completely filled d-orbitals are extra stable.",
+  "marks": 2,
+  "keywords": [
+   "chromium/Cr",
+   "copper/Cu",
+   "3d⁵ 4s¹",
+   "3d¹⁰ 4s¹"
+  ],
+  "explain": "The 3d and 4s energies are close, so one 4s electron can move to 3d.",
+  "ways": [
+   "MCQ: configuration of chromium: [Ar] 3d⁵ 4s¹. (2026)",
+   "MCQ: which element has the configuration [Ar] 3d¹⁰ 4s¹? Cu. (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R38",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Atomic Size, Melting Point and Atomisation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2022,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do transition metals have high melting points?",
+  "answer": "Many electrons from the (n–1)d-orbitals, along with the ns electrons, take part in metallic bonding. The metallic bonds are strong, so a high temperature is needed to break them.",
+  "marks": 1,
+  "keywords": [
+   "(n–1)d electrons/unpaired electrons/d-orbitals/d electrons",
+   "strong metallic bonding/metallic bonds/metallic bonding/metallic bond"
+  ],
+  "explain": "The same reason explains the high boiling points and hardness.",
+  "ways": [
+   "Assertion–Reason: transition metals have high melting points; they have incompletely filled d-orbitals. Both true, but the board's key says R does not explain A. The full reason is strong metallic bonding. (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R39",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "MnO is basic while Mn₂O₇ is acidic. Give the reason.",
+  "answer": "In MnO, manganese is in the low +2 state, so the oxide is ionic and basic. In Mn₂O₇ it is in the high +7 state, so the oxide is covalent and acidic. As the oxidation state increases, ionic character decreases.",
+  "marks": 1,
+  "keywords": [
+   "+2/low oxidation state/lower oxidation state",
+   "+7/high oxidation state/higher oxidation state",
+   "ionic / covalent/ionic/covalent"
+  ],
+  "explain": "The same change is seen in CrO (basic), Cr₂O₃ (amphoteric) and CrO₃ (acidic).",
+  "ways": [
+   "Why are lower oxides of transition metals basic and the highest ones acidic or amphoteric? The same reason. (2024)",
+   "MCQ: which is most basic: Mn₂O₇, MnO₂, MnO or Mn₂O₃? MnO. (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R40",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Out of Cr and Zn, which has the higher third ionisation enthalpy? Give the reason. What does it tell you about the oxidation states of zinc?",
+  "answer": "Zn. Zn²⁺ has a stable, completely filled 3d¹⁰ configuration, so removing a third electron is very difficult.\nTherefore zinc does not show an oxidation state higher than +2.",
+  "marks": 2,
+  "keywords": [
+   "Zn/zinc",
+   "3d¹⁰/completely filled/fully filled/d¹⁰",
+   "+2"
+  ],
+  "explain": "High third ionisation enthalpies are also why Cu and Ni rarely go above +2.",
+  "ways": [
+   "Which 3d element has the highest third ionisation enthalpy? Zn. (2022 Compartment)",
+   "Name two 3d elements with quite high third ionisation enthalpies. Any two of Cu, Ni, Zn (Mn was also accepted). (2025)",
+   "Why is it difficult to get an oxidation state above +2 for Zn? Its third ionisation enthalpy is very high. (2025 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-4-R41",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do the E°(M²⁺/M) values not show a regular trend across the 3d series?",
+  "answer": "E° depends on the sum of the first and second ionisation enthalpies (ΔiH₁ + ΔiH₂) and the sublimation (atomisation) enthalpy. These values change irregularly across the series.",
+  "marks": 1,
+  "keywords": [
+   "ionisation enthalpies/ionisation/ionization",
+   "sublimation / atomisation enthalpy/sublimation/atomisation/atomization"
+  ],
+  "explain": "Sublimation enthalpy is especially low for Mn; hydration enthalpy also plays a part."
+ },
+ {
+  "id": "c12-4-R42",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Catalysts, Complexes, Interstitial Compounds and Alloys",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do transition metals form a large number of interstitial compounds? How does the hardness of the metal change?",
+  "answer": "Small atoms such as H, B, C and N get trapped in the empty spaces (voids) between the metal atoms in the crystal lattice.\nThe interstitial compound is harder than the pure metal.",
+  "marks": 2,
+  "keywords": [
+   "small atoms/H, B, C and N/small",
+   "empty spaces/voids/interstitial sites/holes/spaces/vacant",
+   "harder/hard/increases"
+  ],
+  "explain": "They also have higher melting points, but they still conduct like metals.",
+  "ways": [
+   "MCQ: compared with the pure metal, interstitial compounds are harder. (2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R43",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How is sodium dichromate prepared from chromite ore (FeCr₂O₄)? Write the equations.",
+  "answer": "Chromite ore is fused with sodium carbonate in excess of air:\n4FeCr₂O₄ + 8Na₂CO₃ + 7O₂ → 8Na₂CrO₄ + 2Fe₂O₃ + 8CO₂\nThe yellow sodium chromate solution is filtered and acidified:\n2Na₂CrO₄ + 2H⁺ → Na₂Cr₂O₇ + 2Na⁺ + H₂O",
+  "marks": 2,
+  "keywords": [
+   "Na₂CO₃/sodium carbonate/8Na₂CO₃/8 Na₂CO₃",
+   "Na₂CrO₄/8Na₂CrO₄/sodium chromate/8 Na₂CrO₄",
+   "acidified/H⁺/2H⁺/acid/2 H⁺"
+  ],
+  "explain": "Balance the first equation by oxygen: 7O₂ for 4 moles of ore.",
+  "ways": [
+   "Complete: 4FeCr₂O₄ + 8Na₂CO₃ + 7O₂ → 8Na₂CrO₄ + 2Fe₂O₃ + 8CO₂. (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R44",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "How is potassium dichromate prepared from sodium chromate? Write a balanced equation for each step.",
+  "answer": "Step 1: sodium chromate solution is acidified with sulphuric acid.\n2Na₂CrO₄ + 2H⁺ → Na₂Cr₂O₇ + 2Na⁺ + H₂O\nStep 2: the sodium dichromate solution is treated with potassium chloride.\nNa₂Cr₂O₇ + 2KCl → K₂Cr₂O₇ + 2NaCl",
+  "marks": 2,
+  "keywords": [
+   "acidified/2H⁺/H⁺/sulphuric acid/2 H⁺",
+   "Na₂Cr₂O₇/sodium dichromate",
+   "KCl/2KCl/potassium chloride/2 KCl"
+  ],
+  "explain": "K₂Cr₂O₇ is less soluble than Na₂Cr₂O₇, so its orange crystals separate on cooling.",
+  "ways": [
+   "How do you prepare Na₂Cr₂O₇ from Na₂CrO₄? By acidifying it (first step only). (2025)",
+   "Complete: 2Na₂CrO₄ + 2H⁺ → Na₂Cr₂O₇ + 2Na⁺ + H₂O (2026)",
+   "Complete: Na₂Cr₂O₇ + 2KCl → K₂Cr₂O₇ + 2NaCl (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R45",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Complete the reaction and show that it is a disproportionation reaction:\n3MnO₄²⁻ + 4H⁺ → ?",
+  "answer": "3MnO₄²⁻ + 4H⁺ → 2MnO₄⁻ + MnO₂ + 2H₂O\nMn is +6 in MnO₄²⁻. It increases to +7 in MnO₄⁻ (oxidation) and decreases to +4 in MnO₂ (reduction). The same element is oxidised and reduced, so it is disproportionation.",
+  "marks": 2,
+  "keywords": [
+   "2MnO₄⁻/MnO₄⁻/2 MnO₄⁻",
+   "MnO₂",
+   "+7",
+   "+4"
+  ],
+  "explain": "Out of every 3 manganate ions, 2 go up by one and 1 goes down by two.",
+  "ways": [
+   "What happens when an acidic solution of green K₂MnO₄ stands for some time? What is this type of reaction called? It gives purple MnO₄⁻ and MnO₂: disproportionation. (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R46",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Complete and balance the ionic equation for the reaction of permanganate with oxalate ions in acidic medium:\n2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → ?",
+  "answer": "2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 8H₂O + 10CO₂",
+  "marks": 1,
+  "keywords": [
+   "2Mn²⁺/2 Mn²⁺",
+   "8H₂O/8 H₂O",
+   "10CO₂/10 CO₂"
+  ],
+  "explain": "This reaction is carried out at 333 K; it is slow when cold."
+ },
+ {
+  "id": "c12-4-R47",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is Ce⁴⁺ a strong oxidising agent in aqueous solution?",
+  "answer": "+3 is the most common and stable oxidation state of the lanthanoids. Ce⁴⁺ gains one electron easily and is reduced to Ce³⁺, so it oxidises other substances.",
+  "marks": 1,
+  "keywords": [
+   "+3/Ce³⁺",
+   "gains one electron/reduced/gains an electron/reverts/gains electron/gaining/gain/accepts/accepting"
+  ],
+  "explain": "E°(Ce⁴⁺/Ce³⁺) is +1.74 V."
+ },
+ {
+  "id": "c12-4-R48",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is the chemistry of actinoids more complicated than that of lanthanoids?",
+  "answer": "(1) Actinoids show a wide range of oxidation states.\n(2) They are radioactive, and some have very short half-lives, so they are difficult to study.",
+  "marks": 2,
+  "keywords": [
+   "oxidation states",
+   "radioactive"
+  ],
+  "explain": "Give both points; the board's answer has both."
+ },
+ {
+  "id": "c12-4-R49",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Complete and balance the ionic equation:\nCr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → ?",
+  "answer": "Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O",
+  "marks": 1,
+  "keywords": [
+   "2Cr³⁺/2 Cr³⁺",
+   "6Fe³⁺/6 Fe³⁺",
+   "7H₂O/7 H₂O"
+  ],
+  "explain": "Check the charge: +24 on both sides.",
+  "ways": [
+   "Complete: Cr₂O₇²⁻ + 3Sn²⁺ + 14H⁺ → 2Cr³⁺ + 3Sn⁴⁺ + 7H₂O (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R50",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Complete and balance the ionic equation:\n2MnO₄⁻ + 5SO₃²⁻ + 6H⁺ → ?",
+  "answer": "2MnO₄⁻ + 5SO₃²⁻ + 6H⁺ → 2Mn²⁺ + 5SO₄²⁻ + 3H₂O",
+  "marks": 1,
+  "keywords": [
+   "2Mn²⁺/2 Mn²⁺",
+   "5SO₄²⁻/5 SO₄²⁻",
+   "3H₂O/3 H₂O"
+  ],
+  "explain": "S goes from +4 to +6: 2 electrons each, so 5 sulphite ions give 10 electrons.",
+  "ways": [
+   "MCQ: to what does acidified KMnO₄ oxidise sulphite, SO₃²⁻? Sulphate, SO₄²⁻. (2025, 2024)"
+  ]
+ },
+ {
+  "id": "c12-4-R51",
+  "year": 2024,
+  "paper": "56/2",
+  "topic": "Electronic Configuration and Transition Elements",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "A copper atom has completely filled d-orbitals in its ground state. Why is copper still regarded as a transition element?",
+  "answer": "In its +2 oxidation state copper has incompletely filled d-orbitals: Cu²⁺ is 3d⁹. So it is a transition element.",
+  "marks": 1,
+  "keywords": [
+   "+2 oxidation state/Cu²⁺/+2",
+   "3d⁹/d⁹/incompletely filled/partially filled"
+  ],
+  "explain": "The definition covers the atom or any of its ions.",
+  "ways": [
+   "The same question for silver: Ag is 4d¹⁰, but Ag²⁺ is 4d⁹. (2022)",
+   "Assertion–Reason: copper is a non-transition element; copper has completely filled d-orbitals in the ground state. A is false, R is true. (2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R52",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is the first ionisation enthalpy of chromium lower than that of zinc?",
+  "answer": "Cr is 3d⁵ 4s¹: removing the single 4s electron leaves a stable half-filled 3d⁵ configuration, so it is easy. In Zn (3d¹⁰ 4s²) the electron must come from a completely filled 4s orbital, and the nuclear charge is higher.",
+  "marks": 1,
+  "keywords": [
+   "4s¹/single 4s/one 4s/half-filled/half filled/3d⁵/d⁵",
+   "filled 4s/4s²/completely filled/fully filled"
+  ],
+  "explain": "Compare which orbital the electron leaves, and what is left behind.",
+  "ways": [
+   "Assertion–Reason: the first ionisation enthalpy of Cr is lower than that of Zn; zinc is a non-transition element. Both true, but R does not explain A. (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R53",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are the E°(M²⁺/M) values of Mn and Zn more negative than expected?",
+  "answer": "The ions formed are extra stable: Mn²⁺ has a half-filled 3d⁵ configuration and Zn²⁺ has a completely filled 3d¹⁰ configuration.",
+  "marks": 1,
+  "keywords": [
+   "half-filled/half filled/3d⁵/d⁵",
+   "completely filled/fully filled/3d¹⁰/d¹⁰"
+  ],
+  "explain": "For Ni, the value is more negative than expected for another reason: its very high hydration enthalpy.",
+  "ways": [
+   "Why is E°(Zn²⁺/Zn) more negative than expected? Zn²⁺ has a stable, completely filled 3d¹⁰ configuration. (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R54",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Out of KMnO₄ and K₂MnO₄, which one is paramagnetic, and why?",
+  "answer": "K₂MnO₄. In it Mn is +6 (3d¹), so there is one unpaired electron.\nIn KMnO₄, Mn is +7 (3d⁰); there is no unpaired electron, so it is diamagnetic.",
+  "marks": 2,
+  "keywords": [
+   "K₂MnO₄/potassium manganate",
+   "one unpaired electron/one unpaired/3d¹"
+  ],
+  "explain": "KMnO₄ is still deep purple: its colour comes from charge transfer, not from d–d transition.",
+  "ways": [
+   "MCQ: the manganate ion is paramagnetic because it has one unpaired electron. (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R55",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2022,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is it difficult to separate lanthanoid elements from one another?",
+  "answer": "Because of lanthanoid contraction, the size changes very little from one lanthanoid to the next. Their ions have nearly the same radii and the same charge (+3), so their chemical properties are very similar.",
+  "marks": 1,
+  "keywords": [
+   "lanthanoid contraction/similar size/same radii/nearly the same",
+   "similar chemical properties/similar properties/similar"
+  ],
+  "explain": "They are separated by ion-exchange methods, which use the tiny size difference."
+ },
+ {
+  "id": "c12-4-R56",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Write two differences and one similarity between the chemistry of lanthanoids and actinoids.",
+  "answer": "Differences (any two):\n(1) Lanthanoids mostly show +3, with +2 or +4 in a few cases. Actinoids show +3 and also +4, +5, +6 and +7.\n(2) Lanthanoids are not radioactive (except Pm). All actinoids are radioactive.\n(3) Actinoid oxides and hydroxides are more basic.\nSimilarity: both show the +3 oxidation state, and both show a contraction in atomic size.",
+  "marks": 2,
+  "keywords": [
+   "radioactive / oxidation states/radioactive/oxidation states/+7",
+   "+3/contraction"
+  ],
+  "explain": "Write differences in pairs: one line for lanthanoids, one for actinoids.",
+  "ways": [
+   "Write one similarity between lanthanoids and actinoids. Both show the +3 state, or both show a contraction in size. (2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R57",
+  "year": 2025,
+  "paper": "56/7",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "q": "Which outer configuration of a transition metal can show the highest oxidation state?",
+  "options": [
+   "3d⁵ 4s²",
+   "3d³ 4s²",
+   "3d⁵ 4s¹",
+   "3d⁶ 4s²"
+  ],
+  "answer": 0,
+  "explain": "The highest state equals the 4s electrons plus the unpaired 3d electrons: 5 + 2 = 7 for 3d⁵ 4s² (Mn). The others give 5, 6 and at most 6.\nKey idea: Add the s-electrons and the unpaired d-electrons.",
+  "traps": [
+   "3d⁶ 4s² has more electrons, but two of its d-electrons are paired."
+  ],
+  "marks": 1,
+  "ways": [
+   "An element has the configuration [Ar] 3d³ 4s². Predict its oxidation states. +2, +3, +4 and +5. (2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R58",
+  "year": 2025,
+  "paper": "Visually impaired Compartment",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Why does Fe²⁺ act as a reducing agent? Write the half-reaction.",
+  "answer": "Fe²⁺ (3d⁶) loses one electron to form Fe³⁺, which has a stable half-filled 3d⁵ configuration.\nFe²⁺ → Fe³⁺ + e⁻",
+  "marks": 1,
+  "keywords": [
+   "Fe³⁺",
+   "half-filled/half filled/3d⁵/d⁵"
+  ],
+  "explain": "This is why FeSO₄ solution turns yellow-brown when kept in air.",
+  "ways": [
+   "Assertion–Reason: Fe²⁺ acts as a reducing agent; Fe³⁺ is stable because of its 3d⁵ configuration. Both true, and R explains A. (2023)",
+   "Out of Cu²⁺, Zn²⁺, Fe²⁺ and Co²⁺, which is a strong reducing agent in water? Fe²⁺: Fe²⁺ → Fe³⁺ + e⁻. (2025 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-4-R59",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is copper(II) iodide not known? Write the equation for the reaction of Cu²⁺ ions with I⁻ ions.",
+  "answer": "Cu²⁺ oxidises I⁻ to I₂ and is itself reduced to Cu⁺, so copper(I) iodide is formed in place of copper(II) iodide.\n2Cu²⁺ + 4I⁻ → Cu₂I₂ + I₂",
+  "marks": 2,
+  "keywords": [
+   "oxidises I⁻ to I₂/oxidises/oxidise",
+   "Cu₂I₂/2CuI/copper(I) iodide/2 CuI",
+   "I₂"
+  ],
+  "explain": "Cu²⁺ forms halides with F, Cl and Br, but not with I.",
+  "ways": [
+   "MCQ: which copper(II) halide is not known: CuBr₂, CuI₂, CuCl₂ or CuF₂? CuI₂. (2023)",
+   "Assertion–Reason: Cu²⁺ iodide is not known; Cu²⁺ has a strong tendency to oxidise I⁻ to iodine. Both true, and R explains A. (2024 Compartment)",
+   "The same reason with the assertion 'Cu²⁺ iodide is known'. A is false, R is true. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-4-R60",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Magnetic Properties and Colour",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Calculate the spin-only magnetic moment of a divalent ion M²⁺ in aqueous solution. The atomic number of M is 25.",
+  "answer": "M (Z = 25) is [Ar] 3d⁵ 4s², so M²⁺ is 3d⁵ with n = 5 unpaired electrons.\nμ = √(n(n + 2)) B.M. = √(5 × 7) = √35\nμ = 5.92 B.M.",
+  "marks": 2,
+  "keywords": [
+   "n = 5/5 unpaired/3d⁵/five",
+   "n(n + 2)/√35/35",
+   "5.92/5.9"
+  ],
+  "explain": "B.M. = Bohr magneton, the unit of magnetic moment. Quick check: the value is always a little more than n, e.g. n = 3 gives 3.87.",
+  "ways": [
+   "Spin-only magnetic moment of Ce³⁺ ([Xe] 4f¹): n = 1, 1.73 B.M. (2022 Compartment)",
+   "MCQ: spin-only magnetic moment of Cr³⁺ (Z = 24): n = 3, 3.87 B.M. (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R61",
+  "year": 2025,
+  "paper": "Visually impaired Compartment",
+  "topic": "Catalysts, Complexes, Interstitial Compounds and Alloys",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do transition metals form a large number of complex compounds?",
+  "answer": "Their ions are small in size and have a high charge, and they have vacant d-orbitals of suitable energy to accept lone pairs from ligands.",
+  "marks": 1,
+  "keywords": [
+   "small size/small",
+   "high charge/high ionic charge/charge",
+   "vacant d-orbitals/d-orbitals/empty d-orbitals"
+  ],
+  "explain": "Three words to remember: small, highly charged, vacant d-orbitals."
+ },
+ {
+  "id": "c12-4-R62",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Complete and balance the ionic equation:\nCr₂O₇²⁻ + H₂S + H⁺ → ?",
+  "answer": "Cr₂O₇²⁻ + 3H₂S + 8H⁺ → 2Cr³⁺ + 3S + 7H₂O",
+  "marks": 1,
+  "keywords": [
+   "3H₂S/3 H₂S",
+   "8H⁺/8 H⁺",
+   "2Cr³⁺/2 Cr³⁺",
+   "3S/3 S",
+   "7H₂O/7 H₂O"
+  ],
+  "explain": "H₂S is oxidised to sulphur, and the 6 H atoms of 3H₂S reduce the H⁺ needed from 14 to 8."
+ },
+ {
+  "id": "c12-4-R63",
+  "year": 2024,
+  "paper": "56/2",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "How is the variability in oxidation states of transition metals different from that of non-transition (p-block) elements? Illustrate with examples.",
+  "answer": "(1) In transition metals the oxidation states usually differ by one unit, e.g. Fe²⁺ and Fe³⁺, Cu⁺ and Cu²⁺. In p-block elements they usually differ by two units, e.g. Pb²⁺ and Pb⁴⁺.\n(2) Down a group of the d-block the higher oxidation states become more stable. In the p-block the lower ones become more stable because of the inert pair effect.",
+  "marks": 2,
+  "keywords": [
+   "differ by one/one unit/one/unity/1",
+   "two units/two/2"
+  ],
+  "explain": "Mo(VI) and W(VI) are more stable than Cr(VI): this is the d-block trend down a group."
+ },
+ {
+  "id": "c12-4-R64",
+  "year": 2023,
+  "paper": "56/5",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is Mn²⁺ much more resistant than Fe²⁺ to oxidation to the +3 state?",
+  "answer": "Mn²⁺ has a stable half-filled 3d⁵ configuration and does not lose an electron easily. Fe²⁺ is 3d⁶; on losing one electron it becomes Fe³⁺, which has the stable 3d⁵ configuration.",
+  "marks": 1,
+  "keywords": [
+   "Mn²⁺",
+   "half-filled/half filled/3d⁵/d⁵",
+   "Fe³⁺/3d⁶/d⁶/less stable"
+  ],
+  "explain": "Mn moves away from d⁵, Fe moves towards it.",
+  "ways": [
+   "Which 3d element is most stable in the +2 state, and why? Mn, because Mn²⁺ is 3d⁵. (2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R65",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Atomic Size, Melting Point and Atomisation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Out of Fe and Cu, which has the higher melting point? Give the reason.",
+  "answer": "Fe. It has more unpaired electrons (3d⁶, four unpaired) than Cu (3d¹⁰ 4s¹, one unpaired), so its metallic bonding is stronger.",
+  "marks": 1,
+  "keywords": [
+   "Fe/iron",
+   "more unpaired electrons/unpaired electrons"
+  ],
+  "explain": "Count the unpaired electrons to compare the metallic bonding of two metals.",
+  "ways": [
+   "Why does iron have a higher enthalpy of atomisation than copper? The same reason. (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R66",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Atomic Size, Melting Point and Atomisation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "In the middle of a transition series, the atomic radius hardly changes as the atomic number increases. Why?",
+  "answer": "The nuclear charge increases, which pulls the electrons in. But each added d-electron also increases the shielding effect. The two effects balance, so the radius stays almost the same.",
+  "marks": 1,
+  "keywords": [
+   "nuclear charge",
+   "shielding/screening",
+   "balance/cancel/balanced/compensated/balances/cancelled/cancels/compensate/counter/counterbalanced/nullify"
+  ],
+  "explain": "At the start the nuclear charge wins (size falls); at the end electron repulsion wins (size rises slightly).",
+  "ways": [
+   "Why do atomic sizes of transition metals decrease gradually along a series? The nuclear charge increases and the d-electrons shield poorly, so the effective nuclear charge increases. (2022 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-4-R67",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is the third ionisation enthalpy of manganese very high?",
+  "answer": "Mn²⁺ has a stable half-filled 3d⁵ configuration. The third electron must be removed from it, so a lot of energy is needed.",
+  "marks": 1,
+  "keywords": [
+   "Mn²⁺",
+   "half-filled/half filled/3d⁵/d⁵"
+  ],
+  "explain": "Fe has a lower value: Fe²⁺ (3d⁶) becomes the stable 3d⁵ on losing an electron.",
+  "ways": [
+   "MCQ: which is expected to have the highest third ionisation enthalpy: Fe, Mn, Cr or V? Mn. (2024)"
+  ]
+ },
+ {
+  "id": "c12-4-R68",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/7"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do actinoids show irregularities in their electronic configurations?",
+  "answer": "The irregularities are related to the extra stability of the f⁰, f⁷ and f¹⁴ occupancies of the 5f orbitals.",
+  "marks": 1,
+  "keywords": [
+   "f⁰, f⁷ and f¹⁴/f⁰/f⁷"
+  ],
+  "explain": "Example: Am is [Rn] 5f⁷ 7s² and Cm is [Rn] 5f⁷ 6d¹ 7s².",
+  "ways": [
+   "Assertion–Reason: actinoids show irregularities in configuration; it is due to the varying stabilities of f⁰, f⁷ and f¹⁴. Both true, and R explains A. (2026, 2025)",
+   "Assertion–Reason with the reason 'actinoids are radioactive' (2025) or '5f, 6d and 7s orbitals have comparable energies' (2026). Both true, but the board's key says R does not explain A."
+  ]
+ },
+ {
+  "id": "c12-4-R69",
+  "year": 2025,
+  "paper": "56/6",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Name two oxometal anions of the 3d series in which the metal shows an oxidation state equal to its group number.",
+  "answer": "(1) Permanganate, MnO₄⁻: Mn is +7 (group 7).\n(2) Chromate, CrO₄²⁻, or dichromate, Cr₂O₇²⁻: Cr is +6 (group 6).",
+  "marks": 1,
+  "keywords": [
+   "permanganate/MnO₄⁻/MnO₄⁻:",
+   "chromate / dichromate/chromate/dichromate/CrO₄²⁻/Cr₂O₇²⁻"
+  ],
+  "explain": "Check with the charge: in MnO₄⁻, x + 4(–2) = –1, so x = +7.",
+  "ways": [
+   "Write the formula of an oxoanion of chromium in which its oxidation state equals its group number. CrO₄²⁻ or Cr₂O₇²⁻ (+6). (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R70",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Consider the ions Ti⁴⁺, V³⁺, Cr³⁺ and Mn³⁺. Identify the ion which is (a) most stable in aqueous solution, (b) a strong oxidising agent, (c) colourless in aqueous solution. Give a reason for each.\n(Atomic numbers: Ti = 22, V = 23, Cr = 24, Mn = 25)",
+  "answer": "(a) Cr³⁺: its 3d³ configuration gives a half-filled t₂g level.\n(b) Mn³⁺: it gains one electron to form Mn²⁺, which is a stable half-filled 3d⁵ ion.\n(c) Ti⁴⁺: it is 3d⁰, has no unpaired electron and shows no d–d transition.",
+  "marks": 3,
+  "keywords": [
+   "Cr³⁺",
+   "Mn³⁺",
+   "Ti⁴⁺",
+   "no unpaired/no d–d/no d-d/3d⁰/d⁰"
+  ],
+  "explain": "Write the d-configuration of all the ions first; then each part takes one line.",
+  "ways": [
+   "Out of Ti³⁺, Cr³⁺, Fe²⁺ and Ni²⁺, which is the most stable ion in water? The board's answer is Cr³⁺. (2025)",
+   "The same three-part question with V³⁺, Cr²⁺, Cu⁺ and Fe²⁺. Unstable in water: Cu⁺ (disproportionates). Strong reducing agent: Cr²⁺. Colourless: Cu⁺ (3d¹⁰). (2022)"
+  ]
+ },
+ {
+  "id": "c12-4-R71",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Magnetic Properties and Colour",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Transition metals and most of their compounds are paramagnetic, but cuprous (Cu⁺) salts are diamagnetic. Explain.",
+  "answer": "Most transition metals and their ions have unpaired electrons in d-orbitals, and unpaired electrons make a substance paramagnetic.\nCu⁺ is 3d¹⁰: all its d-electrons are paired, so its salts are diamagnetic.",
+  "marks": 2,
+  "keywords": [
+   "unpaired electrons/unpaired",
+   "3d¹⁰/completely filled/paired/d¹⁰/no unpaired"
+  ],
+  "explain": "Each unpaired electron has its own magnetic moment; paired electrons cancel each other.",
+  "ways": [
+   "Assertion–Reason: cuprous salts are diamagnetic; the cuprous ion has completely filled 3d-orbitals. Both true, and R explains A. (2025)",
+   "The same assertion with the reason '3d-orbitals are partially filled in the cuprous ion'. A is true, R is false. (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R72",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "FeCr₂O₄ is fused with Na₂CO₃ in air and gives a yellow solution of (A). (A) on acidification gives (B). (B) reacts with KCl to form orange (C). An acidified solution of (C) oxidises iodide to (D). Identify A, B, C and D.",
+  "answer": "A = Na₂CrO₄ (sodium chromate)\nB = Na₂Cr₂O₇ (sodium dichromate)\nC = K₂Cr₂O₇ (potassium dichromate)\nD = I₂ (iodine)",
+  "marks": 2,
+  "keywords": [
+   "Na₂CrO₄/sodium chromate",
+   "Na₂Cr₂O₇/sodium dichromate",
+   "K₂Cr₂O₇/potassium dichromate",
+   "I₂/iodine"
+  ],
+  "explain": "Colours help: chromate is yellow, dichromate is orange.",
+  "ways": [
+   "The same chain, but (C) in acid oxidises Na₂SO₃ to (D): D is Na₂SO₄. (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R73",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "hard",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Complete and balance the ionic equation for the reaction of permanganate with thiosulphate in faintly alkaline medium:\n8MnO₄⁻ + 3S₂O₃²⁻ + H₂O → ?",
+  "answer": "8MnO₄⁻ + 3S₂O₃²⁻ + H₂O → 8MnO₂ + 6SO₄²⁻ + 2OH⁻",
+  "marks": 1,
+  "keywords": [
+   "8MnO₂/8 MnO₂",
+   "6SO₄²⁻/6 SO₄²⁻",
+   "2OH⁻/2 OH⁻"
+  ],
+  "explain": "No acid in the equation → MnO₂ forms, not Mn²⁺."
+ },
+ {
+  "id": "c12-4-R74",
+  "year": 2025,
+  "paper": "56/6",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "What is misch metal? Give one use.",
+  "answer": "Misch metal is an alloy of lanthanoid metals (about 95%) with iron (about 5%) and traces of S, C, Ca and Al.\nUse: it is used in a magnesium-based alloy to make bullets, shells and lighter flints.",
+  "marks": 1,
+  "keywords": [
+   "alloy of lanthanoid/lanthanoid metals/lanthanoid/lanthanoids",
+   "iron/Fe",
+   "bullets / shells / lighter flints/bullets/shells/flints/flint"
+  ],
+  "explain": "The main metal in it is a lanthanoid, not iron."
+ },
+ {
+  "id": "c12-4-R75",
+  "year": 2024,
+  "paper": "Visually impaired",
+  "topic": "Electronic Configuration and Transition Elements",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "q": "Which ion has the electronic configuration 3d⁶?\n(Atomic numbers: Mn = 25, Co = 27, Ni = 28)",
+  "options": [
+   "Ni³⁺",
+   "Co³⁺",
+   "Mn²⁺",
+   "Mn³⁺"
+  ],
+  "answer": 1,
+  "explain": "Co is 3d⁷ 4s². Removing two 4s electrons and one 3d electron gives Co³⁺, 3d⁶. Ni³⁺ is 3d⁷, Mn²⁺ is 3d⁵ and Mn³⁺ is 3d⁴.\nKey idea: Remove the 4s electrons first, then the 3d electrons.",
+  "traps": [
+   "The 4s electrons leave before the 3d electrons."
+  ],
+  "marks": 1,
+  "ways": [
+   "Which ion has the configuration 3d³: Cr³⁺, Mn³⁺, Fe³⁺ or Co³⁺? Cr³⁺. (2024)"
+  ]
+ },
+ {
+  "id": "c12-4-R76",
+  "year": 2024,
+  "paper": "Visually impaired Compartment",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "The highest oxidation state of a metal is shown only in its oxide or fluoride. Justify the statement.",
+  "answer": "Oxygen and fluorine are small in size and have very high electronegativity, so they can oxidise the metal to its highest oxidation state.",
+  "marks": 1,
+  "keywords": [
+   "small size/small",
+   "high electronegativity/electronegativity/electronegative"
+  ],
+  "explain": "For 'oxygen versus fluorine', the reason changes: oxygen forms multiple bonds."
+ },
+ {
+  "id": "c12-4-R77",
+  "year": 2024,
+  "paper": "56/3",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Out of Cr²⁺ and Fe²⁺, which is the stronger reducing agent in water, and why?",
+  "answer": "Cr²⁺. When it loses an electron it changes from d⁴ to d³; when Fe²⁺ loses an electron it changes from d⁶ to d⁵. In water d³ (half-filled t₂g) is more stable than d⁵, so Cr²⁺ is oxidised more easily.",
+  "marks": 2,
+  "keywords": [
+   "Cr²⁺",
+   "d⁴ to d³/d³",
+   "d⁶ to d⁵/d⁵"
+  ],
+  "explain": "E° values agree: Cr³⁺/Cr²⁺ is –0.41 V, Fe³⁺/Fe²⁺ is +0.77 V."
+ },
+ {
+  "id": "c12-4-R78",
+  "year": 2024,
+  "paper": "56/4",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Complete and balance the ionic equation:\nCr₂O₇²⁻ + 14H⁺ + 6e⁻ → ?",
+  "answer": "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+  "marks": 1,
+  "keywords": [
+   "2Cr³⁺/2 Cr³⁺",
+   "7H₂O/7 H₂O"
+  ],
+  "explain": "Cr goes from +6 to +3. Two Cr atoms take 3 electrons each, so 6 electrons."
+ },
+ {
+  "id": "c12-4-R79",
+  "year": 2024,
+  "paper": "56/1",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Complete and balance the ionic equation:\nCr₂O₇²⁻ + 14H⁺ + 6I⁻ → ?",
+  "answer": "Cr₂O₇²⁻ + 14H⁺ + 6I⁻ → 2Cr³⁺ + 3I₂ + 7H₂O",
+  "marks": 1,
+  "keywords": [
+   "2Cr³⁺/2 Cr³⁺",
+   "3I₂/3 I₂",
+   "7H₂O/7 H₂O"
+  ],
+  "explain": "This reaction is used to estimate K₂Cr₂O₇: the iodine set free is titrated."
+ },
+ {
+  "id": "c12-4-R80",
+  "year": 2024,
+  "paper": "56/5",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are permanganate titrations not carried out in the presence of hydrochloric acid?",
+  "answer": "KMnO₄ is a strong oxidising agent and oxidises HCl to chlorine (Cl₂). Some KMnO₄ is used up in this reaction, so the titration result is wrong.",
+  "marks": 1,
+  "keywords": [
+   "oxidises HCl/oxidised/oxidises/oxidizes/oxidized/oxidise",
+   "chlorine/Cl₂"
+  ],
+  "explain": "Dilute H₂SO₄ is used, because KMnO₄ does not oxidise it.",
+  "ways": [
+   "Why is HCl not used to acidify KMnO₄ solution? The same reason. (2023)"
+  ]
+ },
+ {
+  "id": "c12-4-R81",
+  "year": 2023,
+  "paper": "56/5",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is Eu²⁺ a strong reducing agent?",
+  "answer": "+3 is the most common and stable oxidation state of the lanthanoids. Eu²⁺ loses one electron easily to form Eu³⁺, so it reduces other substances.",
+  "marks": 1,
+  "keywords": [
+   "+3/Eu³⁺",
+   "loses one electron/oxidised/loses an electron/oxidized/loses electron/losing/lose/donates"
+  ],
+  "explain": "Eu²⁺ is [Xe] 4f⁷. The 2023 paper printed 4f⁷ 6s², which is the europium atom, so the board gave full marks to all who attempted it."
+ },
+ {
+  "id": "c12-4-R82",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are the second ionisation enthalpies of chromium and copper much higher than those of their neighbours?",
+  "answer": "After losing one electron, Cr⁺ is 3d⁵ (half-filled) and Cu⁺ is 3d¹⁰ (completely filled). Both are extra stable, so removing the second electron needs much more energy.",
+  "marks": 1,
+  "keywords": [
+   "3d⁵/half-filled/half filled/d⁵",
+   "3d¹⁰/completely filled/fully filled/d¹⁰"
+  ],
+  "explain": "Write the configuration of the ion first; the answer follows from it."
+ },
+ {
+  "id": "c12-4-R83",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why does the Sc³⁺/Sc²⁺ couple have a low E° value?",
+  "answer": "Sc³⁺ has the stable noble gas configuration of argon (3d⁰), so it is not reduced easily to Sc²⁺.",
+  "marks": 1,
+  "keywords": [
+   "Sc³⁺",
+   "noble gas/3d⁰/d⁰/argon/inert gas"
+  ],
+  "explain": "A stable higher state means a low E° for its reduction.",
+  "ways": [
+   "Asked as an assertion–reason question: both true, and R explains A. (2026)"
+  ]
+ },
+ {
+  "id": "c12-4-R84",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens when an acidic solution of potassium permanganate is allowed to stand for some time? Give the equation. What type of reaction is it?",
+  "answer": "The purple permanganate slowly decomposes: brown MnO₂ is formed and oxygen is given off.\n4MnO₄⁻ + 4H⁺ → 4MnO₂ + 3O₂ + 2H₂O\nIt is a redox reaction: Mn is reduced from +7 to +4 and oxygen is oxidised from –2 to 0.",
+  "marks": 2,
+  "keywords": [
+   "MnO₂/4MnO₂/4 MnO₂",
+   "O₂/3O₂/oxygen/3 O₂",
+   "redox/reduction"
+  ],
+  "explain": "Light speeds up this reaction, so KMnO₄ solution is kept in dark bottles."
+ },
+ {
+  "id": "c12-4-R85",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Complete and balance the ionic equation:\n2MnO₄⁻ + 5S²⁻ + 16H⁺ → ?",
+  "answer": "2MnO₄⁻ + 5S²⁻ + 16H⁺ → 2Mn²⁺ + 5S + 8H₂O",
+  "marks": 1,
+  "keywords": [
+   "2Mn²⁺/2 Mn²⁺",
+   "5S/5 S",
+   "8H₂O/8 H₂O"
+  ],
+  "explain": "Sulphide is oxidised to sulphur, so the solution turns milky."
+ },
+ {
+  "id": "c12-4-R86",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ]
+  ],
+  "q": "Which statement is incorrect?",
+  "options": [
+   "Lanthanoids are radioactive in nature",
+   "Lanthanum is actually an element of the transition series",
+   "Zr and Hf have almost the same radii because of lanthanoid contraction",
+   "The ionic radius decreases from La³⁺ to Lu³⁺"
+  ],
+  "answer": 0,
+  "explain": "Lanthanoids are not radioactive, except promethium. It is the actinoids that are radioactive. The other three statements are correct.\nKey idea: Compare the nuclei of the 4f and 5f elements.",
+  "marks": 1,
+  "ways": [
+   "Choose the correct statement: Zr and Hf have almost identical atomic radii. (Wrong ones: ionic radius increases from La³⁺ to Lu³⁺; lanthanoids are radioactive.) (2025)"
+  ]
+ },
+ {
+  "id": "c12-4-R87",
+  "year": 2024,
+  "paper": "56/S Compartment",
+  "topic": "Electronic Configuration and Transition Elements",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Scandium does not form coloured ions, yet it is regarded as a transition element. Why?",
+  "answer": "Scandium has an incompletely filled 3d-orbital in its ground state (3d¹ 4s²), so it is a transition element. Its ion Sc³⁺ is 3d⁰, so the ion is colourless.",
+  "marks": 1,
+  "keywords": [
+   "incompletely filled/partly filled/partially filled/3d¹/d¹/one electron/1 electron",
+   "ground state/atom/3d¹/3d orbital/3d"
+  ],
+  "explain": "Colour is a property, not part of the definition."
+ },
+ {
+  "id": "c12-4-R88",
+  "year": 2024,
+  "paper": "56/4",
+  "topic": "Electronic Configuration and Transition Elements",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "q": "What is the general electronic configuration of the d-block elements?",
+  "options": [
+   "(n–1)d¹⁻¹⁰ np¹⁻²",
+   "(n–1)d¹⁰ ns²⁻³",
+   "(n–1)d¹⁻¹⁰ ns¹⁻²",
+   "(n–1)d¹ ns¹⁻²"
+  ],
+  "answer": 2,
+  "explain": "The inner (n–1)d-orbitals get filled from 1 to 10 electrons, while the outer ns-orbital holds 1 or 2.\nKey idea: The d-orbitals belong to the shell just inside the outermost one.",
+  "traps": [
+   "Pd is an exception: 4d¹⁰ 5s⁰."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-4-R89",
+  "year": 2024,
+  "paper": "56/1",
+  "topic": "Ionisation Enthalpy and Oxidation States",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "q": "Which oxidation state of iron is the most stable?",
+  "options": [
+   "–2",
+   "+3",
+   "+4",
+   "+2"
+  ],
+  "answer": 1,
+  "explain": "Fe³⁺ is 3d⁵, a stable half-filled configuration. Fe²⁺ is 3d⁶ and is oxidised to Fe³⁺ in air.\nKey idea: Write the d-configuration of each ion and look for a half-filled set.",
+  "marks": 1
+ },
+ {
+  "id": "c12-4-R90",
+  "year": 2024,
+  "paper": "56/2",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/2"
+   ]
+  ],
+  "q": "What is the increasing order of oxidising power of these ions?",
+  "options": [
+   "MnO₄⁻ < Cr₂O₇²⁻ < VO₂⁺",
+   "Cr₂O₇²⁻ < VO₂⁺ < MnO₄⁻",
+   "VO₂⁺ < MnO₄⁻ < Cr₂O₇²⁻",
+   "VO₂⁺ < Cr₂O₇²⁻ < MnO₄⁻"
+  ],
+  "answer": 3,
+  "explain": "The metal is +5 in VO₂⁺, +6 in Cr₂O₇²⁻ and +7 in MnO₄⁻. The oxidising power increases because the lower species formed on reduction become more and more stable.\nKey idea: Find the oxidation state of the metal in each ion.",
+  "marks": 1
+ },
+ {
+  "id": "c12-4-R91",
+  "year": 2024,
+  "paper": "56/5",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Ce(III) can be oxidised to Ce(IV). Give the reason in terms of electronic configuration.",
+  "answer": "Ce³⁺ is [Xe] 4f¹. It loses its one 4f electron and becomes Ce⁴⁺, which has the stable noble gas configuration 4f⁰ ([Xe]).",
+  "marks": 1,
+  "keywords": [
+   "4f⁰/noble gas/f⁰/xenon/Xe/inert gas"
+  ],
+  "explain": "In water the +3 state is still preferred, so Ce⁴⁺ is a strong oxidising agent. Read which way the question is asked."
+ },
+ {
+  "id": "c12-4-R92",
+  "year": 2024,
+  "paper": "56/1",
+  "topic": "Lanthanoids and Actinoids",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the general electronic configuration of the f-block elements.",
+  "answer": "(n–2)f¹⁻¹⁴ (n–1)d⁰⁻¹ ns²",
+  "marks": 1,
+  "keywords": [
+   "(n–2)f¹⁻¹⁴/f¹⁻¹⁴/f1-14",
+   "(n–1)d⁰⁻¹/d⁰⁻¹/d0-1",
+   "ns²"
+  ],
+  "explain": "For lanthanoids n = 6, for actinoids n = 7. Thorium (6d² 7s²) is an exception."
+ },
+ {
+  "id": "c12-4-R93",
+  "year": 2023,
+  "paper": "56/5",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "q": "The dichromate ion has two tetrahedra that share one corner. What is true about its Cr–O bonds?",
+  "options": [
+   "All the Cr–O bonds are equal in length",
+   "6 Cr–O bonds are equal in length",
+   "4 Cr–O bonds are equal in length",
+   "All the Cr–O bonds are different in length"
+  ],
+  "answer": 1,
+  "explain": "Cr₂O₇²⁻ has one Cr–O–Cr bridge. The 6 terminal Cr–O bonds are equal (163 pm), and the 2 bridging bonds are longer (179 pm).\nKey idea: Separate the terminal oxygen atoms from the bridging one.",
+  "traps": [
+   "In the chromate ion, CrO₄²⁻, all 4 bonds are equal."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-4-R94",
+  "year": 2023,
+  "paper": "56/1",
+  "topic": "Potassium Dichromate and Permanganate",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Complete and balance the ionic equation:\n2MnO₄⁻ + 5NO₂⁻ + 6H⁺ → ?",
+  "answer": "2MnO₄⁻ + 5NO₂⁻ + 6H⁺ → 2Mn²⁺ + 5NO₃⁻ + 3H₂O",
+  "marks": 1,
+  "keywords": [
+   "2Mn²⁺/2 Mn²⁺",
+   "5NO₃⁻/5 NO₃⁻",
+   "3H₂O/3 H₂O"
+  ],
+  "explain": "Nitrite (+3) is oxidised to nitrate (+5)."
+ },
+ {
+  "id": "c12-4-R95",
+  "year": 2022,
+  "paper": "56/4",
+  "topic": "Atomic Size, Melting Point and Atomisation",
+  "level": "medium",
+  "asked": [
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do metals of the second and third transition series have greater enthalpies of atomisation than the corresponding metals of the first series?",
+  "answer": "Metal–metal bonding is more frequent in the heavier transition metals (4d and 5d). Their interatomic attraction is stronger, so more energy is needed to separate the atoms.",
+  "marks": 1,
+  "keywords": [
+   "metal–metal bonding/metal metal bonding/metal-metal/stronger/metal metal bonds/metallic bonding/metallic bonds"
+  ],
+  "explain": "This is why W has the highest melting point of all metals."
+ },
+ {
+  "id": "c12-4-R96",
+  "year": 2022,
+  "paper": "56/1",
+  "topic": "Electrode Potentials and Stability of Ions",
+  "level": "hard",
+  "asked": [
+   [
+    2022,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Consider the ions Ti²⁺, Fe²⁺, Cu²⁺ and Zn²⁺. Identify the ion which is (a) the strongest reducing agent in water, (b) more stable than its own +1 state, (c) colourless in water. Give a reason for each.\n(Atomic numbers: Ti = 22, Fe = 26, Cu = 29, Zn = 30)",
+  "answer": "(a) Ti²⁺: E°(Ti³⁺/Ti²⁺) is negative (–0.37 V), so it is oxidised easily and even liberates hydrogen from dilute acids.\n(b) Cu²⁺: its hydration enthalpy is much more negative than that of Cu⁺.\n(c) Zn²⁺: it is 3d¹⁰, has no unpaired electron and shows no d–d transition.",
+  "marks": 3,
+  "keywords": [
+   "Ti²⁺",
+   "Cu²⁺",
+   "hydration",
+   "Zn²⁺",
+   "no unpaired/no d–d/no d-d/3d¹⁰/d¹⁰"
+  ],
+  "explain": "The board's key gives Fe²⁺ for (a), because Fe³⁺ is 3d⁵. But E°(Fe³⁺/Fe²⁺) is +0.77 V, so Ti²⁺ is the stronger reducing agent; NCERT also names Ti²⁺."
+ }
+]

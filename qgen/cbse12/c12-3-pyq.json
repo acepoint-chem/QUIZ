@@ -1,0 +1,2622 @@
+[
+ {
+  "id": "c12-3-R01",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Rate Law and Order",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the unit of the rate constant for (i) a zero order, (ii) a first order and (iii) a second order reaction.",
+  "answer": "Unit of k = (mol L⁻¹)<sup>1–n</sup> s⁻¹, where n is the order.\n(i) Zero order: mol L⁻¹ s⁻¹\n(ii) First order: s⁻¹\n(iii) Second order: mol⁻¹ L s⁻¹",
+  "marks": 2,
+  "keywords": [
+   "mol L⁻¹ s⁻¹/M s⁻¹/mol L s",
+   "s⁻¹/per second/1 s",
+   "mol⁻¹ L s⁻¹/L mol⁻¹ s⁻¹/M⁻¹ s⁻¹/L mol s"
+  ],
+  "explain": "Only for zero order is the unit of k the same as the unit of rate.",
+  "ways": [
+   "Unit of k for a zero order reaction: mol L⁻¹ s⁻¹. (2026, 2025, 2024, 2023, 2022)",
+   "Identify the order from the unit L mol⁻¹ s⁻¹: second order. (2025, 2022)",
+   "Identify the order from the unit s⁻¹: first order. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R02",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Rate Law and Order",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "A reaction is first order in A and second order in B.\n(a) Write the differential rate equation.\n(b) How is the rate affected when the concentration of B is made three times?\n(c) How is the rate affected when the concentrations of both A and B are doubled?",
+  "answer": "(a) –d[R]/dt = k[A][B]²\n(b) Rate = k[A][3B]² = 9 k[A][B]², so the rate becomes 9 times.\n(c) Rate = k[2A][2B]² = 8 k[A][B]², so the rate becomes 8 times.",
+  "marks": 3,
+  "keywords": [
+   "k[A][B]²",
+   "9 times/nine times",
+   "8 times/eight times"
+  ],
+  "explain": "Raise the change in concentration to the power of the order, then multiply the factors.",
+  "ways": [
+   "Rate = k[A][B]² and only [B] is doubled: the rate becomes 4 times. (2026, 2023)",
+   "Same rate law, [A] doubled and [B] halved: 2 × 1/4, so the rate becomes half. (2026 Compartment)",
+   "Second order in X, first order in Y, both doubled: 8 times. (2025, 2022)",
+   "First order in both X and Y, [X] made 2 times and [Y] 3 times: the rate becomes 6 times. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R03",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Order and Molecularity",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write two differences between order and molecularity of a reaction.",
+  "answer": "Any two:\n(1) Order is found by experiment; molecularity is a theoretical value taken from the step.\n(2) Order can be zero or a fraction; molecularity cannot be zero or a fraction.\n(3) Order applies to elementary and complex reactions; molecularity applies only to elementary reactions.",
+  "marks": 2,
+  "keywords": [
+   "experiment/experimental/determined experimentally",
+   "zero or a fraction/fraction/fractional",
+   "elementary"
+  ],
+  "explain": "Both can be equal only in an elementary reaction.",
+  "ways": [
+   "Write one difference between order and molecularity. (2022)",
+   "How are order and molecularity different for complex reactions? Order applies to them; molecularity has no meaning for them. (2024, 2022)"
+  ]
+ },
+ {
+  "id": "c12-3-R04",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Order and Molecularity",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is molecularity applicable only to elementary reactions, while order is applicable to elementary as well as complex reactions?",
+  "answer": "A complex reaction takes place in many steps. Each step has its own molecularity, so one molecularity for the overall reaction has no meaning.\nOrder is found by experiment and is decided by the slowest step, so it can be given for elementary and complex reactions.",
+  "marks": 2,
+  "keywords": [
+   "many steps/more than one step/steps/series of steps",
+   "no meaning/meaningless/different molecularity",
+   "experiment/experimentally",
+   "slowest step/slowest"
+  ],
+  "explain": "Molecularity is counted for one step at a time.",
+  "ways": [
+   "Can we determine the order and molecularity of a complex reaction? Order yes; molecularity has no meaning. (2022)",
+   "For which reactions are order and molecularity the same? Elementary reactions. (2025)",
+   "Assertion–Reason: order applies to elementary and complex reactions; molecularity has no meaning for complex reactions, or order is an experimental quantity. Both true, but R does not explain A. (2026, 2023)",
+   "Assertion–Reason: order applies only to complex reactions, not to elementary ones; order is an experimental quantity. A is false, R is true. (2026)",
+   "Assertion–Reason: order and molecularity are always the same (for complex reactions); order is found by experiment, or the slowest step is rate determining. A is false, R is true. (2024, 2023)",
+   "Assertion–Reason: molecularity is found by experiment; it applies only to elementary reactions. A is false, R is true. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R05",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Rate Law and Order",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "A reaction is second order with respect to a reactant. How is the rate affected when the concentration of the reactant is (i) doubled, (ii) reduced to half?",
+  "answer": "Rate = k[R]²\n(i) Rate = k[2R]² = 4 k[R]², so the rate becomes 4 times.\n(ii) Rate = k[R/2]² = (1/4) k[R]², so the rate becomes one-fourth.",
+  "marks": 2,
+  "keywords": [
+   "k[R]²/k[A]²/k[X]²/second power/square",
+   "4 times/four times/quadruple",
+   "one-fourth/one fourth/quarter/1 4/0.25"
+  ],
+  "explain": "Three times the concentration gives 3² = 9 times the rate.",
+  "ways": [
+   "A → B is second order and [A] is made three times: B forms 9 times faster. (2026, 2025, 2023, 2022)",
+   "Second order, concentration reduced to half: the rate becomes 1/4 of the original. (2026, 2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R06",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Rate Law and Order",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "q": "The rate of a reaction becomes eight times when the concentration of the reactant is made four times. What is the order of the reaction?",
+  "options": [
+   "2.5",
+   "1.5",
+   "2.0",
+   "0.5"
+  ],
+  "answer": 1,
+  "explain": "4<sup>n</sup> = 8, that is (2²)<sup>n</sup> = 2³, so 2n = 3 and n = 1.5.\nKey idea: Write (change in concentration) to the power n = change in rate.",
+  "traps": [
+   "8 is not 4 × 2 here: it is a power of 4, not a multiple."
+  ],
+  "marks": 1,
+  "ways": [
+   "Concentration 4 times, rate 16 times: order 2. (2024, 2023)",
+   "Concentration 4 times, rate 2 times: order 1/2. (2024 Compartment)",
+   "Elementary reaction P → Q, concentration 2 times, rate 8 times: order 3. (2024)",
+   "Concentration 3 times, rate 27 times: order 3. (2024)",
+   "Concentration 2 times, rate 2 times: order 1. (2026)"
+  ]
+ },
+ {
+  "id": "c12-3-R07",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Order and Molecularity",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) What is a complex reaction?\n(b) What is the rate determining step?",
+  "answer": "(a) A reaction that takes place in a sequence of elementary steps, not in one step, is a complex reaction.\n(b) The slowest step of a complex reaction is the rate determining step. The overall rate depends on it.",
+  "marks": 2,
+  "keywords": [
+   "sequence of steps/series of steps/more than one step/steps",
+   "slowest step/slowest"
+  ],
+  "explain": "The order of a complex reaction is also decided by its slowest step.",
+  "ways": [
+   "What is meant by a complex reaction? (2026, 2024, 2022)",
+   "True or false: a complex reaction is a sequence of elementary reactions, and its slowest step is rate determining. True. (2023)",
+   "Assertion–Reason: the order of a complex reaction is given by the slowest step; order is an experimental quantity. Both true, but R does not explain A. (2026)",
+   "Assertion–Reason: the order of a complex reaction is given by the fast step; order is found by experiment. A is false, R is true. (2026)",
+   "Assertion–Reason: the order of a complex reaction is given by the slowest step; order is not applicable to a complex reaction. A is true, R is false. (2026)"
+  ]
+ },
+ {
+  "id": "c12-3-R08",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "First Order Reactions and Half-life",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "For a reaction R → P, the half-life does not depend on the initial concentration of R. What is the order of the reaction? Give the reason.",
+  "answer": "First order.\nFor a first order reaction t₁/₂ = 0.693/k. There is no concentration term in it, so the half-life is constant.",
+  "marks": 2,
+  "keywords": [
+   "first order/first/first-order",
+   "0.693",
+   "no concentration term/independent of concentration/constant"
+  ],
+  "explain": "For zero order the half-life is proportional to [R]₀.",
+  "ways": [
+   "MCQ: which graph is for first order? t₁/₂ against [R]₀ is a horizontal straight line. (2026)",
+   "MCQ: t₁/₂ of decomposition of NH₃ is 80 min at 704, 75 and 34.5 torr: first order. (2026)",
+   "MCQ: initial concentration doubled, half-life unchanged: first order. (2024)",
+   "Assertion–Reason: in a first order reaction, doubling the concentration doubles the half-life; half-life does not depend on the initial concentration. A is false, R is true. (2025)",
+   "Assertion–Reason: half-life is the time in which concentration falls to half; in first order, doubling the concentration doubles the half-life. A is true, R is false. (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R09",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Temperature and Arrhenius Equation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the effect of increasing the temperature on the rate of a reaction? Give the reason.",
+  "answer": "The rate increases. At a higher temperature, a larger fraction of molecules has energy equal to or greater than the activation energy, so the number of effective collisions increases.",
+  "marks": 2,
+  "keywords": [
+   "rate increases/increases",
+   "fraction of molecules/larger fraction/number of molecules",
+   "effective collisions/activation energy"
+  ],
+  "explain": "The number of all collisions rises only a little; the number of effective ones rises a lot.",
+  "ways": [
+   "What happens to the rate when the temperature is decreased? It decreases, because effective collisions decrease. (2025)",
+   "Assertion–Reason: the rate (or k) increases with temperature; effective collisions (or the fraction of molecules with energy above E_a) increase. Both true, and R explains A. (2024)",
+   "Assertion–Reason: the rate decreases with increase in temperature; effective collisions increase. A is false, R is true. (2024)",
+   "Assertion–Reason: the rate increases with temperature; effective collisions decrease. A is true, R is false. (2026)"
+  ]
+ },
+ {
+  "id": "c12-3-R10",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "First Order Reactions and Half-life",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "q": "The half-life of a first order reaction is 1386 s. What is its rate constant?",
+  "options": [
+   "5.0 × 10⁻³ s⁻¹",
+   "5.0 × 10⁻⁴ s⁻¹",
+   "5.0 × 10⁻⁵ s⁻¹",
+   "5.0 × 10⁻² s⁻¹"
+  ],
+  "answer": 1,
+  "explain": "k = 0.693/t₁/₂ = 0.693/1386 = 5.0 × 10⁻⁴ s⁻¹.\nKey idea: For first order, t₁/₂ × k = 0.693.",
+  "traps": [
+   "Watch the power of ten: 0.5 × 10⁻³ is the same as 5.0 × 10⁻⁴."
+  ],
+  "marks": 1,
+  "ways": [
+   "t₁/₂ = 2772 s: k = 2.5 × 10⁻⁴ s⁻¹. (2025)",
+   "k = 3 min⁻¹: t₁/₂ = 0.231 min. (2024)",
+   "k = 2.31 × 10⁻⁶ s⁻¹: t₁/₂ = 3 × 10⁵ s. (2026)",
+   "t₁/₂ = 30 min: k = 2.31 × 10⁻² min⁻¹. The paper printed 2.31 × 10⁻³ by mistake, and marks were given for any option. (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R11",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "First Order Reactions and Half-life",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/4"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "The rate constant of a first order reaction is 2.54 × 10⁻³ s⁻¹. Calculate the time needed for three-fourths of the reactant to decompose. (log 4 = 0.60)",
+  "answer": "Three-fourths has decomposed, so one-fourth is left: [R] = [R]₀/4\nt = (2.303/k) log([R]₀/[R]) = (2.303/k) log 4\nt = (2.303/(2.54 × 10⁻³)) × 0.60 = 544 s",
+  "marks": 2,
+  "keywords": [
+   "log 4",
+   "544/543"
+  ],
+  "explain": "Mass can be used in place of concentration, because only the ratio is needed.",
+  "ways": [
+   "k = 2 × 10⁻³ s⁻¹, 6 g to 2 g: 549 s. (2022)",
+   "k = 1 × 10⁻³ s⁻¹, 5 g to 3 g: 511 s. (2022)",
+   "k = 40 s⁻¹, concentration to 1/10: 0.058 s. (2022)",
+   "k = 1.25 × 10⁻³ s⁻¹, 5 g to 2.5 g: about 554 s. (2024)",
+   "k = 2.3 × 10⁻³ s⁻¹, three-fourths of an acid decomposed: about 603 s. (2024)"
+  ]
+ },
+ {
+  "id": "c12-3-R12",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Pseudo First Order Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a pseudo first order reaction? Give one example.",
+  "answer": "A reaction that appears to be of higher order but follows first order kinetics, because one reactant is present in large excess, is a pseudo first order reaction.\nExample: hydrolysis of an ester (or of cane sugar) in acidic medium, with excess water.\nCH₃COOC₂H₅ + H₂O → CH₃COOH + C₂H₅OH",
+  "marks": 2,
+  "keywords": [
+   "higher order/appears to be of higher order/bimolecular/second order/excess",
+   "first order/first-order",
+   "hydrolysis of ester / cane sugar/hydrolysis/inversion/sucrose"
+  ],
+  "explain": "'Pseudo' means false: the order looks like 1 but the molecularity is 2.",
+  "ways": [
+   "Give an example of a pseudo first order reaction. (2026)"
+  ]
+ },
+ {
+  "id": "c12-3-R13",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Temperature and Arrhenius Equation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "The rate of a reaction doubles when the temperature changes from 27 °C to 37 °C. Calculate the activation energy. (R = 8.314 J K⁻¹ mol⁻¹, log 2 = 0.3010)",
+  "answer": "T_1 = 300 K, T_2 = 310 K, k_2/k_1 = 2\nlog 2 = log(k_2/k_1) = (E_a/2.303R) × (T_2 – T_1)/(T_1 T_2)\n0.3010 = (E_a/19.147) × 10/(300 × 310)\nE_a = 0.3010 × 19.147 × 300 × 310/10\nE_a = 53598 J mol⁻¹ = 53.6 kJ mol⁻¹",
+  "marks": 3,
+  "keywords": [
+   "log 2/0.3010",
+   "300 × 310/300 K/300x310/300",
+   "53.6/53/53598/53599/53600"
+  ],
+  "explain": "Change °C to K first. With 2.303R = 19.15 you get the same 53.6 kJ mol⁻¹.",
+  "ways": [
+   "The rate doubles from 298 K to 308 K: E_a = 52.7 kJ mol⁻¹. (2026, 2025)",
+   "k rises from 0.04 to 0.08 s⁻¹, 27 °C to 37 °C: 53.6 kJ mol⁻¹. (2025, 2024)",
+   "k rises from 2 × 10⁻² to 4 × 10⁻² s⁻¹, 300 K to 310 K: 53.6 kJ mol⁻¹. (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R14",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Temperature and Arrhenius Equation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "The rate of a reaction quadruples when the temperature changes from 293 K to 313 K. Calculate the energy of activation, assuming that it does not change with temperature. (R = 8.314 J K⁻¹ mol⁻¹, log 4 = 0.60)",
+  "answer": "k_2/k_1 = 4\nlog 4 = log(k_2/k_1) = (E_a/2.303R) × (T_2 – T_1)/(T_1 T_2)\n0.60 = (E_a/19.147) × 20/(293 × 313)\nE_a = 0.60 × 19.147 × 293 × 313/20\nE_a = 52679 J mol⁻¹ = 52.7 kJ mol⁻¹",
+  "marks": 3,
+  "keywords": [
+   "log 4/0.60",
+   "293 × 313/293x313/293",
+   "52.7/52/52679/52700"
+  ],
+  "explain": "Quadruple = 4 times. The ratio of rates is equal to the ratio of rate constants.",
+  "ways": [
+   "Quadruples from 300 K to 320 K: about 55.2 kJ mol⁻¹. (2026, 2024)",
+   "Quadruples from 700 K to 720 K, 2.303R = 19.15: about 289.5 kJ mol⁻¹. (2024)",
+   "k rises from 2 × 10⁻² to 8 × 10⁻² s⁻¹, 300 K to 340 K: 29.4 kJ mol⁻¹. (2023)",
+   "Triples from 17 °C to 27 °C, log 3 = 0.48: 80.0 kJ mol⁻¹. (2024)"
+  ]
+ },
+ {
+  "id": "c12-3-R15",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "Catalyst and Collision Theory",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "q": "Which of these is changed by a catalyst?",
+  "options": [
+   "Enthalpy of reaction, ΔH",
+   "Gibbs energy of reaction, ΔG",
+   "Equilibrium constant",
+   "Activation energy, E_a"
+  ],
+  "answer": 3,
+  "explain": "A catalyst gives another path with a lower activation energy. It does not change ΔH, ΔG, ΔS or the equilibrium constant.\nKey idea: The energies of the reactants and products stay the same; think about the barrier between them.",
+  "marks": 1,
+  "ways": [
+   "What is the effect of a catalyst on E_a? It lowers E_a by giving another path for the reaction. (2026, 2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R16",
+  "year": 2025,
+  "paper": "56/6",
+  "topic": "Zero Order Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "q": "For which reaction are the units of rate and rate constant the same?",
+  "options": [
+   "First order",
+   "Second order",
+   "Zero order",
+   "Third order"
+  ],
+  "answer": 2,
+  "explain": "For zero order, rate = k[R]⁰ = k. So k has the unit of rate, mol L⁻¹ s⁻¹.\nKey idea: Put each order in rate = k[R]<sup>n</sup> and see when the concentration term disappears.",
+  "marks": 1,
+  "ways": [
+   "Assertion–Reason: for a zero order reaction the units of k and rate are the same; the rate does not depend on concentration. Both true, and R explains A, because rate = k[R]⁰ = k. The marking schemes of the main papers accepted both choices; the 2024 Compartment scheme took R as not explaining A. (2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R17",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Rate Law and Order",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "q": "The rate law of the reaction A + 2B → products is: rate = k[A]<sup>1/2</sup>[B]. What is the order of the reaction?",
+  "options": [
+   "1.5",
+   "3",
+   "0.5",
+   "2"
+  ],
+  "answer": 0,
+  "explain": "Order = sum of the powers in the rate law = 1/2 + 1 = 1.5.\nKey idea: Use the powers in the rate law, not the coefficients in the equation.",
+  "traps": [
+   "3 comes from adding the coefficients 1 + 2: wrong method."
+  ],
+  "marks": 1,
+  "ways": [
+   "Rate = k[A][B]<sup>1/2</sup>: order 3/2. (2024)",
+   "Rate = k[A]²[B]<sup>1/2</sup>: order 5/2. (2022)",
+   "Rate = k[A]<sup>1/2</sup>[B]<sup>3/2</sup>: order 2. (2022)",
+   "P + 2Q → products, rate = k[P]<sup>1/2</sup>[Q]: order 3/2. (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R18",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Rate Law and Order",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Define order of a reaction. Why can the order not be found from the balanced chemical equation?",
+  "answer": "Order is the sum of the powers of the concentrations of the reactants in the rate law expression.\nThe powers in the rate law are found by experiment. They may or may not be equal to the coefficients in the balanced equation, because many reactions take place in more than one step.",
+  "marks": 2,
+  "keywords": [
+   "sum of powers/sum of the powers",
+   "rate law",
+   "experiment/experimentally"
+  ],
+  "explain": "Order can be 0, 1, 2, 3 or a fraction.",
+  "ways": [
+   "MCQ: what is the order of A + 2B → C + D? It cannot be predicted, because order is found by experiment. (2024)",
+   "Assertion–Reason: order can be zero or a fraction; order cannot be found from the balanced equation. Both true, but R does not explain A. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R19",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Zero Order Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a zero order reaction? Give one example.",
+  "answer": "A reaction whose rate does not depend on the concentration of the reactant is a zero order reaction: rate = k[R]⁰ = k.\nExample: decomposition of NH₃ on a hot platinum surface (or of HI on a gold surface).",
+  "marks": 2,
+  "keywords": [
+   "does not depend on concentration/independent of concentration",
+   "NH₃ on platinum / HI on gold/ammonia on platinum/platinum/gold/photochemical/H₂ + Cl₂/hydrogen and chlorine"
+  ],
+  "explain": "The metal surface is full of molecules, so adding more reactant does not change the rate.",
+  "ways": [
+   "MCQ: the rate of a zero order reaction does not depend on what? The concentration of the reactant. (2024)",
+   "What happens to the rate of a zero order reaction as it goes on? It stays constant: rate = k. (2023)",
+   "Write the rate law for 2HI → H₂ + I₂ when the order is zero: rate = k[HI]⁰ = k. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R20",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "First Order Reactions and Half-life",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "A first order reaction is 50% complete in 40 minutes. Calculate the time needed for 90% completion. (log 10 = 1)",
+  "answer": "k = 0.693/t₁/₂ = 0.693/40 = 0.0173 min⁻¹\nFor 90% completion, [R]₀ = 100 and [R] = 10\nt = (2.303/k) log(100/10)\nt = (2.303 × 40/0.693) × 1 = 132.9 min",
+  "marks": 3,
+  "keywords": [
+   "k = 0.0173/0.0173/0.693",
+   "132.9/133/132"
+  ],
+  "explain": "[R] is what is left: 100 – 90 = 10, not 90.",
+  "ways": [
+   "t₁/₂ = 60 min, time for 90%: 199.4 min. (2023)",
+   "50% in 77.78 min, time for 30%: 40 min. (2022)",
+   "50% in 24 min, time for 25%: 9.97 min. (2022)",
+   "50% in 20 min, time for 75%: 40 min, which is two half-lives. (2026)"
+  ]
+ },
+ {
+  "id": "c12-3-R21",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "First Order Reactions and Half-life",
+  "level": "hard",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/2"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "A first order reaction is 25% complete in 40 minutes. Calculate the rate constant. In what time will it be 80% complete? (log 3 = 0.48, log 4 = 0.60, log 5 = 0.69)",
+  "answer": "k = (2.303/t) log([R]₀/[R]) = (2.303/40) log(100/75)\nk = (2.303/40) (log 4 – log 3) = (2.303/40) × 0.12 = 6.9 × 10⁻³ min⁻¹\nFor 80% completion, [R] = 20\nt = (2.303/k) log(100/20) = (2.303/0.0069) log 5\nt = (2.303/0.0069) × 0.69 = 230 min",
+  "marks": 3,
+  "keywords": [
+   "log 4 – log 3/log 4 log 3",
+   "6.9 × 10⁻³/0.0069",
+   "log 5",
+   "230/230.3"
+  ],
+  "explain": "Find k first from the given data, then use it for the second part.",
+  "ways": [
+   "25% complete in 30 min: k = 9.6 × 10⁻³ min⁻¹, t₁/₂ = 72.2 min. (2022)",
+   "75% complete in 30 min: t₁/₂ = 15 min. (2022)",
+   "75% complete in 40 min: k = 0.0345 min⁻¹. (2024)",
+   "20% complete in 10 min: k = 0.023 min⁻¹; 80% complete in 70 min. (2026)"
+  ]
+ },
+ {
+  "id": "c12-3-R22",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "First Order Reactions and Half-life",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "For a first order reaction, show that the time for 99% completion is twice the time for 90% completion. (log 10 = 1)",
+  "answer": "t = (2.303/k) log([R]₀/[R])\nt(99%) = (2.303/k) log(100/1) = (2.303/k) × 2\nt(90%) = (2.303/k) log(100/10) = (2.303/k) × 1\nSo t(99%) = 2 × t(90%)",
+  "marks": 2,
+  "keywords": [
+   "log 100/2.303",
+   "t(99%) = 2 × t(90%)/2 t(90%)/twice/double"
+  ],
+  "explain": "Write the general equation first; it carries half a mark.",
+  "ways": [
+   "For a first order reaction derive the relation t(99%) = 2 t(90%). (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R23",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Pseudo First Order Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "State the condition under which a bimolecular reaction is kinetically of first order. Give an example.",
+  "answer": "When one of the two reactants is in large excess. Its concentration hardly changes, so the rate depends only on the other reactant.\nExample: acid hydrolysis of ethyl acetate in excess water; rate = k[CH₃COOC₂H₅].",
+  "marks": 2,
+  "keywords": [
+   "one reactant in excess/excess/large excess",
+   "hydrolysis / ethyl acetate/hydrolysis/inversion/sucrose/cane sugar"
+  ],
+  "explain": "Molecularity stays 2; only the order becomes 1.",
+  "ways": [
+   "Account for: a bimolecular reaction may be kinetically of first order under a specified condition. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R24",
+  "year": 2025,
+  "paper": "Visually impaired Compartment",
+  "topic": "Rate of a Reaction",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Define rate of reaction. Write two factors that affect it.",
+  "answer": "Rate of reaction is the change in concentration of a reactant or a product per unit time.\nFactors (any two):\n(1) Concentration of the reactants (pressure for gases)\n(2) Temperature\n(3) Catalyst\n(4) Surface area of the reactants",
+  "marks": 2,
+  "keywords": [
+   "change in concentration/concentration",
+   "per unit time/unit time",
+   "temperature / catalyst / surface area/temperature"
+  ],
+  "explain": "Unit of rate: mol L⁻¹ s⁻¹, or atm s⁻¹ for gases.",
+  "ways": [
+   "Write two factors that affect the rate of a reaction. (2025, 2023)",
+   "What is average rate of reaction? The change in concentration of a reactant or product divided by the time interval taken. (2023)",
+   "What is meant by rate of a reaction? (2022)"
+  ]
+ },
+ {
+  "id": "c12-3-R25",
+  "year": 2025,
+  "paper": "56/5",
+  "topic": "Zero Order Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "For a reaction R → P, the graph of [R] (y-axis) against time (x-axis) is a straight line that starts at [R]₀ and slopes down.\n(a) Predict the order of the reaction.\n(b) What is the slope of the line?",
+  "answer": "(a) Zero order, because [R] = –kt + [R]₀ is the equation of a straight line.\n(b) Slope = –k (minus k)",
+  "marks": 2,
+  "keywords": [
+   "zero order/zero/zero-order",
+   "-k/minus k/negative of k/negative"
+  ],
+  "explain": "For first order, [R] against time is a curve; ln[R] against time is the straight line.",
+  "ways": [
+   "Write the unit of k for this reaction: mol L⁻¹ s⁻¹. (2024, 2022)",
+   "MCQ: slope and intercept of this graph: slope = –k, intercept = [R]₀. (2024)",
+   "MCQ: slope of [R] against time for a zero order reaction: –k. (2023)",
+   "MCQ: which order gives this graph, with k = –slope? Zero order. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R26",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "First Order Reactions and Half-life",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Define half-life of a reaction. Write its relation with the rate constant for a first order reaction.",
+  "answer": "Half-life is the time in which the concentration of a reactant is reduced to half of its initial concentration.\nFor a first order reaction: t₁/₂ = 0.693/k",
+  "marks": 2,
+  "keywords": [
+   "time",
+   "half of its initial concentration/half/one half",
+   "0.693"
+  ],
+  "explain": "It comes from t = (2.303/k) log 2 = 0.693/k.",
+  "ways": [
+   "Write the relation between k and t₁/₂ for a first order reaction. (2023, 2022)"
+  ]
+ },
+ {
+  "id": "c12-3-R27",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Rate of a Reaction",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "q": "For the reaction 3A → 2B, the rate +d[B]/dt is equal to:",
+  "options": [
+   "–(3/2) d[A]/dt",
+   "–(1/3) d[A]/dt",
+   "–(2/3) d[A]/dt",
+   "+2 d[A]/dt"
+  ],
+  "answer": 2,
+  "explain": "Rate = –(1/3) d[A]/dt = +(1/2) d[B]/dt. Multiply by 2: d[B]/dt = –(2/3) d[A]/dt.\nKey idea: Divide each rate of change by its own coefficient first, then make them equal.",
+  "traps": [
+   "The coefficient goes in the denominator: 1/3 for A, not 3."
+  ],
+  "marks": 1,
+  "ways": [
+   "For 2A → 3B, what is +d[B]/dt? –(3/2) d[A]/dt. (2026)",
+   "For 2A → 3B, what is –d[A]/dt? +(2/3) d[B]/dt. (2023)",
+   "For 3A → 2B, what is –d[A]/dt? +(3/2) d[B]/dt. (2023)",
+   "For A + 2B → 3C + D, what is d[C]/dt? –(3/2) d[B]/dt. (2023)",
+   "For N₂ + 3H₂ → 2NH₃, write the rate of reaction using NH₃: +(1/2) Δ[NH₃]/Δt. (2026)"
+  ]
+ },
+ {
+  "id": "c12-3-R28",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Order and Molecularity",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Decomposition of H₂O₂ in alkaline medium is catalysed by I⁻: 2H₂O₂ → 2H₂O + O₂\nStep I: H₂O₂ + I⁻ → H₂O + IO⁻ (slow)\nStep II: H₂O₂ + IO⁻ → H₂O + I⁻ + O₂ (fast)\n(a) Write the rate law.\n(b) What is the order with respect to H₂O₂ and I⁻, and the overall order?\n(c) What is the molecularity of step II?",
+  "answer": "(a) The slow step decides the rate: rate = k[H₂O₂][I⁻]\n(b) Order is 1 in H₂O₂ and 1 in I⁻. Overall order = 2.\n(c) Molecularity of step II = 2 (H₂O₂ and IO⁻ collide).",
+  "marks": 3,
+  "keywords": [
+   "k[H₂O₂][I⁻]",
+   "overall order = 2/overall order 2/second order",
+   "molecularity 2/bimolecular/molecularity of step II = 2"
+  ],
+  "explain": "Do not use the overall equation: it would wrongly give rate = k[H₂O₂]².",
+  "ways": [
+   "MCQ: molecularity of the two steps: 2 and 2. (2023)",
+   "Which step is rate determining? The slow step, step I. (2024)",
+   "Write the overall order and molecularity. Order 2; molecularity 2 (bimolecular slow step). (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R29",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "First Order Reactions and Half-life",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "q": "What is the slope of the graph of ln[R] against time for a first order reaction?",
+  "options": [
+   "+k",
+   "–k/2.303",
+   "+k/2.303",
+   "–k"
+  ],
+  "answer": 3,
+  "explain": "ln[R] = –kt + ln[R]₀ has the form y = mx + c, so the slope is –k and the intercept is ln[R]₀.\nKey idea: Write the first order equation as y = mx + c.",
+  "traps": [
+   "–k/2.303 is the slope when log[R] is plotted, not ln[R]."
+  ],
+  "marks": 1,
+  "ways": [
+   "The graph of ln[R] against time is a straight line that starts at ln[R]₀ and slopes down. Order: first; slope: –k. (2026)",
+   "log[R] against time is a straight line with slope –1.25 s⁻¹: first order. (2024)"
+  ]
+ },
+ {
+  "id": "c12-3-R30",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "Pseudo First Order Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "For CH₃COOCH₃ + H₂O → CH₃COOH + CH₃OH in acid, rate = k[CH₃COOCH₃][H₂O]⁰. What is the effect on the rate if (i) the concentration of CH₃COOCH₃ is doubled, (ii) the concentration of H₂O is doubled? Why is the order in water zero?",
+  "answer": "(i) The rate is doubled (first order in the ester).\n(ii) The rate does not change (zero order in water).\nWater is present in large excess, so its concentration remains almost constant during the reaction.",
+  "marks": 2,
+  "keywords": [
+   "doubled/doubles/twice",
+   "does not change/no effect/unchanged/no change",
+   "excess/almost constant/constant"
+  ],
+  "explain": "Anything raised to the power zero is 1, so [H₂O]⁰ = 1.",
+  "ways": [
+   "Assertion–Reason: hydrolysis of an ester follows first order kinetics; the concentration of water hardly changes during the reaction. Both true, and R explains A. (2026, 2025)",
+   "Assertion–Reason: hydrolysis of an ester in acidic medium is second order; for a complex reaction the slowest step gives the order. A is false, R is true. (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R31",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Pseudo First Order Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "q": "The rate law of the reaction A + B → products is: rate = k[A][B]. What will the order be if B is taken in large excess?",
+  "options": [
+   "2",
+   "0",
+   "It cannot be predicted",
+   "1"
+  ],
+  "answer": 3,
+  "explain": "The concentration of B hardly changes, so k[B] is a constant. Rate = k′[A], which is first order.\nKey idea: A reactant in large excess drops out of the rate law.",
+  "traps": [
+   "The rate does not become zero order: it still depends on A."
+  ],
+  "marks": 1,
+  "ways": [
+   "Rate = k[A][B]² and A is in large excess: overall order 2. (2026)",
+   "First order in A, second order in B, and A is taken in excess: the rate depends only on B, so the reaction becomes second order. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-3-R32",
+  "year": 2025,
+  "paper": "56/5",
+  "topic": "Rate Law and Order",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Initial rates of the reaction A + B → product were measured (concentrations in mol L⁻¹, rate in mol L⁻¹ min⁻¹).\nExperiment 1: [A] = 0.01, [B] = 0.01, rate = 5 × 10⁻³\nExperiment 2: [A] = 0.02, [B] = 0.01, rate = 1 × 10⁻²\nExperiment 3: [A] = 0.01, [B] = 0.02, rate = 5 × 10⁻³\nFind the order with respect to A and B, and the rate constant.",
+  "answer": "Let rate = k[A]<sup>p</sup>[B]<sup>q</sup>\nExperiments 1 and 2: [B] is the same, [A] is doubled and the rate doubles, so p = 1.\nExperiments 1 and 3: [A] is the same, [B] is doubled and the rate does not change, so q = 0.\nRate = k[A]\nk = 5 × 10⁻³/0.01 = 0.5 min⁻¹",
+  "marks": 3,
+  "keywords": [
+   "p = 1/first order in A/order 1",
+   "q = 0/zero order in B/order 0",
+   "0.5"
+  ],
+  "explain": "Compare two experiments in which only one concentration changes.",
+  "ways": [
+   "[A], [B], rate: 0.1, 0.1, 0.05; 0.2, 0.1, 0.10; 0.1, 0.2, 0.05. Order 1 in A, 0 in B, overall 1. (2025)",
+   "A + 2B → C + 2D; [A], [B], rate: 0.10, 0.10, 3.0 × 10⁻⁴; 0.30, 0.30, 9.0 × 10⁻⁴; 0.10, 0.30, 3.0 × 10⁻⁴; 0.20, 0.40, 6.0 × 10⁻⁴. Order 1 in A, 0 in B; rate = k[A]. (2025 Compartment)",
+   "MCQ: [A], [B], rate: 0.03, 0.02, 1.89 × 10⁻⁴; 0.03, 0.04, 1.89 × 10⁻⁴; 0.06, 0.04, 7.56 × 10⁻⁴. Order 2 in A, 0 in B. (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R33",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "Order and Molecularity",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Define molecularity of a reaction.",
+  "answer": "Molecularity is the number of reacting species (atoms, ions or molecules) taking part in an elementary reaction, which must collide simultaneously to bring about the reaction.",
+  "marks": 1,
+  "keywords": [
+   "number of reacting species/number of molecules",
+   "elementary",
+   "collide simultaneously/collide/simultaneous collision"
+  ],
+  "explain": "Decomposition of NH₄NO₂ is unimolecular; 2HI → H₂ + I₂ is bimolecular.",
+  "ways": [
+   "MCQ: the number of molecules that react with each other in an elementary reaction is a measure of what? Molecularity. (2025, 2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R34",
+  "year": 2025,
+  "paper": "56/5",
+  "topic": "Temperature and Arrhenius Equation",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the Arrhenius equation and the meaning of each term.",
+  "answer": "k = A e<sup>–E_a/RT</sup>\nor ln k = ln A – E_a/RT\nk = rate constant, A = Arrhenius (frequency) factor, E_a = activation energy, R = gas constant, T = temperature in kelvin",
+  "marks": 2,
+  "keywords": [
+   "k = A e/ln A",
+   "frequency factor/Arrhenius factor/frequency",
+   "activation energy"
+  ],
+  "explain": "The minus sign means: larger E_a → smaller k.",
+  "ways": [
+   "MCQ: choose the correct form of the Arrhenius equation: k = A e<sup>–E_a/RT</sup>. (2024)",
+   "MCQ: what does A represent? The frequency factor. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R35",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Order and Molecularity",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "The reaction 2HI → H₂ + I₂ takes place in one step. What is its molecularity? Give the reason.",
+  "answer": "The molecularity is 2 (bimolecular). It is an elementary reaction in which two molecules of HI must collide simultaneously.",
+  "marks": 2,
+  "keywords": [
+   "2/bimolecular/two",
+   "two molecules / collide/two molecules collide"
+  ],
+  "explain": "In a one-step reaction, add the coefficients of the reactants to get the molecularity.",
+  "ways": [
+   "Assertion–Reason: the molecularity of 2HI → H₂ + I₂ is 2; two molecules collide simultaneously. Both true, and R explains A. (2026)",
+   "Assertion–Reason: the molecularity of H₂ + Br₂ → 2HBr appears to be 2; two molecules of the reactants take part in the given elementary reaction. Both true, and R explains A. (2025, 2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R36",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "First Order Reactions and Half-life",
+  "level": "hard",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "The first order decomposition C₂H₅Cl(g) → C₂H₄(g) + HCl(g) was followed at constant volume. The total pressure was 0.4 atm at the start and 0.6 atm after 100 s. Calculate the rate constant. (log 2 = 0.3010)",
+  "answer": "Let the pressure of C₂H₅Cl fall by x.\nTotal pressure = (0.4 – x) + x + x = 0.4 + x = 0.6, so x = 0.2 atm\nPressure of C₂H₅Cl left = 0.4 – 0.2 = 0.2 atm\nk = (2.303/t) log(p_0/p) = (2.303/100) log(0.4/0.2)\nk = (2.303/100) × 0.3010 = 6.93 × 10⁻³ s⁻¹",
+  "marks": 3,
+  "keywords": [
+   "x = 0.2/0.2 atm/0.2",
+   "2.303",
+   "6.93 × 10⁻³/0.00693/6.9 × 10⁻³"
+  ],
+  "explain": "Do not put the total pressure in the log. Use the pressure of the reactant only.",
+  "ways": [
+   "Same reaction: total pressure 0.30 atm at 0 s and 0.50 atm at 30 s: p(C₂H₅Cl) left = 0.10 atm, k = 0.0368 s⁻¹. (2026)",
+   "2N₂O₅(g) → 2N₂O₄(g) + O₂(g): total pressure 0.5 atm at 0 s and 0.625 atm at 100 s. The rise x = 0.125 is p(O₂), so p(N₂O₅) left = 0.5 – 2x = 0.25 atm and k = 6.93 × 10⁻³ s⁻¹. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R37",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Temperature and Arrhenius Equation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "q": "Which expression gives the fraction of molecules with energy equal to or greater than the activation energy?",
+  "options": [
+   "–E_a/RT",
+   "e<sup>–E_a/RT</sup>",
+   "A e<sup>–E_a/RT</sup>",
+   "e<sup>+E_a/RT</sup>"
+  ],
+  "answer": 1,
+  "explain": "In k = A e<sup>–E_a/RT</sup>, the factor e<sup>–E_a/RT</sup> is the fraction of molecules with energy equal to or more than E_a.\nKey idea: A fraction must be less than 1, and it must grow when T grows.",
+  "traps": [
+   "A e<sup>–E_a/RT</sup> is the whole rate constant k."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-3-R38",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Temperature and Arrhenius Equation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "q": "When log k is plotted against 1/T, a straight line is obtained. Its slope and intercept are:",
+  "options": [
+   "–E_a/R and ln A",
+   "A/R and E_a",
+   "–E_a/2.303R and log A",
+   "–E_a/RT and log A"
+  ],
+  "answer": 2,
+  "explain": "log k = log A – (E_a/2.303R)(1/T). This is y = c + mx with slope –E_a/2.303R and intercept log A.\nKey idea: Write the log form of the Arrhenius equation as y = mx + c with x = 1/T.",
+  "traps": [
+   "The slope has no T in it: T is on the x-axis.",
+   "For ln k against 1/T the slope is –E_a/R."
+  ],
+  "marks": 1,
+  "ways": [
+   "From the slope of which graph can E_a be found? ln k against 1/T; slope = –E_a/R. (2026, 2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R39",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Catalyst and Collision Theory",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "What are effective collisions? Why do all collisions not lead to products?",
+  "answer": "Collisions that lead to the formation of products are effective collisions.\nFor this the molecules must have (1) energy equal to or more than the threshold energy and (2) proper orientation. Collisions without both of these do not give products.",
+  "marks": 2,
+  "keywords": [
+   "formation of products/form products/products",
+   "threshold energy/sufficient energy",
+   "proper orientation/orientation"
+  ],
+  "explain": "Rate = P Z<sub>AB</sub> e<sup>–E_a/RT</sup>, where P is the steric factor for orientation.",
+  "ways": [
+   "MCQ: what must colliding molecules have for an effective collision? Threshold energy and proper orientation, both. (2024)",
+   "Define effective collision. (2026, 2024)",
+   "Assertion–Reason: all collisions lead to products; only collisions with proper orientation and threshold energy do. A is false, R is true. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R40",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Rate Law and Order",
+  "level": "hard",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Initial rates of the reaction 2NO(g) + Br₂(g) → 2NOBr(g) were measured (concentrations in mol L⁻¹, rate in mol L⁻¹ s⁻¹).\nExperiment 1: [NO] = 0.05, [Br₂] = 0.05, rate = 1.0 × 10⁻³\nExperiment 2: [NO] = 0.05, [Br₂] = 0.15, rate = 3.0 × 10⁻³\nExperiment 3: [NO] = 0.15, [Br₂] = 0.05, rate = 9.0 × 10⁻³\n(a) Find the order with respect to NO and Br₂.\n(b) Calculate the rate constant.\n(c) Find the rate when [NO] = 0.4 M and [Br₂] = 0.2 M.",
+  "answer": "(a) Experiments 1 and 2: [Br₂] is 3 times and the rate is 3 times, so the order in Br₂ is 1.\nExperiments 1 and 3: [NO] is 3 times and the rate is 9 times, so the order in NO is 2.\n(b) Rate = k[NO]²[Br₂]\nk = 1.0 × 10⁻³/(0.05 × 0.05 × 0.05) = 8 L² mol⁻² s⁻¹\n(c) Rate = 8 × 0.4 × 0.4 × 0.2 = 0.256 mol L⁻¹ s⁻¹",
+  "marks": 3,
+  "keywords": [
+   "order in NO is 2/NO 2",
+   "order in Br₂ is 1/Br₂ 1",
+   "k = 8/8",
+   "0.256/2.56 × 10⁻¹"
+  ],
+  "explain": "The overall order is 2 + 1 = 3, so the unit of k is L² mol⁻² s⁻¹.",
+  "ways": [
+   "2NO₂ + F₂ → 2NO₂F; [NO₂], [F₂], rate in M min⁻¹: 0.2, 0.05, 6 × 10⁻³; 0.4, 0.05, 1.2 × 10⁻²; 0.8, 0.10, 4.8 × 10⁻². Order 1 in each, overall order 2. (2023)",
+   "2A + B → C + D; [A], [B], rate: 0.1, 0.1, 6.0 × 10⁻³; 0.3, 0.2, 7.2 × 10⁻²; 0.3, 0.4, 2.88 × 10⁻¹; 0.4, 0.1, 2.40 × 10⁻². Rate = k[A][B]², overall order 3. The paper printed 7.2 × 10⁻³ in the second line, a misprint. (2025 Compartment)"
+  ]
+ },
+ {
+  "id": "c12-3-R41",
+  "year": 2025,
+  "paper": "56/6",
+  "topic": "First Order Reactions and Half-life",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "The graph of log([R]₀/[R]) on the y-axis against time on the x-axis is a straight line rising from the origin.\n(a) What is the order of the reaction?\n(b) What is the slope of the line?",
+  "answer": "(a) First order\n(b) log([R]₀/[R]) = (k/2.303) t, so the slope = k/2.303",
+  "marks": 2,
+  "keywords": [
+   "first order/first/first-order",
+   "k ÷ 2.303/k 2.303"
+  ],
+  "explain": "This line goes up, so its slope is positive. The line of ln[R] goes down.",
+  "ways": [
+   "MCQ: slope of log([R]₀/[R]) against time for a first order reaction: +k/2.303. (2023)",
+   "Also write the relation between k and t₁/₂ for this reaction: t₁/₂ = 0.693/k. (2022)"
+  ]
+ },
+ {
+  "id": "c12-3-R42",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Temperature and Arrhenius Equation",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens to the rate constant k and the activation energy E_a when the temperature of a reaction is increased? Justify.",
+  "answer": "k increases: k = A e<sup>–E_a/RT</sup>, so k becomes larger when T increases.\nE_a does not change: it depends on the nature of the reactants (the energy gap between the reactants and the activated complex), not on temperature.",
+  "marks": 2,
+  "keywords": [
+   "k increases/increases",
+   "Ea does not change/E_a does not change/no change/unchanged/remains same/constant",
+   "nature of the reactants/activated complex"
+  ],
+  "explain": "A catalyst does the opposite kind of change: it lowers E_a at the same temperature.",
+  "ways": [
+   "What is the effect of temperature on the rate constant? It increases with temperature; it nearly doubles for a rise of 10 K. (2025, 2022)"
+  ]
+ },
+ {
+  "id": "c12-3-R43",
+  "year": 2024,
+  "paper": "56/2",
+  "topic": "Zero Order Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "q": "What is the half-life of a zero order reaction? ([R]₀ = initial concentration, k = rate constant)",
+  "options": [
+   "0.693/k",
+   "[R]₀/2k",
+   "2k/[R]₀",
+   "1/(k[R]₀)"
+  ],
+  "answer": 1,
+  "explain": "At t = t₁/₂, [R] = [R]₀/2. So t₁/₂ = ([R]₀ – [R]₀/2)/k = [R]₀/2k.\nKey idea: Put [R] = [R]₀/2 in k = ([R]₀ – [R])/t.",
+  "traps": [
+   "0.693/k is for first order."
+  ],
+  "marks": 1,
+  "ways": [
+   "Write the relation between the rate constant and half-life of a zero order reaction. (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R44",
+  "year": 2023,
+  "paper": "56/3",
+  "topic": "Rate of a Reaction",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2022,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "In the reaction 2N₂O₅(g) → 4NO₂(g) + O₂(g), the concentration of N₂O₅ falls from 0.5 mol L⁻¹ to 0.4 mol L⁻¹ in 10 minutes. Calculate the average rate of the reaction and the rate of production of NO₂ in this period.",
+  "answer": "Average rate = –(1/2) Δ[N₂O₅]/Δt = –(1/2) × (0.4 – 0.5)/10\n= 0.005 mol L⁻¹ min⁻¹\nRate = (1/4) Δ[NO₂]/Δt\nRate of production of NO₂ = 4 × 0.005 = 0.02 mol L⁻¹ min⁻¹",
+  "marks": 2,
+  "keywords": [
+   "0.005/5 × 10⁻³",
+   "0.02/2 × 10⁻²"
+  ],
+  "explain": "Rate of reaction and rate of change of one substance are different unless its coefficient is 1.",
+  "ways": [
+   "N₂ + 3H₂ → 2NH₃, NH₃ forms at 3.6 × 10⁻⁴ mol L⁻¹ s⁻¹. Rate of reaction = 1.8 × 10⁻⁴ and rate of disappearance of H₂ = 5.4 × 10⁻⁴ mol L⁻¹ s⁻¹. (2022)",
+   "Same N₂O₅ reaction: [NO₂] rises by 5 × 10⁻³ mol L⁻¹ in 10 s. NO₂ forms at 5 × 10⁻⁴ and N₂O₅ is used up at 2.5 × 10⁻⁴ mol L⁻¹ s⁻¹. (2023)",
+   "Same N₂O₅ reaction: N₂O₅ disappears at 1.4 × 10⁻³ M s⁻¹. Rate of reaction = 7 × 10⁻⁴ M s⁻¹. (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R45",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Order and Molecularity",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/2"
+   ]
+  ],
+  "q": "Which statement about molecularity is correct?",
+  "options": [
+   "It is an experimental quantity.",
+   "It can be zero or a fraction.",
+   "Values above three are very common.",
+   "It has no meaning for a complex reaction."
+  ],
+  "answer": 3,
+  "explain": "Molecularity counts the species that collide in one step, so it is a whole number (1, 2 or rarely 3) and has meaning only for an elementary reaction.\nKey idea: Think of how many particles must collide together in one step.",
+  "traps": [
+   "Zero and fractional values are possible for order, not for molecularity."
+  ],
+  "marks": 1,
+  "ways": [
+   "Which statement is false: the rate of a zero order reaction does not depend on initial concentration; its half-life is inversely proportional to k; molecularity may be zero; for first order t₁/₂ = 0.693/k? 'Molecularity may be zero' is false. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R46",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "First Order Reactions and Half-life",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2022,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "The half-life of a radioactive element is 1.5 × 10¹⁰ years. Calculate the time in which its activity falls to 75% of the original value. (log 2 = 0.30, log 3 = 0.48, log 4 = 0.60)",
+  "answer": "Radioactive decay is first order.\nk = 0.693/(1.5 × 10¹⁰) year⁻¹\nt = (2.303/k) log(100/75) = (2.303/k) (log 4 – log 3)\nt = (2.303 × 1.5 × 10¹⁰/0.693) × (0.60 – 0.48)\nt = 5.98 × 10⁹ years",
+  "marks": 3,
+  "keywords": [
+   "first order/0.693/first-order",
+   "log 4 – log 3/log 4 log 3",
+   "5.98 × 10⁹/5.98/6 × 10⁹/5.9"
+  ],
+  "explain": "The activity falls to 75%, so 75% is left. It does not fall by 75%.",
+  "ways": [
+   "t₁/₂ of <sup>14</sup>C = 6930 years and the wood has 75% of the <sup>14</sup>C of a living tree: age = about 2879 years. (2022)"
+  ]
+ },
+ {
+  "id": "c12-3-R47",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "First Order Reactions and Half-life",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "N₂O₅(g) → 2NO₂(g) + ½O₂(g) is a first order reaction. The initial concentration of N₂O₅ was 1.2 × 10⁻² mol L⁻¹ and after 60 minutes it was 0.2 × 10⁻² mol L⁻¹. Calculate the rate constant at 318 K. (log 6 = 0.778)",
+  "answer": "k = (2.303/t) log([R]₀/[R])\nk = (2.303/60) log(1.2 × 10⁻²/0.2 × 10⁻²)\nk = (2.303/60) log 6 = (2.303/60) × 0.778\nk = 0.0299 min⁻¹",
+  "marks": 3,
+  "keywords": [
+   "2.303",
+   "log 6",
+   "0.0299/0.0298/2.98 × 10⁻²/2.99 × 10⁻²/0.03"
+  ],
+  "explain": "Time is in minutes, so k is in min⁻¹.",
+  "ways": [
+   "Concentration falls from 0.6 to 0.2 mol L⁻¹ in 5 min: k = 0.22 min⁻¹. (2026)"
+  ]
+ },
+ {
+  "id": "c12-3-R48",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "First Order Reactions and Half-life",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Show that the time needed for 99.9% completion of a first order reaction is 10 times its half-life. (log 2 = 0.3010, log 10 = 1)",
+  "answer": "t = (2.303/k) log([R]₀/[R])\nt(99.9%) = (2.303/k) log(100/0.1) = (2.303/k) × 3 = 6.909/k\nt₁/₂ = (2.303/k) log 2 = 0.693/k\nt(99.9%)/t₁/₂ = 6.909/0.693 = 10 (nearly)\nSo t(99.9%) = 10 × t₁/₂",
+  "marks": 3,
+  "keywords": [
+   "6.909/6.9/log 1000",
+   "0.693",
+   "10"
+  ],
+  "explain": "Check: ten half-lives leave 1/1024 of the reactant, about 0.1%.",
+  "ways": [
+   "Find the ratio of the time for three-fourths completion to the time for half completion: log 4/log 2 = 2 : 1. (2026)"
+  ]
+ },
+ {
+  "id": "c12-3-R49",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Catalyst and Collision Theory",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Define activation energy.",
+  "answer": "Activation energy is the minimum extra energy that the reactant molecules need to form the activated complex, so that they can change into products.",
+  "marks": 1,
+  "keywords": [
+   "energy",
+   "activated complex/cross the energy barrier/barrier/products/intermediate"
+  ],
+  "explain": "Activation energy = threshold energy – average energy of the reactants."
+ },
+ {
+  "id": "c12-3-R50",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Catalyst and Collision Theory",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is collision frequency?",
+  "answer": "Collision frequency (Z) is the number of collisions per second per unit volume of the reaction mixture.",
+  "marks": 1,
+  "keywords": [
+   "number of collisions",
+   "per second/per unit time",
+   "per unit volume/unit volume"
+  ],
+  "explain": "Only a small part of these collisions is effective."
+ },
+ {
+  "id": "c12-3-R51",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "Rate Law and Order",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "What is meant by the rate law and the rate constant of a reaction?",
+  "answer": "Rate law: the expression that gives the rate of a reaction in terms of the molar concentrations of the reactants, each raised to a power found by experiment.\nRate constant: the rate of the reaction when the molar concentration of each reactant is unity (1 mol L⁻¹).",
+  "marks": 2,
+  "keywords": [
+   "molar concentrations of reactants/concentration",
+   "raised to a power/power",
+   "unity/1 mol L⁻¹/one"
+  ],
+  "explain": "Rate = k[A]<sup>x</sup>[B]<sup>y</sup>. When [A] = [B] = 1, rate = k.",
+  "ways": [
+   "Define rate constant. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R52",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Rate Law and Order",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "H₂(g) and I₂(g) react in a sealed container at constant temperature. The rate law is: rate = k[H₂][I₂]. What happens to the rate and to the rate constant when 1 mol of H₂ is added?",
+  "answer": "The rate increases, because the concentration of H₂ increases and rate is proportional to [H₂].\nThe rate constant stays the same, because k does not depend on concentration. It depends on temperature.",
+  "marks": 2,
+  "keywords": [
+   "rate increases/increases",
+   "rate constant stays the same/remains same/no change/unchanged/constant"
+  ],
+  "explain": "Change k by changing the temperature or by adding a catalyst.",
+  "ways": [
+   "MCQ: for rate = k[A]²[B₂], how can the value of k be increased? Only by increasing the temperature, not the concentrations. (2024)"
+  ]
+ },
+ {
+  "id": "c12-3-R53",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Temperature and Arrhenius Equation",
+  "level": "hard",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "A first order reaction is 50% complete in 20 minutes at 300 K and in 5 minutes at 350 K. Calculate the activation energy. (R = 8.314 J K⁻¹ mol⁻¹, log 4 = 0.602)",
+  "answer": "k_1 = 0.693/20 = 0.03465 min⁻¹\nk_2 = 0.693/5 = 0.1386 min⁻¹\nk_2/k_1 = 4\nlog 4 = (E_a/2.303R) × (350 – 300)/(300 × 350)\nE_a = 0.602 × 19.147 × 300 × 350/50\nE_a = 24206 J mol⁻¹ = 24.2 kJ mol⁻¹",
+  "marks": 3,
+  "keywords": [
+   "0.03465/0.0346/0.0347",
+   "log 4/ratio 4",
+   "24.2/24206/24209/24200"
+  ],
+  "explain": "Short cut: k_2/k_1 = t₁/₂ at T_1 ÷ t₁/₂ at T_2 = 20/5 = 4.",
+  "ways": [
+   "50% complete in 30 min at 300 K and in 10 min at 320 K: k_2/k_1 = 3, E_a = 43.85 kJ mol⁻¹. (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R54",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Catalyst and Collision Theory",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens to the rate and the rate constant of a reaction when a catalyst is added? Give the reason.",
+  "answer": "Both increase. The catalyst gives another path with a lower activation energy, so more molecules can cross the energy barrier. From k = A e<sup>–E_a/RT</sup>, a lower E_a gives a larger k.",
+  "marks": 2,
+  "keywords": [
+   "increase/increases",
+   "lower activation energy/lowers the activation energy/activation energy"
+  ],
+  "explain": "The 2024 marking scheme says that k remains constant, but by the Arrhenius equation k increases.",
+  "ways": [
+   "MCQ: when a catalyst increases the rate, what happens to the rate constant? It increases. (2024)"
+  ]
+ },
+ {
+  "id": "c12-3-R55",
+  "year": 2023,
+  "paper": "56/4",
+  "topic": "Zero Order Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the integrated rate equation for a zero order reaction.",
+  "answer": "k = ([R]₀ – [R])/t\nor [R] = –kt + [R]₀\nwhere [R]₀ is the initial concentration and [R] is the concentration at time t.",
+  "marks": 1,
+  "keywords": [
+   "[R]₀ – [R]/[R] = –kt + [R]₀/[R]₀ - [R]/[R] = -kt + [R]₀/[A]₀ - [A]/[A] = -kt + [A]₀/kt"
+  ],
+  "explain": "There is no log and no 2.303 in the zero order equation.",
+  "ways": [
+   "MCQ: choose the rate equation of a zero order reaction A → products: k = ([A]₀ – [A])/t. (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R56",
+  "year": 2023,
+  "paper": "56/3",
+  "topic": "Zero Order Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "q": "The half-life of a reaction is doubled when the initial concentration is doubled. What is the order of the reaction?",
+  "options": [
+   "1",
+   "2",
+   "0",
+   "4"
+  ],
+  "answer": 2,
+  "explain": "For zero order, t₁/₂ = [R]₀/2k, so t₁/₂ is directly proportional to [R]₀.\nKey idea: Check which half-life formula has [R]₀ in the numerator.",
+  "traps": [
+   "For first order, the half-life would not change."
+  ],
+  "marks": 1,
+  "ways": [
+   "The initial concentration of a zero order reaction is reduced to one-fourth: the half-life also becomes one-fourth. (2023)"
+  ]
+ },
+ {
+  "id": "c12-3-R57",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Order and Molecularity",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "The rate law of the reaction A + B → products is: rate = k[A][B]<sup>3/2</sup>. Write the overall order. Can this be an elementary reaction? Give the reason.",
+  "answer": "Overall order = 1 + 3/2 = 5/2 (2.5).\nNo, it cannot be an elementary reaction. In an elementary reaction, order and molecularity are equal, and molecularity cannot be a fraction.",
+  "marks": 2,
+  "keywords": [
+   "2.5/5 2",
+   "No",
+   "molecularity cannot be a fraction/cannot be fractional/fraction"
+  ],
+  "explain": "A fractional order is a sign of a complex reaction."
+ },
+ {
+  "id": "c12-3-R58",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Rate Law and Order",
+  "level": "hard",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "The reaction 2A + B → 2C takes place in one step. How will its rate change if the volume of the vessel is reduced to one-third? Will the order change?",
+  "answer": "It is an elementary reaction, so rate = k[A]²[B].\nWhen the volume becomes one-third, each concentration becomes 3 times.\nNew rate = k[3A]²[3B] = 27 k[A]²[B]\nThe rate becomes 27 times.\nThe order does not change; it is still 3.",
+  "marks": 2,
+  "keywords": [
+   "k[A]²[B]",
+   "concentration becomes 3 times/3 times",
+   "27 times/27",
+   "order does not change/remains same/no change"
+  ],
+  "explain": "Only for a one-step reaction can you write the powers from the equation."
+ },
+ {
+  "id": "c12-3-R59",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "First Order Reactions and Half-life",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ]
+  ],
+  "q": "The rate of a first order reaction is 5.6 × 10⁻⁴ mol L⁻¹ s⁻¹ when the concentration of the reactant is 0.2 mol L⁻¹. What is the rate constant?",
+  "options": [
+   "2.8 × 10⁻³ s⁻¹",
+   "2.8 × 10⁻⁴ s⁻¹",
+   "5.6 × 10⁻³ s⁻¹",
+   "2.8 × 10⁻⁵ s⁻¹"
+  ],
+  "answer": 0,
+  "explain": "Rate = k[R], so k = 5.6 × 10⁻⁴/0.2 = 2.8 × 10⁻³ s⁻¹.\nKey idea: Use the rate law, not the integrated equation, when the rate itself is given.",
+  "traps": [
+   "Dividing by 2 in place of 0.2 gives 2.8 × 10⁻⁴."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-3-R60",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "Zero Order Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "The rate constant of a zero order reaction A → P is 0.0030 mol L⁻¹ s⁻¹. How long will it take for [A] to fall from 0.10 M to 0.075 M?",
+  "answer": "For zero order: t = ([A]₀ – [A])/k\nt = (0.10 – 0.075)/0.0030\nt = 0.025/0.0030 = 8.3 s",
+  "marks": 2,
+  "keywords": [
+   "0.10 – 0.075/0.025/0.10 - 0.075",
+   "8.3/8.33"
+  ],
+  "explain": "The unit mol L⁻¹ s⁻¹ of k also tells you that the order is zero."
+ },
+ {
+  "id": "c12-3-R61",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "Zero Order Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "The decomposition of NH₃ on a platinum surface is a zero order reaction. What are the rates of production of N₂ and H₂ if k = 2.5 × 10⁻⁴ mol L⁻¹ s⁻¹?",
+  "answer": "2NH₃ → N₂ + 3H₂\nZero order, so rate = k = 2.5 × 10⁻⁴ mol L⁻¹ s⁻¹\nRate = Δ[N₂]/Δt = (1/3) Δ[H₂]/Δt\nRate of production of N₂ = 2.5 × 10⁻⁴ mol L⁻¹ s⁻¹\nRate of production of H₂ = 3 × 2.5 × 10⁻⁴ = 7.5 × 10⁻⁴ mol L⁻¹ s⁻¹",
+  "marks": 2,
+  "keywords": [
+   "rate = k",
+   "2.5 × 10⁻⁴",
+   "7.5 × 10⁻⁴"
+  ],
+  "explain": "No concentration of NH₃ is given because it is not needed for zero order."
+ },
+ {
+  "id": "c12-3-R62",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "First Order Reactions and Half-life",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "The concentration of A in a decomposition reaction was measured.\nTime 0 h: 0.40 M\nTime 1 h: 0.20 M\nTime 2 h: 0.10 M\nTime 3 h: 0.05 M\nPredict the order and write the rate law.",
+  "answer": "The concentration becomes half in every 1 hour, so the half-life is constant (1 h).\nA constant half-life means a first order reaction.\nRate = k[A]",
+  "marks": 2,
+  "keywords": [
+   "half / half-life is constant/half/half-life/halved",
+   "first order/order 1/first-order",
+   "k[A]"
+  ],
+  "explain": "For zero order, [A] would fall by the same amount each hour, not by the same fraction.",
+  "ways": [
+   "Same question with [A] = 0.88, 0.44, 0.22, 0.11 M at 0, 1, 2, 3 hours: first order. (2025)"
+  ]
+ },
+ {
+  "id": "c12-3-R63",
+  "year": 2025,
+  "paper": "56/6",
+  "topic": "Pseudo First Order Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/6"
+   ]
+  ],
+  "q": "The value of the rate constant of a pseudo first order reaction:",
+  "options": [
+   "depends only on temperature",
+   "depends on the concentration of the reactant in small amount",
+   "depends on the concentration of the reactant in large excess",
+   "does not depend on the concentration of any reactant"
+  ],
+  "answer": 2,
+  "explain": "For ester + water: rate = k[ester][H₂O] = k′[ester], where k′ = k[H₂O]. So k′ includes the concentration of the reactant in excess.\nKey idea: Write k′ in terms of the true rate constant k.",
+  "traps": [
+   "A true rate constant depends only on temperature, but k′ is not a true rate constant."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-3-R64",
+  "year": 2025,
+  "paper": "Visually impaired Compartment",
+  "topic": "Catalyst and Collision Theory",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "There is plenty of oxygen in air, yet fuels do not burn by themselves at room temperature. Why?",
+  "answer": "The activation energy of the combustion reaction is very high. At room temperature the molecules do not have enough energy to cross this barrier.",
+  "marks": 1,
+  "keywords": [
+   "activation energy",
+   "high/very high"
+  ],
+  "explain": "A lighted match gives the energy needed; then the heat released keeps the fuel burning."
+ },
+ {
+  "id": "c12-3-R65",
+  "year": 2024,
+  "paper": "56/S Compartment",
+  "topic": "Pseudo First Order Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Hydrolysis of sucrose in acid: C₁₂H₂₂O₁₁ + H₂O (excess) → C₆H₁₂O₆ (glucose) + C₆H₁₂O₆ (fructose)\nWrite (a) the rate law, (b) the molecularity and order, (c) the name given to such reactions.",
+  "answer": "(a) Rate = k[C₁₂H₂₂O₁₁]\n(b) Molecularity = 2, order = 1\n(c) Pseudo first order reactions",
+  "marks": 3,
+  "keywords": [
+   "k[C₁₂H₂₂O₁₁]",
+   "molecularity = 2/molecularity 2",
+   "order = 1/order 1/first order/first-order",
+   "pseudo first order/pseudo"
+  ],
+  "explain": "Water is left out of the rate law because it is in excess.",
+  "ways": [
+   "Same three parts for CH₃COOC₂H₅ + H₂O (excess) → CH₃COOH + C₂H₅OH in acid: rate = k[CH₃COOC₂H₅]; molecularity 2, order 1; pseudo first order. (2024)"
+  ]
+ },
+ {
+  "id": "c12-3-R66",
+  "year": 2023,
+  "paper": "56/1",
+  "topic": "Zero Order Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "q": "The reaction H₂(g) + Cl₂(g) → 2HCl(g) takes place in the presence of light (hν). What is its order?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 0,
+  "explain": "This photochemical reaction is a zero order reaction: its rate does not depend on the concentrations of H₂ and Cl₂. The marking scheme gave the mark for any option.\nKey idea: Light, not concentration, controls the rate.",
+  "traps": [
+   "Adding the coefficients 1 + 1 = 2 is wrong: this is not a one-step reaction."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-3-R67",
+  "year": 2023,
+  "paper": "56/4",
+  "topic": "Temperature and Arrhenius Equation",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "The rate constant for the first order decomposition of N₂O₅ is given by log k = 23.6 – (2 × 10⁴ K)/T. Calculate E_a. (R = 8.314 J K⁻¹ mol⁻¹)",
+  "answer": "Compare with log k = log A – E_a/(2.303 RT)\nE_a/(2.303 R) = 2 × 10⁴ K\nE_a = 2.303 × 8.314 × 2 × 10⁴\nE_a = 3.83 × 10⁵ J mol⁻¹ = 383 kJ mol⁻¹",
+  "marks": 2,
+  "keywords": [
+   "2.303 R/2.303 × 8.314/2.303",
+   "3.83 × 10⁵/383/382.9"
+  ],
+  "explain": "Here log A = 23.6. It is not needed for E_a."
+ },
+ {
+  "id": "c12-3-R68",
+  "year": 2022,
+  "paper": "Visually impaired Compartment",
+  "topic": "Rate Law and Order",
+  "level": "medium",
+  "asked": [
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "The reaction between A and B is first order in A and zero order in B. Fill in the blanks (concentrations in M, rate in M min⁻¹).\nExperiment I: [A] = 0.1, [B] = 0.1, rate = 2.0 × 10⁻²\nExperiment II: [A] = (i), [B] = 0.2, rate = 4.0 × 10⁻²\nExperiment III: [A] = 0.4, [B] = 0.4, rate = (ii)\nExperiment IV: [A] = (iii), [B] = 0.2, rate = 2.0 × 10⁻²",
+  "answer": "Rate = k[A][B]⁰ = k[A]\nFrom experiment I: k = 2.0 × 10⁻²/0.1 = 0.2 min⁻¹\n(i) [A] = 4.0 × 10⁻²/0.2 = 0.2 M\n(ii) Rate = 0.2 × 0.4 = 8.0 × 10⁻² M min⁻¹\n(iii) [A] = 2.0 × 10⁻²/0.2 = 0.1 M",
+  "marks": 3,
+  "keywords": [
+   "Rate = k[A]",
+   "0.2 M/0.2",
+   "8.0 × 10⁻²/0.08/8 × 10⁻²",
+   "0.1 M/0.1"
+  ],
+  "explain": "Zero order in B means you can ignore the [B] values completely."
+ }
+]

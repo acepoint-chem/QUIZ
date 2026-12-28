@@ -1,0 +1,3170 @@
+[
+ {
+  "id": "c12-7-R01",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Reactions of Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the equations of the Reimer–Tiemann reaction and name the product.",
+  "answer": "Phenol is heated with chloroform and aqueous NaOH, and the mixture is then acidified. A –CHO group enters at the ortho position.\nC₆H₅OH + CHCl₃ + 4NaOH → o-NaO–C₆H₄–CHO + 3NaCl + 3H₂O\no-NaO–C₆H₄–CHO + H⁺ → o-HO–C₆H₄–CHO + Na⁺\nProduct: salicylaldehyde (2-hydroxybenzaldehyde).",
+  "marks": 2,
+  "keywords": [
+   "CHCl₃/chloroform",
+   "NaOH",
+   "salicylaldehyde/2-hydroxybenzaldehyde/o-hydroxybenzaldehyde"
+  ],
+  "explain": "CHCl₃ → CHO (aldehyde). CO₂ → COOH (Kolbe's reaction).",
+  "ways": [
+   "Name the main product of the Reimer–Tiemann reaction. Salicylaldehyde. (2026)",
+   "Write its IUPAC name: 2-hydroxybenzaldehyde. (2025)",
+   "How do you convert phenol into salicylaldehyde (2-hydroxybenzaldehyde)? By this reaction. (2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R02",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Reactions of Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How do you convert phenol into picric acid? Write the equation and the IUPAC name of picric acid.",
+  "answer": "Treat phenol with concentrated HNO₃ (with conc. H₂SO₄):\nC₆H₅OH + 3HNO₃ → C₆H₂(NO₂)₃OH + 3H₂O\nPicric acid is 2,4,6-trinitrophenol.",
+  "marks": 1,
+  "keywords": [
+   "conc. HNO₃/HNO₃",
+   "2,4,6-trinitrophenol"
+  ],
+  "explain": "Three electron withdrawing NO₂ groups make picric acid a strong acid.",
+  "ways": [
+   "MCQ: which compound is picric acid? 2,4,6-Trinitrophenol. (2023)",
+   "MCQ: phenol + conc. HNO₃ gives picric acid. (2026, 2025)",
+   "Phenol with conc. HNO₃ and conc. H₂SO₄: the same product. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R03",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Ethers",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What are the products when anisole is heated with HI? Explain why these products form.",
+  "answer": "Phenol and methyl iodide:\nC₆H₅–O–CH₃ + HI → C₆H₅OH + CH₃I\nThe bond between O and the ring has partial double bond character due to resonance, so it is strong. The weaker O–CH₃ bond breaks, and I⁻ attacks the CH₃ group.",
+  "marks": 2,
+  "keywords": [
+   "phenol/C₆H₅OH",
+   "methyl iodide/CH₃I/iodomethane",
+   "partial double bond / resonance/partial double bond"
+  ],
+  "explain": "Phenol does not react further with HI to give iodobenzene.",
+  "ways": [
+   "Why does anisole with HI give phenol and CH₃I, and not iodobenzene and methanol? The O–C₆H₅ bond is stronger than the O–CH₃ bond. (2026)",
+   "Anisole + HBr: phenol + CH₃Br. (2025, 2023)",
+   "How can phenol be prepared from anisole? Heat it with HI or HBr. (2023)",
+   "MCQ: phenyl ethyl ether + HI: phenol and ethyl iodide. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R04",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Preparation of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2022,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "What is formed when ethanal is treated with CH₃MgBr and the product is hydrolysed? Write the equations.",
+  "answer": "Propan-2-ol, a secondary alcohol, is formed.\nCH₃CHO + CH₃MgBr → (CH₃)₂CH–OMgBr\n(CH₃)₂CH–OMgBr + H₂O (H⁺) → (CH₃)₂CHOH + Mg(OH)Br",
+  "marks": 2,
+  "keywords": [
+   "propan-2-ol/CH₃CH(OH)CH₃/(CH₃)₂CHOH/2-propanol/isopropanol/isopropyl alcohol",
+   "(CH₃)₂CH–OMgBr/OMgBr"
+  ],
+  "explain": "Any aldehyde other than methanal gives a secondary alcohol with RMgX.",
+  "ways": [
+   "CH₃COOH → A with PCl₅; A → B with H₂, Pd–BaSO₄; B → C with CH₃MgBr, then H₃O⁺. A = CH₃COCl, B = CH₃CHO, C = CH₃CH(OH)CH₃, propan-2-ol. (2023)",
+   "Propanal + C₆H₅MgBr, then H₃O⁺: 1-phenylpropan-1-ol, C₆H₅–CH(OH)–CH₂CH₃. (2022)",
+   "Propanal + CH₃MgBr, then water: butan-2-ol. (2024)",
+   "Cyclohexylmagnesium bromide + ethanal, then water: 1-cyclohexylethanol, C₆H₁₁–CH(OH)–CH₃. (2024)",
+   "Benzaldehyde to 1-phenylethanol: CH₃MgBr, then H₃O⁺. (2023)",
+   "Bromobenzene to 1-phenylethanol: Mg in dry ether, then CH₃CHO, then H₃O⁺. (2026, 2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R05",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Preparation of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How is propene converted into propan-1-ol? Write the equations and name the reaction.",
+  "answer": "Hydroboration–oxidation:\n6CH₃CH=CH₂ + B₂H₆ → 2(CH₃CH₂CH₂)₃B\n(CH₃CH₂CH₂)₃B + 3H₂O₂ → 3CH₃CH₂CH₂OH + B(OH)₃ (in the presence of OH⁻)",
+  "marks": 2,
+  "keywords": [
+   "hydroboration–oxidation/hydroboration",
+   "B₂H₆/BH₃/diborane",
+   "H₂O₂/3H₂O₂"
+  ],
+  "explain": "The alcohol looks as if water has added against Markovnikov's rule. H₂O/H⁺ would give propan-2-ol.",
+  "ways": [
+   "MCQ: reagents for propene → propan-1-ol: B₂H₆, then H₂O₂/OH⁻. (2023)",
+   "But-1-ene with B₂H₆, then 3H₂O₂/OH⁻: butan-1-ol. (2024)",
+   "Write hydroboration–oxidation with an example. (2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R06",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Preparation of Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "How will you convert aniline into phenol? Write the equations.",
+  "answer": "Aniline is diazotised, and the diazonium salt is warmed with water.\nC₆H₅NH₂ + NaNO₂ + 2HCl → C₆H₅N₂⁺Cl⁻ + NaCl + 2H₂O (273–278 K)\nC₆H₅N₂⁺Cl⁻ + H₂O → C₆H₅OH + N₂ + HCl (warm)",
+  "marks": 2,
+  "keywords": [
+   "NaNO₂ + HCl/NaNO₂",
+   "273–278 K/273",
+   "C₆H₅N₂⁺Cl⁻/diazonium",
+   "warm with water/warmed/H₂O"
+  ],
+  "explain": "Keep the first step ice cold: the diazonium salt decomposes to phenol on warming.",
+  "ways": [
+   "p-Nitrotoluene → A with Fe + HCl; A → B with NaNO₂ + HCl at 0–5 °C; B → C with H₂O. A = p-toluidine, p-CH₃–C₆H₄–NH₂; B = p-CH₃–C₆H₄–N₂⁺Cl⁻; C = p-cresol, p-CH₃–C₆H₄–OH. (2026)",
+   "MCQ: benzenediazonium chloride on hydrolysis gives phenol. (2025, 2023)",
+   "What happens when benzenediazonium chloride is warmed with water? Phenol, N₂ and HCl are formed. (2026, 2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R07",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Reactions of Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens when phenol is treated with bromine water? Write the equation.",
+  "answer": "A white precipitate of 2,4,6-tribromophenol is formed.\nC₆H₅OH + 3Br₂ (aq) → C₆H₂Br₃OH + 3HBr",
+  "marks": 1,
+  "keywords": [
+   "2,4,6-tribromophenol/C₆H₂Br₃OH",
+   "white precipitate/precipitate/3HBr"
+  ],
+  "explain": "In water phenol ionises to phenoxide, which activates the ring even more, so three Br atoms enter.",
+  "ways": [
+   "MCQ: product of phenol with aqueous bromine: 2,4,6-tribromophenol. (2025, 2024)",
+   "Name the reagent for phenol → 2,4,6-tribromophenol. Bromine water. (2026, 2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R08",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Reactions of Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the equations of Kolbe's reaction and name the product.",
+  "answer": "Phenol is changed to sodium phenoxide, which reacts with CO₂ and is then acidified.\nC₆H₅OH + NaOH → C₆H₅ONa + H₂O\nC₆H₅ONa + CO₂ → o-HO–C₆H₄–COONa\no-HO–C₆H₄–COONa + H⁺ → o-HO–C₆H₄–COOH + Na⁺\nProduct: salicylic acid (2-hydroxybenzoic acid).",
+  "marks": 2,
+  "keywords": [
+   "C₆H₅ONa/sodium phenoxide/phenoxide",
+   "CO₂",
+   "salicylic acid/2-hydroxybenzoic acid/o-hydroxybenzoic acid"
+  ],
+  "explain": "Phenoxide is used because it is more reactive than phenol, and CO₂ is a weak electrophile.",
+  "ways": [
+   "MCQ: phenol to salicylic acid: Kolbe's reaction. (2025)",
+   "MCQ: sodium phenoxide + CO₂ under pressure, then acid: salicylic acid. (2023)",
+   "Name the main product of Kolbe's reaction. Salicylic acid. (2026)",
+   "Phenol with (i) aqueous NaOH, (ii) CO₂ and H⁺: 2-hydroxybenzoic acid. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R09",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Preparation of Alcohols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/2"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How do you convert propanone into propan-2-ol? Name two reagents that can be used.",
+  "answer": "By reduction: CH₃COCH₃ + 2[H] → CH₃CH(OH)CH₃\nReagents (any two): NaBH₄, LiAlH₄, H₂ with Ni, Pt or Pd.",
+  "marks": 2,
+  "keywords": [
+   "reduction/CH₃CH(OH)CH₃",
+   "NaBH₄ / LiAlH₄ / H₂, Ni/NaBH₄/LiAlH₄/Ni"
+  ],
+  "explain": "Aldehydes are reduced to primary alcohols, ketones to secondary alcohols.",
+  "ways": [
+   "Butan-2-one to butan-2-ol: name the reagent. NaBH₄, LiAlH₄ or H₂ with Ni, Pt or Pd. (2026, 2024)",
+   "Ethanal + LiAlH₄: ethanol. (2023, 2022)",
+   "Propanal + LiAlH₄: propan-1-ol. (2022)",
+   "Acetyl chloride to ethanol: reduce with H₂, Pd–BaSO₄ to ethanal, then with NaBH₄. (2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R10",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Reactions of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the mechanism of the dehydration of ethanol to ethene: CH₃CH₂OH → CH₂=CH₂ + H₂O (H⁺, 443 K).",
+  "answer": "Step 1: Protonated alcohol forms (fast).\nCH₃CH₂–OH + H⁺ ⇌ CH₃CH₂–OH₂⁺\nStep 2: Water leaves and a carbocation forms (slow, rate determining step).\nCH₃CH₂–OH₂⁺ ⇌ CH₃CH₂⁺ + H₂O\nStep 3: A proton is lost and ethene forms.\nCH₃CH₂⁺ ⇌ CH₂=CH₂ + H⁺",
+  "marks": 2,
+  "keywords": [
+   "protonated alcohol/protonation/protonated",
+   "carbocation",
+   "loss of proton/proton is lost/deprotonation/loses a proton/removal of proton/loss of H⁺"
+  ],
+  "explain": "The H⁺ used in step 1 comes back in step 3, so the acid is a catalyst.",
+  "ways": [
+   "MCQ: the first step when alcohols are heated with conc. H₂SO₄ is protonation of the alcohol. (2025)",
+   "MCQ: intermediate formed in the slowest step of dehydration: carbocation. (2026)"
+  ]
+ },
+ {
+  "id": "c12-7-R11",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Reactions of Alcohols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2022,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What is formed when cyclohexanol is treated with CrO₃? What type of alcohol gives this kind of product?",
+  "answer": "Cyclohexanone is formed: C₆H₁₁OH + [O] → C₆H₁₀O + H₂O\nSecondary alcohols are oxidised to ketones by CrO₃ (chromic anhydride).",
+  "marks": 1,
+  "keywords": [
+   "cyclohexanone/C₆H₁₀O",
+   "secondary / 2°/secondary"
+  ],
+  "explain": "A ketone is not oxidised further by CrO₃.",
+  "ways": [
+   "MCQ: a secondary alcohol with CrO₃ gives a ketone. (2025)",
+   "MCQ: propan-2-ol with CrO₃ gives propanone. (2026)",
+   "MCQ: which alcohol gives a ketone with CrO₃? CH₃CH₂CH(OH)CH₃. (2024)",
+   "Name a reagent that oxidises secondary alcohols to ketones. CrO₃. (2026)",
+   "How do you convert propan-2-ol to propanone? Oxidise with CrO₃. (2024, 2022)"
+  ]
+ },
+ {
+  "id": "c12-7-R12",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "Ethers",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Explain Williamson synthesis with an equation.",
+  "answer": "An alkyl halide reacts with a sodium alkoxide (or sodium phenoxide) to give an ether.\nR–X + R'–ONa → R–O–R' + NaX\nExample: CH₃Br + C₂H₅ONa → CH₃–O–C₂H₅ + NaBr",
+  "marks": 2,
+  "keywords": [
+   "alkyl halide",
+   "sodium alkoxide/alkoxide",
+   "ether"
+  ],
+  "explain": "It can make symmetrical and unsymmetrical ethers. Use a primary alkyl halide.",
+  "ways": [
+   "MCQ: the reaction of an alkyl halide with sodium alkoxide to form an ether is called Williamson synthesis. (2024)",
+   "Equation for ethyl bromide + C₂H₅ONa: C₂H₅Br + C₂H₅ONa → C₂H₅–O–C₂H₅ + NaBr. (2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R13",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Reactions of Alcohols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the reagent used to oxidise a primary alcohol to:\n(a) an aldehyde\n(b) a carboxylic acid",
+  "answer": "(a) PCC (pyridinium chlorochromate), or CrO₃ in anhydrous medium\n(b) Acidified KMnO₄ (or acidified K₂Cr₂O₇)",
+  "marks": 2,
+  "keywords": [
+   "PCC / CrO₃/PCC/CrO₃",
+   "acidified KMnO₄/KMnO₄/K₂Cr₂O₇"
+  ],
+  "explain": "A mild oxidising agent stops at the aldehyde; a strong one goes on to the acid.",
+  "ways": [
+   "MCQ: CH₃CH₂OH to CH₃CHO: PCC. (2025)",
+   "How do you convert ethanol to ethanal? Use PCC, or CrO₃, or Cu at 573 K. (2023)",
+   "Reagent for allyl alcohol to propenal, or any unsaturated primary alcohol to an aldehyde: PCC. It does not attack the C=C bond. (2026, 2022)"
+  ]
+ },
+ {
+  "id": "c12-7-R14",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Preparation of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How will you prepare cyclohexylmethanol, C₆H₁₁–CH₂OH, from methanal and a suitable Grignard reagent? What class of alcohol does methanal always give?",
+  "answer": "Use cyclohexylmagnesium bromide, C₆H₁₁MgBr:\nHCHO + C₆H₁₁MgBr → C₆H₁₁–CH₂–OMgBr\nC₆H₁₁–CH₂–OMgBr + H₂O (H⁺) → C₆H₁₁–CH₂OH + Mg(OH)Br\nMethanal always gives a primary alcohol.",
+  "marks": 2,
+  "keywords": [
+   "cyclohexylmagnesium bromide/C₆H₁₁MgBr",
+   "primary / 1°/primary"
+  ],
+  "explain": "The CH₂ of CH₂OH comes from methanal, so the Grignard reagent has one carbon less than the alcohol.",
+  "ways": [
+   "Methanal + (CH₃)₂CHMgBr, then water: (CH₃)₂CHCH₂OH, 2-methylpropan-1-ol. (2023)",
+   "Methanal + CH₃MgBr or CH₃MgI, then water: ethanol. (2023)",
+   "MCQ: which carbonyl compound gives a primary alcohol with CH₃MgI? HCHO. (2023)",
+   "MCQ: which Grignard reagent and methanal give (CH₃)₂CHCH₂OH? (CH₃)₂CHMgBr. (2024)",
+   "MCQ: which Grignard reagent and methanal give cyclohexylmethanol? Cyclohexylmagnesium bromide. (2026, 2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R15",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Acidity of Alcohols and Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is phenol a stronger acid than an alcohol?",
+  "answer": "Phenol loses H⁺ to give phenoxide ion. Its negative charge is spread over the benzene ring by resonance, so the ion is stable.\nIn an alkoxide ion the charge stays on oxygen, and the alkyl group (+I effect) pushes electrons towards it, so the ion is less stable. Hence phenol loses H⁺ more easily.",
+  "marks": 2,
+  "keywords": [
+   "phenoxide ion",
+   "resonance",
+   "alkoxide ion less stable/alkoxide"
+  ],
+  "explain": "Always compare the stability of the ions formed after losing H⁺.",
+  "ways": [
+   "Why is phenol more acidic than cyclohexanol? The same reason. (2023)",
+   "Assertion–Reason: phenols are stronger acids than alcohols; alkoxide ion is more stable than phenoxide ion. A is true, R is false. (2024)",
+   "Assertion–Reason: phenol is more acidic than ethanol; phenoxide ion is more stable than ethoxide ion. Both true, and R explains A. (2025)",
+   "Assertion–Reason: phenol is less acidic than alcohol; phenoxide ion is more stable than alkoxide ion. A is false, R is true. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R16",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Acidity of Alcohols and Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is p-nitrophenol a stronger acid than phenol?",
+  "answer": "The nitro group withdraws electrons (–I and –R effects). It spreads out the negative charge of the p-nitrophenoxide ion and makes this ion more stable than phenoxide ion, so p-nitrophenol loses H⁺ more easily.",
+  "marks": 2,
+  "keywords": [
+   "electron withdrawing/withdraws electrons/electron-withdrawing/-R/-I",
+   "stabilises phenoxide ion/more stable/stable"
+  ],
+  "explain": "The effect is strong at ortho and para positions, where NO₂ can share the charge by resonance.",
+  "ways": [
+   "Why is p-nitrophenol more acidic than p-methylphenol? NO₂ withdraws electrons; CH₃ releases them. (2023)",
+   "Assertion–Reason: p-nitrophenol is more acidic than phenol, because the electron withdrawing nitro group stabilises the phenoxide ion. Both true, and R explains A. (2026)",
+   "Assertion–Reason: p-nitrophenol is less acidic than phenol. A is false: it is more acidic. (2026, 2024)",
+   "Assertion–Reason: o-nitrophenol is a weaker acid than p-nitrophenol, because intramolecular hydrogen bonding makes the para isomer stronger. A is true, R is false: this hydrogen bonding is in the ortho isomer. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R17",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Reactions of Alcohols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "How will you distinguish primary, secondary and tertiary alcohols with Lucas reagent?",
+  "answer": "Lucas reagent is conc. HCl + anhydrous ZnCl₂. It forms an insoluble alkyl chloride, seen as turbidity.\nTertiary: turbidity at once.\nSecondary: turbidity after about 5 minutes.\nPrimary: no turbidity at room temperature (only on heating).",
+  "marks": 2,
+  "keywords": [
+   "conc. HCl + anhydrous ZnCl₂/ZnCl₂",
+   "tertiary at once/at once/immediately",
+   "secondary after 5 minutes/5 minutes",
+   "primary no turbidity at room temperature/no turbidity/no reaction"
+  ],
+  "explain": "The order of speed is the order of carbocation stability.",
+  "ways": [
+   "MCQ: which test distinguishes 1°, 2° and 3° alcohols? Lucas test. (2026)",
+   "MCQ: which alcohol gives cloudiness at once with Lucas reagent? 2-Methylpropan-2-ol. (2026, 2025)",
+   "Butan-1-ol and 2-methylpropan-2-ol with HCl and anhydrous ZnCl₂: 2-methylpropan-2-ol gives turbidity at once, butan-1-ol does not react. (2025)",
+   "Test for butan-1-ol and butan-2-ol: only butan-2-ol gives yellow iodoform with I₂ and NaOH. Lucas test also works. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R18",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Reactions of Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "How is aspirin made from salicylic acid? Write the equation and name the process.",
+  "answer": "By acetylation with acetic anhydride in the presence of an acid:\no-HO–C₆H₄–COOH + (CH₃CO)₂O → o-CH₃COO–C₆H₄–COOH + CH₃COOH\nAspirin is acetylsalicylic acid (2-acetoxybenzoic acid).",
+  "marks": 1,
+  "keywords": [
+   "acetylation",
+   "(CH₃CO)₂O/acetic anhydride",
+   "o-CH₃COO–C₆H₄–COOH/acetylsalicylic acid/2-acetoxybenzoic acid"
+  ],
+  "explain": "Only the phenolic OH is acetylated; the COOH group stays free.",
+  "ways": [
+   "MCQ: aspirin is obtained by the acetylation of salicylic acid (2-hydroxybenzoic acid). (2026, 2024, 2023)",
+   "Name the process by which aspirin is made from salicylic acid. Acetylation. (2026)"
+  ]
+ },
+ {
+  "id": "c12-7-R19",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Reactions of Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2022,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Give one chemical test to distinguish phenol from cyclohexanol.",
+  "answer": "Add neutral FeCl₃ solution. Phenol gives a violet colour; cyclohexanol does not.\n(Or add bromine water: phenol gives a white precipitate; cyclohexanol does not.)",
+  "marks": 1,
+  "keywords": [
+   "FeCl₃ / bromine water/FeCl₃/bromine water",
+   "violet / white precipitate/violet/white precipitate"
+  ],
+  "explain": "Always write what both compounds do in the test.",
+  "ways": [
+   "Phenol and benzoic acid: benzoic acid gives brisk effervescence of CO₂ with NaHCO₃; phenol does not. Or use neutral FeCl₃. (2026, 2024, 2023, 2022)",
+   "Phenol and benzaldehyde: benzaldehyde gives a silver mirror with Tollens' reagent; phenol does not. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R20",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Ethers",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Can tert-butyl ethyl ether be made from sodium ethoxide and tert-butyl chloride? Explain, and suggest the correct reactants.",
+  "answer": "No. Sodium ethoxide is a strong nucleophile and also a strong base. With a tertiary halide, elimination takes place and 2-methylpropene is formed, not the ether.\nCorrect reactants: chloroethane and sodium tert-butoxide.\nC₂H₅Cl + (CH₃)₃C–ONa → (CH₃)₃C–O–C₂H₅ + NaCl",
+  "marks": 3,
+  "keywords": [
+   "strong base/strongly basic",
+   "elimination/alkene",
+   "chloroethane/C₂H₅Cl/ethyl chloride/ethyl bromide/bromoethane/C₂H₅Br/ethyl halide",
+   "sodium tert-butoxide/(CH₃)₃C–ONa"
+  ],
+  "explain": "Rule: the halide must be primary; the bulky group goes in the alkoxide.",
+  "ways": [
+   "Why does (CH₃)₃C–Br with CH₃ONa (or C₂H₅ONa) give an alkene and not an ether? The alkoxide is a strong base and the halide is tertiary, so elimination takes place: 2-methylpropene. (2025, 2023)",
+   "Can tert-butyl methyl ether be made from CH₃ONa and (CH₃)₃C–Br? No. Use CH₃Br and (CH₃)₃C–ONa. (2025)",
+   "Can tert-butyl propyl ether be made from sodium propoxide and (CH₃)₃C–Cl? No. Use 1-chloropropane and (CH₃)₃C–ONa. (2025)",
+   "Name the alkyl halide and the sodium alkoxide for tert-butyl ethyl ether. Ethyl halide and sodium tert-butoxide. (2026)",
+   "Sodium tert-butoxide + CH₃Cl: (CH₃)₃C–O–CH₃ + NaCl. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R21",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Ethers",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the products when tert-butyl methyl ether, (CH₃)₃C–O–CH₃, reacts with HI. Give the reason.",
+  "answer": "(CH₃)₃C–O–CH₃ + HI → (CH₃)₃C–I + CH₃OH\nThe products are tert-butyl iodide and methanol. The reaction is S_N1: the protonated ether loses methanol and forms the stable tertiary carbocation, (CH₃)₃C⁺, which takes up I⁻.",
+  "marks": 2,
+  "keywords": [
+   "(CH₃)₃C–I/tert-butyl iodide/2-iodo-2-methylpropane",
+   "CH₃OH/methanol/methyl alcohol",
+   "tertiary carbocation / SN1/carbocation/SN1"
+  ],
+  "explain": "If one alkyl group is tertiary, the iodide forms from the tertiary group, not from the smaller one.",
+  "ways": [
+   "MCQ: (CH₃)₃C–O–C₂H₅ + HI: (CH₃)₃C–I and C₂H₅OH. (2026)",
+   "Complete: (CH₃)₃C–O–CH₃ + HI → (CH₃)₃C–I + CH₃OH. (2025, 2024)",
+   "Assertion–Reason: (CH₃)₃C–O–CH₃ gives (CH₃)₃C–I and CH₃OH with HI, because the reaction is S_N1. Both true, and R explains A. (2026, 2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R22",
+  "year": 2024,
+  "paper": "56/4",
+  "topic": "Preparation of Alcohols",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/3"
+   ],
+   [
+    2022,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How do you convert propanone into 2-methylpropan-2-ol? What class of alcohol is it?",
+  "answer": "CH₃COCH₃ + CH₃MgBr → (CH₃)₃C–OMgBr\n(CH₃)₃C–OMgBr + H₂O (H⁺) → (CH₃)₃C–OH + Mg(OH)Br\nIt is a tertiary alcohol.",
+  "marks": 2,
+  "keywords": [
+   "CH₃MgBr/methylmagnesium bromide",
+   "tertiary / 3°/tertiary/3°"
+  ],
+  "explain": "Ketone + RMgX always gives a tertiary alcohol.",
+  "ways": [
+   "MCQ: a ketone + Grignard reagent, then dilute acid, gives a tertiary alcohol. (2024)",
+   "CH₃MgBr + cyclohexanone, then water: 1-methylcyclohexanol. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R23",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Physical Properties",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is the boiling point of ethanol much higher than that of dimethyl ether, although both have the same molecular mass?",
+  "answer": "Ethanol has an O–H group, so its molecules are joined by intermolecular hydrogen bonds, and more energy is needed to separate them. Dimethyl ether has no H on oxygen, so its molecules cannot form hydrogen bonds with each other.",
+  "marks": 2,
+  "keywords": [
+   "intermolecular hydrogen bonds/intermolecular hydrogen bonding/hydrogen bond",
+   "ether cannot form hydrogen bonds/no H on oxygen/cannot form"
+  ],
+  "explain": "Write intermolecular, not intramolecular.",
+  "ways": [
+   "Why does propanol have a higher boiling point than propane? Hydrogen bonding in propanol. (2023)",
+   "Assertion–Reason: ethers boil lower than alcohols; this is due to hydrogen bonding in alcohols. Both true, and R explains A. (2026)",
+   "Assertion–Reason: ethanol boils higher than methoxymethane because ethanol has intramolecular hydrogen bonding. A is true, R is false: it is intermolecular. (2025)",
+   "Assertion–Reason: ethanol boils higher than dimethyl ether; dimethyl ether molecules are hydrogen bonded. A is true, R is false. (2024)",
+   "Assertion–Reason: ethanol boils lower than diethyl ether; ethanol molecules are hydrogen bonded, diethyl ether molecules are not. A is false, R is true. (2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R24",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Reactions of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens when the vapours of these alcohols are passed over copper at 573 K?\n(a) ethanol\n(b) propan-2-ol\n(c) 2-methylpropan-2-ol",
+  "answer": "(a) Ethanal: CH₃CH₂OH → CH₃CHO + H₂\n(b) Propanone: CH₃CH(OH)CH₃ → CH₃COCH₃ + H₂\n(c) 2-Methylpropene: (CH₃)₃C–OH → (CH₃)₂C=CH₂ + H₂O",
+  "marks": 3,
+  "keywords": [
+   "ethanal/CH₃CHO/acetaldehyde",
+   "propanone/CH₃COCH₃/acetone",
+   "2-methylpropene/(CH₃)₂C=CH₂/isobutene/isobutylene"
+  ],
+  "explain": "1° and 2° alcohols lose hydrogen. A 3° alcohol cannot, so it loses water.",
+  "ways": [
+   "MCQ: what does a tertiary alcohol give with Cu at 573 K? An alkene. (2026, 2024)",
+   "Propan-2-ol with Cu at 573 K: propanone. (2024)",
+   "What does ethanol give with Cu at 273 K? No reaction at 273 K; at 573 K it gives ethanal. (2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R25",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Reactions of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/3"
+   ]
+  ],
+  "q": "What is the major product when 4-(hydroxymethyl)phenol, p-HO–C₆H₄–CH₂OH, is treated with SOCl₂?",
+  "options": [
+   "p-Cl–C₆H₄–CH₂Cl",
+   "p-Cl–C₆H₄–CH₂OH",
+   "p-HO–C₆H₄–CH₂Cl",
+   "2-Chloro-4-(hydroxymethyl)phenol"
+  ],
+  "answer": 2,
+  "explain": "Only the alcoholic OH is replaced by Cl. In the phenolic OH, the C–O bond has partial double bond character due to resonance and does not break.\nKey idea: One OH is on the ring and one is on CH₂. Which C–O bond is easier to break?",
+  "traps": [
+   "SOCl₂ does not add Cl to the ring."
+  ],
+  "marks": 1,
+  "ways": [
+   "p-HO–C₆H₄–CH₂OH + HCl, heat: p-HO–C₆H₄–CH₂Cl. (2025)",
+   "p-HO–C₆H₄–CH₂CH₂OH + HBr: p-HO–C₆H₄–CH₂CH₂Br. (2026)",
+   "2-(Hydroxymethyl)phenol + SOCl₂: 2-(chloromethyl)phenol. (2026)"
+  ]
+ },
+ {
+  "id": "c12-7-R26",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Reactions of Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is formed when phenol reacts with Br₂ in CS₂ at low temperature?",
+  "answer": "A mixture of o-bromophenol (2-bromophenol) and p-bromophenol (4-bromophenol) is formed. The para isomer is the major product.\nC₆H₅OH + Br₂ → BrC₆H₄OH + HBr",
+  "marks": 1,
+  "keywords": [
+   "o-bromophenol/2-bromophenol/ortho-bromophenol",
+   "p-bromophenol/4-bromophenol/para-bromophenol"
+  ],
+  "explain": "CS₂ has low polarity, so phenol does not ionise and only one Br enters.",
+  "ways": [
+   "MCQ: phenol + Br₂ in CS₂ at low temperature gives a mixture of o- and p-bromophenol. (2026, 2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R27",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Ethers",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens when anisole is treated with CH₃COCl in the presence of anhydrous AlCl₃?",
+  "answer": "Friedel–Crafts acylation takes place. A COCH₃ group enters at the ortho and para positions:\nC₆H₅OCH₃ + CH₃COCl → CH₃CO–C₆H₄–OCH₃ + HCl\nProducts: 4-methoxyacetophenone (major) and 2-methoxyacetophenone (minor).",
+  "marks": 1,
+  "keywords": [
+   "4-methoxyacetophenone/p-methoxyacetophenone",
+   "2-methoxyacetophenone/o-methoxyacetophenone"
+  ],
+  "explain": "Alkylation adds R; acylation adds RCO.",
+  "ways": [
+   "How do you convert anisole to 2-methoxyacetophenone? CH₃COCl and anhydrous AlCl₃; it is the ortho product. (2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R28",
+  "year": 2025,
+  "paper": "56/5",
+  "topic": "Physical Properties",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is o-nitrophenol steam volatile while p-nitrophenol is not?",
+  "answer": "o-Nitrophenol has intramolecular hydrogen bonding (within one molecule), so its molecules stay separate and it vaporises easily.\np-Nitrophenol has intermolecular hydrogen bonding (between molecules), so its molecules are associated and it is less volatile.",
+  "marks": 2,
+  "keywords": [
+   "intramolecular hydrogen bonding in ortho/intramolecular",
+   "intermolecular hydrogen bonding in para/intermolecular"
+  ],
+  "explain": "Intra = inside one molecule. Inter = between molecules.",
+  "ways": [
+   "Name a method to separate o-nitrophenol and p-nitrophenol, and explain the principle. Steam distillation: only the ortho isomer is steam volatile. (2025)",
+   "Assertion–Reason: the two isomers can be separated by steam distillation, because o-nitrophenol is steam volatile due to intermolecular hydrogen bonding. A is true, R is false: it is intramolecular. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R29",
+  "year": 2025,
+  "paper": "56/5",
+  "topic": "Reactions of Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens when phenol is heated with zinc dust? Write the equation.",
+  "answer": "Phenol is reduced to benzene.\nC₆H₅OH + Zn → C₆H₆ + ZnO (heat)",
+  "marks": 1,
+  "keywords": [
+   "benzene/C₆H₆",
+   "ZnO"
+  ],
+  "explain": "Zinc takes away the oxygen.",
+  "ways": [
+   "How do you convert phenol to benzene? Heat it with zinc dust. (2024, 2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R30",
+  "year": 2024,
+  "paper": "56/5",
+  "topic": "Preparation of Alcohols",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How will you convert propene into propan-2-ol? Write the equation.",
+  "answer": "By adding water in the presence of an acid:\nCH₃CH=CH₂ + H₂O → CH₃CH(OH)CH₃ (H⁺ as catalyst)\nThe addition follows Markovnikov's rule.",
+  "marks": 1,
+  "keywords": [
+   "H₂O / H⁺/H₂O/water",
+   "CH₃CH(OH)CH₃",
+   "Markovnikov"
+  ],
+  "explain": "H goes to the carbon that already has more H atoms; OH goes to the other one.",
+  "ways": [
+   "Hydration of but-1-ene with dilute H₂SO₄: butan-2-ol. (2024)",
+   "1-Methylcyclohexanol from a suitable alkene: 1-methylcyclohexene + H₂O with H⁺. (2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R31",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Preparation of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "A compound has a cyclohexanone ring with the side chain –CH₂CH₂–COOCH₃ on C-2. It is treated with NaBH₄. What is the product, and why?",
+  "answer": "Only the ketone group is reduced: the ring C=O becomes CH–OH and the side chain –CH₂CH₂–COOCH₃ does not change. The product is methyl 3-(2-hydroxycyclohexyl)propanoate.\nReason: NaBH₄ reduces aldehydes and ketones, but not esters.",
+  "marks": 2,
+  "keywords": [
+   "ketone reduced to CH–OH/ketone group is reduced/CH–OH/hydroxy",
+   "ester not reduced/not esters/does not change"
+  ],
+  "explain": "LiAlH₄ is stronger: it would also reduce the ester to –CH₂OH.",
+  "ways": [
+   "MCQ: CH₃–CO–CH₂–COOCH₃ + NaBH₄: CH₃–CH(OH)–CH₂–COOCH₃. (2026)",
+   "CH₃–CO–CH₂–COOC₂H₅ + NaBH₄, then H⁺: CH₃–CH(OH)–CH₂–COOC₂H₅, ethyl 3-hydroxybutanoate. (2024)",
+   "MCQ: ethyl 3-oxocyclohexanecarboxylate + NaBH₄: ethyl 3-hydroxycyclohexanecarboxylate. (2023)",
+   "Methyl (2-oxocyclohexyl)ethanoate + NaBH₄: methyl (2-hydroxycyclohexyl)ethanoate. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R32",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Acidity of Alcohols and Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is o-nitrophenol more acidic than o-methoxyphenol?",
+  "answer": "NO₂ is an electron withdrawing group: it spreads out the negative charge and stabilises the phenoxide ion, so acidity increases.\nOCH₃ is an electron releasing group: it increases the negative charge and makes the phenoxide ion less stable, so acidity decreases.",
+  "marks": 1,
+  "keywords": [
+   "NO₂ electron withdrawing/electron withdrawing/withdraws electrons/electron-withdrawing/-R/-I",
+   "OCH₃ electron releasing/electron releasing/electron donating",
+   "phenoxide ion"
+  ],
+  "explain": "Withdrawing groups raise acidity; releasing groups lower it.",
+  "ways": [
+   "Assertion–Reason: p-methoxyphenol is a stronger acid than p-nitrophenol; OCH₃ releases electrons, NO₂ withdraws them. A is false, R is true. (2025, 2024)",
+   "Assertion–Reason: p-methoxyphenol is a stronger acid than m-methoxyphenol; OCH₃ has a +R effect at ortho and para positions. A is false, R is true: +R makes the para isomer weaker. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R33",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Reactions of Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why does phenol undergo electrophilic substitution easily? At which positions does the new group enter, and why?",
+  "answer": "The OH group gives its lone pair to the ring by resonance (+R effect). This increases the electron density of the ring, so the ring is activated.\nThe electron density rises most at the ortho and para positions, so the new group enters there.",
+  "marks": 2,
+  "keywords": [
+   "resonance/+R",
+   "activates ring/activated/electron density",
+   "ortho and para"
+  ],
+  "explain": "OH is a strong activating group, so substitution of phenol needs no Lewis acid with bromine.",
+  "ways": [
+   "Assertion–Reason: OH in phenol directs the incoming group to the meta position; OH activates the ring. A is false, R is true. (2026)",
+   "Assertion–Reason: OH in phenol directs to ortho and para positions; OH deactivates the ring. A is true, R is false. (2026)",
+   "Assertion–Reason: bromination of phenol needs no Lewis acid, because OH strongly activates the ring. Both true, and R explains A. (2024)",
+   "Assertion–Reason: phenol gives 2,4,6-trinitrophenol with conc. HNO₃ and conc. H₂SO₄; OH is meta directing. A is true, R is false. (2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R34",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Ethers",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens when anisole is treated with CH₃Cl in the presence of anhydrous AlCl₃ (in CS₂)?",
+  "answer": "Friedel–Crafts alkylation takes place. A CH₃ group enters at the ortho and para positions:\nC₆H₅OCH₃ + CH₃Cl → CH₃–C₆H₄–OCH₃ + HCl\nProducts: 4-methoxytoluene (major) and 2-methoxytoluene (minor).",
+  "marks": 1,
+  "keywords": [
+   "4-methoxytoluene/p-methoxytoluene/4-methylanisole/p-methylanisole",
+   "2-methoxytoluene/o-methoxytoluene/2-methylanisole/o-methylanisole"
+  ],
+  "explain": "Methoxytoluene is the same as methylanisole.",
+  "ways": [
+   "Write the equation for the Friedel–Crafts alkylation of anisole. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R35",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "Reactions of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "How will you convert ethanol into propan-2-ol?",
+  "answer": "Step 1: Oxidise ethanol to ethanal with PCC.\nCH₃CH₂OH + [O] → CH₃CHO + H₂O\nStep 2: Add CH₃MgBr, then hydrolyse.\nCH₃CHO + CH₃MgBr → (CH₃)₂CH–OMgBr\n(CH₃)₂CH–OMgBr + H₂O (H⁺) → CH₃CH(OH)CH₃ + Mg(OH)Br",
+  "marks": 2,
+  "keywords": [
+   "PCC/Cu/CrO₃",
+   "CH₃CHO/ethanal/acetaldehyde",
+   "CH₃MgBr/methylmagnesium bromide"
+  ],
+  "explain": "One carbon has to be added: make the aldehyde first, then use a Grignard reagent.",
+  "ways": [
+   "Ethanol to 3-hydroxybutanal: PCC gives ethanal, then dilute NaOH (aldol reaction). (2025, 2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R36",
+  "year": 2025,
+  "paper": "Visually impaired Compartment",
+  "topic": "Ethers",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the products when 2-methoxypropane, (CH₃)₂CH–O–CH₃, is treated with HI. Explain.",
+  "answer": "(CH₃)₂CH–O–CH₃ + HI → (CH₃)₂CH–OH + CH₃I\nThe products are propan-2-ol and methyl iodide. The alkyl groups are primary or secondary, so the reaction is S_N2: I⁻ attacks the smaller, less crowded CH₃ group.",
+  "marks": 2,
+  "keywords": [
+   "(CH₃)₂CH–OH/propan-2-ol/2-propanol/isopropanol/isopropyl alcohol",
+   "CH₃I/methyl iodide/iodomethane",
+   "SN2 / smaller group/SN2/smaller"
+  ],
+  "explain": "The smaller group becomes the iodide when no tertiary group is present.",
+  "ways": [
+   "Dimethyl ether + HI: CH₃I + CH₃OH. (2023)",
+   "1-Propoxypropane + HI: CH₃CH₂CH₂OH + CH₃CH₂CH₂I. (2023)",
+   "Assertion–Reason: methoxyethane + HI gives ethanol and iodomethane; the mechanism is S_N1. A is true, R is false: it is S_N2. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R37",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Preparation of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the mechanism of the acid catalysed hydration of ethene to ethanol.",
+  "answer": "Step 1: Protonation of the alkene by H₃O⁺ gives a carbocation.\nCH₂=CH₂ + H₃O⁺ ⇌ CH₃–CH₂⁺ + H₂O\nStep 2: Water, a nucleophile, attacks the carbocation.\nCH₃–CH₂⁺ + H₂O ⇌ CH₃–CH₂–OH₂⁺\nStep 3: Deprotonation gives the alcohol.\nCH₃–CH₂–OH₂⁺ + H₂O ⇌ CH₃–CH₂–OH + H₃O⁺",
+  "marks": 3,
+  "keywords": [
+   "protonation of alkene/protonation/protonated",
+   "carbocation",
+   "attack of water/nucleophile/water",
+   "deprotonation/loss of proton/proton is lost/loses a proton/removal of proton/loss of H⁺"
+  ],
+  "explain": "These are the steps of dehydration of an alcohol in reverse."
+ },
+ {
+  "id": "c12-7-R38",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Physical Properties",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "q": "What is the increasing order of boiling points of butan-1-ol, butan-2-ol, propan-1-ol and pentan-1-ol?",
+  "options": [
+   "Propan-1-ol < butan-2-ol < butan-1-ol < pentan-1-ol",
+   "Propan-1-ol < butan-1-ol < butan-2-ol < pentan-1-ol",
+   "Pentan-1-ol < butan-1-ol < butan-2-ol < propan-1-ol",
+   "Butan-1-ol < butan-2-ol < propan-1-ol < pentan-1-ol"
+  ],
+  "answer": 0,
+  "explain": "More carbon atoms mean stronger van der Waals forces and a higher boiling point. For the same number of carbons, branching reduces the surface area, so butan-2-ol boils below butan-1-ol.\nKey idea: First count the carbon atoms, then look at branching.",
+  "traps": [
+   "Branching lowers the boiling point."
+  ],
+  "marks": 1,
+  "ways": [
+   "Why do the boiling points of alcohols fall with more branching? Smaller surface area, so weaker van der Waals forces. (2023)",
+   "Increasing boiling point of propan-1-ol, ethanol, butan-2-ol and butan-1-ol: ethanol < propan-1-ol < butan-2-ol < butan-1-ol. (2026)"
+  ]
+ },
+ {
+  "id": "c12-7-R39",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Physical Properties",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Arrange in increasing order of boiling point, with the reason: ethoxyethane, butanal, butan-1-ol, n-butane.",
+  "answer": "n-Butane < ethoxyethane < butanal < butan-1-ol\nn-Butane has only weak van der Waals forces. Ethoxyethane is slightly polar. Butanal has stronger dipole–dipole forces. Butan-1-ol has hydrogen bonding, the strongest of these.",
+  "marks": 1,
+  "keywords": [
+   "n-butane < ethoxyethane < butanal < butan-1-ol/n-butane < ethoxyethane < butanal",
+   "butan-1-ol has hydrogen bonding/hydrogen bonding/hydrogen bond",
+   "n-butane has only van der Waals forces/van der Waals/london/dispersion",
+   "dipole–dipole/dipole/polar"
+  ],
+  "explain": "For similar molecular masses: hydrocarbon < ether < aldehyde < alcohol.",
+  "ways": [
+   "Propane, ethanol, dimethyl ether, propanal: propane < dimethyl ether < propanal < ethanol. (2024)",
+   "CH₃OCH₃, CH₃CH₂CH₃, CH₃CH₂OH, CH₃CHO: CH₃CH₂CH₃ < CH₃OCH₃ < CH₃CHO < CH₃CH₂OH. (2026)"
+  ]
+ },
+ {
+  "id": "c12-7-R40",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Acidity of Alcohols and Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Arrange in increasing order of acid strength, with the reason: 3,5-dinitrophenol, 4-methylphenol, phenol, 2,4,6-trinitrophenol.",
+  "answer": "4-Methylphenol < phenol < 3,5-dinitrophenol < 2,4,6-trinitrophenol\nCH₃ releases electrons and lowers acidity. NO₂ withdraws electrons and raises acidity; more NO₂ groups, and NO₂ at ortho and para positions, raise it further.",
+  "marks": 1,
+  "keywords": [
+   "4-methylphenol < phenol < 3,5-dinitrophenol < 2,4,6-trinitrophenol/4-methylphenol < phenol < 3,5-dinitrophenol",
+   "CH₃ releases electrons/releases electrons/electron releasing/electron donating/lowers acidity",
+   "NO₂ withdraws electrons/withdraws electrons/electron withdrawing/raises acidity/electron-withdrawing/-R/-I"
+  ],
+  "explain": "A stronger acid has a lower pKa value.",
+  "ways": [
+   "Decreasing order for phenol, 4-nitrophenol and 2,4,6-trinitrophenol: 2,4,6-trinitrophenol > 4-nitrophenol > phenol. (2026)",
+   "MCQ: lowest pKa among p-cresol, p-nitrophenol, m-nitrophenol and 2,4,6-trinitrophenol: 2,4,6-trinitrophenol. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R41",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Reactions of Alcohols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "q": "R–OH + HCl → R–Cl + H₂O (anhydrous ZnCl₂). What is the order of reactivity of the alcohols?",
+  "options": [
+   "1° > 2° > 3°",
+   "1° > 3° > 2°",
+   "3° > 1° > 2°",
+   "3° > 2° > 1°"
+  ],
+  "answer": 3,
+  "explain": "The C–O bond breaks and a carbocation is formed. A tertiary carbocation is the most stable, so tertiary alcohols react fastest.\nKey idea: Compare the stability of the carbocations.",
+  "traps": [
+   "Primary alcohols do not react with Lucas reagent at room temperature."
+  ],
+  "marks": 1,
+  "ways": [
+   "Order of reactivity of alcohols towards Lucas reagent: 3° > 2° > 1°. (2026)"
+  ]
+ },
+ {
+  "id": "c12-7-R42",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Reactions of Alcohols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "q": "In what order do 1°, 2° and 3° alcohols undergo dehydration?",
+  "options": [
+   "3° > 2° > 1°",
+   "2° > 1° > 3°",
+   "1° > 2° > 3°",
+   "1° > 3° > 2°"
+  ],
+  "answer": 0,
+  "explain": "The slow step forms a carbocation. The 3° carbocation is the most stable, so tertiary alcohols lose water most easily.\nKey idea: Think about the intermediate of the slow step.",
+  "traps": [
+   "The order is the same as with Lucas reagent."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: order for (CH₃)₃C–OH, (CH₃)₂CH–OH and CH₃CH₂–OH with conc. H₂SO₄: (CH₃)₃C–OH > (CH₃)₂CH–OH > CH₃CH₂–OH. (2024)",
+   "MCQ: most easily dehydrated among 2-methylpropan-2-ol, ethanol, 2-methylbutan-2-ol and propan-1-ol: 2-methylbutan-2-ol; it is tertiary and gives a more substituted alkene. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R43",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Reactions of Alcohols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are tertiary alcohols resistant to oxidation?",
+  "answer": "The carbon carrying the OH group has no hydrogen atom (no α-hydrogen). Oxidation of an alcohol needs loss of this H, so here C–C bonds would have to break, which is difficult.",
+  "marks": 1,
+  "keywords": [
+   "no α-hydrogen/no hydrogen atom/no H"
+  ],
+  "explain": "Only strong oxidising agents such as KMnO₄ at high temperature break the C–C bonds, giving acids with fewer carbons.",
+  "ways": [
+   "MCQ: which alcohol is not oxidised: butanol, butan-2-ol, 2-methylbutan-2-ol or 3-methylbutan-2-ol? 2-Methylbutan-2-ol. (2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R44",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Ethers",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "q": "By which type of reaction does Williamson synthesis give an unsymmetrical ether?",
+  "options": [
+   "S_N1 reaction",
+   "Electrophilic addition",
+   "Elimination",
+   "S_N2 reaction"
+  ],
+  "answer": 3,
+  "explain": "The alkoxide ion, a strong nucleophile, attacks the primary alkyl halide from the back in one step and pushes out the halide ion.\nKey idea: One step or two? Which species attacks?",
+  "traps": [
+   "With a tertiary halide elimination takes over."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: Williamson synthesis is an example of a nucleophilic substitution reaction. (2026)",
+   "MCQ: preparing dimethyl ether by Williamson synthesis is an S_N2 reaction. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R45",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Ethers",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is formed when anisole is treated with a mixture of conc. HNO₃ and conc. H₂SO₄?",
+  "answer": "A mixture of 2-nitroanisole (o-nitroanisole, minor) and 4-nitroanisole (p-nitroanisole, major):\nC₆H₅OCH₃ + HNO₃ → O₂N–C₆H₄–OCH₃ + H₂O",
+  "marks": 1,
+  "keywords": [
+   "2-nitroanisole/o-nitroanisole/ortho-nitroanisole",
+   "4-nitroanisole/p-nitroanisole/para-nitroanisole"
+  ],
+  "explain": "OCH₃ activates the ring and is ortho, para directing. The para isomer is less crowded."
+ },
+ {
+  "id": "c12-7-R46",
+  "year": 2025,
+  "paper": "56/5",
+  "topic": "Preparation of Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "How is phenol prepared from cumene? Write the equations and name the by-product.",
+  "answer": "Cumene is oxidised by air to cumene hydroperoxide, which is then treated with dilute acid.\nC₆H₅–CH(CH₃)₂ + O₂ → C₆H₅–C(CH₃)₂–O–O–H\nC₆H₅–C(CH₃)₂–O–O–H → C₆H₅OH + CH₃COCH₃ (H⁺, H₂O)\nBy-product: acetone (propanone).",
+  "marks": 2,
+  "keywords": [
+   "cumene hydroperoxide/hydroperoxide",
+   "C₆H₅OH",
+   "acetone/propanone/CH₃COCH₃"
+  ],
+  "explain": "Cumene is isopropylbenzene (2-phenylpropane).",
+  "ways": [
+   "MCQ: by-product in the manufacture of phenol from cumene: acetone. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R47",
+  "year": 2025,
+  "paper": "56/5",
+  "topic": "Ethers",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the mechanism of the formation of ethoxyethane from ethanol with conc. H₂SO₄ at 413 K.",
+  "answer": "Step 1: Protonation of ethanol.\nCH₃CH₂–OH + H⁺ → CH₃CH₂–OH₂⁺\nStep 2: A second ethanol molecule attacks the protonated one and water leaves (S_N2).\nCH₃CH₂–OH + CH₃CH₂–OH₂⁺ → CH₃CH₂–O⁺(H)–CH₂CH₃ + H₂O\nStep 3: Loss of a proton.\nCH₃CH₂–O⁺(H)–CH₂CH₃ → CH₃CH₂–O–CH₂CH₃ + H⁺",
+  "marks": 2,
+  "keywords": [
+   "protonation/protonated",
+   "second ethanol molecule attacks/attacks",
+   "loss of a proton/deprotonation/loss of proton/proton is lost/loses a proton/removal of proton/loss of H⁺"
+  ],
+  "explain": "This is a good method only for primary alcohols; 2° and 3° alcohols give alkenes."
+ },
+ {
+  "id": "c12-7-R48",
+  "year": 2024,
+  "paper": "56/2",
+  "topic": "Acidity of Alcohols and Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "q": "Which compound is a stronger acid than phenol?",
+  "options": [
+   "Ethanol",
+   "o-Nitrophenol",
+   "o-Methylphenol",
+   "o-Methoxyphenol"
+  ],
+  "answer": 1,
+  "explain": "NO₂ withdraws electrons and stabilises the phenoxide ion. CH₃ and OCH₃ release electrons, and ethanol has no resonance in its ion, so these three are weaker acids than phenol.\nKey idea: Look for an electron withdrawing group on the ring.",
+  "traps": [
+   "Simple alcohols such as ethanol are weaker acids than phenol."
+  ],
+  "marks": 1,
+  "ways": [
+   "The same idea: phenol is less acidic than o-nitrophenol. (2024)",
+   "MCQ: most acidic among benzyl alcohol, phenol, cyclohexanol and p-chlorophenol: p-chlorophenol. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R49",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Structure and Naming",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is the C–O–C bond angle in ethers slightly larger than the tetrahedral angle?",
+  "answer": "The two bulky alkyl (R) groups repel each other. This repulsion opens the C–O–C angle to a little more than 109.5° (111.7° in methoxymethane).",
+  "marks": 1,
+  "keywords": [
+   "repulsion between bulky alkyl groups/repel/repulsion",
+   "bulky/alkyl groups"
+  ],
+  "explain": "In alcohols the C–O–H angle is slightly less than 109.5°, because the lone pairs repel more.",
+  "ways": [
+   "Assertion–Reason: the C–O–C angle in ethers is slightly more than the tetrahedral angle, because the two bulky alkyl groups repel each other. Both true, and R explains A. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R50",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Acidity of Alcohols and Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Which is the stronger acid, phenol or cresol (methylphenol)? Give the reason.",
+  "answer": "Phenol. The CH₃ group in cresol releases electrons (+I effect). This increases the negative charge on the phenoxide ion and makes it less stable, so cresol is the weaker acid.",
+  "marks": 1,
+  "keywords": [
+   "phenol",
+   "electron releasing / +I/releases electrons/+I",
+   "less stable/destabilises/destabilised/unstable"
+  ],
+  "explain": "Cresols are the three methylphenols: ortho, meta and para.",
+  "ways": [
+   "Assertion–Reason: phenol is less acidic than 4-methylphenol; an electron releasing group makes phenol less acidic. A is false, R is true. (2026)"
+  ]
+ },
+ {
+  "id": "c12-7-R51",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "Reactions of Alcohols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the products when ethanol is heated with conc. H₂SO₄ at:\n(a) 413 K\n(b) 443 K",
+  "answer": "(a) Ethoxyethane (diethyl ether): 2C₂H₅OH → C₂H₅–O–C₂H₅ + H₂O\n(b) Ethene: C₂H₅OH → CH₂=CH₂ + H₂O",
+  "marks": 2,
+  "keywords": [
+   "ethoxyethane / diethyl ether/ethoxyethane/diethyl ether",
+   "ethene/CH₂=CH₂"
+  ],
+  "explain": "Lower temperature → ether by substitution. Higher temperature → alkene by elimination.",
+  "ways": [
+   "MCQ: ethanol with conc. H₂SO₄ at 413 K gives C₂H₅–O–C₂H₅. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R52",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Reactions of Alcohols",
+  "level": "hard",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Compound A, C₂H₆O, is oxidised by CrO₃ to B. B gives a yellow precipitate C on warming with I₂ and NaOH. A with conc. H₂SO₄ at 413 K gives D, which gives E with excess HI. Identify A to E and write the equations.",
+  "answer": "A = ethanol, B = ethanal, C = iodoform (CHI₃), D = ethoxyethane, E = iodoethane\nCH₃CH₂OH + [O] → CH₃CHO + H₂O (CrO₃)\nCH₃CHO + 3I₂ + 4NaOH → CHI₃ + HCOONa + 3NaI + 3H₂O\n2CH₃CH₂OH → C₂H₅–O–C₂H₅ + H₂O (H₂SO₄, 413 K)\nC₂H₅–O–C₂H₅ + 2HI → 2C₂H₅I + H₂O",
+  "marks": 5,
+  "keywords": [
+   "A = ethanol/ethanol/ethyl alcohol",
+   "B = ethanal/ethanal/acetaldehyde",
+   "C = iodoform/iodoform/CHI₃",
+   "D = ethoxyethane/ethoxyethane/C₂H₅–O–C₂H₅/diethyl ether",
+   "E = iodoethane/iodoethane/C₂H₅I/ethyl iodide"
+  ],
+  "explain": "413 K gives the ether; 443 K would give ethene.",
+  "ways": [
+   "A, C₂H₆O, gives H₂ and B with sodium. With I₂ and NaOH, A gives C. With H₂SO₄ at 413 K, A gives D, C₄H₁₀O; D gives E with excess HI. A = ethanol, B = C₂H₅ONa, C = CHI₃, D = C₂H₅–O–C₂H₅, E = C₂H₅I. (2026)"
+  ]
+ },
+ {
+  "id": "c12-7-R53",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Reactions of Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do phenols not undergo reactions in which the C–OH bond breaks?",
+  "answer": "The lone pair of oxygen is in resonance with the ring, so the C–O bond has partial double bond character. Also, the carbon is sp² hybridised, which makes the bond shorter and stronger. So it is difficult to break.",
+  "marks": 1,
+  "keywords": [
+   "resonance",
+   "partial double bond",
+   "sp²/shorter/stronger"
+  ],
+  "explain": "Reactions of phenols break the O–H bond or replace H on the ring.",
+  "ways": [
+   "Why can aryl halides not be made by treating phenol with conc. halogen acids or phosphorus halides? The same reason: the C–O bond of phenol is hard to break. (2026)"
+  ]
+ },
+ {
+  "id": "c12-7-R54",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Acidity of Alcohols and Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/2"
+   ]
+  ],
+  "q": "What is the correct order of acid strength of C₆H₅OH, H₂O and an alcohol, ROH?",
+  "options": [
+   "C₆H₅OH > ROH > H₂O",
+   "ROH > C₆H₅OH > H₂O",
+   "H₂O > C₆H₅OH > ROH",
+   "C₆H₅OH > H₂O > ROH"
+  ],
+  "answer": 3,
+  "explain": "Phenoxide ion is stabilised by resonance, so phenol is the strongest acid. The +I effect of R makes RO⁻ less stable than OH⁻, so an alcohol is a weaker acid than water.\nKey idea: The more stable the ion left after losing H⁺, the stronger the acid.",
+  "traps": [
+   "Alcohols are weaker acids than water."
+  ],
+  "marks": 1,
+  "ways": [
+   "Arrange phenol, ethanol and water in increasing order of acid strength: ethanol < water < phenol. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R55",
+  "year": 2025,
+  "paper": "56/7",
+  "topic": "Acidity of Alcohols and Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/3"
+   ]
+  ],
+  "q": "Alcohols react with sodium: 2R–OH + 2Na → 2RONa + H₂. What does this reaction show about alcohols?",
+  "options": [
+   "They are basic",
+   "They are neutral",
+   "They are acidic",
+   "They are amphoteric"
+  ],
+  "answer": 2,
+  "explain": "The O–H bond breaks, and the H is replaced by the metal with release of H₂ gas. Giving up H in this way is acidic behaviour.\nKey idea: Ask which bond breaks and what happens to its H.",
+  "traps": [
+   "Phenol also reacts with NaOH; alcohols are too weak for that."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: phenol gives sodium phenoxide with aqueous NaOH. What does this show? Phenol is acidic. (2025)",
+   "Assertion–Reason: phenol gives sodium phenoxide with aqueous NaOH; this supports its acidic nature. Both true, and R explains A. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R56",
+  "year": 2025,
+  "paper": "Visually impaired Compartment",
+  "topic": "Ethers",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "How do you convert phenol into anisole?",
+  "answer": "Phenol is first changed to sodium phenoxide, which is treated with methyl bromide (Williamson synthesis).\nC₆H₅OH + NaOH → C₆H₅ONa + H₂O\nC₆H₅ONa + CH₃Br → C₆H₅–O–CH₃ + NaBr",
+  "marks": 1,
+  "keywords": [
+   "C₆H₅ONa/sodium phenoxide/phenoxide",
+   "CH₃Br / CH₃X/CH₃Br/CH₃I/CH₃Cl/methyl bromide"
+  ],
+  "explain": "Bromobenzene + CH₃ONa does not work, because aryl halides resist nucleophilic substitution."
+ },
+ {
+  "id": "c12-7-R57",
+  "year": 2024,
+  "paper": "56/5",
+  "topic": "Preparation of Alcohols",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "q": "Which alkene gives a tertiary alcohol on acid catalysed hydration?",
+  "options": [
+   "But-1-ene",
+   "But-2-ene",
+   "2-Methylpropene",
+   "Propene"
+  ],
+  "answer": 2,
+  "explain": "(CH₃)₂C=CH₂ + H₂O → (CH₃)₃C–OH. The proton adds to CH₂ and gives the stable tertiary carbocation, which takes up water.\nKey idea: Find the alkene that can form a 3° carbocation.",
+  "traps": [
+   "Propene, but-1-ene and but-2-ene all give secondary alcohols."
+  ],
+  "marks": 1,
+  "ways": [
+   "Four test tubes hold propene, but-1-ene, but-2-ene and 2-methylpropene. Which one gives tert-butyl alcohol with water and acid? 2-Methylpropene. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R58",
+  "year": 2024,
+  "paper": "56/4",
+  "topic": "Reactions of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "q": "Match each reaction with its reagent.\nList-I\nA. Primary alcohol → aldehyde\nB. Butan-2-one → butan-2-ol\nC. Phenol → 2,4,6-tribromophenol\nD. Propan-2-ol → propene\nList-II\nI. NaBH₄\nII. 85% H₃PO₄ at 440 K\nIII. PCC\nIV. Bromine water",
+  "options": [
+   "A–I, B–III, C–IV, D–II",
+   "A–III, B–I, C–IV, D–II",
+   "A–III, B–II, C–IV, D–I",
+   "A–IV, B–I, C–III, D–II"
+  ],
+  "answer": 1,
+  "explain": "PCC is a mild oxidising agent. NaBH₄ reduces a ketone to a secondary alcohol. Bromine water gives the tribromo product. Hot phosphoric acid removes water.\nKey idea: Decide first if each change is oxidation, reduction, substitution or dehydration.",
+  "marks": 1,
+  "ways": [
+   "Name the reagent for the dehydration of propan-2-ol to propene. 85% H₃PO₄ at 440 K. (2023)"
+  ]
+ },
+ {
+  "id": "c12-7-R59",
+  "year": 2024,
+  "paper": "56/3",
+  "topic": "Ethers",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "q": "What does diethyl ether give when it is heated with excess HI?",
+  "options": [
+   "Ethyl iodide only",
+   "Ethanol only",
+   "Methyl iodide",
+   "Iodoform"
+  ],
+  "answer": 0,
+  "explain": "C₂H₅–O–C₂H₅ + HI → C₂H₅I + C₂H₅OH. With excess HI, the ethanol formed also changes to C₂H₅I.\nKey idea: The first step gives an alcohol. What does more HI do to it?",
+  "traps": [
+   "With only one mole of HI, ethanol is also a product."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: CH₃–O–CH₃ with excess HI gives 2CH₃I. (2024)"
+  ]
+ },
+ {
+  "id": "c12-7-R60",
+  "year": 2023,
+  "paper": "56/1",
+  "topic": "Reactions of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2022,
+    "56/6 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Compound A, C₃H₈O, gives B with copper at 573 K. B does not reduce Fehling's solution, but gives a yellow precipitate C with I₂ and NaOH. Write the structures of A, B and C.",
+  "answer": "B is not an aldehyde but gives the iodoform test, so it is a methyl ketone.\nA = CH₃CH(OH)CH₃, propan-2-ol\nB = CH₃COCH₃, propanone\nC = CHI₃, iodoform",
+  "marks": 3,
+  "keywords": [
+   "A = propan-2-ol/propan-2-ol/CH₃CH(OH)CH₃/2-propanol/isopropanol/isopropyl alcohol",
+   "B = propanone/propanone/CH₃COCH₃/acetone",
+   "C = CHI₃/CHI₃/iodoform"
+  ],
+  "explain": "Propan-1-ol would give propanal, which reduces Fehling's solution.",
+  "ways": [
+   "Alcohol A, C₃H₈O, is oxidised to B. B gives a negative Tollens' test, forms C with hydrazine, and gives a yellow precipitate D with NaOH and I₂. A = propan-2-ol, B = propanone, C = propanone hydrazone, (CH₃)₂C=N–NH₂, D = CHI₃. (2022)"
+  ]
+ },
+ {
+  "id": "c12-7-R61",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Physical Properties",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are alcohols more soluble in water than hydrocarbons of comparable molecular mass?",
+  "answer": "The O–H group of an alcohol forms hydrogen bonds with water molecules. Hydrocarbons cannot form hydrogen bonds with water.",
+  "marks": 1,
+  "keywords": [
+   "hydrogen bonds with water/hydrogen bond"
+  ],
+  "explain": "Solubility falls as the alkyl group gets bigger, because the alkyl part is hydrophobic."
+ },
+ {
+  "id": "c12-7-R62",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "Physical Properties",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do ethers have boiling points close to those of alkanes of comparable molecular mass?",
+  "answer": "The C–O bonds of ethers are only weakly polar, and ether molecules cannot form hydrogen bonds with each other. So the intermolecular forces are weak, as in alkanes.",
+  "marks": 1,
+  "keywords": [
+   "weak intermolecular forces/intermolecular forces are weak/weakly polar",
+   "hydrogen bonds/hydrogen bond"
+  ],
+  "explain": "Ethers can still form hydrogen bonds with water, so ethoxyethane and butan-1-ol are almost equally miscible with water."
+ },
+ {
+  "id": "c12-7-R63",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Acidity of Alcohols and Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Alcohols can act as Bronsted acids and also as Bronsted bases. Explain.",
+  "answer": "Acid: the O–H bond is polar, so an alcohol can donate a proton to a strong base, e.g. to NaH.\nBase: the oxygen has unshared electron pairs (lone pairs), so an alcohol can accept a proton: R–OH + H⁺ → R–OH₂⁺",
+  "marks": 2,
+  "keywords": [
+   "polar O–H bond/polar",
+   "donate a proton/donate",
+   "lone pairs / unshared electron pairs/lone pair/unshared",
+   "accept a proton/accept"
+  ],
+  "explain": "Protonation of the OH group is the first step of dehydration.",
+  "ways": [
+   "Assertion–Reason: alcohols act as Bronsted acids and bases, because oxygen has lone pairs and the O–H bond is polar. Both true, and R explains A. (2026)",
+   "Assertion–Reason: alcohols act as Bronsted acids and bases; alcohols react as nucleophiles and electrophiles. Both true, but R does not explain A. (2026)"
+  ]
+ },
+ {
+  "id": "c12-7-R64",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Reactions of Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ]
+  ],
+  "q": "What does phenol give with dilute HNO₃ at low temperature?",
+  "options": [
+   "A mixture of o- and p-nitrophenol",
+   "Only o-nitrophenol",
+   "2,4,6-Trinitrophenol",
+   "Only m-nitrophenol"
+  ],
+  "answer": 0,
+  "explain": "Dilute nitric acid puts in only one NO₂ group. OH directs it to the ortho and para positions, so two isomers form.\nKey idea: Dilute acid means one substitution. Which positions does OH choose?",
+  "traps": [
+   "Concentrated HNO₃ gives the trinitro product."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-7-R65",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Reactions of Phenols",
+  "level": "hard",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the structure (or name) of the major product of the dinitration of 3-methylphenol. Explain the positions.",
+  "answer": "5-Methyl-2,4-dinitrophenol: the ring has OH at C-1, NO₂ at C-2 and C-4, and CH₃ at C-5.\nOH is the stronger activating group, so NO₂ enters ortho and para to OH. The ortho position between OH and CH₃ is crowded, so the other ortho position is used.",
+  "marks": 1,
+  "keywords": [
+   "5-methyl-2,4-dinitrophenol/3-methyl-4,6-dinitrophenol",
+   "ortho and para to OH/ortho and para"
+  ],
+  "explain": "Counting from the CH₃ at C-3, the NO₂ groups are at C-4 and C-6 of 3-methylphenol."
+ },
+ {
+  "id": "c12-7-R66",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Ethers",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ]
+  ],
+  "q": "What are the products when benzyl phenyl ether, C₆H₅–CH₂–O–C₆H₅, reacts with HI?",
+  "options": [
+   "C₆H₅CH₂OH and C₆H₅I",
+   "C₆H₅CH₂I and C₆H₅OCH₃",
+   "C₆H₅CH₂I and C₆H₅OH",
+   "C₆H₅CH₃ and C₆H₅OH"
+  ],
+  "answer": 2,
+  "explain": "The O–C₆H₅ bond is strong because of resonance, so the CH₂–O bond breaks. I⁻ goes to the benzyl carbon and phenol is left.\nKey idea: Which of the two C–O bonds has partial double bond character?",
+  "traps": [
+   "Iodobenzene is not formed: the bond between the ring and O does not break."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-7-R67",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Structure and Naming",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the IUPAC name of tert-butyl ethyl ether, (CH₃)₃C–O–C₂H₅.",
+  "answer": "2-Ethoxy-2-methylpropane",
+  "marks": 1,
+  "keywords": [
+   "2-ethoxy-2-methylpropane"
+  ],
+  "explain": "The larger group is the parent chain (propane); the smaller one is the alkoxy group (ethoxy).",
+  "ways": [
+   "IUPAC name of tert-butyl methyl ether, (CH₃)₃C–O–CH₃: 2-methoxy-2-methylpropane. (2025)",
+   "IUPAC name of tert-butyl propyl ether, (CH₃)₃C–O–CH₂CH₂CH₃: 2-methyl-2-propoxypropane. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R68",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Acidity of Alcohols and Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Complete the equation: 6(CH₃)₃C–OH + 2Al →",
+  "answer": "6(CH₃)₃C–OH + 2Al → 2[(CH₃)₃C–O]₃Al + 3H₂\nThe product is aluminium tert-butoxide.",
+  "marks": 1,
+  "keywords": [
+   "aluminium tert-butoxide/[(CH₃)₃C–O]₃Al",
+   "3H₂/H₂"
+  ],
+  "explain": "Alcohols react with active metals such as Na, K and Al, because the O–H hydrogen is acidic.",
+  "ways": [
+   "6R3C–OH + 2Al: 2(R3C–O)₃Al + 3H₂. (2025)"
+  ]
+ },
+ {
+  "id": "c12-7-R69",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Reactions of Alcohols",
+  "level": "hard",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Compound P, C₈H₁₀O, gives Q on oxidation. Q is also formed from benzene and CH₃COCl with anhydrous AlCl₃. With I₂ and NaOH, Q gives R and a yellow compound S. Identify P, Q, R and S.",
+  "answer": "Benzene + CH₃COCl (Friedel–Crafts acylation) gives acetophenone, so:\nQ = C₆H₅COCH₃, acetophenone\nP = C₆H₅–CH(OH)–CH₃, 1-phenylethanol\nR = C₆H₅COONa, sodium benzoate\nS = CHI₃, iodoform",
+  "marks": 4,
+  "keywords": [
+   "P = 1-phenylethanol/1-phenylethanol/C₆H₅–CH(OH)–CH₃/1-phenylethan-1-ol/CH₃CH(OH)C₆H₅",
+   "Q = acetophenone/acetophenone/C₆H₅COCH₃/phenylethanone/1-phenylethanone",
+   "R = sodium benzoate/sodium benzoate/C₆H₅COONa",
+   "S = iodoform/iodoform/CHI₃"
+  ],
+  "explain": "Start from the clue you know best (Friedel–Crafts) and work backwards."
+ },
+ {
+  "id": "c12-7-R70",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Reactions of Alcohols",
+  "level": "hard",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Compound A, C₈H₁₆O₂, is hydrolysed by dilute H₂SO₄ to a carboxylic acid B and an alcohol C. C is oxidised by chromic acid to B. C on dehydration gives but-1-ene. Identify A, B and C and write the equations.",
+  "answer": "C gives but-1-ene and is oxidised to an acid, so it is butan-1-ol. B has the same carbon chain.\nA = CH₃CH₂CH₂COOCH₂CH₂CH₂CH₃, butyl butanoate\nB = CH₃CH₂CH₂COOH, butanoic acid\nC = CH₃CH₂CH₂CH₂OH, butan-1-ol\nC₃H₇COOC₄H₉ + H₂O → C₃H₇COOH + C₄H₉OH (dil. H₂SO₄)\nCH₃CH₂CH₂CH₂OH + 2[O] → CH₃CH₂CH₂COOH + H₂O\nCH₃CH₂CH₂CH₂OH → CH₃CH₂CH=CH₂ + H₂O (conc. H₂SO₄, heat)",
+  "marks": 5,
+  "keywords": [
+   "A = butyl butanoate/butyl butanoate/C₃H₇COOC₄H₉/butyl butyrate",
+   "B = butanoic acid/butanoic acid/butyric acid",
+   "C = butan-1-ol/butan-1-ol/1-butanol/n-butyl alcohol"
+  ],
+  "explain": "C oxidises to B, so both halves of the ester have the same number of carbons: 4 + 4 = 8."
+ },
+ {
+  "id": "c12-7-R71",
+  "year": 2025,
+  "paper": "56/6",
+  "topic": "Reactions of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Show with steps how an alcohol, R–OH, acts as a nucleophile when it reacts with CH₃⁺.",
+  "answer": "The lone pair on oxygen attacks the carbocation:\nR–OH + CH₃⁺ → R–O⁺(H)–CH₃\nThen a proton is lost and an ether forms:\nR–O⁺(H)–CH₃ → R–O–CH₃ + H⁺",
+  "marks": 1,
+  "keywords": [
+   "lone pair on oxygen/lone pair",
+   "R–O–CH₃",
+   "proton is lost/H⁺"
+  ],
+  "explain": "As a nucleophile, the O–H bond of the alcohol breaks. As an electrophile, its C–O bond breaks."
+ },
+ {
+  "id": "c12-7-R72",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Reactions of Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is phenol not protonated easily?",
+  "answer": "The lone pair on the oxygen of phenol is in resonance with the benzene ring. It is delocalised, so it is not easily available to accept a proton.",
+  "marks": 1,
+  "keywords": [
+   "resonance/delocalised",
+   "lone pair not available/not easily available"
+  ],
+  "explain": "In alcohols the lone pairs stay on oxygen, so protonation is easy."
+ },
+ {
+  "id": "c12-7-R73",
+  "year": 2024,
+  "paper": "56/2",
+  "topic": "Preparation of Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the equations for the preparation of phenol from chlorobenzene.",
+  "answer": "C₆H₅Cl + 2NaOH → C₆H₅ONa + NaCl + H₂O (623 K, 300 atm)\nC₆H₅ONa + HCl → C₆H₅OH + NaCl",
+  "marks": 1,
+  "keywords": [
+   "NaOH/2NaOH",
+   "623 K/623",
+   "C₆H₅ONa/sodium phenoxide/phenoxide"
+  ],
+  "explain": "High temperature and pressure are needed because the C–Cl bond has partial double bond character."
+ },
+ {
+  "id": "c12-7-R74",
+  "year": 2024,
+  "paper": "56/5",
+  "topic": "Acidity of Alcohols and Phenols",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/5"
+   ]
+  ],
+  "q": "Which of these ions is the strongest base?",
+  "options": [
+   "OH⁻",
+   "RO⁻ (alkoxide ion)",
+   "C₆H₅O⁻ (phenoxide ion)",
+   "m-Nitrophenoxide ion"
+  ],
+  "answer": 1,
+  "explain": "The weakest acid leaves the strongest base. Acid strength: m-nitrophenol > phenol > water > alcohol (ROH). So RO⁻ is the strongest base. The +I effect of R increases the negative charge on its oxygen.\nKey idea: Add H⁺ to each ion and compare the acids you get.",
+  "traps": [
+   "Phenoxide ions are weak bases, because resonance spreads out their charge."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-7-R75",
+  "year": 2024,
+  "paper": "56/2",
+  "topic": "Reactions of Alcohols",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/2"
+   ]
+  ],
+  "q": "Strong oxidising agents convert compound X, C₃H₈O, into Y, C₃H₆O₂. What is X?",
+  "options": [
+   "CH₃CH₂–O–CH₃",
+   "CH₃CH₂CH₂OH",
+   "CH₃CH(OH)CH₃",
+   "None of these"
+  ],
+  "answer": 1,
+  "explain": "Y is propanoic acid, CH₃CH₂COOH. Only the primary alcohol propan-1-ol gives an acid with the same number of carbon atoms.\nKey idea: C₃H₆O₂ fits a carboxylic acid. Which class of alcohol gives it?",
+  "traps": [
+   "Propan-2-ol gives a ketone, C₃H₆O."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c12-7-R76",
+  "year": 2024,
+  "paper": "56/1",
+  "topic": "Reactions of Alcohols",
+  "level": "hard",
+  "asked": [
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Compound A, C₆H₁₂O₂, gives two compounds B and C with LiAlH₄. B with PCC gives D. D with dilute NaOH and then heat gives E. E on catalytic hydrogenation gives C. D is oxidised to F, a monobasic acid (one COOH group) of molar mass 60. Identify A to F.",
+  "answer": "F has molar mass 60, so it is ethanoic acid. Then D is ethanal and B is ethanol.\nB = CH₃CH₂OH\nD = CH₃CHO\nE = CH₃CH=CHCHO, but-2-enal (aldol condensation of D)\nC = CH₃CH₂CH₂CH₂OH, butan-1-ol\nF = CH₃COOH\nA = CH₃COOCH₂CH₂CH₂CH₃, butyl ethanoate (ethyl butanoate, CH₃CH₂CH₂COOC₂H₅, also fits)",
+  "marks": 3,
+  "keywords": [
+   "B = ethanol/ethanol/ethyl alcohol",
+   "C = butan-1-ol/butan-1-ol/1-butanol/n-butyl alcohol",
+   "D = ethanal/ethanal/acetaldehyde",
+   "E = but-2-enal/but-2-enal/crotonaldehyde/CH₃CH=CHCHO",
+   "F = ethanoic acid/ethanoic acid/CH₃COOH/acetic acid",
+   "A = butyl ethanoate/butyl ethanoate/ethyl butanoate/butyl acetate"
+  ],
+  "explain": "LiAlH₄ splits an ester into two alcohols: one from the acid part, one from the alcohol part."
+ },
+ {
+  "id": "c12-7-R77",
+  "year": 2023,
+  "paper": "56/5",
+  "topic": "Structure and Naming",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is the C–O bond in phenol shorter than the C–O bond in methanol?",
+  "answer": "In phenol, a lone pair on oxygen is in resonance with the benzene ring, so the C–O bond has partial double bond character. Also, the carbon is sp² hybridised in phenol but sp³ in methanol. Methanol has no resonance.",
+  "marks": 1,
+  "keywords": [
+   "partial double bond / resonance/partial double bond",
+   "sp²"
+  ],
+  "explain": "Bond lengths: 136 pm in phenol, 142 pm in methanol."
+ },
+ {
+  "id": "c12-7-R78",
+  "year": 2023,
+  "paper": "56/C Compartment",
+  "topic": "Reactions of Alcohols",
+  "level": "hard",
+  "asked": [
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Compound A, C₂H₆O, gives B with PCC. B with dilute alkali gives C, a β-hydroxy aldehyde. B with KMnO₄ gives D. Identify A, B, C and D and write the equations.",
+  "answer": "A = ethanol, B = ethanal, C = 3-hydroxybutanal, D = ethanoic acid\nCH₃CH₂OH + [O] → CH₃CHO + H₂O (PCC)\n2CH₃CHO → CH₃CH(OH)CH₂CHO (dil. NaOH)\nCH₃CHO + [O] → CH₃COOH (KMnO₄)",
+  "marks": 5,
+  "keywords": [
+   "A = ethanol/ethanol/ethyl alcohol",
+   "B = ethanal/ethanal/acetaldehyde",
+   "C = 3-hydroxybutanal/3-hydroxybutanal/CH₃CH(OH)CH₂CHO/aldol",
+   "D = ethanoic acid/ethanoic acid/acetic acid"
+  ],
+  "explain": "The printed question calls the KMnO₄ product C again by mistake; it is a new compound, D."
+ },
+ {
+  "id": "c12-7-R79",
+  "year": 2023,
+  "paper": "56/2",
+  "topic": "Reactions of Phenols",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "What is formed when phenol is oxidised with Na₂Cr₂O₇ and H₂SO₄?",
+  "answer": "Benzoquinone (p-benzoquinone, a conjugated diketone) is formed:\nC₆H₅OH + 2[O] → O=C₆H₄=O + H₂O",
+  "marks": 1,
+  "keywords": [
+   "benzoquinone/quinone"
+  ],
+  "explain": "In air, phenol is slowly oxidised to dark coloured mixtures that contain quinones."
+ },
+ {
+  "id": "c12-7-R80",
+  "year": 2023,
+  "paper": "56/4",
+  "topic": "Ethers",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Which pair is suitable for making 1-methoxy-4-nitrobenzene, and why?\n(a) sodium p-nitrophenoxide + CH₃Br\n(b) p-nitrobromobenzene + CH₃ONa",
+  "answer": "Pair (a).\np-O₂N–C₆H₄–ONa + CH₃Br → p-O₂N–C₆H₄–OCH₃ + NaBr\nIn (a) the halide is a simple methyl halide, so S_N2 attack is easy. In (b) the C–Br bond on the ring has partial double bond character due to resonance, so nucleophilic substitution is difficult.",
+  "marks": 2,
+  "keywords": [
+   "pair (a)/(a)",
+   "partial double bond",
+   "SN2/substitution"
+  ],
+  "explain": "For an aryl ether, take the ring as the phenoxide and the alkyl group as the halide."
+ },
+ {
+  "id": "c12-7-R81",
+  "year": 2023,
+  "paper": "56/1",
+  "topic": "Ethers",
+  "level": "hard",
+  "asked": [
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "A + SOCl₂ → B. B gives C with sodium in dry ether, and gives 2-methoxypropane with NaOCH₃. Identify A, B and C.",
+  "answer": "2-Methoxypropane is (CH₃)₂CH–OCH₃, so B must have the isopropyl group.\nA = CH₃CH(OH)CH₃, propan-2-ol\nB = CH₃CH(Cl)CH₃, 2-chloropropane\nC = (CH₃)₂CH–CH(CH₃)₂, 2,3-dimethylbutane (Wurtz reaction)",
+  "marks": 2,
+  "keywords": [
+   "A = propan-2-ol/propan-2-ol/2-propanol/isopropanol/isopropyl alcohol",
+   "B = 2-chloropropane/2-chloropropane/isopropyl chloride",
+   "C = 2,3-dimethylbutane/2,3-dimethylbutane"
+  ],
+  "explain": "Work back from the ether: remove OCH₃ and put Cl in its place to get B."
+ },
+ {
+  "id": "c12-7-R82",
+  "year": 2023,
+  "paper": "56/C Compartment",
+  "topic": "Ethers",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is formed when anisole reacts with bromine in ethanoic acid?",
+  "answer": "p-Bromoanisole (major, about 90%) and o-bromoanisole (minor):\nC₆H₅OCH₃ + Br₂ → Br–C₆H₄–OCH₃ + HBr",
+  "marks": 1,
+  "keywords": [
+   "p-bromoanisole/4-bromoanisole/para-bromoanisole",
+   "o-bromoanisole/2-bromoanisole/ortho-bromoanisole"
+  ],
+  "explain": "No FeBr₃ is needed, because OCH₃ activates the ring strongly."
+ }
+]

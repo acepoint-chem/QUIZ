@@ -1,4 +1,5 @@
 import subprocess,re,sys,os
+TMP='crop/tmp%d'%os.getpid()
 from PIL import Image
 def page(b,n):
     # english page that contains question n
@@ -15,7 +16,7 @@ def word_y(b,pg,n):
 def crop(b,n,out,dpi=110):
     pg=page(b,n); 
     if not pg: print('no page',b,n); return
-    subprocess.run(['pdftoppm','-r',str(dpi),'-f',str(pg),'-l',str(pg),'-png','-singlefile','pdf/%s.pdf'%b,'crop/tmp']); im=Image.open('crop/tmp.png').convert('L')
+    subprocess.run(['pdftoppm','-r',str(dpi),'-f',str(pg),'-l',str(pg),'-png','-singlefile','pdf/%s.pdf'%b,TMP]); im=Image.open(TMP+'.png').convert('L')
     W=word_y(b,pg,n); y0=y1=None
     for x,y,t in W:
         if x<130 and t.strip('.')==str(n): y0=y
