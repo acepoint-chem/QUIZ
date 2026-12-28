@@ -1,0 +1,29 @@
+{
+ "exemplar_unit": 10,
+ "topics": [
+  "Classification and Naming",
+  "Preparation",
+  "Physical Properties",
+  "SN1 and SN2 Reactions",
+  "Elimination and Reactions with Metals",
+  "Reactions of Haloarenes",
+  "Polyhalogen Compounds"
+ ],
+ "expect": {
+  "ncert": {
+   "S": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5",
+    "6.6",
+    "6.7",
+    "6.8",
+    "6.9"
+   ]
+  },
+  "exemplar": {}
+ },
+ "skip": {}
+}

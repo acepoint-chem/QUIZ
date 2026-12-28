@@ -1,0 +1,92 @@
+[
+ {
+  "id": "c11-1-E42",
+  "old": "Short answer",
+  "new": "Long answer",
+  "field": "group"
+ },
+ {
+  "id": "c11-1-E43",
+  "old": "Short answer",
+  "new": "Long answer",
+  "field": "group"
+ },
+ {
+  "id": "c11-1-E44",
+  "old": "Short answer",
+  "new": "Long answer",
+  "field": "group"
+ },
+ {
+  "id": "c11-1-E45",
+  "old": "Short answer",
+  "new": "Long answer",
+  "field": "group"
+ },
+ {
+  "id": "c11-1-N29",
+  "old": "n(water) = 1000 ÷ 18 = 55.55 mol",
+  "new": "n(water) = 1000 ÷ 18 = 55.56 mol",
+  "field": "answer"
+ },
+ {
+  "id": "c11-1-N29",
+  "old": "[n(ethanol) + 55.55] = 0.040",
+  "new": "[n(ethanol) + 55.56] = 0.040",
+  "field": "answer"
+ },
+ {
+  "id": "c11-1-N29",
+  "old": "= 0.040 × 55.55",
+  "new": "= 0.040 × 55.56",
+  "field": "answer"
+ },
+ {
+  "id": "c11-1-N29",
+  "old": "1 L of water contains 55.55 mol.",
+  "new": "1 L of water contains 55.56 mol.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-1-N24",
+  "old": "Moles of NH₃ = 2 × 71.43 = 142.9 mol",
+  "new": "Moles of NH₃ = 2 × 71.43 = 142.86 mol",
+  "field": "answer"
+ },
+ {
+  "id": "c11-1-E23",
+  "old": "(Avogadro number = 6.022 × 10²³ mol⁻¹)",
+  "new": "(Avogadro constant = 6.022 × 10²³ mol⁻¹)",
+  "field": "q"
+ },
+ {
+  "id": "c11-1-E23",
+  "old": "Mass of one atom = molar mass ÷ Avogadro number",
+  "new": "Mass of one atom = molar mass ÷ Avogadro constant",
+  "field": "answer"
+ },
+ {
+  "id": "c11-1-E23",
+  "old": "Divide the molar mass by the Avogadro number.",
+  "new": "Divide the molar mass by the Avogadro constant.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-1-E44",
+  "old": "State the law of multiple proportions. Explain it with two examples. How does this law support the idea that atoms exist?",
+  "new": "What does the law of multiple proportions say? Give two examples that show it, and explain how it supports the idea that matter is made of atoms.",
+  "field": "q"
+ },
+ {
+  "id": "c11-1-E09",
+  "old": "What is the mass percent of carbon in carbon dioxide?",
+  "new": "Carbon dioxide is CO₂. How much of its mass is carbon, as a per cent? (Atomic masses: C = 12, O = 16)",
+  "field": "q"
+ },
+ {
+  "id": "c11-1-N07",
+  "old": "What is the maximum mass of copper that can be obtained from 100 g of copper sulphate, CuSO₄?",
+  "new": "A 100 g sample of copper sulphate, CuSO₄, is used to extract copper. What is the greatest mass of copper it can give?",
+  "field": "q"
+ }
+]
