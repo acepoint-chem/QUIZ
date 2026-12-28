@@ -1,0 +1,14 @@
+[
+ {
+  "id": "c12-1-N01",
+  "old": "A solution is a homogeneous mixture of two or more substances.",
+  "new": "When at least two substances mix evenly, the homogeneous mixture they form is called a solution.",
+  "field": "answer"
+ },
+ {
+  "id": "c12-1-E44",
+  "old": "ice and the solution cannot stay together as before, and the snow melts.",
+  "new": "ice in contact with the salt solution cannot stay solid, so the snow melts.",
+  "field": "answer"
+ }
+]
