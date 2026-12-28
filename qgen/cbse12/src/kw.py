@@ -14,7 +14,7 @@ def miss(text,k):
     alts=[a.strip() for a in k.split('/') if a.strip()]
     return not any((an:=norm(a)) and (' '+an+' ' in n or all(ok(w) for w in an.split())) for a in alts)
 if __name__=='__main__':
-    from hx_ncert import N; from hx_ex import X; from hx_pyq import P
+    from hx_ncert import N; from hx_ex import X; from hx_pyq_club import P
     for q in N.L+X.L+P.L:
         for k in q.get('keywords',[]):
             if miss(q['answer'].replace('S_N','SN'),k): print(q['id'],'|',k)
