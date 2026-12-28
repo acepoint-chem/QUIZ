@@ -1,0 +1,452 @@
+[
+ {
+  "id": "c12-9-S01",
+  "old": "C₂H₅NH₂ (ethanamine, 1°)",
+  "new": "C₂H₅NH₂ + HCl (ethanamine, 1°)",
+  "field": "answer"
+ },
+ {
+  "id": "c12-9-S01",
+  "old": "(C₂H₅)₂NH (N-ethylethanamine, 2°)",
+  "new": "(C₂H₅)₂NH + HCl (N-ethylethanamine, 2°)",
+  "field": "answer"
+ },
+ {
+  "id": "c12-9-S01",
+  "old": "(C₂H₅)₃N (N,N-diethylethanamine, 3°)",
+  "new": "(C₂H₅)₃N + HCl (N,N-diethylethanamine, 3°)",
+  "field": "answer"
+ },
+ {
+  "id": "c12-9-S01",
+  "old": "C₆H₅CH₂NH₂ (benzylamine)",
+  "new": "C₆H₅CH₂NH₂ + HCl (benzylamine)",
+  "field": "answer"
+ },
+ {
+  "id": "c12-9-N06",
+  "old": "so the product dissolves in NaOH.",
+  "new": "so the product dissolves in NaOH.\nC₆H₅SO₂–NH–C₂H₅ + NaOH → C₆H₅SO₂–N⁻Na⁺–C₂H₅ + H₂O",
+  "field": "answer"
+ },
+ {
+  "id": "c12-9-T01",
+  "old": "\"(i) primary\"",
+  "new": "\"(i) primary / (i) 1°\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-T01",
+  "old": "\"(ii) tertiary\"",
+  "new": "\"(ii) tertiary / (ii) 3°\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-T01",
+  "old": "\"(iii) primary\"",
+  "new": "\"(iii) primary / (iii) 1°\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-T01",
+  "old": "\"(iv) secondary\"",
+  "new": "\"(iv) secondary / (iv) 2°\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-S02",
+  "old": "\"2H₂ / H₂ with Ni\"",
+  "new": "\"2H₂ / H₂ with Ni / H₂ Ni / LiAlH₄\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-S03",
+  "old": "\"CH₃CH₂CH₂–CO–NH₂\"",
+  "new": "\"CH₃CH₂CH₂–CO–NH₂ / CH₃CH₂CH₂CONH₂\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-S04",
+  "old": "\"+I effect\"",
+  "new": "\"+I effect / inductive effect / releases electrons\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-S05",
+  "old": "\"Sn and HCl\"",
+  "new": "\"Sn and HCl / Sn HCl / Fe HCl / Sn + HCl\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-S05",
+  "old": "\"NaNO₂ and HCl at 273–278 K / diazotisation\"",
+  "new": "\"NaNO₂ and HCl at 273–278 K / diazotisation / NaNO₂ HCl / NaNO₂ + HCl / diazotise / diazonium\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-T03",
+  "old": "\"C₆H₅NO₂ / nitration\"",
+  "new": "\"C₆H₅NO₂ / nitration / nitrobenzene\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-T03",
+  "old": "\"Sn + HCl\"",
+  "new": "\"Sn + HCl / Sn HCl / Sn and HCl / Fe HCl / Fe + HCl\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-T03",
+  "old": "\"CH₃I\"",
+  "new": "\"CH₃I / CH₃Cl / methyl iodide\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-T03",
+  "old": "\"NC–(CH₂)₄–CN\"",
+  "new": "\"NC–(CH₂)₄–CN / NC(CH₂)₄CN / hexanedinitrile\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-T03",
+  "old": "\"4H₂ / H₂ with Ni\"",
+  "new": "\"4H₂ / H₂ with Ni / H₂ Ni / LiAlH₄\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-T07",
+  "old": "\"C₆H₅–NH–CO–C₆H₅\"",
+  "new": "\"C₆H₅–NH–CO–C₆H₅ / C₆H₅NHCOC₆H₅ / C₆H₅CONHC₆H₅\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-T08",
+  "old": "\"CH₃CH₂–NH–CH₃\"",
+  "new": "\"CH₃CH₂–NH–CH₃ / CH₃CH₂NHCH₃ / C₂H₅NHCH₃ / N-methylethanamine\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-T09",
+  "old": "\"NaNO₂ solution and Cu\"",
+  "new": "\"NaNO₂ solution and Cu / NaNO₂ Cu / NaNO₂ copper\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N05",
+  "old": "\"Br₂ + KOH / Hofmann\"",
+  "new": "\"Br₂ + KOH / Hofmann / Br₂ KOH / Br₂ NaOH / Br₂ + NaOH / Hoffmann\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N05",
+  "old": "\"K₂Cr₂O₇\"",
+  "new": "\"K₂Cr₂O₇ / KMnO₄\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N06",
+  "old": "\"C₆H₅SO₂–NH–C₂H₅\"",
+  "new": "\"C₆H₅SO₂–NH–C₂H₅ / C₆H₅SO₂NHC₂H₅ / N-ethylbenzenesulphonamide\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N06",
+  "old": "\"dissolves in NaOH\"",
+  "new": "\"dissolves in NaOH / soluble in NaOH / soluble in alkali / dissolves in alkali\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N06",
+  "old": "\"C₆H₅SO₂–N(C₂H₅)₂\"",
+  "new": "\"C₆H₅SO₂–N(C₂H₅)₂ / C₆H₅SO₂N(C₂H₅)₂ / N,N-diethylbenzenesulphonamide\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N06",
+  "old": "\"does not dissolve in NaOH\"",
+  "new": "\"does not dissolve in NaOH / insoluble / does not dissolve in alkali\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N06",
+  "old": "\"no sulphonamide forms\"",
+  "new": "\"no sulphonamide forms / does not react / no reaction\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N07",
+  "old": "\"273–278 K\"",
+  "new": "\"273–278 K / 0–5 °C / 273 K\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N13",
+  "old": "\"273–278 K\"",
+  "new": "\"273–278 K / 0–5 °C / 273 K\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N08",
+  "old": "\"m-bromonitrobenzene\"",
+  "new": "\"m-bromonitrobenzene / 3-bromonitrobenzene / 1-bromo-3-nitrobenzene\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N09",
+  "old": "\"CH₃CH₂CONH₂\"",
+  "new": "\"CH₃CH₂CONH₂ / C₂H₅CONH₂ / propanamide\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N09",
+  "old": "\"C₆H₅COOH\"",
+  "new": "\"C₆H₅COOH / benzoic acid\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N09",
+  "old": "\"CH₃CH₂CH₂OH\"",
+  "new": "\"CH₃CH₂CH₂OH / propan-1-ol\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N09",
+  "old": "\"C₆H₅N₂⁺Cl⁻\"",
+  "new": "\"C₆H₅N₂⁺Cl⁻ / C₆H₅N₂Cl / benzenediazonium chloride\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N09",
+  "old": "\"CH₃OH\"",
+  "new": "\"CH₃OH / methanol\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N13",
+  "old": "\"C₆H₅N₂⁺Cl⁻ / benzenediazonium chloride\"",
+  "new": "\"C₆H₅N₂⁺Cl⁻ / benzenediazonium chloride / C₆H₅N₂Cl\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N14",
+  "old": "\"R–O⁻ is more stable\"",
+  "new": "\"R–O⁻ is more stable / RO⁻ is more stable / alkoxide\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-N14",
+  "old": "\"+I effect\"",
+  "new": "\"+I effect / inductive effect / pushes electrons / releases electrons\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E41",
+  "old": "\"R–CH₂–NH₂\"",
+  "new": "\"R–CH₂–NH₂ / RCH₂NH₂\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E46",
+  "old": "\"lone pair\"",
+  "new": "\"holds its lone pair less tightly / lone pair more easily / lone pair is more available / lone pair readily\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E47",
+  "old": "\"base\"",
+  "new": "\"acts as a base / as a base / is a base / is basic\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E56",
+  "old": "\"base / accepts H⁺\"",
+  "new": "\"accepts H⁺ / takes H⁺ / is a base / is basic\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E49",
+  "old": "\"4-bromoaniline\"",
+  "new": "\"4-bromoaniline / p-bromoaniline\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E49",
+  "old": "\"2-bromoaniline\"",
+  "new": "\"2-bromoaniline / o-bromoaniline\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E49",
+  "old": "\"less polarised / non-polar solvent\"",
+  "new": "\"less polarised / weaker electrophile / weak electrophile\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E51",
+  "old": "\"CH₂=CH–CH₂–NH₂\"",
+  "new": "\"CH₂=CH–CH₂–NH₂ / CH₂=CHCH₂NH₂ / CH₂=CH–CH₂NH₂\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E54",
+  "old": "\"H₂ and a Pd catalyst / reduce the isocyanide\"",
+  "new": "\"H₂ and a Pd catalyst / reduce the isocyanide / H₂ Pd / H₂ Ni / LiAlH₄\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E54",
+  "old": "\"R–NH–CH₃\"",
+  "new": "\"R–NC / RNC / isocyanide\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E55",
+  "old": "\"p-hydroxyazobenzene\"",
+  "new": "\"p-hydroxyazobenzene / 4-hydroxyazobenzene / p-hydroxy azobenzene\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E57",
+  "old": "\"Hoffmann bromamide degradation / Br₂ with KOH\"",
+  "new": "\"Hoffmann bromamide degradation / Br₂ with KOH / Br₂ KOH / Br₂ NaOH / Hofmann\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E57",
+  "old": "\"H₂ and Pd\"",
+  "new": "\"H₂ and Pd / H₂ Pd / H₂ Ni / LiAlH₄\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E59",
+  "old": "\"p-nitrotoluene\"",
+  "new": "\"p-nitrotoluene / 4-nitrotoluene\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E59",
+  "old": "\"Fe and HCl / Sn and HCl\"",
+  "new": "\"Fe and HCl / Sn and HCl / Fe HCl / Sn HCl / Sn + HCl / Fe + HCl\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E59",
+  "old": "\"hydrolyse the nitrile\"",
+  "new": "\"hydrolyse the nitrile / hydrolysis / H₂O H⁺ / H₃O⁺\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E60",
+  "old": "\"Sn and HCl\"",
+  "new": "\"Sn and HCl / Sn HCl / Fe HCl / Sn + HCl\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E60",
+  "old": "\"acetic anhydride\"",
+  "new": "\"acetic anhydride / (CH₃CO)₂O / CH₃COCl\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E60",
+  "old": "\"hydrolyse\"",
+  "new": "\"hydrolyse / hydrolysis / H₂O H⁺ / H₃O⁺\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E62",
+  "old": "\"NaNO₂ and HCl\"",
+  "new": "\"NaNO₂ and HCl / NaNO₂ HCl / NaNO₂ + HCl / diazotise\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E62",
+  "old": "\"CuBr and HBr / Sandmeyer reaction\"",
+  "new": "\"CuBr and HBr / Sandmeyer reaction / CuBr HBr / Cu₂Br₂ HBr / CuBr\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E63",
+  "old": "\"acetic anhydride\"",
+  "new": "\"acetic anhydride / (CH₃CO)₂O / CH₃COCl\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E63",
+  "old": "\"nitrobenzene\"",
+  "new": "\"nitrobenzene / C₆H₅NO₂\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E63",
+  "old": "\"aniline\"",
+  "new": "\"aniline / C₆H₅NH₂\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E63",
+  "old": "\"acetanilide\"",
+  "new": "\"acetanilide / C₆H₅NHCOCH₃\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E64",
+  "old": "\"benzenediazonium chloride\"",
+  "new": "\"benzenediazonium chloride / C₆H₅N₂Cl / C₆H₅N₂⁺Cl⁻\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E64",
+  "old": "\"nitrobenzene\"",
+  "new": "\"nitrobenzene / C₆H₅NO₂\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E75",
+  "old": "\"but-2-ene\"",
+  "new": "\"but-2-ene / 2-butene / CH₃CH=CHCH₃\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E75",
+  "old": "\"butan-2-amine\"",
+  "new": "\"butan-2-amine / 2-butanamine / sec-butylamine / 2-aminobutane\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E75",
+  "old": "\"butan-2-ol\"",
+  "new": "\"butan-2-ol / 2-butanol\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E76",
+  "old": "\"anilinium chloride\"",
+  "new": "\"anilinium chloride / C₆H₅NH₃⁺Cl⁻ / C₆H₅NH₃Cl\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E76",
+  "old": "\"benzenediazonium chloride\"",
+  "new": "\"benzenediazonium chloride / C₆H₅N₂Cl / C₆H₅N₂⁺Cl⁻\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E76",
+  "old": "\"p-hydroxyazobenzene\"",
+  "new": "\"p-hydroxyazobenzene / 4-hydroxyazobenzene\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E77",
+  "old": "\"Sn and HCl / Fe and HCl\"",
+  "new": "\"Sn and HCl / Fe and HCl / Sn HCl / Fe HCl / Sn + HCl\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-9-E77",
+  "old": "\"H₂O with H⁺ / hydrolysis\"",
+  "new": "\"H₂O with H⁺ / hydrolysis / H₂O H⁺ / H₃O⁺ / hydrolyse\"",
+  "field": "keywords"
+ }
+]

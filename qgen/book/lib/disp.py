@@ -12,7 +12,7 @@ LAY='''async()=>{ const r=[]; const w=document.documentElement.clientWidth; awai
  if(document.documentElement.scrollWidth>w+1) r.push('sideways scroll '+document.documentElement.scrollWidth);
  document.querySelectorAll('#app #qtext *,#app #opts *,#app #feedback *,#app .model *').forEach(e=>{const b=e.getBoundingClientRect(); if(b.width&&b.right>w+1) r.push('cut '+e.tagName+' '+e.textContent.slice(0,40))});
  document.querySelectorAll('#app img').forEach(i=>{ if(!i.closest('header')&&!i.naturalWidth) r.push('broken picture '+i.getAttribute('src')) });
- const t=document.getElementById('app').innerText; for(const m of t.matchAll(/\\^\\S*|\\bNaN\\b|undefined|\\[object|&[a-z]+;/g)) r.push('text '+m[0]); return [...new Set(r)].slice(0,5) }'''
+ const t=document.getElementById('app').innerText; for(const m of t.matchAll(/\\^\\S*|\\bNaN\\b(?!₃)|undefined|\\[object|&[a-z]+;/g)) r.push('text '+m[0]); return [...new Set(r)].slice(0,5) }'''
 bad=0
 with sync_playwright() as p:
     b=p.chromium.launch(); ids=None
