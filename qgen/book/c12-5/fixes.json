@@ -1,0 +1,248 @@
+[
+ {
+  "id": "c12-5-N16",
+  "old": "d_x²–y² and d_z² point straight",
+  "new": "The orbitals d(x²–y²) and d(z²) point straight",
+  "field": "answer"
+ },
+ {
+  "id": "c12-5-N16",
+  "old": "\"Δ_o\", \"0.6\", \"0.4\"",
+  "new": "\"energy gap / energy difference\", \"0.6 / +0.6\", \"0.4 / -0.4\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N17",
+  "old": "small splitting / Δ_o < P",
+  "new": "small splitting / splitting is small",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N17",
+  "old": "large splitting / Δ_o > P",
+  "new": "large splitting / splitting is large",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N18",
+  "old": "\"Δ_o < P\"",
+  "new": "\"weak field ligand / weak field\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N18",
+  "old": "\"Δ_o > P\"",
+  "new": "\"strong field ligand / strong field\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-E28",
+  "old": "\"Δ_o < P\"",
+  "new": "\"high spin\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-E28",
+  "old": "\"Δ_o > P\"",
+  "new": "\"low spin\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-E29",
+  "old": "Δ_t = (4/9) Δ_o / splitting is small",
+  "new": "splitting is small / small splitting",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-E29",
+  "old": "less than the pairing energy / Δ_t < P",
+  "new": "less than the pairing energy / smaller than the pairing energy",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-E50",
+  "old": "\"Δ_t = (4/9) Δ_o\", \"splitting is smaller in the tetrahedral complex / tetrahedral splitting is smaller\"",
+  "new": "\"splitting is smaller in the tetrahedral complex / tetrahedral splitting is smaller\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-S06",
+  "old": "cis-[CrCl₂(ox)₂]³⁻ / cis",
+  "new": "cis-[CrCl₂(ox)₂]³⁻ is the optically active one / cis form is optically active / cis is optically active / cis form is chiral / cis is chiral",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N10",
+  "old": "only the cis form / cis form is optically active / cis",
+  "new": "only the cis form / cis form is optically active",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N12",
+  "old": "3 geometrical isomers / three",
+  "new": "3 geometrical isomers / three geometrical isomers / three isomers",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N12",
+  "old": "None of them is optically active / none",
+  "new": "None of them is optically active / none is optically active / not optically active / optically inactive",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N13",
+  "old": "replace the water / replace",
+  "new": "replace the water / replace water / replace H₂O",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N14",
+  "old": "no free Cu²⁺ / free Cu²⁺",
+  "new": "no free Cu²⁺ / free Cu²⁺ ions are not / concentration is too low",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N14",
+  "old": "very stable",
+  "new": "very stable / highly stable",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N01",
+  "old": "primary valence is ionisable / ionisable",
+  "new": "primary valence is ionisable / primary valencies are ionisable",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N03",
+  "old": "octahedral / tetrahedral / shape",
+  "new": "octahedral / tetrahedral",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N03",
+  "old": "only one kind of ligand / one kind",
+  "new": "only one kind of ligand / only one kind / same kind of ligand",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N05",
+  "old": "\"x + 0 – 1 + 0 = +2\", \"x – 2 + 0 = +1\"",
+  "new": "\"Co = +3 / Co is +3\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N29",
+  "old": "n = 4 / 4.90",
+  "new": "n = 4 / 4.90 / 4.9",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N29",
+  "old": "[Fe(H₂O)₆]²⁺ has the largest / [Fe(H₂O)₆]²⁺",
+  "new": "[Fe(H₂O)₆]²⁺ has the largest / [Fe(H₂O)₆]²⁺ has the highest / Fe²⁺ has the largest",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-T05",
+  "old": "Two unpaired electrons",
+  "new": "Two unpaired electrons / 2 unpaired electrons",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-T06",
+  "old": "Two unpaired electrons",
+  "new": "Two unpaired electrons / 2 unpaired electrons",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-T07",
+  "old": "five unpaired electrons",
+  "new": "five unpaired electrons / 5 unpaired electrons / n = 5",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-T07",
+  "old": "one unpaired electron",
+  "new": "one unpaired electron / 1 unpaired electron / n = 1",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N19",
+  "old": "Three unpaired electrons",
+  "new": "Three unpaired electrons / 3 unpaired electrons / n = 3",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N15",
+  "old": "5 unpaired electrons",
+  "new": "5 unpaired electrons / five unpaired electrons",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N15",
+  "old": "4 unpaired electrons",
+  "new": "4 unpaired electrons / four unpaired electrons",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N27",
+  "old": "cis-platin, [Pt(NH₃)₂Cl₂],",
+  "new": "cis-platin, cis-[Pt(NH₃)₂Cl₂],",
+  "field": "answer"
+ },
+ {
+  "id": "c12-5-S01",
+  "old": "PdCl₂.4NH₃",
+  "new": "PdCl₂·4NH₃",
+  "field": "q"
+ },
+ {
+  "id": "c12-5-S01",
+  "old": "NiCl₂.6H₂O",
+  "new": "NiCl₂·6H₂O",
+  "field": "q"
+ },
+ {
+  "id": "c12-5-S01",
+  "old": "PtCl₄.2HCl",
+  "new": "PtCl₄·2HCl",
+  "field": "q"
+ },
+ {
+  "id": "c12-5-S01",
+  "old": "CoCl₃.4NH₃",
+  "new": "CoCl₃·4NH₃",
+  "field": "q"
+ },
+ {
+  "id": "c12-5-S01",
+  "old": "PtCl₂.2NH₃",
+  "new": "PtCl₂·2NH₃",
+  "field": "q"
+ },
+ {
+  "id": "c12-5-N02",
+  "old": "FeSO₄.(NH₄)₂SO₄.6H₂O",
+  "new": "FeSO₄·(NH₄)₂SO₄·6H₂O",
+  "field": "answer"
+ },
+ {
+  "id": "c12-5-N02",
+  "old": "FeSO₄.(NH₄)₂SO₄.6H₂O",
+  "new": "FeSO₄·(NH₄)₂SO₄·6H₂O",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-5-N08",
+  "old": "[Cr(H₂O)₅Cl]Cl₂.H₂O",
+  "new": "[Cr(H₂O)₅Cl]Cl₂·H₂O",
+  "field": "answer"
+ },
+ {
+  "id": "c12-5-N24",
+  "old": "K[Cr(H₂O)₂(C₂O₄)₂].3H₂O",
+  "new": "K[Cr(H₂O)₂(C₂O₄)₂]·3H₂O",
+  "field": "q"
+ }
+]

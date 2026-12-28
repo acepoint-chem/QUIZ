@@ -10,5 +10,13 @@ order={'S':0,'T':1,'N':2,'E':3}
 for k in('ncert','exemplar'):
     a=s.index(k+':',pos)+len(k)+1; assert a-pos<20,(k,s[pos:a][:80]); have,e=dec.raw_decode(s,a); new={q['id'] for q in D[k]}
     L=[q for q in have if q['id'] not in new]+D[k]; L.sort(key=lambda q:(order[q['id'].split('-')[-1][0]],int(re.sub(r'\D','',q['id'].split('-')[-1]))))
+    lf=f'{BOOK}/{ch}/live_fixes.json'   # fixes for questions written before this pipeline
+    if os.path.exists(lf):
+        by={q['id']:q for q in L}
+        for x in json.load(open(lf,encoding='utf8')):
+            q=by.get(x['id']); f=re.split(r'[.\[]',x['field'])[0]; f={'question':'q'}.get(f,f)
+            if q and f in q:
+                t=json.dumps(q[f],ensure_ascii=False); o=jt(x['old'])
+                if t.count(o)==1: q[f]=json.loads(t.replace(o,jt(x['new']))); print('live fix',x['id'],f)
     out+=[s[pos:a],J(L)]; pos=e; print(k,'was',len(have),'now',len(L))
 out.append(s[pos:]); open(p,'w',encoding='utf8').write(''.join(out))

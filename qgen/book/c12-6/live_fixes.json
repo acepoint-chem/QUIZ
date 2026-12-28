@@ -1,0 +1,90 @@
+[
+ {
+  "id": "c12-6-E51",
+  "field": "keywords",
+  "problem": "Wrong alternative: HI + propene goes through a secondary carbocation; \"tertiary carbocation\" must not earn the mark.",
+  "old": "Markovnikov/tertiary carbocation",
+  "new": "Markovnikov",
+  "kind": "wrong"
+ },
+ {
+  "id": "c12-6-E75",
+  "field": "keywords",
+  "problem": "\"tertiary carbocation\" is already its own key point, so this gives the same words two marks.",
+  "old": "Markovnikov/tertiary carbocation",
+  "new": "Markovnikov",
+  "kind": "unclear"
+ },
+ {
+  "id": "c12-6-N01",
+  "field": "keywords",
+  "problem": "Key point for (xi) is only \"benzyl\", which part (iv) already satisfies; name the compound.",
+  "old": "\"benzyl\", \"1-bromo-2-(1-methylpropyl)",
+  "new": "\"1-(chloromethyl)-3-(2,2-dimethylpropyl)benzene/1-chloromethyl-3-(2,2-dimethylpropyl)benzene, benzyl\", \"1-bromo-2-(1-methylpropyl)",
+  "kind": "unclear"
+ },
+ {
+  "id": "c12-6-N01",
+  "field": "answer",
+  "problem": "Brackets missing round the compound substituent (elsewhere on the site: 4-(chloromethyl)phenol).",
+  "old": "1-Chloromethyl-3-",
+  "new": "1-(Chloromethyl)-3-",
+  "kind": "notation"
+ },
+ {
+  "id": "c12-6-N05",
+  "field": "answer",
+  "problem": "n is not a subscript.",
+  "old": "CnH₂n",
+  "new": "CₙH₂ₙ",
+  "kind": "notation"
+ },
+ {
+  "id": "c12-6-E60",
+  "field": "answer",
+  "problem": "n is not a subscript, and the formula is set equal to a mass.",
+  "old": "CnH₂n+2 = 72: 12n + 2n + 2 = 72",
+  "new": "Alkane CₙH₂ₙ₊₂ has molar mass 72: 12n + (2n + 2) = 72",
+  "kind": "notation"
+ },
+ {
+  "id": "c12-6-N19",
+  "field": "answer",
+  "problem": "(ix) Wurtz equation has coefficients but no NaCl, so it is not balanced.",
+  "old": "→ CH₃CH₂CH(CH₃)CH(CH₃)CH₂CH₃",
+  "new": "→ CH₃CH₂CH(CH₃)CH(CH₃)CH₂CH₃ + 2NaCl",
+  "kind": "missing"
+ },
+ {
+  "id": "c12-6-N19",
+  "field": "answer",
+  "problem": "(xvii) same: NaCl is missing.",
+  "old": "(xvii) 2C₂H₅Cl + 2Na (dry ether) → CH₃CH₂CH₂CH₃",
+  "new": "(xvii) 2C₂H₅Cl + 2Na (dry ether) → CH₃CH₂CH₂CH₃ + 2NaCl",
+  "kind": "missing"
+ },
+ {
+  "id": "c12-6-E42",
+  "field": "explain",
+  "problem": "Remove: note about the book option; the student does not see that option.",
+  "old": "\nNote: the last option of the book was \"all of these\"; it is changed here.",
+  "new": "",
+  "kind": "unclear"
+ },
+ {
+  "id": "c12-6-E82",
+  "field": "explain",
+  "problem": "Remove: note about a misprint in the book list, which the student does not see (the live list is right).",
+  "old": "\nNote: the printed key matches C with an item \"(e)\" that is not in the list; it means the S_N1 entry.",
+  "new": "",
+  "kind": "unclear"
+ },
+ {
+  "id": "c12-6-E83",
+  "field": "explain",
+  "problem": "Remove: note about book drawings the student does not see. (Checked: book drawings (ii) and (iii) are wrong, live formulas match the printed key.)",
+  "old": "\nNote: the key and the drawings do not fully agree in the book, so the structures are written here as formulas.",
+  "new": "",
+  "kind": "unclear"
+ }
+]

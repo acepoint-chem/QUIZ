@@ -106,5 +106,41 @@
   "old": "Zinc",
   "new": "Zinc / Zn",
   "field": "keywords"
+ },
+ {
+  "id": "c12-4-S01",
+  "old": "Zn²⁺ / ion",
+  "new": "Zn²⁺",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-4-T09",
+  "old": "+0.36 V / positive",
+  "new": "+0.36 V / 0.36 V / 0.36 / positive E°",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-4-N05",
+  "old": "vanadium / V",
+  "new": "vanadium",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-4-N13",
+  "old": "Mn / V / Fe",
+  "new": "Mn / Fe / manganese / iron / vanadium",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-4-N13",
+  "old": "Sn / P / Tl",
+  "new": "Sn / Tl / tin / thallium / phosphorus",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-4-E32",
+  "old": "positive electrode potential / positive / +0.34 V",
+  "new": "positive electrode potential / positive E° / +0.34 V / 0.34 V",
+  "field": "keywords"
  }
 ]
