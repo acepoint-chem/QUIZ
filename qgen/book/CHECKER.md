@@ -7,3 +7,4 @@ Do not flag taste. Do not edit the question files.
 
 Field names: q, options, answer, explain, mistakes, traps, keywords, group. If a changed answer breaks a key point (keywords), add a flag for the keyword too.
 Launch rules: do not spawn other agents. Your report under 200 words.
+To delete text give "new": "" and start "problem" with "Remove:". For anything that has no ready text, say so in the final report too.

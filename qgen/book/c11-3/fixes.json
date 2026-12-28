@@ -1,0 +1,80 @@
+[
+ {
+  "id": "c11-3-N20",
+  "old": "For the second and third members of a group remember the exception: Cl beats F, and S beats O.",
+  "new": "For the first two members of groups 16 and 17 remember the exception: Cl beats F, and S beats O.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-3-N38",
+  "old": "This is the order of non-metallic character, exactly reversed.",
+  "new": "This is the exact reverse: it runs from the least metallic to the most metallic.",
+  "field": "mistakes"
+ },
+ {
+  "id": "c11-3-S03",
+  "old": "Uuo is the old temporary symbol of Og.",
+  "new": "Some copies of the book write [Uuo] 8s²; Uuo is the old temporary symbol of Og.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-3-E07",
+  "old": "\n(The choices are written here as full orders, because the original had two choices that were the same.)",
+  "new": "",
+  "field": "explain"
+ },
+ {
+  "id": "c11-3-E27",
+  "old": "The values are in kJ mol⁻¹; the original question printed kcal mol⁻¹ by mistake.",
+  "new": "Some copies of the book print the unit as kcal mol⁻¹; the correct unit is kJ mol⁻¹.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-3-E37",
+  "old": "The printed answer key gives S < P < N < O for part (a). That is an error, because N (1402) has a higher value than O (1314 kJ mol⁻¹).",
+  "new": "Some copies of the book print S < P < N < O for part (a). The correct order is S < P < O < N, because N (1402) has a higher value than O (1314 kJ mol⁻¹).",
+  "field": "explain"
+ },
+ {
+  "id": "c11-3-E45",
+  "old": "(The original list printed +48 for neon, but +48 is the value for helium. It is corrected here.)",
+  "new": "Some copies of the book print +48 for neon; that is the value for helium. The correct value for neon is +116.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-3-E48",
+  "old": "\n(The word \"always\" is added here to make the assertion clear.)",
+  "new": "",
+  "field": "explain"
+ },
+ {
+  "id": "c11-3-N10",
+  "old": "a new shell is added at each step, so the principal quantum number n increases and the valence electrons are farther from the nucleus.",
+  "new": "each step down adds a new shell with a higher principal quantum number n. This puts the valence electrons at a greater distance from the nucleus.",
+  "field": "answer"
+ },
+ {
+  "id": "c11-3-N17",
+  "old": "Sodium has a lower first ionisation enthalpy than magnesium, but its second ionisation enthalpy is higher than that of magnesium. How do you explain this?",
+  "new": "It is easier to remove the first electron from sodium than from magnesium. For the second electron it is the other way round: sodium needs more energy. Give the reason for both facts.",
+  "field": "q"
+ },
+ {
+  "id": "c11-3-E35",
+  "old": "The first ionisation enthalpy of sodium is lower than that of magnesium, but the second ionisation enthalpy of sodium is higher. Explain.",
+  "new": "Compare sodium and magnesium. Sodium has the smaller first ionisation enthalpy but the larger second ionisation enthalpy. Explain why the order changes.",
+  "field": "q"
+ },
+ {
+  "id": "c11-3-E34",
+  "old": "The p-block elements form acidic, basic and amphoteric oxides. Explain each type, give two examples of each,",
+  "new": "Oxides of p-block elements can be acidic, basic or amphoteric. Say what each type means, give two examples of each,",
+  "field": "q"
+ },
+ {
+  "id": "c11-3-E37",
+  "old": "Arrange the elements N, P, O and S in the order of\n(a) increasing first ionisation enthalpy\n(b) increasing non-metallic character.\nGive reasons.",
+  "new": "Four elements are given: N, O, P and S. Write them in order of\n(a) increasing first ionisation enthalpy\n(b) increasing non-metallic character.\nGive a reason for each order.",
+  "field": "q"
+ }
+]
