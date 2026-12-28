@@ -1,0 +1,2826 @@
+[
+ {
+  "id": "c10-1-R01",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Lead nitrate powder is heated strongly in a boiling tube.\n(a) What is observed? Name the coloured gas.\n(b) Write the balanced equation.\n(c) Name the type of reaction and the residue left.",
+  "answer": "(a) Brown fumes are given out. The gas is nitrogen dioxide, NO₂.\n(b) 2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂ (heat)\n(c) Thermal decomposition reaction. The residue is lead oxide, PbO, which is yellow.",
+  "marks": 3,
+  "keywords": [
+   "brown fumes/brown",
+   "nitrogen dioxide/NO₂",
+   "2PbO + 4NO₂ + O₂",
+   "decomposition",
+   "lead oxide/PbO"
+  ],
+  "explain": "Oxygen also forms, but it has no colour. The brown colour is only due to NO₂.",
+  "ways": [
+   "MCQ: the gases evolved on heating lead nitrate are NO₂ and O₂. (2026)",
+   "MCQ: the products are PbO, NO₂ and O₂. (2024)",
+   "MCQ: what do we see? Brown fumes of NO₂ gas. (2026)",
+   "MCQ: the brown fumes come from thermal decomposition of lead nitrate, which produces nitrogen dioxide. (2023)",
+   "Name the residue and test its nature. Lead oxide; its solution in water turns red litmus blue, so it is basic. (2024)",
+   "Define this type of reaction: a single reactant breaks down into simpler products. (2026 Compartment, 2024)"
+  ]
+ },
+ {
+  "id": "c10-1-R02",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Quicklime is added to water in a beaker, and the beaker becomes hot.\n(a) Write the balanced equation.\n(b) Name two types of reaction to which this change belongs. Give a reason for each.",
+  "answer": "(a) CaO + H₂O → Ca(OH)₂ + heat\n(b) Combination reaction: two reactants (CaO and H₂O) form a single product, slaked lime.\nExothermic reaction: a large amount of heat is released, so the beaker becomes hot.",
+  "marks": 3,
+  "keywords": [
+   "Ca(OH)₂",
+   "combination",
+   "single product/one product",
+   "exothermic"
+  ],
+  "explain": "Slaked lime is a base, so the solution has a pH above 7.",
+  "ways": [
+   "MCQ: the balanced equation for quicklime and water is CaO + H₂O → Ca(OH)₂ + heat. (2023)",
+   "Assertion–Reason: quicklime + water is an exothermic reaction; a large amount of heat is released. Both true, and R explains A. (2026, 2023)",
+   "MCQ: solid calcium oxide + water is exothermic, and the pH of the solution is more than 7. (2025 Compartment, 2024)",
+   "Which reaction in a list containing CaO + H₂O is a combination reaction? CaO + H₂O; it is exothermic. (2024)",
+   "Water is added to quicklime. Write the balanced equation. (2026)"
+  ]
+ },
+ {
+  "id": "c10-1-R03",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Green crystals of ferrous sulphate are heated in a dry boiling tube.\n(a) What do you observe?\n(b) Write the balanced equation and name the type of reaction.\n(c) Is it exothermic or endothermic?",
+  "answer": "(a) The green crystals first turn white as they lose water, and then brown. Gases with the smell of burning sulphur come out.\n(b) FeSO₄·7H₂O → FeSO₄ + 7H₂O\n2FeSO₄ → Fe₂O₃ + SO₂ + SO₃ (heat)\nIt is a thermal decomposition reaction.\n(c) Endothermic, because heat is absorbed.",
+  "marks": 3,
+  "keywords": [
+   "brown",
+   "smell of burning sulphur/burning sulphur/smell",
+   "Fe₂O₃ + SO₂ + SO₃",
+   "decomposition",
+   "endothermic"
+  ],
+  "explain": "The brown solid is ferric oxide. Never smell the gases directly: waft them towards your nose.",
+  "ways": [
+   "Is heating ferrous sulphate exothermic or endothermic? Endothermic: heat is absorbed. (2026)",
+   "Name the gases produced. Sulphur dioxide and sulphur trioxide. (2023)",
+   "Complete FeSO₄ → Fe₂O₃ + … + …. 2FeSO₄ → Fe₂O₃ + SO₂ + SO₃. (2024)",
+   "Write two observations on heating green ferrous sulphate crystals. The green colour changes, and gases with the smell of burning sulphur come out. (2026)"
+  ]
+ },
+ {
+  "id": "c10-1-R04",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "31/5"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "White silver chloride is kept in a china dish in sunlight. What change is seen and why? Write the equation and name the type of reaction.",
+  "answer": "The white silver chloride turns grey, because sunlight decomposes it and grey silver metal is formed.\n2AgCl → 2Ag + Cl₂ (sunlight)\nIt is a decomposition reaction brought about by light (photolytic decomposition).",
+  "marks": 2,
+  "keywords": [
+   "grey/gray",
+   "silver",
+   "2Ag + Cl₂",
+   "decomposition/photolytic"
+  ],
+  "explain": "Silver bromide is pale yellow and behaves in the same way.",
+  "ways": [
+   "Assertion–Reason: silver chloride turns grey in sunlight because it decomposes into silver and chlorine. Both true, and R explains A. (2025)",
+   "What happens to silver bromide in sunlight? 2AgBr → 2Ag + Br₂; it turns grey. (2026)",
+   "Write the condition and type for 2AgCl → 2Ag + Cl₂. Sunlight; photolytic decomposition. (2024)"
+  ]
+ },
+ {
+  "id": "c10-1-R05",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "An iron nail is kept in copper sulphate solution for some time.\n(a) What two changes are seen?\n(b) Write the equation.\n(c) Name and define the type of reaction.",
+  "answer": "(a) The blue solution becomes pale green, and a brown coating of copper is formed on the nail.\n(b) Fe + CuSO₄ → FeSO₄ + Cu\n(c) Displacement reaction: a more reactive element displaces a less reactive element from its compound.",
+  "marks": 3,
+  "keywords": [
+   "pale green/green",
+   "brown",
+   "FeSO₄ + Cu",
+   "displacement",
+   "more reactive"
+  ],
+  "explain": "Iron is above copper in the reactivity series.",
+  "ways": [
+   "MCQ: after about an hour the solution is pale green. (2025)",
+   "MCQ: the colour of the solution changes from blue to pale green. (2025)",
+   "MCQ: the iron nail gets a brown deposit. (2024)",
+   "MCQ: which reaction takes place when an iron nail is kept in copper sulphate solution? Displacement reaction. (2026 Compartment)",
+   "Name two other metals that can be used in place of iron. Zinc and aluminium (also magnesium, lead). (2024)",
+   "Give an equation for a colour change when a metal is kept in the salt solution of another metal. Fe + CuSO₄ → FeSO₄ + Cu. (2024 Compartment, 2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R06",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/5"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Copper powder is heated in a china dish.\n(a) What change is seen? Name the substance formed and the type of reaction.\n(b) How can this change be reversed? Write both equations.",
+  "answer": "(a) The reddish brown powder becomes black, because copper(II) oxide is formed. It is an oxidation reaction.\n2Cu + O₂ → 2CuO (heat)\n(b) Pass hydrogen gas over the hot black copper oxide. The brown colour of copper comes back.\nCuO + H₂ → Cu + H₂O",
+  "marks": 3,
+  "keywords": [
+   "black",
+   "copper oxide/copper(II) oxide/CuO",
+   "oxidation",
+   "hydrogen",
+   "2Cu + O₂",
+   "Cu + H₂O"
+  ],
+  "explain": "First copper is oxidised, then copper oxide is reduced.",
+  "ways": [
+   "What happens when copper is heated in air? Give the equation. It gets a black layer of copper(II) oxide: 2Cu + O₂ → 2CuO. (2023)",
+   "Why does brown copper powder turn black on heating? It forms black copper(II) oxide with oxygen of the air. (2026)",
+   "Copper powder is heated in a china dish. Name the product and its colour. Copper oxide, black. (2024)",
+   "How can the black substance be changed back? Heat it in hydrogen gas. (2025, 2023)",
+   "A reddish brown metal used in electric wires turns black on heating, and hydrogen brings the colour back. Name the metal and the black substance, and give the equations. Copper; copper oxide. (2023)"
+  ]
+ },
+ {
+  "id": "c10-1-R07",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/5"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Sodium sulphate solution is added to barium chloride solution.\n(a) What is observed? Write the balanced equation.\n(b) Name two types of reaction to which it belongs.\n(c) Which ions are present in the precipitate?",
+  "answer": "(a) A white precipitate of barium sulphate is formed.\nNa₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s) + 2NaCl(aq)\n(b) Double displacement reaction (ions are exchanged) and precipitation reaction (an insoluble solid is formed).\n(c) Ba²⁺ and SO₄²⁻",
+  "marks": 3,
+  "keywords": [
+   "white precipitate/white",
+   "2NaCl",
+   "double displacement",
+   "precipitation",
+   "SO₄²⁻/barium and sulphate"
+  ],
+  "explain": "Write (s) after BaSO₄ to show that it is the precipitate.",
+  "ways": [
+   "Write the ions present in the precipitate. Ba²⁺ and SO₄²⁻. (2024)",
+   "Name the two types of reaction to which it belongs. Double displacement and precipitation. (2025)",
+   "MCQ: barium chloride + sodium sulphate solutions give an insoluble substance. It is a double displacement reaction. (2024 Compartment)",
+   "Why is this precipitation reaction also called double displacement? Because the two compounds exchange ions. (2024)",
+   "Assertion–Reason: in this reaction sodium chloride is precipitated. A is false: BaSO₄ is the precipitate and NaCl stays dissolved. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R08",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Potassium iodide solution is mixed with lead nitrate solution. What is observed? Write the balanced equation, name the precipitate and state the type of reaction with a reason.",
+  "answer": "A yellow precipitate of lead iodide is formed.\nPb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃\nIt is a double displacement (precipitation) reaction, because the two compounds exchange ions.",
+  "marks": 3,
+  "keywords": [
+   "yellow",
+   "lead iodide",
+   "PbI₂ + 2KNO₃",
+   "double displacement/precipitation",
+   "exchange"
+  ],
+  "explain": "Both starting solutions are colourless, so the yellow colour is easy to notice.",
+  "ways": [
+   "MCQ: the correct equation is 2KI + Pb(NO₃)₂ → PbI₂ + 2KNO₃. (2023)",
+   "What type of reaction occurs between lead nitrate and potassium iodide solutions? Double displacement (precipitation) reaction. (2026)",
+   "Is it a double displacement reaction? Yes, because the ions are exchanged. The precipitate has Pb²⁺ and I⁻ ions. (2024)"
+  ]
+ },
+ {
+  "id": "c10-1-R09",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Define a decomposition reaction. Write one equation each for a decomposition reaction in which the energy comes from (i) heat, (ii) light, (iii) electricity.",
+  "answer": "A decomposition reaction is one in which a single reactant breaks down into two or more simpler products.\n(i) Heat: CaCO₃ → CaO + CO₂\n(ii) Light: 2AgCl → 2Ag + Cl₂\n(iii) Electricity: 2H₂O → 2H₂ + O₂",
+  "marks": 3,
+  "keywords": [
+   "single reactant/single compound/one reactant",
+   "simpler products/simpler",
+   "CaCO₃/2FeSO₄/2Pb(NO₃)₂",
+   "2AgCl/2AgBr",
+   "2H₂O"
+  ],
+  "explain": "Write heat, sunlight or electric current on the arrow: it earns the condition mark.",
+  "ways": [
+   "Give one example each of electrolytic decomposition and decomposition by sunlight. 2H₂O → 2H₂ + O₂; 2AgCl → 2Ag + Cl₂. (2026)",
+   "List the sources of energy for decomposition and illustrate one. Heat, light, electricity. (2025)",
+   "Why are electrolysis of water and blackening of silver bromide decomposition reactions? In both, a single compound breaks into simpler substances. Energy: electricity and light. (2024)",
+   "Give an example of photolytic decomposition. 2AgBr → 2Ag + Br₂ in sunlight. (2023)"
+  ]
+ },
+ {
+  "id": "c10-1-R10",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the balanced equation for the burning of natural gas in air. Is this reaction exothermic or endothermic? Why?",
+  "answer": "CH₄ + 2O₂ → CO₂ + 2H₂O + heat\nIt is exothermic, because heat is released along with the products.",
+  "marks": 2,
+  "keywords": [
+   "CH₄ + 2O₂",
+   "CO₂ + 2H₂O",
+   "exothermic",
+   "heat is released/released"
+  ],
+  "explain": "Natural gas is mainly methane, CH₄.",
+  "ways": [
+   "MCQ: the correct equation showing that burning natural gas is exothermic is CH₄ + 2O₂ → CO₂ + 2H₂O + energy. (2025)",
+   "Assertion–Reason: burning of natural gas is endothermic; methane reacts with oxygen to give CO₂ and H₂O. A is false, R is true. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R11",
+  "year": 2025,
+  "paper": "Visually impaired Compartment",
+  "topic": "1.1 Chemical equations",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a chemical reaction? Write one balanced equation each for a reaction that shows (a) a change in colour, (b) a change in temperature, (c) formation of a precipitate. Mention the change in each case.",
+  "answer": "In a chemical reaction the reactants change into new substances with different properties.\n(a) Fe + CuSO₄ → FeSO₄ + Cu. The solution changes from blue to pale green.\n(b) CaO + H₂O → Ca(OH)₂ + heat. The temperature rises.\n(c) Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃. A yellow precipitate of lead iodide forms.",
+  "marks": 3,
+  "keywords": [
+   "new substances",
+   "blue to pale green/blue to green/colour",
+   "temperature rises/temperature",
+   "yellow precipitate/precipitate"
+  ],
+  "explain": "Any other correct example is accepted, but always write the change seen, not only the equation.",
+  "ways": [
+   "Describe one activity each to show a change in colour and a change in temperature. Lead nitrate + potassium iodide solutions: colourless to yellow. Quicklime + water: the beaker becomes hot. (2024)",
+   "Give an example of a reaction in which a gas is evolved. Zn + H₂SO₄ → ZnSO₄ + H₂. (2024, 2023)"
+  ]
+ },
+ {
+  "id": "c10-1-R12",
+  "year": 2025,
+  "paper": "Visually impaired",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "31/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "In the electrolysis of acidulated water (water with a few drops of dilute acid),\n(a) name the gases collected at the cathode and the anode.\n(b) why is the volume of one gas double that of the other?\n(c) how will you test one of the gases?",
+  "answer": "(a) Cathode: hydrogen. Anode: oxygen.\n(b) 2H₂O → 2H₂ + O₂. A water molecule has two hydrogen atoms and one oxygen atom, so the volume of hydrogen formed is twice that of oxygen.\n(c) Hydrogen burns with a pop sound when a burning splinter is brought near it. (Oxygen relights a glowing splinter.)",
+  "marks": 3,
+  "keywords": [
+   "hydrogen",
+   "oxygen",
+   "2H₂ + O₂/two hydrogen/twice",
+   "pop/glowing splinter"
+  ],
+  "explain": "Memory aid: H₂ has the bigger number, so the hydrogen tube has more gas.",
+  "ways": [
+   "State two observations on electrolysis of acidulated water in tubes filled with water. Bubbles form at both electrodes, and twice as much gas collects at the cathode as at the anode. (2024)",
+   "Write the relation between the volumes at the anode and the cathode. Volume at anode : volume at cathode = 1 : 2. (2023)",
+   "How are the gases tested? Hydrogen burns with a pop sound; oxygen relights a glowing splinter. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R13",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "q": "What is the mass ratio of hydrogen to oxygen set free in the electrolysis of water?",
+  "options": [
+   "8 : 1",
+   "2 : 1",
+   "1 : 8",
+   "1 : 16"
+  ],
+  "answer": 2,
+  "explain": "2H₂O → 2H₂ + O₂: 2 × 2 = 4 g of hydrogen forms with 32 g of oxygen, so 4 : 32 = 1 : 8.\nKey idea: Change the volume ratio to mass using the molecular masses 2 and 32.",
+  "traps": [
+   "2 : 1 is the volume ratio.",
+   "8 : 1 is oxygen to hydrogen. Read the order asked."
+  ],
+  "marks": 1,
+  "ways": [
+   "Mass at cathode ÷ mass at anode = 1/8. (2023 Compartment)",
+   "Mass ratio of the gas at the anode to the gas at the cathode: 8 : 1. (2024)"
+  ]
+ },
+ {
+  "id": "c10-1-R14",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "q": "Which of these is an endothermic reaction?",
+  "options": [
+   "Burning of coal",
+   "Change of vegetable matter into compost",
+   "Decomposition of calcium carbonate into quicklime and carbon dioxide",
+   "Respiration"
+  ],
+  "answer": 2,
+  "explain": "Calcium carbonate must be heated all the time to decompose, so it absorbs heat. The other three release heat.\nKey idea: Burning, respiration and composting all give out energy.",
+  "traps": [
+   "Composting is a decomposition, but it is exothermic."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: which reaction is not exothermic? Decomposition of calcium carbonate into calcium oxide and carbon dioxide. (2026)",
+   "MCQ: which process is endothermic: digestion, formation of slaked lime, making compost, or decomposition of silver bromide? Decomposition of silver bromide. (2024 Compartment)",
+   "MCQ: which process is endothermic: formation of slaked lime, making compost, digestion, or dissolving ammonium chloride in water? Dissolving ammonium chloride in water. (2023)"
+  ]
+ },
+ {
+  "id": "c10-1-R15",
+  "year": 2026,
+  "paper": "31/5",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Hydrogen gas is passed over heated copper(II) oxide.\n(a) Write the balanced equation.\n(b) Which substance is oxidised and which is reduced? Give reasons. What is such a reaction called?",
+  "answer": "(a) CuO + H₂ → Cu + H₂O (heat)\n(b) Hydrogen is oxidised, because it gains oxygen. Copper oxide is reduced, because it loses oxygen.\nIt is a redox reaction.",
+  "marks": 2,
+  "keywords": [
+   "Cu + H₂O",
+   "hydrogen is oxidised/H₂ is oxidised",
+   "copper oxide is reduced/CuO is reduced",
+   "gains oxygen/gain of oxygen",
+   "loses oxygen/loss of oxygen",
+   "redox"
+  ],
+  "explain": "The black solid turns brown as copper is formed.",
+  "ways": [
+   "MCQ: in CuO + H₂ → Cu + H₂O, H₂ is oxidised and CuO is reduced. (2024 Compartment)",
+   "Write the equation with physical states and the type of reaction. CuO(s) + H₂(g) → Cu(s) + H₂O(g); redox reaction. (2024 Compartment)",
+   "Define oxidation and name the substance oxidised here. Gain of oxygen or loss of hydrogen; hydrogen. (2025)"
+  ]
+ },
+ {
+  "id": "c10-1-R16",
+  "year": 2025,
+  "paper": "31/2",
+  "topic": "1.1 Chemical equations",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/5"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "q": "When lead nitrate is heated, a Pb(NO₃)₂ → b PbO + c NO₂ + d O₂. What are a, b, c and d in the balanced equation?",
+  "options": [
+   "1, 1, 2, 1",
+   "2, 2, 1, 4",
+   "2, 4, 2, 1",
+   "2, 2, 4, 1"
+  ],
+  "answer": 3,
+  "explain": "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂. Each side has 2 Pb, 4 N and 12 O.\nKey idea: Fix Pb and N first, and count O at the end.",
+  "traps": [
+   "1, 1, 2, 1 gives 6 O on the left but 7 O on the right."
+  ],
+  "marks": 1,
+  "ways": [
+   "Balance Pb(NO₃)₂ → PbO + NO₂ + O₂ on heating. 2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂. (2025)",
+   "x Zn(NO₃)₂ → y ZnO + z NO₂ + O₂: x, y, z = 2, 2, 4. (2024)",
+   "x Pb(NO₃)₂ → 2PbO + y NO₂ + O₂: x = 2, y = 4. (2023)"
+  ]
+ },
+ {
+  "id": "c10-1-R17",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "1.1 Chemical equations",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a balanced chemical equation? Why must a chemical equation be balanced?",
+  "answer": "A balanced equation has the same number of atoms of each element on the reactant side and on the product side.\nIt must be balanced to follow the law of conservation of mass: atoms are neither created nor destroyed in a chemical reaction.",
+  "marks": 2,
+  "keywords": [
+   "same number of atoms/equal number of atoms/number of atoms",
+   "conservation of mass"
+  ],
+  "explain": "Balance by changing only the numbers in front of formulas, never the small numbers inside them.",
+  "ways": [
+   "Name and state the law that makes us balance an equation. Law of conservation of mass: mass is neither created nor destroyed in a chemical reaction. (2025)",
+   "Why should chemical equations be balanced? Because the total mass of reactants and products must be equal. (2026)"
+  ]
+ },
+ {
+  "id": "c10-1-R18",
+  "year": 2026,
+  "paper": "31/8 Compartment",
+  "topic": "1.1 Chemical equations",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "q": "p Al + q H₂O → r Al₂O₃ + s H₂. Which values of p, q, r and s balance this equation?",
+  "options": [
+   "3, 2, 2, 1",
+   "2, 3, 3, 1",
+   "2, 3, 1, 3",
+   "3, 1, 2, 2"
+  ],
+  "answer": 2,
+  "explain": "2Al + 3H₂O → Al₂O₃ + 3H₂. Each side has 2 Al, 6 H and 3 O.\nKey idea: All the oxygen of the metal oxide comes from water, so count O first.",
+  "marks": 1,
+  "ways": [
+   "Write the balanced equation for aluminium reacting with steam. 2Al + 3H₂O → Al₂O₃ + 3H₂. (2026 Compartment, 2024)",
+   "3Fe + x H₂O → Fe₃O₄ + y H₂: x = 4, y = 4. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R19",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2024,
+    "31/3"
+   ]
+  ],
+  "q": "Calcium carbonate is heated and gives a solid X and carbon dioxide. What is X?",
+  "options": [
+   "Gypsum",
+   "Limestone",
+   "Plaster of Paris",
+   "Quicklime"
+  ],
+  "answer": 3,
+  "explain": "CaCO₃ → CaO + CO₂. Calcium oxide is called quicklime or lime, and it is used to make cement.\nKey idea: Take CO₂ away from CaCO₃ and see what is left.",
+  "traps": [
+   "Limestone is the starting material, CaCO₃."
+  ],
+  "marks": 1,
+  "ways": [
+   "What happens when limestone (calcium carbonate) is heated strongly? CaCO₃ → CaO + CO₂: it decomposes to quicklime and carbon dioxide. (2026)",
+   "MCQ: which compound forms when limestone is heated and CO₂ is released? CaO. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R20",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "q": "What is the volume ratio of hydrogen to oxygen set free in the electrolysis of water?",
+  "options": [
+   "1 : 2",
+   "2 : 1",
+   "1 : 1",
+   "4 : 1"
+  ],
+  "answer": 1,
+  "explain": "2H₂O → 2H₂ + O₂, so two volumes of hydrogen form for every volume of oxygen.\nKey idea: Volumes of gases follow the numbers in front of H₂ and O₂ in the balanced equation.",
+  "traps": [
+   "1 : 8 is the ratio by mass, not by volume."
+  ],
+  "marks": 1,
+  "ways": [
+   "V(oxygen) ÷ V(hydrogen) in the electrolysis of water is 1/2. (2023)",
+   "Write the molar ratio hydrogen : oxygen. 2 : 1. (2023)"
+  ]
+ },
+ {
+  "id": "c10-1-R21",
+  "year": 2026,
+  "paper": "31/8 Compartment",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/6"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂. Is this a redox reaction? Justify. Name the oxidising agent.",
+  "answer": "Yes, it is a redox reaction.\nMnO₂ loses oxygen to form MnCl₂, so it is reduced.\nHCl loses hydrogen to form Cl₂, so it is oxidised.\nBoth happen together. MnO₂ is the oxidising agent.",
+  "marks": 2,
+  "keywords": [
+   "yes/redox",
+   "MnO₂ loses oxygen/loses oxygen/MnO₂ is reduced",
+   "HCl loses hydrogen/loses hydrogen/HCl is oxidised",
+   "MnO₂ is the oxidising agent/oxidising agent"
+  ],
+  "explain": "The substance that is reduced is always the oxidising agent.",
+  "ways": [
+   "MCQ: the reaction is redox because MnO₂ is reduced and HCl is oxidised. (2024)",
+   "Which statements are correct: MnO₂ is reduced, HCl is oxidised, MnO₂ is an oxidising agent, MnO₂ is a reducing agent? The first three. (2026 Compartment)",
+   "Assertion–Reason: MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂ is a redox reaction; HCl is oxidised to Cl₂ and MnO₂ is reduced to MnCl₂. Both true, and R explains A. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R22",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "1.3 Corrosion and rancidity",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is corrosion? Give one example.",
+  "answer": "Corrosion is the slow eating up of a metal when it is attacked by substances around it, such as moisture, air and acids.\nExample: rusting of iron.",
+  "marks": 1,
+  "keywords": [
+   "metal",
+   "moisture/air/acids",
+   "rusting of iron/rusting/black coating on silver/green coating on copper"
+  ],
+  "explain": "Other examples: the black coating on silver and the green coating on copper.",
+  "ways": [
+   "Define corrosion with an example. The slow eating up of a metal by moist air, acids and so on, e.g. rusting of iron. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R23",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "1.3 Corrosion and rancidity",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is rancidity?",
+  "answer": "When fats and oils in food are oxidised by air, they become rancid. The smell and taste of the food change. This is called rancidity.",
+  "marks": 1,
+  "keywords": [
+   "fats and oils/fats",
+   "oxidised/oxidation",
+   "smell and taste/smell/taste"
+  ],
+  "explain": "Antioxidants, airtight containers and a refrigerator slow it down.",
+  "ways": [
+   "What happens when food containing fats and oils is left for a long time? The fats and oils are oxidised; the food becomes rancid and its smell and taste change. (2026)",
+   "Assertion–Reason: food containing fat or oil becomes rancid when kept in air for long; oils and fats undergo slow oxidation in air. Both true, and R explains A. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R24",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Magnesium ribbon is burnt in air and a white ash is formed. Write the balanced equation, name the ash, and state the type of reaction with a reason.",
+  "answer": "2Mg + O₂ → 2MgO\nThe white ash is magnesium oxide.\nIt is a combination reaction, because two reactants combine to form a single product.",
+  "marks": 2,
+  "keywords": [
+   "2Mg + O₂",
+   "magnesium oxide",
+   "combination",
+   "single product/one product"
+  ],
+  "explain": "The reaction also gives out heat and light, so it is exothermic.",
+  "ways": [
+   "MCQ: a metal ribbon X burns in oxygen with a dazzling white flame and forms a white ash Y. X = Mg, Y = MgO, combination reaction. (2023)",
+   "MCQ: which statement about burning magnesium in air is not true? 'It is an endothermic reaction.' (2025)"
+  ]
+ },
+ {
+  "id": "c10-1-R25",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/5"
+   ]
+  ],
+  "q": "Which one is not a thermal decomposition reaction?",
+  "options": [
+   "2FeSO₄ → Fe₂O₃ + SO₂ + SO₃",
+   "CaCO₃ → CaO + CO₂",
+   "2AgCl → 2Ag + Cl₂",
+   "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂"
+  ],
+  "answer": 2,
+  "explain": "Silver chloride is decomposed by sunlight, not by heat. The other three need heating.\nKey idea: Silver salts are sensitive to one special form of energy.",
+  "marks": 1,
+  "ways": [
+   "Which decomposition uses light: that of FeSO₄, H₂O, AgBr or CaCO₃? AgBr. (2024)",
+   "Out of CaCO₃, H₂O, AgBr and FeSO₄, which are decomposed by heat? CaCO₃ and FeSO₄. (2025 Compartment)",
+   "Out of AgCl, CaCO₃, H₂O and KClO₃, which show thermal decomposition? CaCO₃ and KClO₃. (2025)"
+  ]
+ },
+ {
+  "id": "c10-1-R26",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is the decomposition of vegetable matter into compost called an exothermic reaction, although most decomposition reactions are endothermic?",
+  "answer": "Microorganisms break down vegetable matter into simpler substances, and heat is released in this process. A reaction that releases heat is exothermic.\nMost other decompositions, such as heating calcium carbonate, need energy to be supplied.",
+  "marks": 2,
+  "keywords": [
+   "heat is released/released/releases/given out/gives out/produces heat/energy",
+   "microorganisms/bacteria/simpler substances/simpler/exothermic"
+  ],
+  "explain": "That is why the inside of a compost heap feels warm.",
+  "ways": [
+   "MCQ: in which decomposition is energy released: water, silver chloride, vegetable matter or lead nitrate? Vegetable matter into compost. (2025 Compartment)",
+   "Assertion–Reason: decomposition of vegetable matter into compost is exothermic; decomposition reactions need energy to break the reactants. Both true, but R does not explain A. (2025 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R27",
+  "year": 2025,
+  "paper": "31/4",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a precipitation reaction? Show with a balanced equation that ions are exchanged in it.",
+  "answer": "A reaction in which an insoluble solid (precipitate) is formed is a precipitation reaction.\nNa₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s) + 2NaCl(aq)\nBa²⁺ ions join SO₄²⁻ ions, and Na⁺ ions join Cl⁻ ions. The ions are exchanged and insoluble BaSO₄ separates out.",
+  "marks": 2,
+  "keywords": [
+   "insoluble",
+   "precipitate",
+   "BaSO₄",
+   "exchanged/exchange"
+  ],
+  "explain": "A precipitate appears only when one of the new pairs of ions is insoluble in water.",
+  "ways": [
+   "Justify: 'No precipitation reaction can occur without exchange of ions between the two reactants.' In Na₂SO₄ + BaCl₂, the ions are exchanged and insoluble BaSO₄ separates. (2024)",
+   "MCQ: pick the precipitation reaction. Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R28",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "1.1 Chemical equations",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Balance these equations:\n(a) Zn + H₃PO₄ → Zn₃(PO₄)₂ + H₂\n(b) Pb(NO₃)₂ + KI → PbI₂ + KNO₃\n(c) CO₂ + H₂O → C₆H₁₂O₆ + O₂ + H₂O (sunlight, chlorophyll)",
+  "answer": "(a) 3Zn + 2H₃PO₄ → Zn₃(PO₄)₂ + 3H₂\n(b) Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃\n(c) 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O",
+  "marks": 3,
+  "keywords": [
+   "3Zn + 2H₃PO₄",
+   "2KI",
+   "6CO₂ + 12H₂O"
+  ],
+  "explain": "Treat PO₄ and NO₃ as one group while counting. It saves time.",
+  "ways": [
+   "Balance Pb(NO₃)₂ + KI → PbI₂ + KNO₃. Pb(NO₃)₂ + 2KI → PbI₂ + 2KNO₃. (2026)",
+   "Balance the photosynthesis equation CO₂ + H₂O → C₆H₁₂O₆ + O₂ + H₂O. 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O. (2025)"
+  ]
+ },
+ {
+  "id": "c10-1-R29",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2025,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is respiration called an exothermic reaction? Write the balanced equation.",
+  "answer": "During respiration, glucose combines with oxygen in the cells of our body and energy is released. So it is exothermic.\nC₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy",
+  "marks": 3,
+  "keywords": [
+   "glucose",
+   "energy is released/released/energy",
+   "6CO₂ + 6H₂O"
+  ],
+  "explain": "The glucose comes from the digestion of food such as rice, potatoes and bread.",
+  "ways": [
+   "MCQ: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O is an example of an exothermic reaction. (2026)",
+   "Write the balanced equation for glucose reacting with oxygen in our cells to give energy. (2025)"
+  ]
+ },
+ {
+  "id": "c10-1-R30",
+  "year": 2026,
+  "paper": "31/5",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Lead metal is added to copper(II) chloride solution. What happens and why? Write the equation.",
+  "answer": "Lead is more reactive than copper, so it displaces copper. The blue-green colour of the solution fades and copper metal is deposited.\nPb + CuCl₂ → PbCl₂ + Cu",
+  "marks": 2,
+  "keywords": [
+   "more reactive",
+   "displaces/displace/displacement",
+   "PbCl₂ + Cu"
+  ],
+  "explain": "The same reasoning works for zinc: Zn + CuCl₂ → ZnCl₂ + Cu.",
+  "ways": [
+   "What happens when zinc is added to copper(II) chloride solution? Zn + CuCl₂ → ZnCl₂ + Cu. (2026)",
+   "Assertion–Reason: copper sulphate solution becomes colourless when lead is added; lead is more reactive and displaces copper. Both true, and R explains A. (2023)"
+  ]
+ },
+ {
+  "id": "c10-1-R31",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are decomposition reactions generally endothermic? Explain with the electrolysis of water.",
+  "answer": "Energy (heat, light or electricity) must be absorbed to break the reactant into simpler substances, so these reactions are endothermic.\nIn electrolysis, water absorbs electrical energy and breaks up: 2H₂O → 2H₂ + O₂",
+  "marks": 2,
+  "keywords": [
+   "absorbed/absorb/absorbs",
+   "break/breaks",
+   "electrical energy/electricity",
+   "2H₂ + O₂"
+  ],
+  "explain": "'Generally' matters: turning vegetable matter into compost gives out heat.",
+  "ways": [
+   "Why is electrolysis of water a decomposition reaction, and is it exothermic or endothermic? A single compound, water, breaks into hydrogen and oxygen; endothermic, because electrical energy is absorbed. (2024)",
+   "Assertion–Reason: decomposition reactions are generally endothermic; decomposition of organic matter into compost is exothermic. Both true, but R does not explain A. (2025)"
+  ]
+ },
+ {
+  "id": "c10-1-R32",
+  "year": 2023,
+  "paper": "31/6",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/6"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "A zinc plate is dipped in ferrous sulphate solution, and the pale green colour of the solution disappears. Explain, and write the equation.",
+  "answer": "Zinc is more reactive than iron, so it displaces iron from ferrous sulphate solution. Colourless zinc sulphate is formed, so the green colour disappears.\nZn + FeSO₄ → ZnSO₄ + Fe",
+  "marks": 2,
+  "keywords": [
+   "more reactive",
+   "displaces/displace",
+   "colourless",
+   "ZnSO₄ + Fe"
+  ],
+  "explain": "The pale green colour is due to Fe²⁺ ions. They are used up in the reaction."
+ },
+ {
+  "id": "c10-1-R33",
+  "year": 2026,
+  "paper": "31/8 Compartment",
+  "topic": "1.1 Chemical equations",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ]
+  ],
+  "q": "p MnO₂ + q Al → r Mn + s Al₂O₃. Which values of p, q, r and s balance this equation?",
+  "options": [
+   "3, 2, 3, 4",
+   "4, 3, 4, 2",
+   "4, 2, 4, 3",
+   "3, 4, 3, 2"
+  ],
+  "answer": 3,
+  "explain": "3MnO₂ + 4Al → 3Mn + 2Al₂O₃. Each side has 3 Mn, 6 O and 4 Al.\nKey idea: MnO₂ has 2 O and Al₂O₃ has 3 O, so make 6 O on each side.",
+  "marks": 1,
+  "ways": [
+   "Write the equation for heating manganese dioxide with aluminium powder. 3MnO₂ + 4Al → 3Mn + 2Al₂O₃. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R34",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "q": "Which of these are combination reactions?\n(i) 2KClO₃ → 2KCl + 3O₂\n(ii) MgO + H₂O → Mg(OH)₂\n(iii) 4Al + 3O₂ → 2Al₂O₃\n(iv) Zn + FeSO₄ → ZnSO₄ + Fe",
+  "options": [
+   "(i) and (iii)",
+   "(iii) and (iv)",
+   "(ii) and (iv)",
+   "(ii) and (iii)"
+  ],
+  "answer": 3,
+  "explain": "In (ii) and (iii) two substances form one product. (i) is decomposition and (iv) is displacement.\nKey idea: Look for equations with a single product.",
+  "marks": 1,
+  "ways": [
+   "Out of CuO + H₂, ZnO + C, Na + O₂ and CH₄ + O₂, only Na + O₂ is a combination reaction. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R35",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ]
+  ],
+  "q": "What is observed when ferrous sulphate crystals are heated in a test tube?",
+  "options": [
+   "A colourless gas without any smell comes out",
+   "A brown gas comes out",
+   "The green colour fades but no gas comes out",
+   "The green colour fades and a gas with the smell of burning sulphur comes out"
+  ],
+  "answer": 3,
+  "explain": "The crystals decompose to Fe₂O₃, SO₂ and SO₃. The oxides of sulphur smell like burning sulphur.\nKey idea: Think of the element in the sulphate that can form gaseous oxides.",
+  "traps": [
+   "Brown fumes are seen with lead nitrate, not with ferrous sulphate."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: what smell do you get on heating ferrous sulphate crystals? The smell of burning sulphur. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R36",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is silver chloride stored in dark coloured bottles?",
+  "answer": "Silver chloride decomposes into silver and chlorine in light. A dark bottle keeps light away and prevents this decomposition.",
+  "marks": 1,
+  "keywords": [
+   "decomposes/decomposition/breaks/broken",
+   "light/sunlight",
+   "silver and chlorine/silver/Ag"
+  ],
+  "explain": "2AgCl → 2Ag + Cl₂ in light."
+ },
+ {
+  "id": "c10-1-R37",
+  "year": 2026,
+  "paper": "31/7 Compartment",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ]
+  ],
+  "q": "Which of these processes are exothermic?\n(i) Dilution of an acid\n(ii) Burning of natural gas\n(iii) Evaporation of water\n(iv) Electrolysis of water",
+  "options": [
+   "(ii) and (iii)",
+   "(iii) and (iv)",
+   "(i) and (iv)",
+   "(i) and (ii)"
+  ],
+  "answer": 3,
+  "explain": "Diluting an acid and burning natural gas both release heat. Evaporation and electrolysis need energy.\nKey idea: Ask whether the surroundings become hotter or whether energy has to be supplied.",
+  "marks": 1,
+  "ways": [
+   "Out of making compost, diluting an acid, evaporation of water and sublimation of camphor, which are exothermic? Making compost and diluting an acid. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R38",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Define an exothermic reaction and give one example. Do all exothermic reactions give out both heat and light?",
+  "answer": "A reaction in which heat is released along with the products is an exothermic reaction.\nExample: CaO + H₂O → Ca(OH)₂ + heat\nNo. All of them release heat, but only some also give light, such as burning magnesium.",
+  "marks": 2,
+  "keywords": [
+   "heat is released/released/given out/gives out",
+   "Ca(OH)₂/MgO/CO₂/6CO₂/respiration/burning",
+   "no/not all/only some/some"
+  ],
+  "explain": "Slaking of lime and respiration release heat without light.",
+  "ways": [
+   "Assertion–Reason: all exothermic reactions give out heat and light; combination reactions may or may not be exothermic. A is false (many give out only heat), R is true. (2025)"
+  ]
+ },
+ {
+  "id": "c10-1-R39",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/4"
+   ]
+  ],
+  "q": "Which one is an example of a displacement reaction?",
+  "options": [
+   "Burning of natural gas",
+   "Reaction of a reactive metal with a dilute acid",
+   "Electrolysis of water",
+   "Reaction of quicklime with water"
+  ],
+  "answer": 1,
+  "explain": "A reactive metal displaces hydrogen from the acid, for example Zn + H₂SO₄ → ZnSO₄ + H₂.\nKey idea: Look for one element taking the place of another in a compound.",
+  "marks": 1,
+  "ways": [
+   "Zn + 2CH₃COOH → (CH₃COO)₂Zn + H₂ is a displacement reaction. (2024)"
+  ]
+ },
+ {
+  "id": "c10-1-R40",
+  "year": 2026,
+  "paper": "31/8 Compartment",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "q": "I. Mg + 2HCl → MgCl₂ + H₂\nII. NaOH + HCl → NaCl + H₂O\nWhich statement about these reactions is correct?",
+  "options": [
+   "I is displacement and II is decomposition",
+   "I is displacement and II is double displacement",
+   "Both are displacement reactions",
+   "Both are double displacement reactions"
+  ],
+  "answer": 1,
+  "explain": "In I, magnesium displaces hydrogen. In II, the two compounds exchange ions.\nKey idea: See whether an element or a compound is reacting with the acid.",
+  "marks": 1,
+  "ways": [
+   "Write the equation for magnesium reacting with dilute hydrochloric acid. Mg + 2HCl → MgCl₂ + H₂. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-1-R41",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Define a double displacement reaction. Write one equation each for a double displacement reaction that is also (i) a neutralisation reaction, (ii) a precipitation reaction. Give reasons.",
+  "answer": "A double displacement reaction is one in which two compounds exchange their ions to form new compounds.\n(i) NaOH + HCl → NaCl + H₂O. An acid and a base react to form salt and water, so it is also neutralisation.\n(ii) Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl. Insoluble BaSO₄ separates out, so it is also precipitation.",
+  "marks": 3,
+  "keywords": [
+   "exchange",
+   "NaCl + H₂O",
+   "salt and water",
+   "BaSO₄ + 2NaCl/AgCl/PbI₂",
+   "insoluble/precipitate"
+  ],
+  "explain": "In both reactions the positive ions simply change partners.",
+  "ways": [
+   "Define a double displacement reaction. (2026)"
+  ]
+ },
+ {
+  "id": "c10-1-R42",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "ZnO + C → Zn + CO. Name the substance oxidised and the substance reduced. Give the reason.",
+  "answer": "Carbon is oxidised, because it gains oxygen to form CO.\nZinc oxide is reduced, because it loses oxygen to form Zn.",
+  "marks": 1,
+  "keywords": [
+   "carbon is oxidised/C is oxidised",
+   "zinc oxide is reduced/ZnO is reduced",
+   "gains oxygen/gain of oxygen/CO is formed/forms CO",
+   "loses oxygen/loss of oxygen/Zn is formed/forms Zn"
+  ],
+  "explain": "Carbon is therefore the reducing agent.",
+  "ways": [
+   "Assertion–Reason: ZnO undergoes reduction in ZnO + C → Zn + CO; carbon is a reducing agent that reduces ZnO to Zn. Both true, and R explains A. (2023)"
+  ]
+ },
+ {
+  "id": "c10-1-R43",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "4Na + O₂ → 2Na₂O. Name the oxidising agent and the reducing agent, with a reason.",
+  "answer": "Sodium gains oxygen, so it is oxidised. Sodium is the reducing agent.\nOxygen is reduced, so oxygen is the oxidising agent.",
+  "marks": 1,
+  "keywords": [
+   "sodium is the reducing agent/Na is the reducing agent/reducing agent Na/reducing agent sodium",
+   "oxygen is the oxidising agent/O₂ is the oxidising agent/oxidising agent O₂/oxidising agent oxygen",
+   "gains oxygen/gain of oxygen/sodium is oxidised/Na is oxidised/loses electrons"
+  ],
+  "explain": "The agent does to the other substance what its name says.",
+  "ways": [
+   "Name the substance oxidised and the substance reduced in this reaction. Na is oxidised and O₂ is reduced. (2026)"
+  ]
+ },
+ {
+  "id": "c10-1-R44",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "1.3 Corrosion and rancidity",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do manufacturers fill packets of potato chips with nitrogen gas?",
+  "answer": "Nitrogen is an unreactive gas and keeps oxygen away. This prevents the oil in the chips from getting oxidised, so they do not become rancid.",
+  "marks": 1,
+  "keywords": [
+   "oxidised/oxidation/oxidising/oxygen",
+   "rancid/rancidity"
+  ],
+  "explain": "The key words for the mark are oxidation and rancid, not just 'fresh'.",
+  "ways": [
+   "Why are bags of food items containing oil and fat flushed with nitrogen gas? To prevent oxidation of the fats. (2026)"
+  ]
+ },
+ {
+  "id": "c10-1-R45",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "1.1 Chemical equations",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Write balanced chemical equations:\n(a) Nitric acid and calcium hydroxide form calcium nitrate and water.\n(b) Sodium chloride and silver nitrate form silver chloride and sodium nitrate.\n(c) Barium chloride and aluminium sulphate form barium sulphate and aluminium chloride.",
+  "answer": "(a) 2HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + 2H₂O\n(b) NaCl + AgNO₃ → AgCl + NaNO₃\n(c) 3BaCl₂ + Al₂(SO₄)₃ → 3BaSO₄ + 2AlCl₃",
+  "marks": 3,
+  "keywords": [
+   "2HNO₃",
+   "AgCl + NaNO₃",
+   "3BaCl₂"
+  ],
+  "explain": "Write every formula correctly first. Only then start balancing.",
+  "ways": [
+   "Barium chloride reacts with aluminium sulphate to form aluminium chloride and barium sulphate. Give the equation and the type of reaction. 3BaCl₂ + Al₂(SO₄)₃ → 3BaSO₄ + 2AlCl₃; double displacement, because the ions are exchanged (BaSO₄ is the precipitate). (2024)"
+  ]
+ },
+ {
+  "id": "c10-1-R46",
+  "year": 2025,
+  "paper": "31/S Compartment",
+  "topic": "1.1 Chemical equations",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Write balanced chemical equations:\n(a) Aluminium reacts with copper chloride to form aluminium chloride and copper.\n(b) Zinc reacts with sodium hydroxide to give sodium zincate and hydrogen.\n(c) Hydrogen sulphide burns in air to give water and sulphur dioxide.",
+  "answer": "(a) 2Al + 3CuCl₂ → 2AlCl₃ + 3Cu\n(b) Zn + 2NaOH → Na₂ZnO₂ + H₂\n(c) 2H₂S + 3O₂ → 2H₂O + 2SO₂",
+  "marks": 3,
+  "keywords": [
+   "2Al + 3CuCl₂",
+   "Na₂ZnO₂",
+   "2H₂S + 3O₂"
+  ],
+  "explain": "Hydrogen, oxygen, chlorine and bromine are written as H₂, O₂, Cl₂ and Br₂.",
+  "ways": [
+   "Silver bromide in sunlight gives silver and bromine. 2AgBr → 2Ag + Br₂. (2024)"
+  ]
+ },
+ {
+  "id": "c10-1-R47",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "1.1 Chemical equations",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Dilute sulphuric acid is added to zinc granules in a conical flask. Give two observations that show a chemical change has taken place. Write the equation.",
+  "answer": "(1) Bubbles of a gas (hydrogen) are evolved around the zinc granules.\n(2) The temperature rises: the flask becomes warm.\nZn + H₂SO₄ → ZnSO₄ + H₂",
+  "marks": 2,
+  "keywords": [
+   "bubbles/gas",
+   "temperature rises/temperature/warm",
+   "ZnSO₄ + H₂"
+  ],
+  "explain": "Touch the flask from outside to feel the heat. The gas burns with a pop sound.",
+  "ways": [
+   "Zinc granules are added to dilute H₂SO₄. List two changes and write the equation. A gas is evolved and the temperature rises; Zn + H₂SO₄ → ZnSO₄ + H₂. (2025)"
+  ]
+ },
+ {
+  "id": "c10-1-R48",
+  "year": 2025,
+  "paper": "31/4",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2025,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Magnesium ribbon is burnt in air. Give two safety measures that should be followed and two observations.",
+  "answer": "Safety measures:\n(1) Hold the ribbon with a pair of tongs.\n(2) Keep it away from the eyes, or wear safety glasses.\nObservations:\n(1) It burns with a dazzling white flame.\n(2) A white powder (ash) is formed.",
+  "marks": 2,
+  "keywords": [
+   "tongs",
+   "away from the eyes/eyes/glasses",
+   "dazzling white flame/white flame",
+   "white powder/white ash/powder"
+  ],
+  "explain": "Clean the ribbon with sandpaper first to remove the layer of oxide.",
+  "ways": [
+   "MCQ: the main observations are: it burns with a dazzling white flame, and a white powder is formed. Its solution does not turn blue litmus red. (2025)"
+  ]
+ },
+ {
+  "id": "c10-1-R49",
+  "year": 2025,
+  "paper": "31/S Compartment",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/2"
+   ]
+  ],
+  "q": "Which process involves a combination reaction?",
+  "options": [
+   "Black and white photography",
+   "Burning of coal",
+   "Burning of methane",
+   "Digestion of food"
+  ],
+  "answer": 1,
+  "explain": "C + O₂ → CO₂: two substances form a single product. Burning methane gives two products, CO₂ and H₂O.\nKey idea: Count the products. A combination reaction has only one.",
+  "traps": [
+   "Burning is not always a combination reaction."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R50",
+  "year": 2025,
+  "paper": "Visually impaired",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Write balanced equations and name the type of reaction:\n(a) Nitrogen reacts with hydrogen to form ammonia.\n(b) Sodium reacts with water to form sodium hydroxide and hydrogen.",
+  "answer": "(a) N₂ + 3H₂ → 2NH₃. Combination reaction.\n(b) 2Na + 2H₂O → 2NaOH + H₂. Displacement reaction.",
+  "marks": 2,
+  "keywords": [
+   "N₂ + 3H₂",
+   "combination",
+   "2NaOH + H₂",
+   "displacement"
+  ],
+  "explain": "In (b) sodium displaces hydrogen from water.",
+  "ways": [
+   "Write the balanced equation for nitrogen combining with hydrogen to form ammonia. N₂ + 3H₂ → 2NH₃. (2025)"
+  ]
+ },
+ {
+  "id": "c10-1-R51",
+  "year": 2025,
+  "paper": "31/2",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are decomposition reactions called the opposite of combination reactions? Give one equation for each type and name the reactants and products.",
+  "answer": "In a combination reaction two or more reactants form a single product. In a decomposition reaction a single reactant breaks into two or more products. So they are opposite.\nCombination: C + O₂ → CO₂ (carbon + oxygen → carbon dioxide)\nDecomposition: CaCO₃ → CaO + CO₂ on heating (calcium carbonate → calcium oxide + carbon dioxide)",
+  "marks": 3,
+  "keywords": [
+   "single product/one product",
+   "single reactant/one reactant",
+   "CO₂",
+   "CaCO₃"
+  ],
+  "explain": "Combination reactions mostly give out energy, while decomposition reactions mostly need it.",
+  "ways": [
+   "Show with equations that the reactions forming calcium oxide and calcium hydroxide are of opposite types. CaCO₃ → CaO + CO₂ is decomposition; CaO + H₂O → Ca(OH)₂ is combination. (2024)"
+  ]
+ },
+ {
+  "id": "c10-1-R52",
+  "year": 2025,
+  "paper": "31/S Compartment",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Ferrous sulphate crystals are heated in a dry boiling tube, and tiny water droplets appear in the tube.\n(a) Where does the water come from?\n(b) What colour change is seen?\n(c) How many water molecules are present per formula unit of the crystal?",
+  "answer": "(a) It is the water of crystallisation of the ferrous sulphate crystals. It is lost as steam and condenses on the cooler part of the tube.\n(b) Green → white → brown.\n(c) Seven: the crystal is FeSO₄·7H₂O.",
+  "marks": 3,
+  "keywords": [
+   "water of crystallisation",
+   "white",
+   "brown",
+   "seven/7/FeSO₄·7H₂O"
+  ],
+  "explain": "The crystals look dry because this water is a part of the solid crystal.",
+  "ways": [
+   "Write the formula of the crystals of copper sulphate and sodium carbonate. CuSO₄·5H₂O and Na₂CO₃·10H₂O. (2025 Compartment, 2024)"
+  ]
+ },
+ {
+  "id": "c10-1-R53",
+  "year": 2025,
+  "paper": "31/4",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the compound used in black and white photography. Is the reaction that occurs exothermic or endothermic? Give a reason.",
+  "answer": "Silver bromide, AgBr (or silver chloride, AgCl).\nThe reaction is endothermic, because light energy is absorbed to break the compound into silver and bromine.",
+  "marks": 2,
+  "keywords": [
+   "silver bromide/silver chloride",
+   "endothermic",
+   "absorbed/absorbs/needed"
+  ],
+  "explain": "2AgBr → 2Ag + Br₂. The tiny silver particles make the dark parts of the picture.",
+  "ways": [
+   "State one use of the decomposition of silver chloride by light, and name another chemical used for the same purpose. Black and white photography; silver bromide. (2023)"
+  ]
+ },
+ {
+  "id": "c10-1-R54",
+  "year": 2025,
+  "paper": "Visually impaired",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are a few drops of dilute acid added to water before its electrolysis?",
+  "answer": "Pure water does not conduct electricity. The acid gives ions, which make the water a good conductor, so electrolysis can take place.",
+  "marks": 1,
+  "keywords": [
+   "conduct/conductor/conductivity",
+   "ions"
+  ],
+  "explain": "The acid is not used up. Only water is decomposed.",
+  "ways": [
+   "What would happen if dilute acid is not added to the water? Electrolysis will not take place, because pure water does not conduct electricity. (2025)"
+  ]
+ },
+ {
+  "id": "c10-1-R55",
+  "year": 2025,
+  "paper": "31/2",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Silver is recovered from silver nitrate solution by using copper metal. Name the type of reaction and write the balanced equation.",
+  "answer": "Displacement reaction: copper is more reactive than silver and displaces it.\nCu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag",
+  "marks": 2,
+  "keywords": [
+   "displacement",
+   "more reactive",
+   "Cu + 2AgNO₃",
+   "2Ag"
+  ],
+  "explain": "The solution turns blue because copper nitrate is formed.",
+  "ways": [
+   "A copper wire dipped in silver nitrate solution gets a shining deposit of silver. Write the balanced equation and the type of reaction. (2023)"
+  ]
+ },
+ {
+  "id": "c10-1-R56",
+  "year": 2025,
+  "paper": "31/3",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "How is a displacement reaction different from a double displacement reaction? Give one balanced equation for each.",
+  "answer": "Displacement: a more reactive element takes the place of a less reactive element in a compound.\nZn + CuSO₄ → ZnSO₄ + Cu\nDouble displacement: two compounds react and exchange their ions.\nNa₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl",
+  "marks": 3,
+  "keywords": [
+   "more reactive",
+   "exchange",
+   "ZnSO₄ + Cu/FeSO₄ + Cu",
+   "BaSO₄ + 2NaCl/AgCl"
+  ],
+  "explain": "Quick check: element + compound → displacement; compound + compound → double displacement."
+ },
+ {
+  "id": "c10-1-R57",
+  "year": 2024,
+  "paper": "31/3",
+  "topic": "1.1 Chemical equations",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "q": "a Al₂O₃ + b HCl → c AlCl₃ + d H₂O. Which values of a, b, c and d balance this equation?",
+  "options": [
+   "1, 6, 2, 3",
+   "1, 6, 3, 2",
+   "2, 6, 2, 3",
+   "2, 6, 3, 2"
+  ],
+  "answer": 0,
+  "explain": "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O. Each side has 2 Al, 3 O, 6 H and 6 Cl.\nKey idea: The two Al atoms decide c, and the three O atoms decide d.",
+  "marks": 1,
+  "ways": [
+   "2NaOH + x Al₂O₃ → y NaAlO₂ + H₂O: x = 1, y = 2. (2023)"
+  ]
+ },
+ {
+  "id": "c10-1-R58",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "1.1 Chemical equations",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ]
+  ],
+  "q": "x KI + H₂O₂ → I₂ + y KOH. Which values of x and y balance this equation?",
+  "options": [
+   "1, 2",
+   "2, 1",
+   "2, 2",
+   "1, 1"
+  ],
+  "answer": 2,
+  "explain": "2KI + H₂O₂ → I₂ + 2KOH. Each side has 2 K, 2 I, 2 H and 2 O.\nKey idea: One I₂ molecule needs two iodine atoms. Then count K.",
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R59",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ]
+  ],
+  "q": "Which of these are decomposition reactions?\n(i) 2KClO₃ → 2KCl + 3O₂\n(ii) MgO + H₂O → Mg(OH)₂\n(iii) 2H₂O → 2H₂ + O₂\n(iv) Zn + CuSO₄ → ZnSO₄ + Cu",
+  "options": [
+   "(i) and (iii)",
+   "(i) and (ii)",
+   "(iii) and (iv)",
+   "(ii) and (iv)"
+  ],
+  "answer": 0,
+  "explain": "In (i) and (iii) a single compound breaks into simpler substances. (ii) is combination and (iv) is displacement.\nKey idea: Look for equations with only one reactant.",
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R60",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ]
+  ],
+  "q": "Electrolysis of water is an example of",
+  "options": [
+   "thermal decomposition",
+   "electrolytic decomposition",
+   "photochemical decomposition",
+   "double displacement"
+  ],
+  "answer": 1,
+  "explain": "Electric current breaks water into hydrogen and oxygen.\nKey idea: The name of the reaction tells you the source of energy.",
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R61",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ]
+  ],
+  "q": "(i) AgNO₃ + NaCl → NaNO₃ + AgCl\n(ii) K₂SO₄ + BaCl₂ → BaSO₄ + 2KCl\nWhich option describes both reactions correctly?",
+  "options": [
+   "(i) is double displacement and (ii) is displacement",
+   "Both are double displacement and precipitation reactions",
+   "Both are displacement and precipitation reactions",
+   "(i) is displacement and (ii) is double displacement"
+  ],
+  "answer": 1,
+  "explain": "In both, two compounds exchange ions, and an insoluble solid (AgCl or BaSO₄) forms.\nKey idea: Check two things: are ions exchanged, and is there an insoluble product?",
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R62",
+  "year": 2025,
+  "paper": "31/4",
+  "topic": "1.1 Chemical equations",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/4"
+   ]
+  ],
+  "q": "In which case does no chemical reaction take place?",
+  "options": [
+   "Glaciers melt",
+   "Milk is kept at room temperature in summer",
+   "Grapes ferment",
+   "An iron nail is left in moist air"
+  ],
+  "answer": 0,
+  "explain": "Melting is a physical change: ice and water are the same substance. Souring, fermentation and rusting form new substances.\nKey idea: Ask whether a new substance is formed.",
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R63",
+  "year": 2025,
+  "paper": "31/5",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "A green crystalline substance X first loses water and changes colour on heating. On further heating it gives out gases with a characteristic smell and leaves a solid compound Y.\n(a) Identify X and Y.\n(b) What colour change is seen when X is heated?",
+  "answer": "(a) X is ferrous sulphate, FeSO₄·7H₂O. Y is ferric oxide (iron(III) oxide), Fe₂O₃.\n(b) Green → white → brown.",
+  "marks": 2,
+  "keywords": [
+   "ferrous sulphate/FeSO₄",
+   "ferric oxide/Fe₂O₃/iron oxide",
+   "green",
+   "brown"
+  ],
+  "explain": "The gases are SO₂ and SO₃, which smell of burning sulphur."
+ },
+ {
+  "id": "c10-1-R64",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ]
+  ],
+  "q": "Water is electrolysed with one test tube over each electrode. Tube P is over electrode R and tube Q is over electrode S. Tube Q collects twice as much gas as tube P. Which matches are correct?\n(i) P – oxygen, R – anode\n(ii) P – hydrogen, R – cathode\n(iii) Q – hydrogen, S – cathode\n(iv) Q – oxygen, S – anode",
+  "options": [
+   "(i) and (iii)",
+   "(i) and (ii)",
+   "(iii) and (iv)",
+   "(ii) and (iv)"
+  ],
+  "answer": 0,
+  "explain": "The tube with double the volume has hydrogen, and hydrogen forms at the cathode. So Q is hydrogen (S is the cathode) and P is oxygen (R is the anode).\nKey idea: Use the volumes to name the gases first, then the electrodes.",
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R65",
+  "year": 2025,
+  "paper": "31/3",
+  "topic": "1.3 Corrosion and rancidity",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Copper heated in air becomes black, while copper articles kept in open air slowly get a green coat. How do these two changes differ? Name the green substance.",
+  "answer": "On heating, copper is oxidised quickly to black copper(II) oxide: 2Cu + O₂ → 2CuO.\nIn open air copper corrodes slowly at room temperature. It reacts with moist carbon dioxide and gets a green coat of basic copper carbonate, CuCO₃·Cu(OH)₂.",
+  "marks": 2,
+  "keywords": [
+   "oxidised/oxidation",
+   "copper oxide/copper(II) oxide/CuO",
+   "corrodes/corrosion",
+   "basic copper carbonate/copper carbonate/CuCO₃"
+  ],
+  "explain": "Heating needs only oxygen. The green coat needs moisture and carbon dioxide too."
+ },
+ {
+  "id": "c10-1-R66",
+  "year": 2024,
+  "paper": "31/3",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "31/3"
+   ]
+  ],
+  "q": "Three of these reactions are of the same type. Which one is different?",
+  "options": [
+   "NaCl + AgNO₃ → AgCl + NaNO₃",
+   "KNO₃ + H₂SO₄ → KHSO₄ + HNO₃",
+   "CaO + H₂O → Ca(OH)₂",
+   "ZnCl₂ + H₂S → ZnS + 2HCl"
+  ],
+  "answer": 2,
+  "explain": "CaO + H₂O → Ca(OH)₂ is a combination reaction. The other three are double displacement reactions.\nKey idea: Check whether the two reactants exchange ions or simply join.",
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R67",
+  "year": 2024,
+  "paper": "31/4",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "31/4"
+   ]
+  ],
+  "q": "A reaction in which the reactants exchange ions is called",
+  "options": [
+   "an endothermic reaction",
+   "an exothermic reaction",
+   "a displacement reaction",
+   "a double displacement reaction"
+  ],
+  "answer": 3,
+  "explain": "In a double displacement reaction the two compounds exchange ions, for example Na₂SO₄ + BaCl₂.\nKey idea: Two sets of ions change places, not just one element.",
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R68",
+  "year": 2024,
+  "paper": "Visually impaired",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the word equation for Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl. Is it a redox reaction? Give a reason.",
+  "answer": "Sodium sulphate + barium chloride → barium sulphate + sodium chloride\nIt is not a redox reaction. The ions are only exchanged: no substance gains or loses oxygen or hydrogen.",
+  "marks": 2,
+  "keywords": [
+   "barium sulphate + sodium chloride/barium sulphate",
+   "not a redox reaction/not",
+   "exchanged/exchange/gains or loses oxygen"
+  ],
+  "explain": "Double displacement reactions are not redox reactions."
+ },
+ {
+  "id": "c10-1-R69",
+  "year": 2024,
+  "paper": "31/2",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "31/2"
+   ]
+  ],
+  "q": "2H₂S + SO₂ → 2H₂O + 3S. Which statement about this reaction is correct?",
+  "options": [
+   "H₂S is the oxidising agent and SO₂ is the reducing agent",
+   "H₂S is reduced to sulphur",
+   "SO₂ is oxidised to sulphur",
+   "SO₂ is the oxidising agent and H₂S is the reducing agent"
+  ],
+  "answer": 3,
+  "explain": "H₂S loses hydrogen, so it is oxidised and acts as the reducing agent. SO₂ loses oxygen, so it is reduced and acts as the oxidising agent.\nKey idea: Follow the hydrogen of H₂S and the oxygen of SO₂.",
+  "traps": [
+   "The substance that is oxidised is the reducing agent, not the oxidising agent."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R70",
+  "year": 2024,
+  "paper": "31/5",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "31/5"
+   ]
+  ],
+  "q": "Which one is a redox reaction but not a combination reaction?",
+  "options": [
+   "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+   "C + O₂ → CO₂",
+   "2H₂ + O₂ → 2H₂O",
+   "2Mg + O₂ → 2MgO"
+  ],
+  "answer": 0,
+  "explain": "Fe₂O₃ loses oxygen and CO gains it, so it is redox. It has two products, so it is not combination.\nKey idea: All four are redox reactions. Now count the products.",
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R71",
+  "year": 2023,
+  "paper": "31/1",
+  "topic": "1.1 Chemical equations",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "q": "MnO₂ + x HCl → MnCl₂ + y H₂O + z Cl₂. Which values of x, y and z balance this equation?",
+  "options": [
+   "6, 2, 2",
+   "4, 2, 1",
+   "4, 1, 2",
+   "2, 2, 1"
+  ],
+  "answer": 1,
+  "explain": "MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂. Two O atoms make 2H₂O, which needs 4 H, so 4HCl.\nKey idea: Start with oxygen: MnO₂ has two O atoms and they all go into water.",
+  "traps": [
+   "HCl gives Cl to two products: MnCl₂ and Cl₂."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R72",
+  "year": 2023,
+  "paper": "31/6",
+  "topic": "1.1 Chemical equations",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "q": "Zn(s) + H₂SO₄ → ZnSO₄(X) + H₂(Y). Which state symbols should replace X and Y?",
+  "options": [
+   "X = s, Y = l",
+   "X = aq, Y = s",
+   "X = aq, Y = g",
+   "X = g, Y = aq"
+  ],
+  "answer": 2,
+  "explain": "Zinc sulphate stays dissolved in water (aq) and hydrogen comes out as a gas (g).\nKey idea: Think of what you see in the test tube: a clear solution and bubbles.",
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R73",
+  "year": 2023,
+  "paper": "Visually impaired Compartment",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Identify the type of reaction shown by each general equation, and give one example of each:\n(i) AB + C₂B → A(BC)₂\n(ii) ABO₃ → AO + BO₂",
+  "answer": "(i) Combination reaction: two reactants form one product.\nExample: CaO + H₂O → Ca(OH)₂\n(ii) Decomposition reaction: one reactant breaks into two products.\nExample: CaCO₃ → CaO + CO₂ (on heating)",
+  "marks": 3,
+  "keywords": [
+   "combination",
+   "decomposition",
+   "Ca(OH)₂",
+   "CaCO₃"
+  ],
+  "explain": "In (i) put A = Ca, B = O and C = H, and you get the slaked lime reaction."
+ },
+ {
+  "id": "c10-1-R74",
+  "year": 2023,
+  "paper": "31/6",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "A metal nitrate A gives a metal oxide, a brown gas B and a colourless gas that helps burning when it is heated. A solution of A gives a yellow precipitate with potassium iodide.\n(a) Identify A and B.\n(b) Name the types of both reactions.",
+  "answer": "(a) A is lead nitrate, Pb(NO₃)₂. B is nitrogen dioxide, NO₂.\n(b) Heating A: thermal decomposition reaction.\nA + potassium iodide: double displacement (precipitation) reaction.",
+  "marks": 2,
+  "keywords": [
+   "lead nitrate/Pb(NO₃)₂",
+   "nitrogen dioxide/NO₂",
+   "decomposition",
+   "double displacement/precipitation"
+  ],
+  "explain": "The colourless gas is oxygen, and the yellow precipitate is lead iodide."
+ },
+ {
+  "id": "c10-1-R75",
+  "year": 2023,
+  "paper": "31/1",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) Define a redox reaction in terms of gain or loss of oxygen.\n(b) Name the reducing agent in each reaction:\n(i) 4NH₃ + 5O₂ → 4NO + 6H₂O\n(ii) H₂O + F₂ → HF + HOF\n(iii) Fe₂O₃ + 3CO → 2Fe + 3CO₂\n(iv) 2H₂ + O₂ → 2H₂O",
+  "answer": "(a) A reaction in which one substance gains oxygen (is oxidised) while another loses oxygen (is reduced) is a redox reaction.\n(b) (i) NH₃\n(ii) H₂O\n(iii) CO\n(iv) H₂",
+  "marks": 3,
+  "keywords": [
+   "gains oxygen",
+   "loses oxygen",
+   "NH₃",
+   "H₂O",
+   "CO",
+   "H₂"
+  ],
+  "explain": "The reducing agent is the substance that is itself oxidised: it gains oxygen or loses hydrogen."
+ },
+ {
+  "id": "c10-1-R76",
+  "year": 2023,
+  "paper": "31/2",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "hard",
+  "asked": [
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) Define oxidation.\n(b) Balance each equation and name the oxidising agent:\n(i) Pb₃O₄ + HCl → PbCl₂ + Cl₂ + H₂O\n(ii) MnO₂ + Al → Mn + Al₂O₃",
+  "answer": "(a) Oxidation is the gain of oxygen or the loss of hydrogen by a substance.\n(b) (i) Pb₃O₄ + 8HCl → 3PbCl₂ + Cl₂ + 4H₂O. Oxidising agent: Pb₃O₄\n(ii) 3MnO₂ + 4Al → 3Mn + 2Al₂O₃. Oxidising agent: MnO₂",
+  "marks": 3,
+  "keywords": [
+   "gain of oxygen/loss of hydrogen",
+   "8HCl",
+   "4Al",
+   "Pb₃O₄",
+   "MnO₂"
+  ],
+  "explain": "In both equations the oxidising agent is the oxide that gives away its oxygen."
+ },
+ {
+  "id": "c10-1-R77",
+  "year": 2023,
+  "paper": "31/5",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "q": "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g). Which substance is the reducing agent?",
+  "options": [
+   "H₂O",
+   "Na",
+   "NaOH",
+   "H₂"
+  ],
+  "answer": 1,
+  "explain": "Sodium displaces hydrogen from water and joins with oxygen (in NaOH). So sodium is oxidised, and it is the reducing agent.\nKey idea: The reducing agent must be a reactant, so look only at the left side.",
+  "traps": [
+   "Products such as H₂ and NaOH cannot be the reducing agent of the same reaction."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R78",
+  "year": 2023,
+  "paper": "Visually impaired",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "q": "4NH₃ + 5O₂ → 4NO + 6H₂O. This reaction is an example of",
+  "options": [
+   "displacement as well as redox",
+   "double displacement as well as redox",
+   "displacement as well as combination",
+   "combination as well as double displacement"
+  ],
+  "answer": 0,
+  "explain": "Oxygen displaces hydrogen from ammonia. Nitrogen of NH₃ gains oxygen while O₂ is reduced, so it is also redox.\nKey idea: One reactant is an element, so it cannot be double displacement. Two products form, so it cannot be combination.",
+  "marks": 1
+ },
+ {
+  "id": "c10-1-R79",
+  "year": 2023,
+  "paper": "31/C Compartment",
+  "topic": "1.2 Types of chemical reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "q": "Which of these substances are commonly used as oxidising agents?\n(i) Acidified K₂Cr₂O₇\n(ii) Alkaline KMnO₄\n(iii) Oxygen\n(iv) Hydrogen",
+  "options": [
+   "(i) and (ii) only",
+   "(ii) and (iii) only",
+   "(i), (ii) and (iii)",
+   "(i), (ii) and (iv)"
+  ],
+  "answer": 2,
+  "explain": "Acidified K₂Cr₂O₇, alkaline KMnO₄ and oxygen all add oxygen to other substances. Hydrogen is a reducing agent.\nKey idea: An oxidising agent gives oxygen to another substance or removes hydrogen from it.",
+  "marks": 1
+ }
+]

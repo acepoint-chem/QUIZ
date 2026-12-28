@@ -1,5 +1,6 @@
 # Class 10: what differs from PYQ_BRIEF.md
 - Papers: /home/claude/papers10 (official Science papers 2022–2026; txt/, ocr/ for ALL question papers, M* = marking schemes). Tools run from that folder: `python3 pshow.py <tag> 0 120`, `python3 sheet.py <you>.png Q2026__31-2-1:21`.
+- Some 2026 files are named Q2026__1190-1-31-4-1-Science (= 31/4/1) and Q2026__1191-1-31-5-1-Science (= 31/5/1): use the start of the real file name with sheet.py.
 - Tags: react (Chemical Reactions and Equations), acid (Acids, Bases and Salts), metal (Metals and Non-metals), carbon (Carbon and its Compounds). Physics and biology parts are mixed in: ignore them. Each part belongs to ONE of the four chapters; the tag is a guess.
 - Series are 31/1 … 31/8, 31/S, 31/C, 31/6 (compartment 2022), B = visually impaired. asked string: '2026:31/2,31/7 C;2025:VI'.
 - 2022 = Term 2 paper: chemistry was Carbon and Periodic classification only. Periodic classification, environment and natural resources are out of the current book: skip.

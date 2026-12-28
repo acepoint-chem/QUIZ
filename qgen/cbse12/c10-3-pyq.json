@@ -1,0 +1,2875 @@
+[
+ {
+  "id": "c10-3-R01",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "What are amphoteric oxides? Give two examples. Show with balanced equations that aluminium oxide is amphoteric.",
+  "answer": "Metal oxides that react with both acids and bases to give salt and water are called amphoteric oxides. Examples: aluminium oxide (Al₂O₃) and zinc oxide (ZnO).\nWith an acid: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O\nWith a base: Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O (sodium aluminate)",
+  "marks": 3,
+  "keywords": [
+   "both acids and bases/acids and bases",
+   "salt and water",
+   "Al₂O₃/aluminium oxide",
+   "ZnO/zinc oxide",
+   "NaAlO₂/sodium aluminate"
+  ],
+  "explain": "Zinc oxide does the same: ZnO + 2NaOH → Na₂ZnO₂ + H₂O (sodium zincate).",
+  "ways": [
+   "MCQ: which is an amphoteric oxide: Na₂O, K₂O, CO₂ or Al₂O₃? Al₂O₃. (2026)",
+   "MCQ: which metal forms an amphoteric oxide: Na, Ca, Al or Cu? Al. (2026 Compartment)",
+   "Classify ZnO, Na₂O and CO₂: amphoteric, basic, acidic. (2026)",
+   "MCQ: which oxide reacts with HCl as well as with KOH or NaOH? Al₂O₃. (2025 Compartment, 2024)",
+   "MCQ: oxides of aluminium and zinc are: amphoteric. (2025 Compartment, 2024)",
+   "Give a reason: zinc oxide is an amphoteric oxide. It reacts with both acids and bases to give salt and water. (2024)",
+   "Assertion–Reason: calcium oxide is amphoteric; oxides that react with both acids and bases are amphoteric. A is false (CaO is basic), R is true. (2024)",
+   "Assertion–Reason: sodium oxide is amphoteric; the same reason. A is false, R is true. (2023)",
+   "MCQ: which of MgO, ZnO, Al₂O₃ and CaO react with bases too? ZnO and Al₂O₃. (2023)",
+   "Complete: Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O. (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R02",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Why can metals high up in the reactivity series not be obtained by reducing their oxides with carbon? How are they obtained?",
+  "answer": "These metals (Na, K, Ca, Mg, Al) have more affinity for oxygen than carbon has, so carbon cannot remove oxygen from their oxides. They are obtained by electrolytic reduction, that is by electrolysis of their molten compounds.",
+  "marks": 2,
+  "keywords": [
+   "more affinity for oxygen/affinity for oxygen",
+   "electrolytic reduction/electrolysis"
+  ],
+  "explain": "'They are very reactive' is only half the answer: compare their affinity for oxygen with that of carbon.",
+  "ways": [
+   "Why can carbon not reduce the oxides of Na or Mg? (2026)",
+   "Assertion–Reason: metals high up in the series cannot be obtained by heating their compounds with carbon; displacement reactions can also be used to obtain metals. Both true, but R does not explain A. (2025)",
+   "Assertion–Reason: carbon reduces the oxides of sodium and magnesium; these metals have more affinity for oxygen than carbon. A is false, R is true. (2024)",
+   "A metal occurs as common salt. Name it, say why carbon cannot be used, and name the method. Sodium; more affinity for oxygen than carbon; electrolytic reduction. (2024 Compartment)",
+   "Why can carbon not be used to get aluminium from its oxide? (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R03",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2023,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Which displacement reaction is used to join railway tracks or cracked machine parts? Write its equation. Why is it a displacement reaction, and why does it work for joining?",
+  "answer": "The thermit reaction: iron(III) oxide is heated with aluminium.\nFe₂O₃(s) + 2Al(s) → 2Fe(l) + Al₂O₃(s) + heat\nIt is a displacement reaction because aluminium is more reactive than iron and displaces iron from its oxide.\nThe reaction is highly exothermic, so iron is formed in the molten state. The molten iron fills the gap and joins the parts.",
+  "marks": 3,
+  "keywords": [
+   "thermit",
+   "Fe₂O₃/iron(III) oxide",
+   "2Fe/Al₂O₃",
+   "more reactive",
+   "exothermic/molten"
+  ],
+  "explain": "Aluminium is also the reducing agent here: it takes away oxygen from Fe₂O₃.",
+  "ways": [
+   "The reaction of compound X with aluminium joins railway tracks. Identify X and name the reaction. Iron(III) oxide, Fe₂O₃; thermit reaction. (2026)",
+   "Write a reaction in which aluminium is used as a reducing agent to get a metal from its oxide. (2026)",
+   "Manganese dioxide is heated with aluminium powder: 3MnO₂ + 4Al → 3Mn + 2Al₂O₃ + heat. (2026 Compartment)",
+   "MCQ: why is aluminium powder used in thermit welding? When heated with iron(III) oxide it gives molten iron. (2025)",
+   "Metal A reacts with Fe₂O₃ in a highly exothermic reaction. Identify A. Aluminium. (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R04",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Name and explain the most widely used method for refining impure metals, taking copper as the example.",
+  "answer": "Electrolytic refining.\nThe impure copper is made the anode, a thin strip of pure copper the cathode, and acidified copper sulphate solution is the electrolyte.\nWhen current is passed, copper from the anode dissolves into the electrolyte: Cu → Cu²⁺ + 2e⁻\nAn equal amount of pure copper from the electrolyte is deposited on the cathode: Cu²⁺ + 2e⁻ → Cu\nSoluble impurities go into the solution. Insoluble impurities settle below the anode as anode mud.",
+  "marks": 3,
+  "keywords": [
+   "electrolytic refining/electrolytic",
+   "anode dissolves/dissolves",
+   "deposited on the cathode/deposited",
+   "anode mud"
+  ],
+  "explain": "The anode becomes thinner and the cathode becomes thicker; the strength of the solution stays almost the same.",
+  "ways": [
+   "Draw a labelled diagram of the electrolytic refining of copper. Label: anode (impure copper, + terminal), cathode (pure copper strip, – terminal), acidified copper sulphate solution, anode mud below the anode. (2026, 2024)",
+   "Name the method used to refine silver. Electrolytic refining. (2025)",
+   "What happens when current is passed? Where is pure copper obtained and where do the impurities settle? At the cathode; below the anode. (2025)",
+   "Refining of silver: what happens when current is passed? Silver from the impure anode dissolves, and pure silver from the electrolyte is deposited on the cathode. (2025 Compartment)",
+   "MCQ on wrong statements about copper refining: it is the pure metal of the anode, not the impurities, that dissolves into the electrolyte. (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R05",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/6"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) Differentiate between roasting and calcination with equations.\n(b) How is the metal obtained from the product? Write the equation.",
+  "answer": "(a) Roasting: a sulphide ore is heated strongly in excess of air; SO₂ is given out.\n2ZnS + 3O₂ → 2ZnO + 2SO₂\nCalcination: a carbonate ore is heated strongly in limited air; CO₂ is given out.\nZnCO₃ → ZnO + CO₂\n(b) The metal oxide is reduced by heating with a reducing agent such as carbon.\nZnO + C → Zn + CO",
+  "marks": 3,
+  "keywords": [
+   "sulphide",
+   "excess of air/excess",
+   "carbonate",
+   "limited air/limited",
+   "reduced/carbon"
+  ],
+  "explain": "Memory help: Calcination – Carbonate – CO₂.",
+  "ways": [
+   "Which method converts (a) a carbonate ore, (b) a sulphide ore into the oxide? (a) Calcination, (b) roasting. (2026)",
+   "Define roasting with an example. (2026 Compartment)",
+   "Assertion–Reason: metals in the middle of the series occur as sulphides or carbonates; sulphide ores are calcinated and carbonate ores are roasted. A is true, R is false: it is the other way round. (2024)",
+   "What happens when zinc carbonate is heated strongly in a limited supply of air? It gives zinc oxide and carbon dioxide (calcination). (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R06",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2025,
+    "31/5"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "In the electrolytic refining of copper, name the materials of the anode and the cathode. Name the electrolyte and write its formula.",
+  "answer": "Anode: a thick block of impure copper\nCathode: a thin strip of pure copper\nElectrolyte: acidified copper sulphate solution, CuSO₄",
+  "marks": 2,
+  "keywords": [
+   "impure copper",
+   "pure copper",
+   "copper sulphate/CuSO₄"
+  ],
+  "explain": "For any metal: impure metal at the anode, pure metal at the cathode, a salt of the same metal as electrolyte.",
+  "ways": [
+   "For refining zinc: cathode – thin strip of pure zinc; anode – impure zinc; electrolyte – a zinc salt solution such as ZnSO₄; pure zinc is obtained on the cathode. (2026 Compartment)",
+   "MCQ: in the refining of copper, the anode, cathode and electrolyte are: impure copper, pure copper, acidified copper sulphate solution. (2025)",
+   "For refining silver: anode – impure silver, cathode – pure silver, electrolyte – silver nitrate solution, AgNO₃. (2025 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R07",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the constituents of solder. Which property makes it suitable for joining electrical wires?",
+  "answer": "Solder is an alloy of lead and tin (Pb and Sn). It has a low melting point, so it melts easily and joins the wires without damaging them.",
+  "marks": 2,
+  "keywords": [
+   "lead",
+   "tin",
+   "low melting point/low melting"
+  ],
+  "explain": "The melting point of an alloy is lower than that of the pure metals.",
+  "ways": [
+   "MCQ: solder is an alloy of: lead and tin. (2026)",
+   "Why is solder used for welding electrical wires? (2026)",
+   "Name an alloy used for welding two wires in an electric circuit and its constituents. Solder; lead and tin. (2025)"
+  ]
+ },
+ {
+  "id": "c10-3-R08",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "q": "Bronze is an alloy of:",
+  "options": [
+   "Copper and zinc",
+   "Copper and tin",
+   "Aluminium and tin",
+   "Copper, tin and zinc"
+  ],
+  "answer": 1,
+  "explain": "Bronze = copper + tin; brass = copper + zinc.\nKey idea: do not mix it up with brass, which has zinc.",
+  "marks": 1,
+  "ways": [
+   "MCQ: which alloy has mercury as a constituent? Zinc amalgam. (2026)",
+   "MCQ: zinc and tin are dissolved separately in molten copper. The alloys are brass and bronze, in this order. (2025)",
+   "Assertion–Reason: brass is made by dissolving tin in molten copper; the primary metal of brass is copper. A is false (zinc is used), R is true. (2025)",
+   "How is brass prepared? By melting copper and dissolving zinc in it in a definite proportion. (2025)"
+  ]
+ },
+ {
+  "id": "c10-3-R09",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How is zinc extracted from its ores? Name the processes and write the equations.",
+  "answer": "Step 1: the ore is changed into zinc oxide.\nRoasting of the sulphide ore: 2ZnS + 3O₂ → 2ZnO + 2SO₂\nor calcination of the carbonate ore: ZnCO₃ → ZnO + CO₂\nStep 2: reduction of the oxide with carbon (coke): ZnO + C → Zn + CO\nThe metal is then refined by electrolytic refining.",
+  "marks": 3,
+  "keywords": [
+   "roasting",
+   "calcination",
+   "ZnO",
+   "reduction",
+   "carbon/coke"
+  ],
+  "explain": "The same steps work for other metals in the middle of the reactivity series, such as iron and lead.",
+  "ways": [
+   "Write the reactions for obtaining Zn from ZnS. (2026)",
+   "What happens when ZnS is heated in oxygen? 2ZnS + 3O₂ → 2ZnO + 2SO₂. (2026)",
+   "Write the equations for obtaining Zn from ZnCO₃. (2026 Compartment)",
+   "Show in a flow chart the extraction of a metal of medium reactivity. Ore → concentration → roasting (sulphide) or calcination (carbonate) → metal oxide → reduction with carbon → refining → pure metal. (2025 Compartment)",
+   "Some metals of moderate reactivity occur as carbonates. Name the processes used and give equations. Calcination, then reduction with carbon. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R10",
+  "year": 2026,
+  "paper": "31/7 Compartment",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the ore of mercury and the form in which mercury is present in it. Write the equations and conditions for getting mercury from this ore.",
+  "answer": "Ore: cinnabar. Mercury is present as its sulphide, HgS.\nWhen heated in air, it first changes into mercuric oxide:\n2HgS + 3O₂ → 2HgO + 2SO₂\nOn further heating, the oxide is reduced to mercury:\n2HgO → 2Hg + O₂",
+  "marks": 3,
+  "keywords": [
+   "cinnabar",
+   "HgS/sulphide",
+   "2HgO/HgO",
+   "heated in air/heating"
+  ],
+  "explain": "No carbon is needed: mercury has such low reactivity that heating alone reduces its oxide.",
+  "ways": [
+   "Write the equation for the extraction of Hg from HgS. (2026 Compartment)",
+   "Cinnabar is the ore of metal X. Identify X and write the equations. X is mercury. (2025)",
+   "Name an ore of mercury and the form in which mercury is present in it. Cinnabar; as sulphide, HgS. (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R11",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "How is copper obtained from its sulphide ore, Cu₂S? Write the equations.",
+  "answer": "Cu₂S is heated in air and partly changes into copper(I) oxide:\n2Cu₂S + 3O₂ → 2Cu₂O + 2SO₂\nThe oxide then reacts with the remaining Cu₂S on heating and gives copper:\n2Cu₂O + Cu₂S → 6Cu + SO₂",
+  "marks": 2,
+  "keywords": [
+   "heated in air/air",
+   "Cu₂O/copper(I) oxide",
+   "6Cu"
+  ],
+  "explain": "Count the copper atoms in the second equation: 4 + 2 = 6.",
+  "ways": [
+   "Write the equation when a mixture of Cu₂O and Cu₂S is heated. 2Cu₂O + Cu₂S → 6Cu + SO₂. (2026)"
+  ]
+ },
+ {
+  "id": "c10-3-R12",
+  "year": 2026,
+  "paper": "31/5",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2025,
+    "31/5"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Suggest an activity to show the difference in nature (acidic or basic) between the products formed when magnesium and sulphur are burnt in air.",
+  "answer": "(1) Burn a magnesium ribbon, collect the white ash (MgO), shake it with water and test with litmus. Red litmus turns blue.\n(2) Burn a little sulphur powder, collect the fumes (SO₂) in a test tube, add water, shake and test with litmus. Blue litmus turns red.\nConclusion: the oxide of a metal is basic and the oxide of a non-metal is acidic.",
+  "marks": 3,
+  "keywords": [
+   "red litmus turns blue/red litmus",
+   "blue litmus turns red/blue litmus",
+   "metal is basic/basic",
+   "non-metal is acidic/acidic"
+  ],
+  "explain": "MgO + H₂O → Mg(OH)₂ and SO₂ + H₂O → H₂SO₃.",
+  "ways": [
+   "MCQ: the white powder from burning magnesium ribbon is dissolved in water. Formula and litmus change? MgO, turns red litmus blue. (2026)",
+   "MCQ: observations when magnesium burns: dazzling white flame and a white powder. The solution of this powder does not turn blue litmus red. (2025)",
+   "Assertion–Reason: oxides of metals are basic because they react with acids to form salt and water. Both true, and R explains A. (2024)",
+   "MCQ: ash of magnesium in water has pH about 10 and turns red litmus blue. (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R13",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Calcium floats when it reacts with water. Explain why and write the equation. What happens when the solution formed reacts with carbon dioxide? Write the equation.",
+  "answer": "Bubbles of hydrogen gas formed in the reaction stick to the surface of the metal and make it float.\nCa(s) + 2H₂O(l) → Ca(OH)₂(aq) + H₂(g)\nThe solution (lime water) turns milky with carbon dioxide because insoluble calcium carbonate is formed.\nCa(OH)₂ + CO₂ → CaCO₃ + H₂O",
+  "marks": 3,
+  "keywords": [
+   "bubbles of hydrogen/hydrogen",
+   "stick/cling/attach/surface",
+   "Ca(OH)₂/calcium hydroxide",
+   "milky/calcium carbonate/CaCO₃"
+  ],
+  "explain": "Calcium does not float because it is light: it is denser than water. The gas bubbles lift it.",
+  "ways": [
+   "MCQ: which statement is true for calcium and cold water? The reaction is exothermic, but the heat evolved is not enough for the hydrogen to catch fire. With sodium and potassium the hydrogen does catch fire. (2026)",
+   "MCQ: element X starts floating when it reacts with water. Is it K, Ca, Na or Fe? Calcium: hydrogen bubbles stick to it. Potassium and sodium react violently, and iron does not react with cold or hot water. (2026)",
+   "MCQ: why does magnesium float in hot water? The hydrogen formed helps it to float. (2026)",
+   "Write the equation for calcium with water: Ca + 2H₂O → Ca(OH)₂ + H₂. (2026)",
+   "Give a reason: calcium starts floating when immersed in water. (2024)"
+  ]
+ },
+ {
+  "id": "c10-3-R14",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2024,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "A metal sample is heated in a tube with glass wool soaked in water, and hydrogen gas is collected.\n(a) Which of these can be the metal: aluminium, copper, iron, lead, silver?\n(b) Write the balanced equation in each case.",
+  "answer": "(a) Aluminium and iron. They react with steam; copper, lead and silver do not.\n(b) 2Al(s) + 3H₂O(g) → Al₂O₃(s) + 3H₂(g)\n3Fe(s) + 4H₂O(g) → Fe₃O₄(s) + 4H₂(g)",
+  "marks": 3,
+  "keywords": [
+   "aluminium",
+   "iron",
+   "Al₂O₃",
+   "Fe₃O₄"
+  ],
+  "explain": "With steam, the product is a metal oxide, not a hydroxide. For iron it is Fe₃O₄, not Fe₂O₃.",
+  "ways": [
+   "Steam is passed over red hot iron: 3Fe + 4H₂O → Fe₃O₄ + 4H₂. (2026, 2025)",
+   "Aluminium reacts with steam: 2Al + 3H₂O → Al₂O₃ + 3H₂. (2026 Compartment, 2024)"
+  ]
+ },
+ {
+  "id": "c10-3-R15",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is hydrogen gas not evolved when a metal reacts with dilute nitric acid? What is formed instead?",
+  "answer": "Nitric acid is a strong oxidising agent. It oxidises the hydrogen formed to water and itself gets reduced to an oxide of nitrogen (N₂O, NO or NO₂). So water and oxides of nitrogen are formed, along with the metal nitrate.",
+  "marks": 2,
+  "keywords": [
+   "oxidising agent",
+   "water",
+   "oxides of nitrogen/oxide of nitrogen/nitrogen oxides/N₂O/NO₂/nitrogen dioxide"
+  ],
+  "explain": "Magnesium and manganese are exceptions: they give hydrogen with very dilute nitric acid.",
+  "ways": [
+   "Give a reason: hydrogen is generally not evolved when metals react with nitric acid. (2026, 2024)",
+   "Assertion–Reason: hydrogen is not evolved with nitric acid; nitric acid is a strong reducing agent. A is true, R is false: it is an oxidising agent. (2025)",
+   "Assertion–Reason: hydrogen is not evolved with zinc and nitric acid; the acid oxidises hydrogen to water and itself gets reduced. Both true, and R explains A. (2024)"
+  ]
+ },
+ {
+  "id": "c10-3-R16",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do ionic compounds have high melting and boiling points?",
+  "answer": "The oppositely charged ions are held together by strong electrostatic forces of attraction. A large amount of energy is needed to break these forces.",
+  "marks": 2,
+  "keywords": [
+   "strong forces/strong electrostatic forces/strong",
+   "large amount of energy/energy",
+   "ions/oppositely charged"
+  ],
+  "explain": "For example, NaCl melts at 1074 K and CaO at 2850 K.",
+  "ways": [
+   "Why does sodium chloride have a very high melting point? (2026 Compartment)",
+   "Assertion–Reason: ethanol has lower melting and boiling points than sodium chloride, because forces of attraction in ionic compounds are very strong. Both true, and R explains A. (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R17",
+  "year": 2026,
+  "paper": "31/7 Compartment",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "How is sodium obtained from sodium chloride? Write the reactions at the cathode and the anode.",
+  "answer": "By electrolytic reduction: electricity is passed through molten sodium chloride.\nAt the cathode: Na⁺ + e⁻ → Na\nAt the anode: 2Cl⁻ → Cl₂ + 2e⁻\nSodium is deposited at the cathode and chlorine is liberated at the anode.",
+  "marks": 2,
+  "keywords": [
+   "molten",
+   "cathode",
+   "Na⁺ + e⁻ → Na/sodium is deposited",
+   "2Cl⁻ → Cl₂ + 2e⁻/chlorine"
+  ],
+  "explain": "Molten, not aqueous: a solution of NaCl gives hydrogen, not sodium, at the cathode.",
+  "ways": [
+   "Write the equation for the extraction of Na from NaCl. (2026 Compartment)",
+   "MCQ: which metals are obtained from their molten chlorides by electrolytic reduction? Calcium and magnesium. (2025)",
+   "Assertion–Reason: sodium, calcium and magnesium are obtained by electrolysis of their molten oxides; they have more affinity for oxygen than carbon. A is false (molten chlorides are used), R is true. (2023)",
+   "Name the reduction process for a metal that reacts vigorously with both air and water. Electrolytic reduction. (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R18",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do silver articles become black after some time when exposed to air?",
+  "answer": "Silver reacts with sulphur compounds (hydrogen sulphide) present in the air and forms a black coating of silver sulphide, Ag₂S.",
+  "marks": 2,
+  "keywords": [
+   "sulphur/hydrogen sulphide",
+   "silver sulphide/Ag₂S"
+  ],
+  "explain": "It is not silver oxide: silver does not react with oxygen even at high temperature.",
+  "ways": [
+   "MCQ: silver jewellery becomes dull with a grey-black coating. Why? It reacts with substances in moist air and corrodes. (2026)",
+   "Name the coating formed on silver articles. Silver sulphide. (2025)"
+  ]
+ },
+ {
+  "id": "c10-3-R19",
+  "year": 2026,
+  "paper": "31/8 Compartment",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is an alloy? How is it made? Why are alloys preferred to pure metals for many objects?",
+  "answer": "An alloy is a homogeneous mixture of two or more metals, or of a metal and a non-metal.\nIt is made by melting the main metal and dissolving the other elements in it in a definite proportion. It is then cooled to room temperature.\nPure metals are often soft. Alloying gives the desired properties: alloys are harder, stronger and resist corrosion.",
+  "marks": 2,
+  "keywords": [
+   "homogeneous mixture/mixture",
+   "melting/molten",
+   "harder/stronger/desired properties"
+  ],
+  "explain": "Homogeneous means the same composition throughout: you cannot see the parts.",
+  "ways": [
+   "Define alloy with an example. (2026 Compartment)",
+   "Why is alloying a very good method of improving the properties of a metal? It gives the desired properties: the alloy is harder, stronger and more resistant to corrosion. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R20",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Name a metal oxide that dissolves in water. Write the equation for its reaction with water. What are such solutions called?",
+  "answer": "Sodium oxide (Na₂O) dissolves in water.\nNa₂O(s) + H₂O(l) → 2NaOH(aq)\nSuch solutions are called alkalis.",
+  "marks": 2,
+  "keywords": [
+   "sodium oxide/Na₂O/potassium oxide/K₂O",
+   "2NaOH/NaOH/2KOH/KOH",
+   "alkalis/alkali"
+  ],
+  "explain": "Potassium oxide is also correct: K₂O + H₂O → 2KOH. Most other metal oxides do not dissolve in water.",
+  "ways": [
+   "What are the aqueous solutions of water-soluble metal oxides called? Alkalis, e.g. NaOH solution. (2024)",
+   "Complete: Na₂O(s) + H₂O(l) → 2NaOH(aq). (2023)",
+   "MCQ: which of SO₂, Na₂O, NO₂ and K₂O dissolve in water to form alkalis? Na₂O and K₂O. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R21",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Show the formation of magnesium chloride by the transfer of electrons. Name the cation and the anion present in it.\n(Atomic number: Mg = 12, Cl = 17)",
+  "answer": "Mg: 2, 8, 2. It loses 2 electrons: Mg → Mg²⁺ + 2e⁻\nCl: 2, 8, 7. Each Cl atom gains 1 electron: 2Cl + 2e⁻ → 2Cl⁻\nOne Mg atom gives one electron to each of two Cl atoms, so the compound is MgCl₂, that is Mg²⁺ and 2Cl⁻.\nCation: magnesium ion, Mg²⁺. Anion: chloride ion, Cl⁻.",
+  "marks": 2,
+  "keywords": [
+   "loses 2 electrons/2, 8, 2",
+   "gains 1 electron/2, 8, 7",
+   "MgCl₂",
+   "magnesium ion/Mg²⁺",
+   "chloride ion/Cl⁻"
+  ],
+  "explain": "In your notebook draw the dots: 2 dots on Mg, 7 on each Cl, and arrows from Mg to both Cl atoms.",
+  "ways": [
+   "Show the formation of calcium chloride (Ca = 20, Cl = 17). Ca (2, 8, 8, 2) loses 2 electrons, one to each of two Cl atoms: Ca²⁺ and 2Cl⁻, CaCl₂. (2025)",
+   "X (atomic number 12) and Y (17) combine. Name the compound, and tell which ions go to which electrode when current is passed through its solution. Magnesium chloride, MgCl₂; it conducts electricity, Mg²⁺ goes to the cathode and Cl⁻ to the anode. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R22",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Using electronic configurations, explain how magnesium combines with oxygen to form magnesium oxide.\n(Atomic number: Mg = 12, O = 8)",
+  "answer": "Mg: 2, 8, 2. It loses 2 electrons and becomes Mg²⁺ (2, 8).\nO: 2, 6. It gains these 2 electrons and becomes O²⁻ (2, 8).\nMg → Mg²⁺ + 2e⁻\nO + 2e⁻ → O²⁻\nThe oppositely charged ions attract each other and form MgO.",
+  "marks": 2,
+  "keywords": [
+   "2, 8, 2",
+   "2, 6",
+   "loses 2 electrons/loses",
+   "gains 2 electrons/gains",
+   "MgO/Mg²⁺"
+  ],
+  "explain": "One Mg gives exactly what one O needs, so the ratio is 1 : 1.",
+  "ways": [
+   "Show the formation of CaO with electron dot structures (Ca = 20, O = 8). Ca (2, 8, 8, 2) gives 2 electrons to O (2, 6): Ca²⁺ and O²⁻. (2026)",
+   "MCQ: which figure shows the formation of MgO correctly? The one in which one Mg gives both its outer electrons to one O, giving Mg²⁺ and O²⁻. (2025)"
+  ]
+ },
+ {
+  "id": "c10-3-R23",
+  "year": 2026,
+  "paper": "31/8 Compartment",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Copper reacts with a moist gas A in the air, slowly loses its shiny brown surface and turns green. Identify A and the green substance.",
+  "answer": "A is carbon dioxide (moist CO₂).\nThe green coating is basic copper carbonate, CuCO₃·Cu(OH)₂.",
+  "marks": 2,
+  "keywords": [
+   "carbon dioxide/CO₂",
+   "copper carbonate/CuCO₃"
+  ],
+  "explain": "This is why old copper statues, such as the Statue of Liberty, look green.",
+  "ways": [
+   "Name the coating formed on copper articles. Basic copper carbonate. (2025)",
+   "How is the change of copper on heating different from the change of copper wares kept in open air? On heating it forms black copper(II) oxide; in moist air it slowly forms green basic copper carbonate. (2025)",
+   "State with reason the change seen in (i) silver, (ii) copper and (iii) iron kept in air. Silver – black, silver sulphide; copper – green, basic copper carbonate; iron – reddish brown, rust (hydrated iron oxide). (2024)"
+  ]
+ },
+ {
+  "id": "c10-3-R24",
+  "year": 2025,
+  "paper": "31/3",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the reactivity series? How is it developed? Arrange these metals as in the reactivity series: aluminium, calcium, copper, lead.",
+  "answer": "The reactivity series is a list of metals arranged in the order of their decreasing reactivity.\nIt is developed by displacement reactions: a more reactive metal displaces a less reactive metal from its salt solution.\nOrder: calcium > aluminium > lead > copper",
+  "marks": 3,
+  "keywords": [
+   "decreasing reactivity/decreasing",
+   "displacement reactions/displacement",
+   "calcium > aluminium > lead > copper"
+  ],
+  "explain": "K, Na, Ca, Mg, Al, Zn, Fe, Pb, [H], Cu, Hg, Ag, Au.",
+  "ways": [
+   "Assertion–Reason: different metals have different reactivities with water and dilute acids; the extraction of a metal from its ore depends on its position in the reactivity series. Both true, but R does not explain A. (2024)",
+   "Name the type of reaction used to decide the reactivity of metals. How will you decide which of X and Y is more reactive? Displacement reaction; if X displaces Y from its salt solution, X is more reactive. (2024)",
+   "Name two metals of moderate reactivity. Which is more reactive and how can you show it in the laboratory? Iron and copper; an iron nail in blue CuSO₄ solution gets a reddish brown coating and the blue colour fades, so iron is more reactive. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R25",
+  "year": 2025,
+  "paper": "31/3",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/2"
+   ]
+  ],
+  "q": "A metal is added to a salt solution in each case:\n(i) CuSO₄ + Mg\n(ii) FeSO₄ + Pb\n(iii) CaSO₄ + Al\n(iv) ZnSO₄ + Ca\nIn which cases will new products form?",
+  "options": [
+   "Only (i)",
+   "Only (iii)",
+   "(i), (ii) and (iv)",
+   "(i) and (iv)"
+  ],
+  "answer": 3,
+  "explain": "Magnesium is more reactive than copper, and calcium is more reactive than zinc, so new products form in (i) and (iv). Lead is less reactive than iron, and aluminium is less reactive than calcium, so there is no reaction in (ii) and (iii).\nKey idea: in each case compare the added metal with the metal in the salt.",
+  "marks": 1,
+  "ways": [
+   "CaSO₄ + Al, CuSO₄ + Ca, FeSO₄ + Cu, ZnSO₄ + Mg: new products form with CuSO₄ + Ca and ZnSO₄ + Mg. (2024)",
+   "CaSO₄ + Mg, CuSO₄ + Ca, ZnSO₄ + Fe, FeSO₄ + Zn: new products form with CuSO₄ + Ca and FeSO₄ + Zn. (2025 Compartment)",
+   "CuSO₄ + Al, CaSO₄ + Mg, FeSO₄ + Pb, ZnSO₄ + Ca: new products form with CuSO₄ + Al and ZnSO₄ + Ca. (2025 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R26",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "q": "Which of these metals is a poor conductor of electricity?",
+  "options": [
+   "Cu",
+   "Pb",
+   "Ag",
+   "Al"
+  ],
+  "answer": 1,
+  "explain": "Metals are generally good conductors, but lead conducts heat and electricity poorly compared with the others.\nKey idea: ask which of these metals is never used to make electric wires.",
+  "marks": 1,
+  "ways": [
+   "Which of Na, Pb, Cu and Al is a poor conductor of heat? Pb. (2026 Compartment)",
+   "Which of copper, zinc, lead and silver is malleable but a poor conductor of electricity? Lead. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R27",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are metals like sodium and potassium kept immersed in kerosene oil?",
+  "answer": "They are very reactive. In the open they react vigorously with oxygen and moisture of the air and catch fire. Kerosene keeps them away from air and so prevents accidental fires.",
+  "marks": 1,
+  "keywords": [
+   "very reactive/react vigorously/reactive",
+   "catch fire/fire",
+   "air/oxygen"
+  ],
+  "explain": "They cannot be stored under water: they react violently with it.",
+  "ways": [
+   "Give a reason: sodium metal is stored under kerosene oil. (2024)"
+  ]
+ },
+ {
+  "id": "c10-3-R28",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ]
+  ],
+  "q": "Which metal does not react with cold or hot water but reacts with steam?",
+  "options": [
+   "Sodium",
+   "Calcium",
+   "Iron",
+   "Potassium"
+  ],
+  "answer": 2,
+  "explain": "Aluminium, iron and zinc react only with steam: 3Fe + 4H₂O → Fe₃O₄ + 4H₂.\nKey idea: choose the metal that is lowest in the reactivity series here.",
+  "marks": 1,
+  "ways": [
+   "MCQ: which metal does not react with cold water: sodium, potassium, calcium or magnesium? Magnesium. (2026)",
+   "MCQ: which metal does not react with cold or hot water: calcium, iron, magnesium or sodium? Iron. (2025)"
+  ]
+ },
+ {
+  "id": "c10-3-R29",
+  "year": 2026,
+  "paper": "31/5",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Cleaned pieces of magnesium, aluminium, iron and copper are put separately in dilute hydrochloric acid with a thermometer in each tube.\n(a) In which tube are bubbles formed fastest and the temperature highest?\n(b) Which metal does not react? Why?",
+  "answer": "(a) In the tube with magnesium, because it is the most reactive of these metals and the reaction gives out the most heat.\n(b) Copper. It is less reactive than hydrogen, so it cannot displace hydrogen from dilute acids.",
+  "marks": 3,
+  "keywords": [
+   "magnesium",
+   "copper",
+   "less reactive than hydrogen/less reactive"
+  ],
+  "explain": "Order of reactivity here: Mg > Al > Fe > Cu. The 2024 paper gave only Mg, Al and Fe and asked which one does not react; all three do react with dilute HCl.",
+  "ways": [
+   "MCQ: which pair gives hydrogen with dilute HCl: Cu and Zn, Cu and Fe, Ag and Mg, or Mg and Al? Mg and Al. (2026)",
+   "MCQ: Al, Cu, Fe, Mg and Zn with dilute HCl: most vigorous with magnesium, no reaction with copper. (2025 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R30",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the electronic configurations of sodium and oxygen. Show the formation of the ionic compound they form, and name its cation and anion.\n(Atomic number: Na = 11, O = 8)",
+  "answer": "Na: 2, 8, 1 and O: 2, 6\nEach of two Na atoms loses 1 electron: 2Na → 2Na⁺ + 2e⁻\nThe O atom gains both electrons: O + 2e⁻ → O²⁻\nCompound: sodium oxide, Na₂O.\nCation: sodium ion, Na⁺. Anion: oxide ion, O²⁻.",
+  "marks": 3,
+  "keywords": [
+   "2, 8, 1",
+   "2, 6",
+   "Na₂O/sodium oxide",
+   "sodium ion/Na⁺",
+   "oxide ion/O²⁻"
+  ],
+  "explain": "Oxygen needs 2 electrons but each sodium has only 1 to give, so two sodium atoms are needed.",
+  "ways": [
+   "Show the formation of Na₂O by transfer of electrons. (2026)",
+   "Write the electron dot structures of sodium and oxygen, show the formation of sodium oxide and mark the ions. Na has 1 dot, O has 6 dots; Na⁺ is the cation, O²⁻ the anion. (2025)"
+  ]
+ },
+ {
+  "id": "c10-3-R31",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2023,
+    "31/4"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Show the formation of sodium chloride by the transfer of electrons. Which noble gas configuration does each ion attain?\n(Atomic number: Na = 11, Cl = 17)",
+  "answer": "Na: 2, 8, 1. It loses 1 electron: Na → Na⁺ + e⁻. Na⁺ (2, 8) has the configuration of neon.\nCl: 2, 8, 7. It gains this electron: Cl + e⁻ → Cl⁻. Cl⁻ (2, 8, 8) has the configuration of argon.\nNa⁺ and Cl⁻ attract each other and form NaCl.",
+  "marks": 2,
+  "keywords": [
+   "loses 1 electron/loses",
+   "gains this electron/gains",
+   "neon",
+   "argon"
+  ],
+  "explain": "The metal ion takes the configuration of the noble gas before it; the non-metal ion that of the noble gas after it.",
+  "ways": [
+   "While forming sodium chloride, how does the sodium atom attain its stable configuration? It loses its 1 outermost electron: 2, 8, 1 → 2, 8. (2023)",
+   "Write the configuration of sodium and the number of electrons it can lose. Write the configuration of chlorine and name the noble gas whose octet it attains. Na: 2, 8, 1, loses 1; Cl: 2, 8, 7; argon. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R32",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why does solid sodium chloride not conduct electricity? When does it conduct?",
+  "answer": "In the solid, the ions are held in fixed positions in a rigid structure and cannot move. In the molten state or in aqueous solution the ions are free to move, so it conducts electricity.",
+  "marks": 2,
+  "keywords": [
+   "ions cannot move/cannot move/fixed positions/not free to move/rigid",
+   "molten",
+   "aqueous solution/solution"
+  ],
+  "explain": "Write 'ions', not 'electrons': ions carry the current in ionic compounds.",
+  "ways": [
+   "What happens at the cathode when electricity is passed through aqueous sodium chloride? Hydrogen gas is evolved (sodium hydroxide forms near the cathode). (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R33",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "What are ionic compounds? Write two of their properties.",
+  "answer": "Compounds formed by the transfer of electrons from a metal to a non-metal are called ionic (electrovalent) compounds.\nProperties (any two):\n(1) They are hard, brittle solids.\n(2) They have high melting and boiling points.\n(3) They are generally soluble in water but insoluble in kerosene and petrol.\n(4) They conduct electricity in the molten state and in aqueous solution, but not in the solid state.",
+  "marks": 2,
+  "keywords": [
+   "transfer of electrons/transfer",
+   "high melting/brittle/hard/soluble/conduct electricity/high boiling"
+  ],
+  "explain": "'Conducts electricity' alone is incomplete: add 'in molten state or in solution'.",
+  "ways": [
+   "MCQ: A loses electrons and B gains electrons to form C. Which property will C not show? Weak electrostatic forces between its ions. (2025)",
+   "List two properties of ionic compounds other than high melting and boiling points. (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R34",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are carbonate and sulphide ores converted into oxides before the metal is extracted?",
+  "answer": "It is easier to obtain a metal from its oxide than from its sulphide or carbonate.",
+  "marks": 1,
+  "keywords": [
+   "easier",
+   "oxide"
+  ],
+  "explain": "One 2024 marking scheme took 'roasting converts sulphide ores directly into metals' as true. As a general statement it is wrong: roasting gives the oxide.",
+  "ways": [
+   "Assertion–Reason: metals cannot be extracted from sulphide ores without roasting; roasting converts sulphide ores directly into metals. A is true, R is false: roasting gives the metal oxide. (2024)"
+  ]
+ },
+ {
+  "id": "c10-3-R35",
+  "year": 2026,
+  "paper": "31/5",
+  "topic": "3.5 Corrosion",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "How does zinc prevent the rusting of iron? Name the process. What happens if the zinc coating is scratched?",
+  "answer": "The process is galvanisation: iron is coated with a thin layer of zinc, which does not allow air and water to reach the iron. Even if the coating is scratched, the iron is protected, because zinc is more reactive than iron and is oxidised first.",
+  "marks": 2,
+  "keywords": [
+   "galvanisation",
+   "air and water/air",
+   "zinc is more reactive/more reactive"
+  ],
+  "explain": "A coat of paint protects only while it is unbroken; zinc protects even after a scratch.",
+  "ways": [
+   "MCQ: which statements on zinc coating are true? (P) A galvanised article does not undergo oxidation. (Q) The coating prevents contact of iron with air. (R) Zinc gives continuous protection. Only Q and R. (2026)",
+   "MCQ: which metal is used for coating iron in galvanisation? Zinc. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R36",
+  "year": 2025,
+  "paper": "31/2",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Define ductility and malleability. Name one element that shows both properties and justify your choice.",
+  "answer": "Ductility: the ability of a metal to be drawn into thin wires.\nMalleability: the ability of a metal to be beaten into thin sheets.\nGold shows both: it can be beaten into very thin foils and also drawn into very thin wires.",
+  "marks": 2,
+  "keywords": [
+   "drawn into wires/thin wires/wires",
+   "beaten into sheets/thin sheets/sheets",
+   "gold/silver/copper/aluminium/iron"
+  ],
+  "explain": "Memory help: Malleable → sheet, Ductile → wire. Copper or aluminium is also a correct example.",
+  "ways": [
+   "MCQ: which property lets a solid be drawn into thin wires? Ductility. (2025)",
+   "Assertion–Reason: ductility is the property that lets copper be used for cooking utensils; copper is ductile as well as malleable. A is false (malleability is needed to beat it into shape), R is true. (2025)"
+  ]
+ },
+ {
+  "id": "c10-3-R37",
+  "year": 2025,
+  "paper": "Visually impaired Compartment",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Two beakers contain copper sulphate solution. A strip of zinc is dipped in beaker A and a strip of silver in beaker B. What will you see after about 2 hours? Give reasons.",
+  "answer": "Beaker A: the blue colour fades and reddish brown copper is deposited on the zinc strip, because zinc is more reactive than copper and displaces it.\nZn + CuSO₄ → ZnSO₄ + Cu\nBeaker B: there is no change, because silver is less reactive than copper and cannot displace it.",
+  "marks": 2,
+  "keywords": [
+   "blue colour fades/fades/disappears/colourless/lighter",
+   "zinc is more reactive/more reactive",
+   "no change/no reaction/remains blue",
+   "silver is less reactive/less reactive"
+  ],
+  "explain": "Always compare the metal strip with the metal in the salt.",
+  "ways": [
+   "A strip of aluminium is put in FeSO₄ solution (beaker A) and a strip of copper in another (beaker B). In A the green colour fades and iron is deposited; in B there is no change, as copper is less reactive than iron. (2025 Compartment)",
+   "MCQ: a silver coin is kept in blue CuSO₄ solution. The solution stays blue and the coin does not change. (2023)"
+  ]
+ },
+ {
+  "id": "c10-3-R38",
+  "year": 2024,
+  "paper": "31/3",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Can copper sulphate solution be stored in a container made of iron? Give the reason with an equation.",
+  "answer": "No. Iron is more reactive than copper, so it displaces copper from the solution and the container is slowly eaten away.\nFe + CuSO₄ → FeSO₄ + Cu",
+  "marks": 2,
+  "keywords": [
+   "no",
+   "iron is more reactive/more reactive",
+   "FeSO₄/displaces"
+  ],
+  "explain": "Any metal above copper (zinc, iron, lead) reacts with copper sulphate solution; silver and gold do not.",
+  "ways": [
+   "Assertion–Reason: copper sulphate solution can be stored in an iron container; iron is more reactive than copper. A is false, R is true. (2023)",
+   "Assertion–Reason: the colour of copper sulphate solution fades when lead is added, because lead is more reactive than copper and displaces it. Both true, and R explains A. (2023)",
+   "Assertion–Reason: zinc gets a reddish brown coating in copper sulphate solution; copper is more reactive than zinc. A is true, R is false. (2024)"
+  ]
+ },
+ {
+  "id": "c10-3-R39",
+  "year": 2026,
+  "paper": "31/7 Compartment",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "q": "Which metal melts when it is kept on your palm?",
+  "options": [
+   "Sodium",
+   "Potassium",
+   "Gallium",
+   "Lithium"
+  ],
+  "answer": 2,
+  "explain": "Gallium has such a low melting point that body heat melts it. Caesium behaves in the same way.\nKey idea: most metals have high melting points; two metals are the special exceptions named in the book.",
+  "marks": 1,
+  "ways": [
+   "Which of copper, sodium, aluminium and caesium has a very low melting point? Caesium. (2026 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R40",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/1"
+   ]
+  ],
+  "q": "A metal and a non-metal that are liquids at room temperature are, in this order:",
+  "options": [
+   "Mercury and bromine",
+   "Bromine and mercury",
+   "Mercury and iodine",
+   "Iodine and mercury"
+  ],
+  "answer": 0,
+  "explain": "Mercury is the only common liquid metal; bromine is the liquid non-metal.\nKey idea: read the order asked – the metal comes first.",
+  "marks": 1,
+  "ways": [
+   "Which non-metal is a liquid at room temperature: bromine, sulphur, iodine or chlorine? Bromine. (2026)"
+  ]
+ },
+ {
+  "id": "c10-3-R41",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "31/3"
+   ]
+  ],
+  "type": "written",
+  "q": "From the metals K, Ca, Al, Cu, Ag and Fe choose the one that:\nI. does not react with oxygen even at high temperature\nII. reacts with oxygen at ordinary temperature and forms a protective oxide layer\nIII. catches fire when kept in the open\nIV. does not burn, but the hot metal gets a black oxide coating.",
+  "answer": "I. Ag (silver)\nII. Al (aluminium)\nIII. K (potassium)\nIV. Cu (copper)",
+  "marks": 2,
+  "keywords": [
+   "silver/Ag",
+   "aluminium/Al",
+   "potassium/K",
+   "copper/Cu"
+  ],
+  "explain": "Iron does not fit IV: its filings burn vigorously when sprinkled into a flame.",
+  "ways": [
+   "Why do silver and gold not react with oxygen even at high temperature? They are the least reactive metals (bottom of the reactivity series). (2026)"
+  ]
+ },
+ {
+  "id": "c10-3-R42",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens when copper is heated in air? Write the equation.",
+  "answer": "Copper combines with oxygen and gets coated with a black layer of copper(II) oxide.\n2Cu + O₂ → 2CuO",
+  "marks": 1,
+  "keywords": [
+   "black",
+   "copper(II) oxide/copper oxide/CuO",
+   "2CuO/CuO"
+  ],
+  "explain": "Copper does not burn in air; only its surface turns black.",
+  "ways": [
+   "Why does copper metal turn black on heating? It forms a black layer of copper(II) oxide. (2026)"
+  ]
+ },
+ {
+  "id": "c10-3-R43",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Ionic compounds are solids that are generally brittle and break into pieces when pressure is applied. Give the reason.",
+  "answer": "They are hard solids because of the strong force of attraction between positive and negative ions. When pressure is applied, the layers of ions shift and ions of the same charge come close. They repel each other, so the solid breaks into pieces.",
+  "marks": 1,
+  "keywords": [
+   "strong force of attraction/strong",
+   "same charge/like charges",
+   "repel/repulsion"
+  ],
+  "explain": "Metals bend but ionic solids break: this is a good way to tell them apart.",
+  "ways": [
+   "Comment on the physical nature of ionic compounds with a reason. They are hard solids because of the strong attraction between the positive and negative ions; they are generally brittle. (2026)"
+  ]
+ },
+ {
+  "id": "c10-3-R44",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is anode mud? Why is it called so?",
+  "answer": "The insoluble impurities that settle at the bottom of the anode during electrolytic refining are called anode mud. The name is given because they come from the anode and collect below it like mud.",
+  "marks": 1,
+  "keywords": [
+   "insoluble impurities/impurities",
+   "settle",
+   "bottom of the anode/below"
+  ],
+  "explain": "Anode mud can contain valuable metals such as gold and silver.",
+  "ways": [
+   "During electrolytic refining of silver, what are the electrodes made of? What is anode mud and why is it called so? Cathode – pure silver, anode – impure silver; insoluble impurities that settle below the anode. (2025 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R45",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2024,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "At ordinary temperature the surface of magnesium, aluminium, zinc, etc. is covered with a thin layer. What is this layer made of, and why is it important?",
+  "answer": "It is a thin layer of the oxide of the metal (e.g. Al₂O₃ on aluminium). It is protective: it does not allow air to reach the metal below and so prevents further oxidation.",
+  "marks": 2,
+  "keywords": [
+   "oxide",
+   "prevents further oxidation/protective/prevents"
+  ],
+  "explain": "Anodising makes this oxide layer of aluminium thicker.",
+  "ways": [
+   "MCQ: which metal is protected from corrosion by a layer of its own oxide: aluminium, copper, silver or gold? Aluminium. (2025)"
+  ]
+ },
+ {
+  "id": "c10-3-R46",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "A rod of metal Q is kept in a light green solution of the sulphate of metal P (PSO₄). After about an hour the solution becomes colourless and contains QSO₄. Identify P and Q, write the equation and state the conclusion about their reactivity.",
+  "answer": "P is iron, since FeSO₄ solution is light green. Q is zinc, since ZnSO₄ solution is colourless.\nZn(s) + FeSO₄(aq) → ZnSO₄(aq) + Fe(s)\nConclusion: zinc is more reactive than iron and lies above it in the reactivity series.",
+  "marks": 2,
+  "keywords": [
+   "iron",
+   "zinc",
+   "ZnSO₄",
+   "more reactive"
+  ],
+  "explain": "Magnesium also fits Q. Aluminium does not, because its sulphate is Al₂(SO₄)₃, not QSO₄.",
+  "ways": [
+   "A strip of aluminium is dipped in ferrous sulphate solution and the pale green colour fades. Conclusion? Aluminium is more reactive than iron: 2Al + 3FeSO₄ → Al₂(SO₄)₃ + 3Fe. (2024)"
+  ]
+ },
+ {
+  "id": "c10-3-R47",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "3.5 Corrosion",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is stainless steel and how is it prepared? Why is it better than iron for cooking utensils?",
+  "answer": "Stainless steel is an alloy of iron with a little carbon, nickel and chromium.\nMolten iron is mixed with a small amount of carbon (about 0.05%) to make it hard and strong. It is then mixed with nickel and chromium.\nStainless steel is hard and does not rust, whereas pure iron is very soft, stretches easily when hot, and rusts.",
+  "marks": 2,
+  "keywords": [
+   "nickel",
+   "chromium",
+   "does not rust",
+   "hard"
+  ],
+  "explain": "Two properties for 'differs from iron': it is hard, and it does not rust.",
+  "ways": [
+   "How is stainless steel made? Write two properties in which it differs from iron. (2024 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R48",
+  "year": 2024,
+  "paper": "31/5",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "q": "A metal X is used in the thermit process. When X is heated in air it forms an amphoteric oxide Y. X and Y are:",
+  "options": [
+   "Mn and MnO₂",
+   "Fe and Fe₂O₃",
+   "Al and Al₂O₃",
+   "Mg and MgO"
+  ],
+  "answer": 2,
+  "explain": "Aluminium is the metal used in the thermit reaction, and its oxide reacts with both acids and bases.\nKey idea: there are two clues. Find the metal whose oxide is amphoteric.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R49",
+  "year": 2023,
+  "paper": "31/1",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Sulphur burns in oxygen to give a colourless gas.\n(i) Write the equation and name the gas.\n(ii) State the nature of the gas.\n(iii) What does it do to dry litmus paper?",
+  "answer": "(i) S + O₂ → SO₂; the gas is sulphur dioxide.\n(ii) It is acidic, because it is an oxide of a non-metal.\n(iii) There is no change in dry litmus paper. An acid is formed only when the gas dissolves in water, so moist blue litmus turns red.",
+  "marks": 2,
+  "keywords": [
+   "sulphur dioxide/SO₂",
+   "acidic",
+   "no change"
+  ],
+  "explain": "Dry gas – no change; moist litmus – red. This is a favourite trap.",
+  "ways": [
+   "MCQ: sulphur is burnt, the fumes are shaken with water and tested with litmus. The solution turns blue litmus red; red litmus does not change. (2023 Compartment)"
+  ]
+ },
+ {
+  "id": "c10-3-R50",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Give one example each of:\n(i) a metal so soft that it can be cut with a knife\n(ii) a non-metal that is a good conductor of electricity.",
+  "answer": "(i) Sodium (or lithium or potassium)\n(ii) Graphite, a form of carbon",
+  "marks": 1,
+  "keywords": [
+   "sodium/potassium/lithium",
+   "graphite/carbon"
+  ],
+  "explain": "Write graphite, not just carbon: diamond, another form of carbon, does not conduct electricity."
+ },
+ {
+  "id": "c10-3-R51",
+  "year": 2026,
+  "paper": "31/5",
+  "topic": "3.1 Physical properties",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Give reasons:\n(i) The wires that carry current in our homes have a coating of PVC.\n(ii) Hot water tanks are made of copper and not of steel.",
+  "answer": "(i) PVC is an insulator. It stops the current from reaching us, so we do not get an electric shock.\n(ii) Copper does not react with cold water, hot water or steam, but the iron in steel reacts with steam. Copper is also a better conductor of heat than steel.",
+  "marks": 2,
+  "keywords": [
+   "insulator/insulation",
+   "does not react with water/does not react",
+   "better conductor/conductor"
+  ],
+  "explain": "Part (ii) needs a chemical reason: copper is below hydrogen in the reactivity series, iron is above it."
+ },
+ {
+  "id": "c10-3-R52",
+  "year": 2026,
+  "paper": "31/5",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/5"
+   ]
+  ],
+  "q": "Which gas is evolved when magnesium reacts with very dilute HNO₃?",
+  "options": [
+   "Oxygen",
+   "Hydrogen",
+   "Nitrogen",
+   "Nitrogen dioxide"
+  ],
+  "answer": 1,
+  "explain": "Magnesium and manganese react with very dilute nitric acid to give hydrogen: Mg + 2HNO₃ → Mg(NO₃)₂ + H₂.\nKey idea: the words 'very dilute' are the clue; the acid is too weak an oxidising agent here.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R53",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Iron filings are added to four test tubes: A has ZnSO₄, B has CuSO₄, C has FeSO₄ and D has Al₂(SO₄)₃ solution.\n(i) In which test tube is the reaction most vigorous? Why?\n(ii) Write the balanced equation.",
+  "answer": "(i) In test tube B. Iron is more reactive than copper, so it displaces copper from copper sulphate solution.\n(ii) Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)",
+  "marks": 2,
+  "keywords": [
+   "test tube B/B",
+   "more reactive than copper/more reactive",
+   "FeSO₄"
+  ],
+  "explain": "B is the only tube with a reaction: zinc and aluminium are above iron, and iron cannot displace itself."
+ },
+ {
+  "id": "c10-3-R54",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Why are metals like Na, K, Ca and Mg never found in the free state in nature?",
+  "answer": "They are very reactive (top of the reactivity series). They react with oxygen, water and other substances around them and so occur only as compounds.",
+  "marks": 1,
+  "keywords": [
+   "very reactive/reactive",
+   "compounds/react with oxygen"
+  ],
+  "explain": "The opposite case is gold: very low reactivity, so it is found free."
+ },
+ {
+  "id": "c10-3-R55",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ]
+  ],
+  "q": "Which alloy contains a non-metal as one of its constituents?",
+  "options": [
+   "Brass",
+   "Bronze",
+   "Amalgam",
+   "Steel"
+  ],
+  "answer": 3,
+  "explain": "Steel is iron with a small amount of carbon, a non-metal.\nKey idea: think of what is mixed with iron to make it hard.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R56",
+  "year": 2025,
+  "paper": "31/S Compartment",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/S Compartment"
+   ]
+  ],
+  "q": "Which two metals are the most malleable?",
+  "options": [
+   "Iron and gold",
+   "Copper and silver",
+   "Gold and copper",
+   "Silver and gold"
+  ],
+  "answer": 3,
+  "explain": "Gold and silver can be beaten into the thinnest sheets.\nKey idea: think of the metals used as very thin foils on sweets and ornaments.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R57",
+  "year": 2025,
+  "paper": "31/4",
+  "topic": "3.1 Physical properties",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Describe an activity to show that metals are good conductors of heat and have high melting points.",
+  "answer": "(1) Clamp an aluminium or copper wire on a stand.\n(2) Fix a pin to the free end of the wire with wax.\n(3) Heat the wire with a burner near the clamped end.\nObservation: after some time the wax melts and the pin falls off, but the wire does not melt.\nConclusion: heat travelled along the wire, so metals are good conductors of heat. The wire did not melt, so metals have high melting points.",
+  "marks": 3,
+  "keywords": [
+   "wax",
+   "pin falls/pin",
+   "wire does not melt/does not melt",
+   "heat travelled/good conductors of heat/conductors"
+  ],
+  "explain": "Heat near the clamp, not near the pin; otherwise the flame itself melts the wax."
+ },
+ {
+  "id": "c10-3-R58",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ]
+  ],
+  "q": "Aluminium and magnesium are burnt in air. The products formed, in this order, are:",
+  "options": [
+   "Al₂O₃ and MgO",
+   "Al₃O₄ and MgO₂",
+   "Al₃O₄ and MgO",
+   "Al₂O₃ and MgO₂"
+  ],
+  "answer": 0,
+  "explain": "Al³⁺ and O²⁻ give Al₂O₃; Mg²⁺ and O²⁻ give MgO.\nKey idea: use the charges of the ions to work out each formula.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R59",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "(i) Name two metals that react violently with cold water. List any three observations when these metals are dropped in water.\n(ii) How will you test the gas evolved?",
+  "answer": "(i) Sodium and potassium.\nObservations (any three): the metal floats and moves about on the water; it melts; bubbles of a gas come out; the gas catches fire; the water becomes hot.\n(ii) Bring a burning matchstick or splinter near the gas. It burns with a pop sound, so the gas is hydrogen.",
+  "marks": 3,
+  "keywords": [
+   "sodium",
+   "potassium",
+   "catches fire/bubbles/floats/hot/melts",
+   "pop sound/pop",
+   "hydrogen"
+  ],
+  "explain": "Use a very small piece in a real activity: the heat makes the hydrogen catch fire."
+ },
+ {
+  "id": "c10-3-R60",
+  "year": 2025,
+  "paper": "31/4",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Four metals A, B, C and D were put in salt solutions.\nA: displaces copper from CuSO₄; no reaction with ZnSO₄ or Al₂(SO₄)₃.\nB: displaces iron, copper and zinc from their sulphates.\nC: displaces iron from FeSO₄; no reaction with Al₂(SO₄)₃.\nD: no reaction with the sulphates of iron, copper, zinc or aluminium.\nA, B and C were not tested with the sulphate of their own metal: iron for A, aluminium for B and zinc for C.\n(i) Which is the least reactive metal?\n(ii) What will you see if C is added to copper sulphate solution? Why?\n(iii) Arrange A, B, C and D in decreasing order of reactivity.",
+  "answer": "(i) D is the least reactive, as it displaces no metal.\n(ii) C is more reactive than iron, so it also displaces copper: the blue colour of the solution fades and a reddish brown layer of copper is deposited on C.\n(iii) B > C > A > D. B displaces zinc (C), C displaces iron (A), and A displaces copper but D does not.",
+  "marks": 3,
+  "keywords": [
+   "displaces no metal/least reactive/does not displace",
+   "fades/disappears/colourless/lighter",
+   "more reactive than iron/more reactive/reddish brown/displaces copper",
+   "B > C > A > D",
+   "displaces zinc/displaces iron/displace"
+  ],
+  "explain": "A metal that displaces more metals is more reactive. A is iron, B is aluminium and C is zinc; D is less reactive than copper, for example silver."
+ },
+ {
+  "id": "c10-3-R61",
+  "year": 2025,
+  "paper": "31/5",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/5"
+   ]
+  ],
+  "q": "A metal M displaces iron from ferrous sulphate solution but cannot displace aluminium from aluminium sulphate solution. M is:",
+  "options": [
+   "Zinc",
+   "Magnesium",
+   "Copper",
+   "Lead"
+  ],
+  "answer": 0,
+  "explain": "Zinc lies between aluminium and iron in the reactivity series. Magnesium is above aluminium and would displace it.\nKey idea: find the metal placed above iron but below aluminium.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R62",
+  "year": 2025,
+  "paper": "31/4",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/4"
+   ]
+  ],
+  "q": "In an element M, the third shell has 25% as many electrons as the second shell. M is:",
+  "options": [
+   "Sodium",
+   "Aluminium",
+   "Calcium",
+   "Magnesium"
+  ],
+  "answer": 3,
+  "explain": "The second shell has 8 electrons; 25% of 8 = 2. The configuration is 2, 8, 2, so M is magnesium (atomic number 12).\nKey idea: the second shell is full before the third shell starts filling.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R63",
+  "year": 2025,
+  "paper": "31/5",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "hard",
+  "asked": [
+   [
+    2025,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Show the formation of aluminium nitride (AlN) by the transfer of electrons.\n(Atomic number: Al = 13, N = 7)",
+  "answer": "Al: 2, 8, 3. It loses 3 electrons: Al → Al³⁺ + 3e⁻\nN: 2, 5. It gains 3 electrons: N + 3e⁻ → N³⁻\nAl³⁺ and N³⁻ attract each other and form AlN.",
+  "marks": 2,
+  "keywords": [
+   "loses 3 electrons/2, 8, 3",
+   "gains 3 electrons/2, 5",
+   "Al³⁺",
+   "N³⁻"
+  ],
+  "explain": "Both ions end up as 2, 8, like neon."
+ },
+ {
+  "id": "c10-3-R64",
+  "year": 2025,
+  "paper": "31/5",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "An element A has atomic number 16. How will it attain its nearest noble gas configuration?",
+  "answer": "Its configuration is 2, 8, 6. It gains 2 electrons (or shares 2 electrons) to get 8 electrons in its outermost shell: 2, 8, 8, the configuration of argon.",
+  "marks": 1,
+  "keywords": [
+   "2, 8, 6",
+   "gains 2 electrons/2 electrons",
+   "argon/2, 8, 8"
+  ],
+  "explain": "A is sulphur, a non-metal: gaining 2 electrons is easier than losing 6."
+ },
+ {
+  "id": "c10-3-R65",
+  "year": 2025,
+  "paper": "Visually impaired",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "Visually impaired"
+   ]
+  ],
+  "q": "Which of these are ionic compounds?\n(a) CCl₄ (b) KCl (c) HCl (d) NaCl",
+  "options": [
+   "(b) and (c)",
+   "(c) and (d)",
+   "(b) and (d)",
+   "(a) and (c)"
+  ],
+  "answer": 2,
+  "explain": "KCl and NaCl are formed by transfer of electrons from a metal to a non-metal. CCl₄ and HCl have only non-metals and are covalent.\nKey idea: look for a metal in the formula.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R66",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Name a metal found in the earth's crust:\n(i) in the free state\n(ii) in the form of its compounds.\nWhere is each placed in the reactivity series?",
+  "answer": "(i) Gold (or silver or platinum). It is at the bottom of the reactivity series.\n(ii) Sodium (or potassium, calcium, magnesium, aluminium). It is at the top of the reactivity series.",
+  "marks": 2,
+  "keywords": [
+   "gold/silver/platinum",
+   "bottom",
+   "sodium/potassium/calcium/magnesium/aluminium/zinc/iron",
+   "top"
+  ],
+  "explain": "Zinc, iron and lead are also found only as compounds; they are in the middle of the series."
+ },
+ {
+  "id": "c10-3-R67",
+  "year": 2025,
+  "paper": "31/3",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/3"
+   ]
+  ],
+  "q": "The most common way to obtain metals from their oxide ores is:",
+  "options": [
+   "Reduction with carbon",
+   "Reduction with hydrogen",
+   "Reduction with aluminium",
+   "Electrolytic reduction"
+  ],
+  "answer": 0,
+  "explain": "Carbon (coke) is cheap and reduces the oxides of metals of medium reactivity, such as zinc, iron and lead.\nKey idea: think of the cheapest reducing agent that works for metals in the middle of the series.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R68",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Displacement reactions also help in extracting metals in the middle of the reactivity series. Justify with two examples.",
+  "answer": "Highly reactive metals such as aluminium, sodium and calcium can displace metals of lower reactivity from their compounds, so they are used as reducing agents.\n(1) 3MnO₂ + 4Al → 3Mn + 2Al₂O₃ + heat\n(2) Fe₂O₃ + 2Al → 2Fe + Al₂O₃ + heat",
+  "marks": 2,
+  "keywords": [
+   "reducing agents/displace",
+   "3Mn/MnO₂",
+   "2Fe/Fe₂O₃"
+  ],
+  "explain": "Name the reducing agent too: aluminium takes oxygen away from MnO₂ and Fe₂O₃ because it is more reactive."
+ },
+ {
+  "id": "c10-3-R69",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "3.5 Corrosion",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Describe an activity to find the conditions under which iron articles rust.",
+  "answer": "Take three test tubes A, B and C with clean iron nails and cork them.\nA: some water, so the nails get both air and water.\nB: boiled distilled water with a layer of oil on top, so the nails get water but no air.\nC: anhydrous calcium chloride, which absorbs moisture, so the nails get dry air.\nAfter a few days the nails rust only in test tube A.\nConclusion: both air (oxygen) and water are needed for rusting.",
+  "marks": 3,
+  "keywords": [
+   "boiled distilled water/boiled",
+   "oil",
+   "calcium chloride",
+   "only in test tube A/A",
+   "both air and water/air and water/both air"
+  ],
+  "explain": "Boiling removes dissolved air; the oil layer stops fresh air from dissolving."
+ },
+ {
+  "id": "c10-3-R70",
+  "year": 2025,
+  "paper": "31/5",
+  "topic": "3.5 Corrosion",
+  "level": "hard",
+  "asked": [
+   [
+    2025,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Nails of a metal M, which is generally protected by galvanisation, are kept in three corked tubes.\nA: lower part of the nails in oil, upper part in moist air\nB: nails completely under oil, moist air above\nC: nails in dry air (a drying agent is present)\nWrite your observation in each case with the reason.",
+  "answer": "M is iron.\nA: the nails rust only in the part outside the oil, because that part is in contact with both air and moisture.\nB: no rusting, because the oil keeps air and moisture away from the nails.\nC: no rusting, because there is no moisture in dry air.",
+  "marks": 3,
+  "keywords": [
+   "part outside the oil/outside",
+   "no rusting",
+   "moisture"
+  ],
+  "explain": "The clue is galvanisation: it is used to protect iron and steel."
+ },
+ {
+  "id": "c10-3-R71",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "How do the electrical conductivity and the melting point of a metal change when it is converted into an alloy?",
+  "answer": "Both decrease: the electrical conductivity and the melting point of an alloy are less than those of the pure metal.",
+  "marks": 1,
+  "keywords": [
+   "decrease/less/lower"
+  ],
+  "explain": "Brass is not as good a conductor as copper; solder melts at a lower temperature than lead or tin."
+ },
+ {
+  "id": "c10-3-R72",
+  "year": 2024,
+  "paper": "31/3",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "31/3"
+   ]
+  ],
+  "type": "written",
+  "q": "A small piece of a metal E, which is stored under kerosene, falls into water and starts burning.\n(i) Name the metal E.\n(ii) Write the equation for its reaction with water and state the nature of the product solution.\n(iii) Name the process by which E is obtained from its molten chloride.",
+  "answer": "(i) E is sodium.\n(ii) 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g) + heat\nThe solution (sodium hydroxide) is basic.\n(iii) Electrolytic reduction (electrolysis of molten sodium chloride).",
+  "marks": 3,
+  "keywords": [
+   "sodium/Na",
+   "2NaOH/NaOH",
+   "basic",
+   "electrolytic reduction/electrolysis"
+  ],
+  "explain": "So much heat is given out that the hydrogen formed catches fire at once."
+ },
+ {
+  "id": "c10-3-R73",
+  "year": 2024,
+  "paper": "Visually impaired",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "Visually impaired"
+   ]
+  ],
+  "q": "Which of these metals reacts most vigorously with cold water?",
+  "options": [
+   "Aluminium",
+   "Sodium",
+   "Calcium",
+   "Potassium"
+  ],
+  "answer": 3,
+  "explain": "Potassium is at the top of the reactivity series.\nKey idea: arrange the four metals in the reactivity series.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R74",
+  "year": 2024,
+  "paper": "31/4",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "31/4"
+   ]
+  ],
+  "q": "Which metals are found both in the free state and in the combined state?",
+  "options": [
+   "Gold and platinum",
+   "Copper and silver",
+   "Platinum and silver",
+   "Gold and silver"
+  ],
+  "answer": 1,
+  "explain": "Copper and silver are found free and also as sulphide or oxide ores. Gold and platinum are found in the free state.\nKey idea: these metals have low reactivity, but they are not the very least reactive ones.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R75",
+  "year": 2024,
+  "paper": "31/3",
+  "topic": "3.4 Occurrence of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "31/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the reduction process used to obtain (i) mercury, (ii) copper and (iii) sodium from their compounds. Give the reason in each case.",
+  "answer": "(i) Mercury: heating the sulphide ore in air (roasting), because mercury is a metal of low reactivity and heat alone reduces its oxide.\n(ii) Copper: heating its sulphide ore in air (roasting), because copper also has low reactivity.\n(iii) Sodium: electrolytic reduction of its molten chloride, because sodium is highly reactive and carbon cannot reduce its oxide.",
+  "marks": 3,
+  "keywords": [
+   "heating in air/roasting",
+   "low reactivity",
+   "electrolytic reduction/electrolytic",
+   "highly reactive"
+  ],
+  "explain": "Method follows position: bottom – heat; middle – carbon; top – electricity."
+ },
+ {
+  "id": "c10-3-R76",
+  "year": 2023,
+  "paper": "31/1",
+  "topic": "3.1 Physical properties",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "q": "Copper is used to make cooking vessels. Which property of copper is NOT a reason for this use?",
+  "options": [
+   "It is malleable",
+   "It has a high melting point",
+   "It is a good conductor of heat",
+   "It is highly reactive"
+  ],
+  "answer": 3,
+  "explain": "Copper is actually a metal of low reactivity, so high reactivity cannot be the reason. A vessel must not react easily with water or food.\nKey idea: ask yourself what a good cooking vessel needs.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R77",
+  "year": 2023,
+  "paper": "31/2",
+  "topic": "3.1 Physical properties",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "q": "Which of these metals has the lowest density?",
+  "options": [
+   "Lithium",
+   "Lead",
+   "Magnesium",
+   "Aluminium"
+  ],
+  "answer": 0,
+  "explain": "Alkali metals (lithium, sodium, potassium) are soft and have low densities.\nKey idea: look for the alkali metal in the list.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R78",
+  "year": 2023,
+  "paper": "31/C Compartment",
+  "topic": "3.2 Chemical properties of metals",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Metal A reacts violently with cold water and the gas evolved catches fire. Metal B starts floating when put in water. Metal C does not react with cold or hot water but reacts with steam. Metal D does not react with water at all. Identify A, B, C and D.",
+  "answer": "A – sodium (or potassium)\nB – calcium (magnesium also floats, but only in hot water)\nC – iron (or aluminium or zinc)\nD – copper (or lead, silver or gold)",
+  "marks": 2,
+  "keywords": [
+   "sodium/potassium",
+   "calcium/magnesium",
+   "iron/aluminium/zinc",
+   "copper/silver/gold/lead"
+  ],
+  "explain": "The four clues go down the reactivity series: cold water → hot water → steam → no reaction."
+ },
+ {
+  "id": "c10-3-R79",
+  "year": 2023,
+  "paper": "31/2",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "q": "The number of electrons in the outermost shell of the atom of a non-metal can be:",
+  "options": [
+   "1, 2 or 3",
+   "5, 6 or 7",
+   "3, 4 or 5",
+   "1, 6 or 8"
+  ],
+  "answer": 1,
+  "explain": "Non-metals such as N (2, 5), O (2, 6) and Cl (2, 8, 7) have 5, 6 or 7 outermost electrons and tend to gain electrons.\nKey idea: a non-metal needs only a few electrons to complete its octet.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R80",
+  "year": 2023,
+  "paper": "Visually impaired Compartment",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the symbols and names of the cation and the anion present in aqueous solutions of:\n(I) sodium chloride\n(II) potassium nitrate",
+  "answer": "(I) Cation: Na⁺, sodium ion. Anion: Cl⁻, chloride ion.\n(II) Cation: K⁺, potassium ion. Anion: NO₃⁻, nitrate ion.",
+  "marks": 2,
+  "keywords": [
+   "sodium ion/Na⁺",
+   "chloride ion/Cl⁻",
+   "potassium ion/K⁺",
+   "nitrate ion/NO₃⁻"
+  ],
+  "explain": "In the name of a salt the cation comes first, then the anion."
+ },
+ {
+  "id": "c10-3-R81",
+  "year": 2023,
+  "paper": "31/C Compartment",
+  "topic": "3.3 How do metals and non-metals react?",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Sodium chloride and calcium chloride are heated one by one directly in a burner flame.\n(i) What colour does each give to the flame?\n(ii) Are they soluble in kerosene or petrol? Justify.",
+  "answer": "(i) Sodium chloride: golden yellow. Calcium chloride: brick red (orange-red).\n(ii) No. They are ionic compounds, which are generally soluble in water but insoluble in solvents such as kerosene and petrol.",
+  "marks": 2,
+  "keywords": [
+   "yellow",
+   "brick red/red/orange",
+   "ionic",
+   "insoluble/no"
+  ],
+  "explain": "The flame colour comes from the metal ion, not from chloride."
+ },
+ {
+  "id": "c10-3-R82",
+  "year": 2023,
+  "paper": "31/C Compartment",
+  "topic": "3.4 Occurrence of metals",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Where is iron placed in the reactivity series? In which forms are its ores found in nature?",
+  "answer": "Iron is in the middle of the reactivity series (moderately reactive). Its ores are found mainly as oxides, and also as sulphides or carbonates.",
+  "marks": 1,
+  "keywords": [
+   "middle/moderately reactive",
+   "oxides/oxide"
+  ],
+  "explain": "Haematite, Fe₂O₃, is the common oxide ore of iron."
+ },
+ {
+  "id": "c10-3-R83",
+  "year": 2023,
+  "paper": "31/1",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "q": "Which of these metals does not corrode in moist air?",
+  "options": [
+   "Copper",
+   "Iron",
+   "Silver",
+   "Gold"
+  ],
+  "answer": 3,
+  "explain": "Gold is one of the least reactive metals and stays shiny for years.\nKey idea: choose the metal at the bottom of the reactivity series.",
+  "marks": 1
+ },
+ {
+  "id": "c10-3-R84",
+  "year": 2023,
+  "paper": "31/C Compartment",
+  "topic": "3.5 Corrosion",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Explain any two methods of preventing the rusting or corrosion of metals.",
+  "answer": "Any two:\n(1) Painting, oiling or greasing: the layer keeps air and moisture away from the metal.\n(2) Galvanisation: iron or steel is coated with a thin layer of zinc.\n(3) Alloying: the metal is mixed with other elements, e.g. stainless steel does not rust.\n(4) Chrome plating or anodising also protects the surface.",
+  "marks": 2,
+  "keywords": [
+   "painting/oiling/greasing/galvanisation/alloying/plating/anodising",
+   "air/moisture/zinc/layer/coated"
+  ],
+  "explain": "Explain, do not only name: say how air and moisture are kept away."
+ }
+]

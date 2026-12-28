@@ -58,7 +58,7 @@ W(PA,'easy',2,"2026:56/2,VI;2025:VI C;2024:56/4,VI C;2023:56/1,VI C;2022:56/2,VI
  "By reduction: CH3COCH3 + 2[H] → CH3CH(OH)CH3\nReagents (any two): NaBH4, LiAlH4, H2 with Ni, Pt or Pd.",
  ["reduction/CH3CH(OH)CH3","NaBH4 / LiAlH4 / H2, Ni/NaBH4/LiAlH4/Ni"],"Aldehydes are reduced to primary alcohols, ketones to secondary alcohols.")
 W(PA,'medium',2,"2026:56/1;2025:56/4;2024:56/2;2023:56/4",
- ["MCQ: CH3–CO–CH2–COOCH3 + NaBH4: CH3–CH(OH)–CH2–COOCH3. (2026)","CH3–CO–CH2–COOC2H5 + NaBH4, then H^+: CH3–CH(OH)–CH2–COOC2H5, ethyl 3-hydroxybutanoate. (2024)","MCQ: ethyl 3-oxocyclohexanecarboxylate + NaBH4: ethyl 3-hydroxycyclohexanecarboxylate. (2023)","Methyl (2-oxocyclohexyl)ethanoate + NaBH4: methyl (2-hydroxycyclohexyl)ethanoate. (2025)"],
+ ["MCQ: CH3–CO–CH2–COOCH3 + NaBH4: CH3–CH(OH)–CH2–COOCH3. (2026)","CH3–CO–CH2–COOC2H5 + NaBH4, then H^+: CH3–CH(OH)–CH2–COOC2H5, ethyl 3-hydroxybutanoate. (2024)","MCQ: ethyl 3-oxocyclohexanecarboxylate + NaBH4: ethyl 3-hydroxycyclohexanecarboxylate. (2023)","Methyl 3-(2-oxocyclohexyl)propanoate + NaBH4: methyl 3-(2-hydroxycyclohexyl)propanoate. (2025)"],
  "A compound has a cyclohexanone ring with the side chain –CH2CH2–COOCH3 on C-2. It is treated with NaBH4. What is the product, and why?",
  "Only the ketone group is reduced: the ring C=O becomes CH–OH and the side chain –CH2CH2–COOCH3 does not change. The product is methyl 3-(2-hydroxycyclohexyl)propanoate.\nReason: NaBH4 reduces aldehydes and ketones, but not esters.",
  ["ketone reduced to CH–OH/ketone group is reduced/CH–OH/hydroxy","ester not reduced/not esters/does not change"],"LiAlH4 is stronger: it would also reduce the ester to –CH2OH.")

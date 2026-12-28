@@ -1,0 +1,3083 @@
+[
+ {
+  "id": "c10-2-R01",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the chlor-alkali process? Write the equation. Name the products and where each one is formed.",
+  "answer": "When electricity is passed through an aqueous solution of sodium chloride (brine), it decomposes to form sodium hydroxide. This is the chlor-alkali process.\n2NaCl + 2H₂O → 2NaOH + Cl₂ + H₂\nChlorine gas is formed at the anode.\nHydrogen gas is formed at the cathode.\nSodium hydroxide solution is formed near the cathode.",
+  "marks": 3,
+  "keywords": [
+   "electricity/electric current",
+   "2NaOH + Cl₂ + H₂/2NaOH",
+   "chlorine gas is formed at the anode/chlorine anode",
+   "hydrogen gas is formed at the cathode/hydrogen cathode",
+   "sodium hydroxide"
+  ],
+  "explain": "The name comes from the products: chlor for chlorine, alkali for sodium hydroxide.",
+  "ways": [
+   "MCQ: what is formed when electric current is passed through brine? NaOH. (2026)",
+   "Electricity is passed through a solution of common salt. Gas Y burns with a pop sound, gas X disinfects water and Z is also formed. What does a solution of Z do to red litmus? Y is H₂, X is Cl₂ and Z is NaOH, which turns red litmus blue. (2026)",
+   "What happens when electric current is passed through brine? Name the products and the place where each is formed. (2025)",
+   "Caustic soda is made by electrolysis of a solution of X. Gas Y forms at the cathode and gas Z at the anode. Z gives B with dry slaked lime. Name X, Y, Z and B. Sodium chloride, hydrogen, chlorine and bleaching powder. (2023)",
+   "MCQ: carbon dioxide is a product of respiration. Which gas is a product of the chlor-alkali process? Chlorine (hydrogen is the other gas). (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R02",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "2.3 pH and its importance",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the acid present in each: (a) tamarind (b) tomato (c) curd or sour milk (d) ant sting and nettle sting.",
+  "answer": "(a) Tartaric acid\n(b) Oxalic acid\n(c) Lactic acid\n(d) Methanoic acid",
+  "marks": 3,
+  "keywords": [
+   "tartaric acid",
+   "oxalic acid",
+   "lactic acid",
+   "methanoic acid"
+  ],
+  "explain": "Two more from the NCERT table: vinegar has acetic acid, and orange and lemon have citric acid.",
+  "ways": [
+   "MCQ: which acid is present in tamarind? Tartaric acid. (2026, 2025, 2024)",
+   "MCQ: which acid is present in tomato? Oxalic acid. (2026, 2023)",
+   "MCQ: which acid is present in nettle sting? Methanoic acid. (2026, 2024)",
+   "MCQ: natural sources of oxalic, lactic and methanoic acid: tomato, curd and ant sting. (2026)",
+   "MCQ: which pairs are correct: tamarind – tartaric, tomato – acetic, ant sting – oxalic, nettle sting – methanoic? The first and the last. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R03",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/6"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "How should a concentrated acid be diluted safely? Why should water never be added to the acid?",
+  "answer": "Add the acid slowly to water, stirring all the time.\nDissolving an acid in water is highly exothermic. If water is added to concentrated acid, the large amount of heat can make the mixture splash out and cause burns. The glass container may also break.",
+  "marks": 2,
+  "keywords": [
+   "acid slowly to water/acid to water",
+   "stirring/stir",
+   "exothermic/heat",
+   "splash/burns/break"
+  ],
+  "explain": "Remember: acid into water, never water into acid.",
+  "ways": [
+   "MCQ: how do you protect yourself from the heat when diluting an acid? Add the acid to water with constant stirring. (2026)",
+   "Assertion–Reason: add acid slowly to water, not water to acid; dissolving an acid in water is endothermic. A is true, R is false: it is exothermic. (2026)",
+   "Assertion–Reason: concentrated nitric acid is diluted by adding water to the acid; it is easily soluble in water. A is false, R is true. (2025)",
+   "Assertion–Reason: one should add water to acid while diluting; dissolving an acid in water is highly exothermic. A is false, R is true. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R04",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the formula of bleaching powder. How is it prepared? Give the equation and three uses.",
+  "answer": "Formula: CaOCl₂\nIt is prepared by the action of chlorine gas on dry slaked lime.\nCa(OH)₂ + Cl₂ → CaOCl₂ + H₂O\nUses:\n(1) Bleaching cotton and linen in the textile industry and wood pulp in paper factories.\n(2) Oxidising agent in many chemical industries.\n(3) Making drinking water free from germs.",
+  "marks": 3,
+  "keywords": [
+   "CaOCl₂",
+   "chlorine",
+   "slaked lime/Ca(OH)₂",
+   "bleaching cotton/textile/wood pulp",
+   "oxidising agent/oxidising",
+   "drinking water/germs"
+  ],
+  "explain": "Do not mix it up with baking soda or washing soda: bleaching powder is a calcium compound.",
+  "ways": [
+   "MCQ: how is bleaching powder prepared? By the reaction of chlorine with slaked lime. (2024)",
+   "The gas from the anode in the electrolysis of brine is passed over dry slaked lime. Name the gas and the compound, and give the equation. Chlorine; bleaching powder. (2026, 2025, 2024, 2023)",
+   "Write one use of bleaching powder other than disinfecting water. Bleaching cotton and linen in the textile industry. (2026)",
+   "X bleaches washed clothes in a laundry and makes drinking water free from germs. Name it, write its formula and its preparation. Bleaching powder, CaOCl₂; chlorine is passed over dry slaked lime. (2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R05",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the chemical name and formula of Plaster of Paris. How is it prepared? Give the equation and two uses.",
+  "answer": "Calcium sulphate hemihydrate, CaSO₄·½H₂O.\nIt is prepared by heating gypsum at 373 K.\nCaSO₄·2H₂O → CaSO₄·½H₂O + 1½H₂O\nUses: (1) doctors use it as plaster to support fractured bones (2) making toys, decorative materials and smooth surfaces.",
+  "marks": 3,
+  "keywords": [
+   "calcium sulphate hemihydrate/hemihydrate",
+   "CaSO₄·½H₂O/CaSO₄",
+   "gypsum",
+   "373",
+   "fractured bones/bones",
+   "toys/decoration/decorative/smooth"
+  ],
+  "explain": "The half water molecule means that two CaSO₄ units share one molecule of water.",
+  "ways": [
+   "X is made from gypsum and becomes hard when mixed with water. Identify X and write its formula. Plaster of Paris, CaSO₄·½H₂O. (2024, 2023)",
+   "At what temperature is gypsum heated to get Plaster of Paris? 373 K. (2026)",
+   "Give the common name and the chemical name of CaSO₄·½H₂O and the equation for its reaction with water. Plaster of Paris, calcium sulphate hemihydrate; CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R06",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the sodium compound added for faster cooking and write its formula. How is it prepared from common salt? Give the equation.",
+  "answer": "Baking soda, i.e. sodium hydrogen carbonate, NaHCO₃.\nIt is made from sodium chloride: carbon dioxide and ammonia are passed into brine.\nNaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃",
+  "marks": 3,
+  "keywords": [
+   "sodium hydrogen carbonate/baking soda",
+   "NaHCO₃",
+   "ammonia/NH₃",
+   "NH₄Cl + NaHCO₃/NH₄Cl"
+  ],
+  "explain": "Ammonium chloride is the other product. Do not leave it out of the equation.",
+  "ways": [
+   "MCQ: NaCl + NH₃ + H₂O + CO₂ → A + NH₄Cl. What is A? Sodium hydrogen carbonate. (2024)",
+   "MCQ: which compound forms when carbon dioxide is passed through ammoniacal brine? NaHCO₃. (2026)",
+   "What happens when CO₂ is passed through ammoniacal sodium chloride solution? Sodium hydrogen carbonate and ammonium chloride are formed. (2026)"
+  ]
+ },
+ {
+  "id": "c10-2-R07",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/5"
+   ],
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) How is baking powder different from baking soda?\n(b) How does baking powder make a cake soft and spongy? Give the equation.\n(c) Why is it better than baking soda alone for a cake?",
+  "answer": "(a) Baking soda is only sodium hydrogen carbonate, NaHCO₃. Baking powder is a mixture of baking soda and a mild edible acid such as tartaric acid.\n(b) When it is heated or mixed in water, carbon dioxide is given out. The gas makes the cake rise and become soft and spongy.\nNaHCO₃ + H⁺ → CO₂ + H₂O + sodium salt of acid\n(c) The tartaric acid neutralises the sodium carbonate formed on heating baking soda, so the cake does not taste bitter.",
+  "marks": 3,
+  "keywords": [
+   "mild edible acid/tartaric acid",
+   "carbon dioxide/CO₂",
+   "soft and spongy/spongy/rise",
+   "bitter/sodium carbonate"
+  ],
+  "explain": "Sodium carbonate is basic, so it is bitter.",
+  "ways": [
+   "MCQ: baking powder is a mixture of what? Sodium hydrogen carbonate and tartaric acid. (2026)",
+   "MCQ: baking soda and tartaric acid are heated or mixed in water. Which product makes bread and cakes soft and spongy? Carbon dioxide. (2025)",
+   "The acid X in tamarind mixed with Y gives Z, which makes cakes spongy. Y is made from common salt. Name X, Y and Z. Tartaric acid, baking soda (NaHCO₃) and baking powder. (2024)",
+   "Why is baking powder better than baking soda for cakes? Its tartaric acid neutralises the sodium carbonate formed on heating, so the cake is not bitter. (2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R08",
+  "year": 2026,
+  "paper": "31/5",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Define water of crystallisation. Give two examples of salts that have it.",
+  "answer": "The fixed number of water molecules present in one formula unit of a salt is called water of crystallisation.\nExamples: copper sulphate, CuSO₄·5H₂O; washing soda, Na₂CO₃·10H₂O; gypsum, CaSO₄·2H₂O.",
+  "marks": 2,
+  "keywords": [
+   "fixed number of water molecules/fixed number/number of water molecules",
+   "one formula unit/formula unit",
+   "CuSO₄·5H₂O/Na₂CO₃·10H₂O/CaSO₄·2H₂O/copper sulphate/washing soda/gypsum"
+  ],
+  "explain": "The crystals look dry, but the water is a part of the crystal.",
+  "ways": [
+   "Give the name and formula of a blue compound with water of crystallisation. Copper sulphate pentahydrate, CuSO₄·5H₂O. (2023)",
+   "How many water molecules are present in washing soda? Ten. (2023)",
+   "Write the formula of the crystals of copper sulphate and of sodium carbonate. CuSO₄·5H₂O and Na₂CO₃·10H₂O. (2025, 2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R09",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "q": "Solutions of sugar, common salt, lemon juice and alcohol are put one by one in a beaker joined to a battery and a bulb. In which cases does the bulb glow?",
+  "options": [
+   "Common salt and lemon juice",
+   "Sugar and alcohol",
+   "Common salt only",
+   "Lemon juice and alcohol"
+  ],
+  "answer": 0,
+  "explain": "Common salt and the acid in lemon juice give ions in water, and ions carry the current. Sugar and alcohol do not form ions.\nKey idea: Only a solution with ions conducts electricity.",
+  "traps": [
+   "Alcohol and sugar contain hydrogen, but they do not give H⁺ ions."
+  ],
+  "marks": 1,
+  "ways": [
+   "Glucose, alcohol, HCl and H₂SO₄ solutions are tested one by one. Which make the bulb glow? HCl and H₂SO₄. (2024, 2023)",
+   "Fructose, ethanol, HCl and NaOH: which make the bulb glow? HCl and NaOH. (2026)",
+   "Glucose solution, alcohol solution and dilute HCl with iron nails: which makes the bulb glow? Only dilute HCl. (2026)",
+   "MCQ: which solution does not conduct electricity: HCl, NaOH, H₂SO₄ or glucose? Glucose. (2026)",
+   "MCQ: glucose, dry HCl gas, alcohol, dilute H₂SO₄: which let electricity pass? Only dilute H₂SO₄; dry HCl has no ions. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R10",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "A person has pain and irritation in the stomach due to indigestion.\n(a) What can the pH of the stomach fluid be?\n(b) What are the medicines for this called and how do they work?\n(c) Give the chemical name of milk of magnesia.",
+  "answer": "(a) The pH is low, about 1 to 3, because too much hydrochloric acid is made.\n(b) They are called antacids. They are mild bases and neutralise the excess acid.\n(c) Magnesium hydroxide, Mg(OH)₂.",
+  "marks": 2,
+  "keywords": [
+   "1 to 3/low/less than 7/below 7",
+   "antacids/antacid",
+   "neutralise",
+   "magnesium hydroxide/Mg(OH)₂"
+  ],
+  "explain": "Sodium hydrogen carbonate (baking soda) is also used as an antacid.",
+  "ways": [
+   "MCQ: what is the pH of gastric juice? Less than 7. (2026)",
+   "MCQ: name the acid made in the stomach and a base that neutralises the excess. HCl and Mg(OH)₂. (2024)",
+   "What is the remedy for too much acid in the stomach? Take an antacid. (2023)",
+   "Name one antacid and say how it gives relief. Milk of magnesia; it neutralises the excess acid. (2023)",
+   "Give two examples to show that pH is important in daily life. The stomach needs acid for digestion; tooth decay starts below pH 5.5. (2023)",
+   "Name a mild base other than baking soda used as an antacid and give its formula. Magnesium hydroxide, Mg(OH)₂. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R11",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) What is tooth enamel made of?\n(b) At what pH does it start to corrode? Why does tooth decay happen?\n(c) How can it be prevented?",
+  "answer": "(a) Calcium hydroxyapatite, a crystalline form of calcium phosphate.\n(b) It corrodes when the pH of the mouth is below 5.5. Bacteria in the mouth break down sugar and food particles left after eating and produce acids, which attack the enamel.\n(c) Clean the mouth after eating and use a toothpaste. Toothpastes are generally basic and neutralise the excess acid.",
+  "marks": 3,
+  "keywords": [
+   "calcium hydroxyapatite/calcium phosphate",
+   "5.5",
+   "bacteria",
+   "acids/acid",
+   "toothpaste/basic/brush/clean"
+  ],
+  "explain": "Enamel is the hardest substance in the body and does not dissolve in water, but acid can corrode it.",
+  "ways": [
+   "MCQ: at which pH does tooth enamel start corroding: 7, 5, 10 or 14? 5, because it is below 5.5. (2025)",
+   "MCQ: at which pH does tooth decay begin: 5.1, 5.8, 6.5 or 8.0? 5.1. (2024)",
+   "MCQ: which salt is present in tooth enamel? Calcium phosphate. (2024)",
+   "Why does the pH of the mouth sometimes fall below 5.5? Bacteria break down the sugar and food left in the mouth and make acids. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R12",
+  "year": 2025,
+  "paper": "31/4",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the acid and the base from which common salt is formed. Is common salt acidic, basic or neutral? Give the reason and its pH.",
+  "answer": "Acid: hydrochloric acid, HCl. Base: sodium hydroxide, NaOH.\nCommon salt is neutral, because it is a salt of a strong acid and a strong base. Its solution has pH 7.",
+  "marks": 2,
+  "keywords": [
+   "hydrochloric acid/HCl",
+   "sodium hydroxide/NaOH",
+   "neutral",
+   "strong acid and a strong base/strong acid",
+   "7"
+  ],
+  "explain": "Strong acid + strong base always gives a neutral salt.",
+  "ways": [
+   "MCQ: what is the pH of sodium chloride in distilled water? 7. (2024)",
+   "MCQ: what is the nature of potassium nitrate solution? Neutral. (2025)",
+   "Assertion–Reason: sodium sulphate is a neutral salt because it is formed by a strong acid and a strong base. Both true, and R explains A. (2025)",
+   "Assertion–Reason: NaCl and KCl are neutral salts; their pH is 7. Both true, and R explains A. (2025)",
+   "Name the salt from KOH and H₂SO₄ and give the pH of its solution. Potassium sulphate, pH 7. (2024)",
+   "Name the salt from H₂SO₄ and NaOH and give its pH. Sodium sulphate, pH 7. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R13",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "What is an olfactory indicator? Give two examples. Why is it useful for a visually impaired student?",
+  "answer": "A substance whose smell changes in acidic or basic medium is called an olfactory indicator.\nExamples: vanilla essence and clove oil (onion also).\nA visually impaired student cannot see a colour change but can smell the change.",
+  "marks": 2,
+  "keywords": [
+   "smell/odour",
+   "vanilla/clove/onion",
+   "colour/cannot see/can smell"
+  ],
+  "explain": "Olfactory means 'related to the sense of smell'.",
+  "ways": [
+   "MCQ: which indicator can a visually impaired student use: turmeric, vanilla essence, methyl orange or litmus? Vanilla essence. (2026)",
+   "MCQ: which indicator can a visually challenged student use to find an acid: blue litmus, clove oil, red cabbage extract or methyl orange? Clove oil. (2026)",
+   "MCQ: choose a pair of olfactory indicators. Clove oil and vanilla essence. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R14",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Dry HCl gas does not change the colour of dry blue litmus paper, but dilute hydrochloric acid turns it red. Why?",
+  "answer": "Acidic behaviour is due to H⁺ (H₃O⁺) ions.\nDry HCl gas has no water, so it does not form ions and the dry litmus does not change.\nIn water, HCl forms ions: HCl + H₂O → H₃O⁺ + Cl⁻. These ions turn blue litmus red.",
+  "marks": 2,
+  "keywords": [
+   "H⁺ ions/H₃O⁺/hydrogen ions/hydronium/ions",
+   "no water/absence of water/water",
+   "does not form ions/not ionise/ions"
+  ],
+  "explain": "If the litmus paper is moist, even HCl gas turns it red.",
+  "ways": [
+   "Why do acids not show acidic behaviour without water? H⁺ ions separate from the acid only in water. (2026)",
+   "Concentrated H₂SO₄ is added to 1 g of solid sodium chloride. Name the gas and give its action on dry and wet blue litmus paper. HCl gas; dry litmus does not change, wet litmus turns red, so the gas is acidic only with water. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R15",
+  "year": 2026,
+  "paper": "31/5",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "q": "Which row gives the correct nature of the salt?",
+  "options": [
+   "NaCl from HCl and NaOH – basic",
+   "CH₃COONa from CH₃COOH and NaOH – basic",
+   "Na₂CO₃ from H₂CO₃ and NaOH – neutral",
+   "Na₂SO₄ from H₂SO₄ and NaOH – acidic"
+  ],
+  "answer": 1,
+  "explain": "Acetic acid is weak and sodium hydroxide is strong, so sodium acetate is basic. NaCl and Na₂SO₄ are neutral, and Na₂CO₃ is basic.\nKey idea: Compare the strength of the parent acid and the parent base.",
+  "marks": 1,
+  "ways": [
+   "MCQ: a salt solution has pH 9. It is formed from a weak acid and a strong base. (2024)",
+   "MCQ: which salt solution has pH more than 7: NH₄Cl, NaCl, Na₂CO₃ or NaNO₃? Na₂CO₃. (2023)",
+   "MCQ: choose the correct match of salt, acid, base and nature. Sodium carbonate, H₂CO₃, NaOH, basic. (2023)",
+   "Define a basic salt with an example. A salt of a weak acid and a strong base, with pH more than 7, e.g. Na₂CO₃. (2026)",
+   "Assertion–Reason: sodium acetate is a basic salt because it is a salt of a weak acid and a strong base. Both true, and R explains A. (2026)"
+  ]
+ },
+ {
+  "id": "c10-2-R16",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Which property of baking soda makes it useful (a) as an antacid, (b) in baking powder and (c) in soda-acid fire extinguishers?",
+  "answer": "(a) It is a mild, non-corrosive basic salt, so it neutralises the excess acid in the stomach.\n(b) It reacts with a mild edible acid and gives carbon dioxide, which makes the dough rise.\n(c) It reacts with the acid in the extinguisher and gives carbon dioxide, which puts out the fire.",
+  "marks": 3,
+  "keywords": [
+   "basic/base/alkaline",
+   "neutralises",
+   "carbon dioxide/CO₂"
+  ],
+  "explain": "The equation NaHCO₃ + HCl → NaCl + H₂O + CO₂ fits all these uses.",
+  "ways": [
+   "MCQ: which chemical is used in soda-acid fire extinguishers? Sodium hydrogen carbonate. (2026)",
+   "MCQ: which compound is used both as an antacid and in a fire extinguisher? Sodium hydrogen carbonate. (2026)",
+   "X is used in baking and gives with dilute HCl a gas Y used in one type of fire extinguisher. Name them and give the equation. X is NaHCO₃ and Y is CO₂; NaHCO₃ + HCl → NaCl + H₂O + CO₂. (2026)",
+   "Why is baking soda an ingredient of antacids? It is alkaline and neutralises excess acid in the stomach. (2026, 2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R17",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2025,
+    "31/5"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write two uses of each product of the chlor-alkali process.",
+  "answer": "Chlorine: water treatment, making PVC, disinfectants and bleaching powder.\nHydrogen: fuel, margarine, making ammonia for fertilisers.\nSodium hydroxide: making soaps and detergents, paper making, degreasing metals.",
+  "marks": 3,
+  "keywords": [
+   "water treatment/PVC/disinfectants/bleaching powder/swimming pools",
+   "fuel/margarine/ammonia/fertilisers",
+   "soaps/paper/detergents/degreasing"
+  ],
+  "explain": "Hydrogen and chlorine together are also used to make hydrochloric acid.",
+  "ways": [
+   "MCQ: the chlorine from the electrolysis of brine is used to make what? Disinfectants. (2025)",
+   "List two uses of any one product of the electrolysis of brine. (2025)",
+   "List two uses each of the two gases formed. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R18",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/4"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "q": "Egg shells are treated with a solution S. A colourless gas G comes out and turns lime water milky. What are S and G?",
+  "options": [
+   "S = NaCl, G = CO₂",
+   "S = HCl, G = CO₂",
+   "S = H₂SO₄, G = SO₂",
+   "S = HCl, G = H₂"
+  ],
+  "answer": 1,
+  "explain": "Egg shells contain calcium carbonate. An acid reacts with it: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂.\nKey idea: Carbonate + acid → salt + water + a gas.",
+  "traps": [
+   "Sodium chloride is a neutral salt and does not react with egg shells."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: a metal carbonate and a solution X give a salt, water and a gas Y. X is hydrochloric acid and Y is carbon dioxide. (2026)",
+   "MCQ: which solution gives a gas with crushed egg shells that turns lime water milky: KCl, HCl, NaCl or NH₄Cl? HCl. (2026)",
+   "MCQ: sodium bicarbonate + dilute HCl gives which gas? Carbon dioxide, which turns lime water milky. (2023)",
+   "MCQ: hydrochloric acid does not give carbon dioxide with which of these: limestone, lime water, baking soda, marble? Lime water, because it is calcium hydroxide. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R19",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Dilute hydrochloric acid is added slowly to a small amount of copper oxide, with stirring.\n(a) Name the compound formed and give the colour of the solution.\n(b) Write the balanced equation.\n(c) What does this show about the nature of copper oxide?",
+  "answer": "(a) Copper(II) chloride is formed. The solution is blue-green.\n(b) CuO + 2HCl → CuCl₂ + H₂O\n(c) Copper oxide reacts with an acid to give salt and water, like a base does. So copper oxide is basic.",
+  "marks": 3,
+  "keywords": [
+   "copper(II) chloride/copper chloride/CuCl₂",
+   "blue-green/blue green/green",
+   "CuO + 2HCl/2HCl",
+   "basic"
+  ],
+  "explain": "Metallic oxide + acid → salt + water. So metal oxides are called basic oxides.",
+  "ways": [
+   "MCQ: the solution changes colour when dilute HCl is added to copper oxide. Which compound gives the colour? Copper(II) chloride, which is blue-green. (2026)"
+  ]
+ },
+ {
+  "id": "c10-2-R20",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Five solutions A, B, C, D and E have pH 4, 1, 13, 7 and 10.\n(a) Which one is strongly acidic, strongly alkaline, weakly acidic, neutral and weakly alkaline?\n(b) Arrange them in increasing order of H⁺ ion concentration. Give the reason.",
+  "answer": "(a) Strongly acidic: B (pH 1)\nStrongly alkaline: C (pH 13)\nWeakly acidic: A (pH 4)\nNeutral: D (pH 7)\nWeakly alkaline: E (pH 10)\n(b) C < E < D < A < B\nReason: the lower the pH, the higher the H⁺ ion concentration.",
+  "marks": 3,
+  "keywords": [
+   "strongly acidic: B/B (pH 1)",
+   "strongly alkaline: C/C (pH 13)",
+   "neutral: D/D (pH 7)",
+   "C < E < D < A < B",
+   "lower the pH/lower pH/low pH/higher the pH/higher pH"
+  ],
+  "explain": "The order of H⁺ concentration is opposite to the order of pH.",
+  "ways": [
+   "Solutions A, B and C have pH 3, 5 and 7. Which has the most H⁺ ions? A. (2026)",
+   "Solutions A, B, C and D have pH 5, 1, 9 and 13. Which is strongly alkaline and which is strongly acidic? D and B. (2026)",
+   "A has pH 6 and B has pH 10. Which has more H⁺ ions? A. (2026)",
+   "MCQ: on a pH scale A is at 5, B at 7, C at 13 and D at 3. They are a weak acid, neutral, a strong base and a strong acid. (2025)",
+   "P is a strong acid and Q is a strong base. Where do they lie on the pH scale? P near 0–4 and Q near 12–14. (2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R21",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "2.3 pH and its importance",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2026,
+    "31/5"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "31/2"
+   ],
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a universal indicator? How does it tell the pH of a solution? Why is it better than litmus?",
+  "answer": "A universal indicator is a mixture of several indicators.\nIt shows different colours at different concentrations of hydrogen ions. The colour is matched with a colour chart to read the pH.\nLitmus only tells if a solution is acidic or basic. A universal indicator also tells how strong the acid or base is.",
+  "marks": 2,
+  "keywords": [
+   "mixture of several indicators/mixture",
+   "different colours",
+   "strong/strength"
+  ],
+  "explain": "pH paper is paper soaked in universal indicator.",
+  "ways": [
+   "Which type of indicator tells how strong an acid or a base is? Universal indicator. (2026)",
+   "List two ways of finding the pH of a solution. pH paper and universal indicator solution. (2023)",
+   "How is a universal indicator better than litmus? Litmus only tells acid or base; a universal indicator also tells how strong it is. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R22",
+  "year": 2026,
+  "paper": "31/1",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/1"
+   ],
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do we feel pain and irritation when a honey-bee stings? How does rubbing baking soda give relief?",
+  "answer": "A bee sting leaves an acid (methanoic acid) in the skin, which causes pain and irritation.\nBaking soda is a mild base. It neutralises the acid and gives relief.",
+  "marks": 2,
+  "keywords": [
+   "acid/methanoic acid",
+   "mild base/base/basic",
+   "neutralises"
+  ],
+  "explain": "Dock leaves, which often grow near nettles, give relief from a nettle sting.",
+  "ways": [
+   "Why is baking soda rubbed on a bee sting? It is a mild base and neutralises the acid. (2026, 2025, 2023)",
+   "Name the acid in an ant sting, give its formula and a way to get relief. Methanoic acid, HCOOH; rub a mild base such as baking soda. (2026)",
+   "Give one remedy for a honey-bee or nettle sting. Rub a mild base like baking soda; for nettle, rub a dock leaf. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R23",
+  "year": 2025,
+  "paper": "31/5",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/5"
+   ],
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Zinc gives the same gas with dilute hydrochloric acid and with sodium hydroxide solution.\n(a) Name the gas. How will you test it?\n(b) Write an equation for each reaction and name the zinc compound formed.",
+  "answer": "(a) The gas is hydrogen. Bring a burning candle or matchstick near it: it burns with a pop sound.\n(b) With acid: Zn + 2HCl → ZnCl₂ + H₂. The compound is zinc chloride.\nWith base: Zn + 2NaOH → Na₂ZnO₂ + H₂. The compound is sodium zincate.",
+  "marks": 3,
+  "keywords": [
+   "hydrogen",
+   "pop sound/pop",
+   "zinc chloride/ZnCl₂",
+   "sodium zincate/Na₂ZnO₂/zincate"
+  ],
+  "explain": "All metals do not react with bases. Zinc and aluminium are the usual examples.",
+  "ways": [
+   "Some metals react with acids to give a salt and hydrogen. Show it with an example and test the gas. Zn + H₂SO₄ → ZnSO₄ + H₂; it burns with a pop sound. (2024)",
+   "MCQ: a metal X gives the same gas G with sodium hydroxide and with dilute sulphuric acid. X is zinc and G is hydrogen. (2025)",
+   "Write equations for aluminium with dilute H₂SO₄ and with NaOH. 2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂; 2Al + 2NaOH + 2H₂O → 2NaAlO₂ + 3H₂. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R24",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "q": "Which compound is used in the glass, soap and paper industries?",
+  "options": [
+   "NaHCO₃",
+   "CaOCl₂",
+   "Na₂CO₃·10H₂O",
+   "NaCl"
+  ],
+  "answer": 2,
+  "explain": "Washing soda, Na₂CO₃·10H₂O, is used in the glass, soap and paper industries.\nKey idea: It is sodium carbonate with ten water molecules.",
+  "traps": [
+   "NaHCO₃ is baking soda, not washing soda."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: which formula is washing soda? Na₂CO₃·10H₂O. (2025, 2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R25",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2025,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "q": "Granulated zinc is warmed with sodium hydroxide solution. Which compound of zinc is formed?",
+  "options": [
+   "ZnO",
+   "Zn(OH)₂",
+   "Na₂ZnO₂",
+   "NaZnO₂"
+  ],
+  "answer": 2,
+  "explain": "Zn + 2NaOH → Na₂ZnO₂ + H₂. The salt is sodium zincate, and hydrogen gas is given out.\nKey idea: The salt must balance with 2 Na and 1 Zn.",
+  "traps": [
+   "Zinc oxide is not formed. Hydrogen is the gas in this reaction."
+  ],
+  "marks": 1,
+  "ways": [
+   "Write the balanced equation for zinc + sodium hydroxide. Zn + 2NaOH → Na₂ZnO₂ + H₂. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R26",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "When is rainwater called acid rain? How does it harm the animals living in a river?",
+  "answer": "Rainwater is called acid rain when its pH is less than 5.6.\nWhen acid rain flows into a river, it lowers the pH of the river water. Aquatic animals can live only in a narrow pH range, so their survival becomes difficult.",
+  "marks": 2,
+  "keywords": [
+   "less than 5.6/below 5.6/5.6",
+   "lowers the pH/lowers/decreases/falls",
+   "survival/survive/die/live"
+  ],
+  "explain": "Normal rain is also slightly acidic because of dissolved CO₂.",
+  "ways": [
+   "MCQ: when is rainwater called acid rain? When its pH is below 5.6. (2026)",
+   "Rainwater from city A has pH 6.1 and from city B has pH 5.3. Which is more acidic, and what happens to a pond that gets the water of city B? City B, because lower pH means more acidic; the pond's pH falls and aquatic life finds it hard to survive. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R27",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2025,
+    "31/5"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the formula of washing soda. How is it obtained from baking soda? Give two uses.",
+  "answer": "Formula: Na₂CO₃·10H₂O\nBaking soda is heated to get sodium carbonate, which is then recrystallised from water.\n2NaHCO₃ → Na₂CO₃ + H₂O + CO₂ (on heating)\nNa₂CO₃ + 10H₂O → Na₂CO₃·10H₂O\nUses: in glass, soap and paper industries; for removing permanent hardness of water.",
+  "marks": 3,
+  "keywords": [
+   "Na₂CO₃·10H₂O/Na₂CO₃ 10H₂O",
+   "2NaHCO₃",
+   "recrystallised/crystallised/crystallisation",
+   "glass/soap/paper",
+   "hardness of water/hardness/cleaning"
+  ],
+  "explain": "Also used to make borax and as a cleaning agent at home.",
+  "ways": [
+   "Compound A is used in soda-acid fire extinguishers and gives B on heating. B removes permanent hardness of water. A is NaHCO₃ and B is sodium carbonate, Na₂CO₃. (2026)",
+   "A compound made from baking soda is used in glass, soap and paper industries. Identify it and say if it is acidic, basic or neutral. Washing soda; basic, as it is a salt of a weak acid and a strong base. (2024)",
+   "A basic salt X is made by heating baking soda and then crystallising. Identify X and give two industrial uses. Washing soda; glass and paper industries. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R28",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "2.4 Salts",
+  "level": "hard",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2025,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "How is washing soda prepared from sodium chloride? Give the equations. Write four uses of washing soda.",
+  "answer": "(1) Carbon dioxide and ammonia are passed into brine:\nNaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃\n(2) Sodium hydrogen carbonate is heated:\n2NaHCO₃ → Na₂CO₃ + H₂O + CO₂\n(3) Sodium carbonate is recrystallised from water:\nNa₂CO₃ + 10H₂O → Na₂CO₃·10H₂O\nUses: (i) glass, soap and paper industries (ii) making sodium compounds such as borax (iii) cleaning agent at home (iv) removing permanent hardness of water.",
+  "marks": 5,
+  "keywords": [
+   "NH₄Cl + NaHCO₃/NaHCO₃",
+   "2NaHCO₃",
+   "10H₂O",
+   "glass/soap/paper",
+   "borax",
+   "cleaning",
+   "hardness"
+  ],
+  "explain": "Common salt → baking soda → sodium carbonate → washing soda.",
+  "ways": [
+   "X is used in glass, soap and paper industries and gives a salt, water and carbon dioxide with ethanoic acid. Identify X, show how it is made from brine and give its number of water molecules. Na₂CO₃·10H₂O; ten. (2023)",
+   "Write the balanced equations for the preparation of sodium carbonate. (2026)"
+  ]
+ },
+ {
+  "id": "c10-2-R29",
+  "year": 2026,
+  "paper": "31/3",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/3"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do blue crystals of copper sulphate turn white on heating? Write the equation.",
+  "answer": "On heating, the crystals lose their water of crystallisation. The salt without water is white.\nCuSO₄·5H₂O (blue) → CuSO₄ (white) + 5H₂O",
+  "marks": 2,
+  "keywords": [
+   "lose/loses/lost/removed",
+   "water of crystallisation",
+   "CuSO₄·5H₂O/5H₂O"
+  ],
+  "explain": "Add a few drops of water and the blue colour comes back.",
+  "ways": [
+   "Write the equation for heating blue copper sulphate crystals. CuSO₄·5H₂O → CuSO₄ + 5H₂O. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R30",
+  "year": 2025,
+  "paper": "31/S Compartment",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "Dilute hydrochloric acid is added to sodium carbonate and the gas formed is passed through lime water.\n(a) Name the gas and write the equation for its formation.\n(b) What is seen in the lime water at first, and when excess gas is passed? Give equations.",
+  "answer": "(a) The gas is carbon dioxide.\nNa₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂\n(b) At first the lime water turns milky because insoluble calcium carbonate is formed.\nCa(OH)₂ + CO₂ → CaCO₃ + H₂O\nWith excess gas the milkiness disappears because calcium hydrogen carbonate is formed, which is soluble in water.\nCaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂",
+  "marks": 3,
+  "keywords": [
+   "carbon dioxide/CO₂",
+   "milky",
+   "calcium carbonate/CaCO₃",
+   "calcium hydrogen carbonate/Ca(HCO₃)₂",
+   "soluble"
+  ],
+  "explain": "Milky = CaCO₃. Clear again = Ca(HCO₃)₂.",
+  "ways": [
+   "MCQ: the gas from sodium carbonate and dilute HCl is passed into calcium hydroxide solution. It turns milky because calcium carbonate forms, then clear because soluble calcium hydrogen carbonate forms. (2023)",
+   "White marble pieces are dropped in dilute HCl and the gas is passed through lime water. Name the gas and give the changes. Carbon dioxide; milky first, clear with excess gas. (2023)",
+   "How is the gas from sodium carbonate + dilute HCl tested in the laboratory? Pass it through lime water, which turns milky. (2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R31",
+  "year": 2025,
+  "paper": "31/S Compartment",
+  "topic": "2.3 pH and its importance",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/2"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "What is the pH scale? Write two features of it.",
+  "answer": "The pH scale is used to measure the hydrogen ion concentration in a solution.\n(1) It runs from 0 (very acidic) to 14 (very alkaline). A neutral solution has pH 7; below 7 is acidic and above 7 is basic.\n(2) The higher the hydrogen ion concentration, the lower the pH.",
+  "marks": 2,
+  "keywords": [
+   "hydrogen ion concentration/hydrogen ion/H⁺",
+   "0",
+   "14",
+   "lower the pH/lower"
+  ],
+  "explain": "'p' in pH stands for 'potenz', a German word that means power.",
+  "ways": [
+   "What is meant by the pH of a solution? (2024)",
+   "Define the pH scale. (2024)",
+   "How are hydrogen ion concentration and pH related? The higher the H⁺ concentration, the lower the pH. (2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R32",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Solution X gives a red colour and solution Y gives a blue colour with universal indicator.\n(a) Which one has the higher hydrogen ion concentration? Why?\n(b) X and Y are mixed in proper amounts and the mixture turns the indicator green. What is the nature of the salt formed? Why?",
+  "answer": "(a) X. A red colour shows a strong acid with a low pH, so X has more H⁺ ions. Blue shows that Y is basic.\n(b) The salt is neutral. Green colour shows pH 7. The acid X and the base Y have neutralised each other completely.",
+  "marks": 3,
+  "keywords": [
+   "X",
+   "low pH/acid/acidic",
+   "neutral",
+   "pH 7/green"
+  ],
+  "explain": "A neutral salt is formed here from a strong acid and a strong base.",
+  "ways": [
+   "pH paper turns light green in A, blue in B, green in C and red in D. Which solution has the most H⁺ ions and which has the most OH⁻ ions? D and B; e.g. D is HCl and B is NaOH. Mixed in equal proportions they give pH 7. (2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R33",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "31/1"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "q": "Which salt has the maximum number of water molecules in one formula unit of its crystals?",
+  "options": [
+   "FeSO₄",
+   "Na₂CO₃",
+   "CuSO₄",
+   "CaSO₄"
+  ],
+  "answer": 1,
+  "explain": "The crystals are Na₂CO₃·10H₂O, FeSO₄·7H₂O, CuSO₄·5H₂O and CaSO₄·2H₂O (gypsum).\nKey idea: Recall the numbers 10, 7, 5 and 2.",
+  "marks": 1,
+  "ways": [
+   "MCQ: which salt has seven molecules of water of crystallisation? FeSO₄. (2025)",
+   "MCQ: which has the fewest water molecules: washing soda, gypsum, ferrous sulphate or copper sulphate? Gypsum, with 2. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R34",
+  "year": 2026,
+  "paper": "31/7 Compartment",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "q": "Which pair has only natural indicators?",
+  "options": [
+   "Litmus and turmeric",
+   "Litmus and methyl orange",
+   "Phenolphthalein and methyl orange",
+   "Turmeric and phenolphthalein"
+  ],
+  "answer": 0,
+  "explain": "Litmus comes from lichens and turmeric comes from a plant. Methyl orange and phenolphthalein are synthetic indicators.\nKey idea: Ask which ones come from plants or other living things.",
+  "marks": 1,
+  "ways": [
+   "MCQ: turmeric is an example of which type of indicator? Natural indicator. (2026)",
+   "MCQ: phenolphthalein is an example of which type of indicator? Synthetic indicator. (2026)"
+  ]
+ },
+ {
+  "id": "c10-2-R35",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2024,
+    "31/5"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "q": "A solution turns red litmus blue. Which of these, added in excess, will reverse the change?",
+  "options": [
+   "Slaked lime",
+   "Baking soda",
+   "Hydrochloric acid",
+   "Sodium hydroxide"
+  ],
+  "answer": 2,
+  "explain": "The solution is basic. Excess acid first neutralises the base and then makes the mixture acidic, so the litmus turns red again.\nKey idea: To reverse a base, add the opposite kind of substance.",
+  "traps": [
+   "Baking soda and slaked lime are themselves basic."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: a solution turns blue litmus red. Which one, added in excess, reverses the change: lemon juice, magnesium hydroxide, vinegar or calcium sulphate? Magnesium hydroxide. (2023)",
+   "MCQ: solution A turns phenolphthalein pink. The pink colour goes when B is added and comes back when more A is added. How does the mixture change? Basic → acidic → basic. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R36",
+  "year": 2026,
+  "paper": "31/7 Compartment",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why does distilled water not conduct electricity, while rainwater does?",
+  "answer": "Distilled water is pure and has no dissolved salts or acids, so it has almost no ions to carry the current.\nRainwater has dissolved carbon dioxide and other gases, which form acids and give ions. These ions carry the current.",
+  "marks": 2,
+  "keywords": [
+   "no ions/ions",
+   "dissolved/carbon dioxide/acids/salts"
+  ],
+  "explain": "The same idea explains why acidified water conducts well.",
+  "ways": [
+   "Why is acidified water a good conductor of electricity? The acid gives H⁺ (H₃O⁺) ions, which carry the current. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R37",
+  "year": 2026,
+  "paper": "31/4",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/4"
+   ],
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Hydrochloric acid and acetic acid solutions have the same concentration, but they do not give the same amount of hydrogen ions. Why?",
+  "answer": "Hydrochloric acid is a strong acid. It gives more H⁺ ions in water.\nAcetic acid is a weak acid. It gives fewer H⁺ ions, even at the same concentration.",
+  "marks": 2,
+  "keywords": [
+   "strong acid/strong",
+   "weak acid/weak",
+   "more H⁺ ions/more/completely/fully",
+   "fewer H⁺ ions/fewer/less/partially/partly"
+  ],
+  "explain": "Strong or weak depends on the H⁺ ions formed, not on how concentrated the acid is.",
+  "ways": [
+   "What are strong acids and weak acids? (2026)",
+   "From nitric, hydrochloric, acetic, sulphuric and formic acid, pick the weak acids. Acetic acid and formic acid. (2026)",
+   "How is a strong acid different from a weak base in terms of ions? A strong acid gives more H⁺ ions in water; a weak base gives fewer OH⁻ ions. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R38",
+  "year": 2026,
+  "paper": "31/2",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/2"
+   ],
+   [
+    2026,
+    "31/7 Compartment"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Name the sodium compound used to remove permanent hardness of water. Write its formula.",
+  "answer": "Washing soda (sodium carbonate decahydrate), Na₂CO₃·10H₂O.",
+  "marks": 1,
+  "keywords": [
+   "washing soda/sodium carbonate",
+   "Na₂CO₃·10H₂O/Na₂CO₃"
+  ],
+  "explain": "Baking soda (NaHCO₃) is not used for this.",
+  "ways": [
+   "MCQ: which compound removes permanent hardness of water: bleaching powder, washing soda, baking soda or caustic soda? Washing soda. (2026)"
+  ]
+ },
+ {
+  "id": "c10-2-R39",
+  "year": 2026,
+  "paper": "31/8 Compartment",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2025,
+    "31/5"
+   ],
+   [
+    2025,
+    "31/6"
+   ]
+  ],
+  "q": "In which two of these is water of crystallisation present?\n(i) Bleaching powder (ii) Plaster of Paris (iii) Washing soda (iv) Baking soda",
+  "options": [
+   "(i) and (iii)",
+   "(ii) and (iv)",
+   "(i) and (iv)",
+   "(ii) and (iii)"
+  ],
+  "answer": 3,
+  "explain": "Plaster of Paris is CaSO₄·½H₂O and washing soda is Na₂CO₃·10H₂O. Bleaching powder (CaOCl₂) and baking soda (NaHCO₃) have no water of crystallisation.\nKey idea: Write the four formulae and look for ·H₂O.",
+  "traps": [
+   "The H in NaHCO₃ is not water."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: which of these do not have water of crystallisation: bleaching powder, baking soda, gypsum, washing soda? Bleaching powder and baking soda. (2026)",
+   "MCQ: what is common to crystals of washing soda, copper sulphate, gypsum and ferrous sulphate? All have a fixed number of water molecules in one formula unit. (2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R40",
+  "year": 2025,
+  "paper": "31/S Compartment",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "A compound X loses water at 373 K and becomes Y. Doctors use Y to support fractured bones.\n(a) Identify X and Y.\n(b) How can X be obtained again from Y?",
+  "answer": "(a) X is gypsum, CaSO₄·2H₂O. Y is Plaster of Paris, CaSO₄·½H₂O.\n(b) Mix Y with water. It sets into a hard solid mass of gypsum.\nCaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O",
+  "marks": 2,
+  "keywords": [
+   "gypsum",
+   "Plaster of Paris",
+   "mix with water/water"
+  ],
+  "explain": "This change is why a wet plaster becomes hard on the limb."
+ },
+ {
+  "id": "c10-2-R41",
+  "year": 2024,
+  "paper": "31/4",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "31/4"
+   ],
+   [
+    2023,
+    "31/6"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "q": "A salt solution turns blue litmus red. The salt can be formed from which pair?",
+  "options": [
+   "HNO₃ and NaOH",
+   "H₂SO₄ and KOH",
+   "HCl and NH₄OH",
+   "CH₃COOH and NaOH"
+  ],
+  "answer": 2,
+  "explain": "HCl is a strong acid and NH₄OH is a weak base, so NH₄Cl is an acidic salt with pH less than 7.\nKey idea: Find the pair with a strong acid and a weak base.",
+  "traps": [
+   "CH₃COOH and NaOH give a basic salt."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ: ammonium chloride solution turns universal indicator paper pink. It is an acidic salt of a strong acid and a weak base with pH less than 7. (2023)",
+   "MCQ: which salt solution has pH less than 7: sodium chloride, potassium sulphate, sodium carbonate or ammonium chloride? Ammonium chloride. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R42",
+  "year": 2026,
+  "paper": "Visually impaired Compartment",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a neutralisation reaction? Write one equation and name the salt formed.",
+  "answer": "The reaction between an acid and a base to give a salt and water is called neutralisation.\nHCl + NaOH → NaCl + H₂O\nThe salt is sodium chloride.",
+  "marks": 2,
+  "keywords": [
+   "acid and a base/acid and base",
+   "salt and water",
+   "HCl + NaOH/NaOH",
+   "sodium chloride/NaCl"
+  ],
+  "explain": "In this reaction H⁺ from the acid joins OH⁻ from the base to form water.",
+  "ways": [
+   "Define neutralisation and give one example. (2026)"
+  ]
+ },
+ {
+  "id": "c10-2-R43",
+  "year": 2026,
+  "paper": "31/8 Compartment",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Solution X has pH 3.0 and solution Y has pH 9.5. Which one turns blue litmus red? Which one turns colourless phenolphthalein pink? Give the reason.",
+  "answer": "X turns blue litmus red because its pH is less than 7, so it is acidic.\nY turns phenolphthalein pink because its pH is more than 7, so it is basic.",
+  "marks": 2,
+  "keywords": [
+   "X turns blue litmus red/X",
+   "Y turns phenolphthalein pink/Y",
+   "acidic",
+   "basic"
+  ],
+  "explain": "Phenolphthalein stays colourless in acids.",
+  "ways": [
+   "MCQ-type: which of these turn phenolphthalein pink: CH₃COOH, Ca(OH)₂, HCl, NaOH? Ca(OH)₂ and NaOH, because both are bases. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R44",
+  "year": 2026,
+  "paper": "31/8 Compartment",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/8 Compartment"
+   ],
+   [
+    2025,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Dry hydrogen chloride gas is prepared on a humid day. Why is the gas passed through a guard tube with calcium chloride?",
+  "answer": "Calcium chloride absorbs moisture from the gas, so dry HCl gas is obtained.",
+  "marks": 1,
+  "keywords": [
+   "absorbs moisture/moisture/water"
+  ],
+  "explain": "Calcium oxide and calcium hydroxide are not used because they are basic and react with HCl.",
+  "ways": [
+   "MCQ: which substance is kept in the guard tube when dry HCl gas is made in humid weather? Calcium chloride. (2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R45",
+  "year": 2025,
+  "paper": "31/3",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Describe an activity to show that alcohol and glucose contain hydrogen but are not acids. Give the reason.",
+  "answer": "(1) Fix two nails on a cork and place it in a 100 mL beaker. Connect the nails to a 6 V battery through a bulb and a switch.\n(2) Pour dilute hydrochloric acid in the beaker and switch on: the bulb glows.\n(3) Repeat with glucose solution and then with alcohol solution: the bulb does not glow.\nReason: the acid gives H⁺ ions in water and ions carry the current. Glucose and alcohol do not give H⁺ ions, so they are not acids.",
+  "marks": 3,
+  "keywords": [
+   "bulb glows/glows",
+   "does not glow",
+   "H⁺ ions/ions",
+   "nails/electrodes/rods"
+  ],
+  "explain": "Draw the beaker, cork with two nails, battery, bulb and switch in your notebook.",
+  "ways": [
+   "Why does the bulb glow for common salt and lemon juice but not for sugar and alcohol? The first two give ions in water; the others do not. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R46",
+  "year": 2025,
+  "paper": "31/3",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Which ion do acids give in water? Which ion do bases give in water? Write one equation for each.",
+  "answer": "Acids give hydrogen ions, H⁺ (as hydronium ions, H₃O⁺).\nHCl + H₂O → H₃O⁺ + Cl⁻\nBases give hydroxide ions, OH⁻.\nKOH → K⁺ + OH⁻ (in water)",
+  "marks": 2,
+  "keywords": [
+   "H⁺/H₃O⁺/hydronium",
+   "OH⁻/hydroxide"
+  ],
+  "explain": "Neutralisation is just H⁺ + OH⁻ → H₂O.",
+  "ways": [
+   "Write an equation to show the ions formed when potassium hydroxide dissolves in water. KOH → K⁺ + OH⁻. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R47",
+  "year": 2025,
+  "paper": "31/3",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "What is an alkali? Why is sodium hydroxide called an alkali, while ferric hydroxide is not?",
+  "answer": "A base that dissolves in water is called an alkali.\nSodium hydroxide is a base that is soluble in water, so it is an alkali. Ferric hydroxide is also a base, but it is not soluble in water.",
+  "marks": 2,
+  "keywords": [
+   "soluble in water/dissolves in water",
+   "not soluble/insoluble"
+  ],
+  "explain": "All alkalis are bases, but all bases are not alkalis.",
+  "ways": [
+   "What are alkalis? Give one example. Bases that dissolve in water, e.g. NaOH. (2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R48",
+  "year": 2025,
+  "paper": "31/3",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "What is meant by a family of salts? Show that sodium chloride and washing soda belong to the same family. Name the cation and the anion in calcium sulphate.",
+  "answer": "Salts that have the same positive ion or the same negative ion belong to one family.\nSodium chloride (NaCl) and washing soda (Na₂CO₃·10H₂O) both have the sodium ion, Na⁺, so both belong to the family of sodium salts.\nCalcium sulphate: cation Ca²⁺, anion SO₄²⁻.",
+  "marks": 2,
+  "keywords": [
+   "same positive ion or the same negative ion/same",
+   "sodium ion/Na⁺/sodium salts",
+   "Ca²⁺/Ca₂+",
+   "SO₄²⁻"
+  ],
+  "explain": "NaCl and KCl belong to the family of chloride salts.",
+  "ways": [
+   "MCQ: which group is a family of salts: NaCl, Na₂SO₄, CaSO₄; or K₂SO₄, Na₂SO₄, CaSO₄; or NaNO₃, CaCO₃, Na₂CO₃; or MgSO₄, CuSO₄, MgCl₂? K₂SO₄, Na₂SO₄, CaSO₄, because all are sulphates. (2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R49",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the balanced equation for the reaction when sodium hydrogen carbonate is heated during cooking. Name the gas given out.",
+  "answer": "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂ (on heating)\nThe gas is carbon dioxide.",
+  "marks": 2,
+  "keywords": [
+   "2NaHCO₃",
+   "Na₂CO₃ + H₂O + CO₂/Na₂CO₃",
+   "carbon dioxide/CO₂"
+  ],
+  "explain": "Write the coefficient 2 in front of NaHCO₃, or the equation is not balanced.",
+  "ways": [
+   "A is a mild, non-corrosive basic salt used for faster cooking. On strong heating it gives B, which removes permanent hardness of water. Identify A and B. A is NaHCO₃ and B is sodium carbonate, Na₂CO₃. (2025)"
+  ]
+ },
+ {
+  "id": "c10-2-R50",
+  "year": 2025,
+  "paper": "31/S Compartment",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/S Compartment"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens if Plaster of Paris is stored in a container that is not moisture-proof? Give the reason.",
+  "answer": "It absorbs moisture from the air and changes into gypsum, a hard solid mass. Then it cannot be used as plaster.",
+  "marks": 1,
+  "keywords": [
+   "moisture/water",
+   "gypsum",
+   "hard"
+  ],
+  "explain": "CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O",
+  "ways": [
+   "Why should Plaster of Paris be kept in a moisture-proof container? It takes up moisture and sets into hard gypsum. (2025, 2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R51",
+  "year": 2024,
+  "paper": "Visually impaired Compartment",
+  "topic": "2.4 Salts",
+  "level": "hard",
+  "asked": [
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "31/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Answer with reasons:\n(a) What is the pH of sodium chloride solution?\n(b) What colour does universal indicator give in ammonium nitrate solution?\n(c) What happens to blue litmus solution when potassium carbonate is added?",
+  "answer": "(a) pH 7. Sodium chloride is a salt of a strong acid (HCl) and a strong base (NaOH), so it is neutral.\n(b) Orange to red. Ammonium nitrate is a salt of a strong acid (HNO₃) and a weak base (NH₄OH), so its solution is acidic.\n(c) No change; it stays blue. Potassium carbonate is a salt of a weak acid (H₂CO₃) and a strong base (KOH), so it is basic.",
+  "marks": 3,
+  "keywords": [
+   "pH 7/7",
+   "neutral",
+   "acidic",
+   "no change/stays blue",
+   "basic"
+  ],
+  "explain": "The stronger parent decides: strong acid → acidic salt, strong base → basic salt.",
+  "ways": [
+   "The same question with NH₄Y as ammonium sulphate and ZCO₃ as calcium carbonate: pH of NaCl is 7; the ammonium salt solution is acidic, so the indicator turns orange-red; blue litmus does not change. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R52",
+  "year": 2024,
+  "paper": "31/3",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "31/3"
+   ],
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the name and formula of (a) an acidic salt and (b) a basic salt. Name the parent acid and parent base of each.",
+  "answer": "(a) Acidic salt: ammonium chloride, NH₄Cl. Parent acid: hydrochloric acid, HCl. Parent base: ammonium hydroxide, NH₄OH.\n(b) Basic salt: sodium carbonate, Na₂CO₃. Parent acid: carbonic acid, H₂CO₃. Parent base: sodium hydroxide, NaOH.",
+  "marks": 3,
+  "keywords": [
+   "ammonium chloride/NH₄Cl",
+   "hydrochloric acid/HCl",
+   "sodium carbonate/Na₂CO₃",
+   "carbonic acid/H₂CO₃",
+   "sodium hydroxide/NaOH"
+  ],
+  "explain": "Ammonium sulphate and sodium acetate are also correct examples.",
+  "ways": [
+   "Give the parent acid and base of (i) sodium chloride and (ii) ammonium sulphate, and the nature of each salt. (i) HCl and NaOH, neutral; (ii) H₂SO₄ and NH₄OH, acidic. (2024)"
+  ]
+ },
+ {
+  "id": "c10-2-R53",
+  "year": 2023,
+  "paper": "31/1",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/1"
+   ],
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Fresh milk has a pH of 6.\n(a) Does its pH increase or decrease when it changes into curd? Why?\n(b) Why does a milkman add a little baking soda to fresh milk?",
+  "answer": "(a) The pH decreases, because lactic acid is formed when milk turns into curd. Curd is more acidic than milk.\n(b) Baking soda is a mild base. It makes the milk slightly alkaline and neutralises the acid as it forms, so the milk takes longer to turn into curd.",
+  "marks": 2,
+  "keywords": [
+   "decreases/falls/becomes lower",
+   "lactic acid/more acidic/acid",
+   "base/alkaline/basic",
+   "longer/delay/slow/more time"
+  ],
+  "explain": "Such milk also takes a longer time to set as curd.",
+  "ways": [
+   "MCQ: which substance is added to fresh milk (pH 6) to delay curdling? Baking soda. (2023)"
+  ]
+ },
+ {
+  "id": "c10-2-R54",
+  "year": 2026,
+  "paper": "31/7 Compartment",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "31/7 Compartment"
+   ]
+  ],
+  "q": "Which statement about acids is correct?",
+  "options": [
+   "They are bitter and turn red litmus blue",
+   "They are sour and turn red litmus blue",
+   "They are bitter and turn blue litmus red",
+   "They are sour and turn blue litmus red"
+  ],
+  "answer": 3,
+  "explain": "Acids are sour and turn blue litmus red. Bases are bitter and turn red litmus blue.\nKey idea: Think of the taste of lemon juice.",
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R55",
+  "year": 2026,
+  "paper": "31/7 Compartment",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/7 Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why should curd and other sour foods not be kept in copper vessels?",
+  "answer": "Curd and sour foods contain acids. The acids react with the metal of the vessel and form harmful compounds, which spoil the food.",
+  "marks": 1,
+  "keywords": [
+   "acids/acid",
+   "react with the metal/react/reacts",
+   "harmful/toxic/poisonous/poison"
+  ],
+  "explain": "The same reason holds for brass vessels."
+ },
+ {
+  "id": "c10-2-R56",
+  "year": 2026,
+  "paper": "31/5",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "31/5"
+   ]
+  ],
+  "q": "Zinc granules react with dilute sulphuric acid and hydrogen is collected. Acetic acid of the same concentration is used instead. What is seen in the same time?",
+  "options": [
+   "The same amount of hydrogen comes out",
+   "Less hydrogen comes out",
+   "No hydrogen comes out",
+   "Oxygen comes out instead of hydrogen"
+  ],
+  "answer": 1,
+  "explain": "Acetic acid is a weak acid. It gives fewer H⁺ ions, so the reaction is slower and less hydrogen is formed in the same time.\nKey idea: Compare the number of H⁺ ions in the two acids.",
+  "traps": [
+   "A weak acid still reacts with zinc, so the gas does not stop completely."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R57",
+  "year": 2025,
+  "paper": "31/1",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/1"
+   ]
+  ],
+  "q": "Three reactions are done:\n(i) dilute hydrochloric acid + sodium hydroxide\n(ii) magnesium oxide + dilute hydrochloric acid\n(iii) carbon dioxide + sodium hydroxide\nWhat is common to all three?",
+  "options": [
+   "Hydrogen gas is formed",
+   "An acidic salt is formed",
+   "A neutral salt is formed",
+   "A salt and water are formed"
+  ],
+  "answer": 3,
+  "explain": "(i) gives NaCl + H₂O, (ii) gives MgCl₂ + H₂O, (iii) gives Na₂CO₃ + H₂O.\nKey idea: Acid + base, basic oxide + acid, and acidic oxide + base all follow one pattern.",
+  "traps": [
+   "Na₂CO₃ in (iii) is a basic salt, so 'neutral salts' is not true for all."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R58",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Write one balanced equation each for the reaction of an acid with (a) a metal, (b) a base and (c) a metal carbonate.",
+  "answer": "(a) Zn + 2HCl → ZnCl₂ + H₂\n(b) 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O\n(c) Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂",
+  "marks": 3,
+  "keywords": [
+   "ZnCl₂ + H₂/ZnSO₄ + H₂/ZnCl₂/MgCl₂ + H₂",
+   "Na₂SO₄ + 2H₂O/NaCl + H₂O/2H₂O",
+   "H₂O + CO₂/CO₂"
+  ],
+  "explain": "Any other correct balanced equations also get full marks."
+ },
+ {
+  "id": "c10-2-R59",
+  "year": 2025,
+  "paper": "31/2",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/2"
+   ]
+  ],
+  "q": "A warning sign shows a liquid falling on a hand and on a surface and eating them away. The container holding which hydroxide must carry this sign?",
+  "options": [
+   "Magnesium hydroxide",
+   "Aluminium hydroxide",
+   "Sodium hydroxide",
+   "Calcium hydroxide"
+  ],
+  "answer": 2,
+  "explain": "The sign means 'corrosive'. Sodium hydroxide is a strong base and is highly corrosive.\nKey idea: Choose the strongest base.",
+  "traps": [
+   "Magnesium hydroxide is mild. It is used as an antacid."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R60",
+  "year": 2025,
+  "paper": "31/2",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "The pH of a solution falls from 4 to 2.\n(a) What happens to its hydronium ion concentration?\n(b) How does the colour of the pH paper change?",
+  "answer": "(a) The hydronium ion concentration increases, because a lower pH means more H₃O⁺ ions.\n(b) The colour changes from orange to red.",
+  "marks": 2,
+  "keywords": [
+   "increases",
+   "red"
+  ],
+  "explain": "A fall in pH always means a rise in H⁺ ions."
+ },
+ {
+  "id": "c10-2-R61",
+  "year": 2025,
+  "paper": "31/2",
+  "topic": "2.3 pH and its importance",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "A solution has pH 7. Name one compound that you would add to (a) increase its pH and (b) decrease its pH.",
+  "answer": "(a) A base such as sodium hydroxide, NaOH.\n(b) An acid such as hydrochloric acid, HCl.",
+  "marks": 1,
+  "keywords": [
+   "sodium hydroxide/NaOH/base",
+   "hydrochloric acid/HCl/acid"
+  ],
+  "explain": "Bases raise the pH and acids lower it."
+ },
+ {
+  "id": "c10-2-R62",
+  "year": 2025,
+  "paper": "31/2",
+  "topic": "2.3 pH and its importance",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/2"
+   ]
+  ],
+  "q": "In which pH range does the human body work?",
+  "options": [
+   "6.1 to 6.8",
+   "6.5 to 7.3",
+   "7.5 to 8.1",
+   "7.0 to 7.8"
+  ],
+  "answer": 3,
+  "explain": "The body works in the narrow pH range of 7.0 to 7.8.\nKey idea: Blood is very slightly basic, so the range starts at neutral.",
+  "traps": [
+   "The stomach is an exception: its juice is strongly acidic."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R63",
+  "year": 2025,
+  "paper": "31/S Compartment",
+  "topic": "2.3 pH and its importance",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why do farmers treat the soil of their fields with quicklime?",
+  "answer": "The soil has become too acidic. Quicklime (calcium oxide) is a base and neutralises the excess acid in the soil.",
+  "marks": 1,
+  "keywords": [
+   "acidic/acid",
+   "base/basic",
+   "neutralises"
+  ],
+  "explain": "Slaked lime and chalk are used for the same purpose."
+ },
+ {
+  "id": "c10-2-R64",
+  "year": 2025,
+  "paper": "31/2",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "The ash of burnt substance A is dissolved in water to get solution X. The fumes of burnt substance B are passed through water to get solution Y. pH paper turns light blue in X and orange in Y.\n(a) Write the nature and the pH range of X and Y.\n(b) Which one is a metal, A or B? Give the reason.",
+  "answer": "(a) X is basic, because light blue shows a pH above 7, about 9 to 11.\nY is acidic, because orange shows a pH below 7, about 4 to 6.\n(b) A is the metal, because metals form basic oxides. B is a non-metal, because non-metals form acidic oxides.",
+  "marks": 3,
+  "keywords": [
+   "X is basic/basic",
+   "9 to 11/above 7/9",
+   "Y is acidic/acidic",
+   "4 to 6/below 7/4",
+   "A is the metal/A is a metal/basic oxide/basic oxides"
+  ],
+  "explain": "Example: magnesium gives a basic ash and sulphur gives acidic fumes. Different charts give slightly different numbers for orange."
+ },
+ {
+  "id": "c10-2-R65",
+  "year": 2025,
+  "paper": "31/6",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/6"
+   ]
+  ],
+  "q": "A is potassium nitrate, B is ammonium chloride and C is sodium carbonate, all in water. What is the increasing order of pH?",
+  "options": [
+   "B < A < C",
+   "A < B < C",
+   "B < C < A",
+   "C < A < B"
+  ],
+  "answer": 0,
+  "explain": "B is an acidic salt (pH below 7), A is neutral (pH 7) and C is a basic salt (pH above 7).\nKey idea: Find the nature of each salt first, then arrange.",
+  "traps": [
+   "Increasing pH means decreasing acidity."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R66",
+  "year": 2025,
+  "paper": "31/S Compartment",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "31/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Crystals of washing soda change to a white powder when they are left open in air. Why?",
+  "answer": "The crystals lose their water of crystallisation to the air, so they become a white powder.",
+  "marks": 1,
+  "keywords": [
+   "lose/loses/lost/removed",
+   "water of crystallisation"
+  ],
+  "explain": "Na₂CO₃·10H₂O slowly becomes Na₂CO₃·H₂O in dry air."
+ },
+ {
+  "id": "c10-2-R67",
+  "year": 2024,
+  "paper": "31/S Compartment",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "q": "A few drops of turmeric solution are added to a colourless liquid and it turns red. What can the liquid be?",
+  "options": [
+   "Lemon juice",
+   "Ammonium hydroxide",
+   "Hydrochloric acid",
+   "Distilled water"
+  ],
+  "answer": 1,
+  "explain": "Turmeric is yellow and turns red in a base. Ammonium hydroxide is the only base here.\nKey idea: Turmeric stays yellow in acids and in water.",
+  "traps": [
+   "This is why a curry stain on a white cloth turns reddish-brown when soap is rubbed on it."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R68",
+  "year": 2024,
+  "paper": "31/1",
+  "topic": "2.3 pH and its importance",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "The pH of tomato juice is 4.6. How will it taste? Give the reason.",
+  "answer": "It will taste slightly sour. A pH below 7 shows that it is acidic, and acids are sour.",
+  "marks": 1,
+  "keywords": [
+   "sour",
+   "acidic/acid"
+  ],
+  "explain": "The acid in tomato is oxalic acid."
+ },
+ {
+  "id": "c10-2-R69",
+  "year": 2024,
+  "paper": "31/S Compartment",
+  "topic": "2.4 Salts",
+  "level": "easy",
+  "asked": [
+   [
+    2024,
+    "31/S Compartment"
+   ]
+  ],
+  "q": "What is the chemical formula of gypsum?",
+  "options": [
+   "CaSO₄·2H₂O",
+   "CaSO₄·½H₂O",
+   "CaSO₄·H₂O",
+   "CaSO₄·5H₂O"
+  ],
+  "answer": 0,
+  "explain": "Gypsum is calcium sulphate dihydrate, with two water molecules in one formula unit.\nKey idea: Gypsum has four times as much water as Plaster of Paris.",
+  "traps": [
+   "CaSO₄·½H₂O is Plaster of Paris."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R70",
+  "year": 2023,
+  "paper": "31/6",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "A substance X is used as a building material and does not dissolve in water. With dilute hydrochloric acid it gives a gas that turns lime water milky.\n(a) Write the chemical name and formula of X.\n(b) Write the equations for both reactions.",
+  "answer": "(a) X is calcium carbonate, CaCO₃ (marble or limestone).\n(b) CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\nCa(OH)₂ + CO₂ → CaCO₃ + H₂O",
+  "marks": 3,
+  "keywords": [
+   "calcium carbonate",
+   "CaCO₃",
+   "CaCl₂",
+   "Ca(OH)₂ + CO₂/Ca(OH)₂"
+  ],
+  "explain": "The white solid in milky lime water is the same compound as X."
+ },
+ {
+  "id": "c10-2-R71",
+  "year": 2023,
+  "paper": "31/1",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "type": "written",
+  "q": "A knife is used to cut a fruit and is dipped at once into water that has a few drops of blue litmus solution. The solution turns red. What does this tell about the fruit? Why?",
+  "answer": "The fruit is acidic. Its juice on the knife has an acid, and acids turn blue litmus red.",
+  "marks": 2,
+  "keywords": [
+   "acidic/acid",
+   "blue litmus red/litmus"
+  ],
+  "explain": "Lemon, orange and tomato all behave like this."
+ },
+ {
+  "id": "c10-2-R72",
+  "year": 2023,
+  "paper": "31/6",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "q": "A solution changes yellow turmeric to reddish-brown. What colour will the same solution give with universal indicator?",
+  "options": [
+   "Red",
+   "Green",
+   "Orange",
+   "Blue"
+  ],
+  "answer": 3,
+  "explain": "Turmeric turns reddish-brown only in a base. Universal indicator gives blue in a basic solution.\nKey idea: First find if the solution is acidic, neutral or basic.",
+  "traps": [
+   "Red and orange show an acid. Green shows a neutral solution.",
+   "A very strong base can even give violet."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R73",
+  "year": 2023,
+  "paper": "31/2",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is lemon juice good for cleaning a tarnished copper vessel?",
+  "answer": "A tarnished copper vessel has a layer of copper oxide or basic copper carbonate on it. This layer is basic.\nLemon juice contains an acid. The acid neutralises this layer and forms a salt that is washed away with water, so the vessel shines again.",
+  "marks": 2,
+  "keywords": [
+   "basic",
+   "acid",
+   "neutralises/reacts/react/dissolves",
+   "washed away/removed/soluble"
+  ],
+  "explain": "The marking scheme calls the layer basic copper oxide. NCERT names the green coat on copper basic copper carbonate. Both react with the acid."
+ },
+ {
+  "id": "c10-2-R74",
+  "year": 2023,
+  "paper": "31/5",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/5"
+   ]
+  ],
+  "q": "Which pair gives hydronium ions when mixed?",
+  "options": [
+   "Sodium hydroxide and water",
+   "Ethanol and water",
+   "Calcium chloride and water",
+   "Hydrogen chloride gas and water"
+  ],
+  "answer": 3,
+  "explain": "HCl + H₂O → H₃O⁺ + Cl⁻. H⁺ ions cannot exist alone, so they join water molecules.\nKey idea: Hydronium ions come from an acid in water.",
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R75",
+  "year": 2023,
+  "paper": "31/6",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "type": "written",
+  "q": "What property is common to acids and bases in water? Explain with an example.",
+  "answer": "Both acids and bases give ions in water, so their solutions conduct electricity.\nExample: dilute hydrochloric acid gives H⁺ and Cl⁻ ions, and sodium hydroxide solution gives Na⁺ and OH⁻ ions. A bulb glows with both solutions.",
+  "marks": 2,
+  "keywords": [
+   "ions",
+   "conduct electricity/conduct"
+  ],
+  "explain": "Acids give H⁺ ions; bases give OH⁻ ions."
+ },
+ {
+  "id": "c10-2-R76",
+  "year": 2023,
+  "paper": "31/C Compartment",
+  "topic": "2.2 What acids and bases have in common",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "q": "Which of these compounds is not a base?",
+  "options": [
+   "Zinc oxide",
+   "Sodium sulphate",
+   "Calcium hydroxide",
+   "Sodium hydroxide"
+  ],
+  "answer": 1,
+  "explain": "Sodium sulphate is a neutral salt. The two hydroxides are bases, and zinc oxide reacts with acids like a base.\nKey idea: Look for the compound that is a salt.",
+  "traps": [
+   "Zinc oxide is amphoteric, so it also acts as a base."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R77",
+  "year": 2023,
+  "paper": "31/2",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "q": "Which order shows increasing acidic strength?",
+  "options": [
+   "Sodium chloride < acetic acid < hydrochloric acid",
+   "Sodium chloride < hydrochloric acid < acetic acid",
+   "Acetic acid < sodium chloride < hydrochloric acid",
+   "Hydrochloric acid < sodium chloride < acetic acid"
+  ],
+  "answer": 0,
+  "explain": "Sodium chloride is a neutral salt, acetic acid is a weak acid and hydrochloric acid is a strong acid.\nKey idea: Place the neutral substance first.",
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R78",
+  "year": 2023,
+  "paper": "31/1",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/1"
+   ]
+  ],
+  "q": "Which row is fully correct?",
+  "options": [
+   "Lemon juice – orange – pH 3 – basic",
+   "Pure water – yellow – pH 7 – neutral",
+   "Milk of magnesia – blue – pH 10 – basic",
+   "Gastric juice – red – pH 6 – acidic"
+  ],
+  "answer": 2,
+  "explain": "The order in each row is solution, colour of pH paper, pH, nature. Milk of magnesia is a base with pH about 10. Lemon juice is acidic, pure water gives green, and gastric juice has a pH near 1.\nKey idea: Check every column, not only the last one.",
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R79",
+  "year": 2023,
+  "paper": "31/2",
+  "topic": "2.3 pH and its importance",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Group A: lemon juice, vinegar, colourless aerated drink\nGroup B: tomato juice, coffee, ginger juice\nGroup C: sodium hydroxide, sodium chloride, lime water\nWhich groups have solutions with pH less than 7? Which group has solutions with pH greater than 7?",
+  "answer": "Less than 7: groups A and B, because their solutions are acidic.\nGreater than 7: group C, because sodium hydroxide and lime water are basic.",
+  "marks": 2,
+  "keywords": [
+   "groups A and B/A and B",
+   "group C/C"
+  ],
+  "explain": "Sodium chloride in group C is an exception: it is neutral with pH 7."
+ },
+ {
+  "id": "c10-2-R80",
+  "year": 2023,
+  "paper": "Visually impaired Compartment",
+  "topic": "2.3 pH and its importance",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Three test tubes have colourless solutions of sulphuric acid, sodium hydroxide and sodium sulphate.\n(a) How will you identify them with pH paper?\n(b) Which two give a neutral salt solution when mixed in proper amounts? Write the equation.",
+  "answer": "(a) Put a drop of each on pH paper.\nSulphuric acid turns it red (pH near 0–1).\nSodium hydroxide turns it dark blue or violet (pH near 14).\nSodium sulphate turns it green (pH 7).\n(b) Sulphuric acid and sodium hydroxide.\n2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O",
+  "marks": 3,
+  "keywords": [
+   "red",
+   "blue/violet",
+   "green",
+   "2NaOH + H₂SO₄/2NaOH"
+  ],
+  "explain": "Sodium sulphate is a neutral salt, so its solution does not affect litmus."
+ },
+ {
+  "id": "c10-2-R81",
+  "year": 2023,
+  "paper": "31/6",
+  "topic": "2.3 pH and its importance",
+  "level": "hard",
+  "asked": [
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "q": "Solutions A, B, C and D have pH 2, 7, 8 and 12. Which will give hydrogen gas with zinc?",
+  "options": [
+   "A only",
+   "B and C",
+   "D only",
+   "A and D"
+  ],
+  "answer": 3,
+  "explain": "A is a strong acid and D is a strong base. Zinc gives hydrogen with both: with an acid it forms a zinc salt, with a strong base it forms a zincate.\nKey idea: Zinc reacts with acids and also with strong bases.",
+  "traps": [
+   "Do not stop at the acid. Zinc also reacts with sodium hydroxide."
+  ],
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R82",
+  "year": 2023,
+  "paper": "31/6",
+  "topic": "2.4 Salts",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "31/6"
+   ]
+  ],
+  "q": "Phenolphthalein turns pink in salt solution X and does not change in salt solution Y. What can X and Y be?",
+  "options": [
+   "X = Na₂SO₄, Y = NaHCO₃",
+   "X = NH₄Cl, Y = Na₂SO₄",
+   "X = NaNO₃, Y = Na₂SO₄",
+   "X = Na₂CO₃, Y = NH₄Cl"
+  ],
+  "answer": 3,
+  "explain": "Phenolphthalein turns pink only in a basic solution. Na₂CO₃ is a basic salt and NH₄Cl is an acidic salt.\nKey idea: X must be a basic salt.",
+  "marks": 1
+ },
+ {
+  "id": "c10-2-R83",
+  "year": 2023,
+  "paper": "31/C Compartment",
+  "topic": "2.1 Chemical properties of acids and bases",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "31/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Name a gas whose solution in water is basic. Write the name and formula of the solution.",
+  "answer": "Ammonia gas, NH₃. Its solution in water is ammonium hydroxide, NH₄OH.",
+  "marks": 1,
+  "keywords": [
+   "ammonia/NH₃",
+   "ammonium hydroxide/NH₄OH"
+  ],
+  "explain": "Most gases of this kind in Class 10, such as CO₂, SO₂ and HCl, give acidic solutions."
+ }
+]
