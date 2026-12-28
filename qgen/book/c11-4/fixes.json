@@ -1,0 +1,32 @@
+[
+ {
+  "id": "c11-4-N12",
+  "old": "The number of lone pairs is also different: P has no lone pair in (1) but has one in (2).",
+  "new": "The electrons around P are also different: P has 4 bond pairs and no lone pair in (1), but 3 bond pairs and 1 lone pair in (2).",
+  "field": "answer"
+ },
+ {
+  "id": "c11-4-N07",
+  "old": "Lone pairs decide the arrangement of pairs, but the shape is named only from the positions of the atoms.",
+  "new": "Bond pairs and lone pairs together decide the arrangement of pairs, but the shape is named only from the positions of the atoms.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-4-N29",
+  "old": "If z were the axis, 2p_x would also form only π bonds.",
+  "new": "If z were the axis, two 2p_x orbitals would also overlap only sideways and form a π bond.",
+  "field": "explain"
+ },
+ {
+  "id": "c11-4-E24",
+  "old": "(Some copies print this ion as NCO⁺; the common cyanate ion is NCO⁻.)",
+  "new": "(The NCERT Exemplar prints this ion as NCO⁺ and its key gives only BeCl₂ and CS₂. Here the common cyanate ion, NCO⁻, is used, so three answers are correct.)",
+  "field": "explain"
+ },
+ {
+  "id": "c11-4-N10",
+  "old": "Bond length is the equilibrium distance between the nuclei of two bonded atoms in a molecule.",
+  "new": "When two atoms are joined by a covalent bond, the equilibrium distance between the nuclei is called the bond length.",
+  "field": "answer"
+ }
+]

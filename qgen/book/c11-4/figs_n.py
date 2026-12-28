@@ -18,7 +18,7 @@ def curve(x1,y1,cx,cy,x2,y2,col=RD,h=8):
 def dot(x,y,col='#111'): return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="1.9" fill="{col}"/>'
 def pair(x,y,ang,sym='',col='#111',n=2,far=0):
     a=radians(ang); d=1/hypot(cos(a)/(7+5*len(sym)),sin(a)/13)+far; px,py=x+d*cos(a),y+d*sin(a); q=[0] if n==1 else [-3.6,3.6]
-    return ''.join(dot(px-t*sin(a),py+t*cos(a),col) for t in q)
+    return ''.join(dot(px-t*sin(a),py+t*cos(a),('#1f6fd0' if t<0 else '#111') if col=='mix' else col) for t in q)
 def svg(w,h,s): return f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}">{s}</svg>'
 def lw(w,h,atoms,bonds=(),ext=''):
     """atoms: (x,y,symbol,'lone pair directions; 1u = one dot; :90:blue',charge,(dx,dy))  bonds: (i,j,kind) kind - = # w h : ' (dots)"""
@@ -36,13 +36,13 @@ def lw(w,h,atoms,bonds=(),ext=''):
         elif k==':': o+=ln(X1,Y1,X2,Y2,RD,1.8,'4 3')
         elif k in "'\"": # shared electron pairs as dots
             mx,my=(x1+x2)/2,(y1+y2)/2
-            for t in ([0] if k=="'" else [-5,0,5]): o+=''.join(dot(mx+t*c-u*s,my+t*s+u*c) for u in(-3.6,3.6))
+            for t in ([0] if k=="'" else [-9,0,9]): o+=''.join(dot(mx+t*c-u*s,my+t*s+u*c) for u in(-3.6,3.6))
     for x,y,sy,*r in atoms:
         o+=tx(x,y+5.8,sy,16)
         for t in (r[0] if r else '').split():
             n=2
             if t[0]=='1': n,t=1,t[1:]
-            t,_,cl=t.partition(':'); o+=pair(x,y,DIR[t] if t in DIR else float(t),sy,{'b':'#1f6fd0','r':RD}.get(cl,'#111'),n)
+            t,_,cl=t.partition(':'); o+=pair(x,y,DIR[t] if t in DIR else float(t),sy,{'b':'#1f6fd0','r':RD,'m':'mix'}.get(cl,'#111'),n)
         if len(r)>1 and r[1]:
             dx,dy=r[2] if len(r)>2 else (15,-10); o+=tx(x+dx,y+dy+4,r[1],14,col=RD,w=700)
     return svg(w,h,o+ext)
@@ -65,18 +65,18 @@ def no2m(a):
     return lw(170,60,[(30,32,'O','ul dl' if a else 'u l d'),(77,32,'N','u'),(124,32,'O','u r d' if a else 'ur dr')],[(0,1,'=' if a else '-'),(1,2,'-' if a else '=')],br(6,6,148,58,'−'))
 F('S02s',['Single bonds only: nitrogen has just 6 electrons',[H(lw(170,60,[(30,32,'O','u l d'),(77,32,'N','u'),(124,32,'O','u r d')],[(0,1),(1,2)],br(6,6,148,58,'−')))],'One N=O bond: every octet is complete',[H(no2m(1)),'↔',H(no2m(0))]])
 def xo3(c,k,oc,cc='',lp=''): # trigonal XO3, k = index of double bond(s)
-    P=[(55,18),(18,84),(92,84)]; single=['l u r','l d ul','r d ur']; dbl=['ul ur','l d','r d']; ch=[(24,-10),(-13,-19),(13,-19)]
-    single=['l u r','ul l d','ur r d']; ch=[(23,-9),(4,-20),(-4,-20)]
+    P=[(55,18),(18,84),(92,84)]; dbl=['ul ur','l d','r d']
+    single=['l u r','75 -195 -105','-255 -345 -75']; ch=[(23,-9),(-19,-13),(19,-13)]
     A=[(55,60,c,lp,cc,(17,-9))]+[(x,y,'O',dbl[i] if i in k else single[i],'' if i in k else oc,ch[i]) for i,(x,y) in enumerate(P)]
     return lw(112,110,A,[(0,i+1,'=' if i in k else '-') for i in range(3)])
 F('S03s',['Three equivalent canonical forms',[H(xo3('C',[0],'−'),'I'),'↔',H(xo3('C',[1],'−'),'II')],['↔',H(xo3('C',[2],'−'),'III')]])
 F('S04s',[[H(lw(170,50,[(35,28,'O','ul dl'),(85,28,'C'),(135,28,'O','ur dr')],[(0,1,'='),(1,2,'=')]),'I')],['↔',H(lw(170,50,[(35,28,'O','u l d','−',(17,-12)),(85,28,'C'),(135,28,'O','r','+',(14,-13))],[(0,1),(1,2,'#')]),'II')],['↔',H(lw(170,50,[(35,28,'O','l','+',(14,-13)),(85,28,'C'),(135,28,'O','u r d','−',(17,-12))],[(0,1,'#'),(1,2)]),'III')]])
 # ---- Lewis symbols
 def sy(s,l,lab,ext='',w=80): return H(lw(w,56,[(w/2,29,s,l)],(),ext),lab)
-F('N02s',[[sy('Mg','l r','2 valence electrons'),sy('Na','1r','1 valence electron')],[sy('B','1u 1l 1r','3 valence electrons'),sy('O','u d 1l 1r','6 valence electrons')],[sy('N','u 1l 1r 1d','5 valence electrons'),sy('Br','u l d 1r','7 valence electrons')]])
-F('N03s',[[sy('S','u d 1l 1r','S atom: 6'),sy('S','u d l r','S²⁻ ion: 8',br(14,4,66,54,'2−'),90)],[sy('Al','l 1r','Al atom: 3'),sy('Al','','Al³⁺ ion: 0',br(20,8,60,48,'3+'),86)],[sy('H','1r','H atom: 1'),sy('H','r','H⁻ ion: 2',br(20,8,60,48,'−'),86)]])
+F('N02s',[[sy('Mg','1l 1r','2 valence electrons'),sy('Na','1r','1 valence electron')],[sy('B','1u 1l 1r','3 valence electrons'),sy('O','u d 1l 1r','6 valence electrons')],[sy('N','u 1l 1r 1d','5 valence electrons'),sy('Br','u l d 1r','7 valence electrons')]])
+F('N03s',[[sy('S','u d 1l 1r','S atom: 6'),sy('S','u d l r','S²⁻ ion: 8',br(14,4,66,54,'2−'))],[sy('Al','l 1r','Al atom: 3'),sy('Al','','Al³⁺ ion: 0',br(20,8,60,48,'3+'))],[sy('H','1r','H atom: 1'),sy('H','r','H⁻ ion: 2',br(20,8,60,48,'−'))]])
 SI=[(65,62,'Si')]+[(65,18,'Cl','l u r'),(65,106,'Cl','l d r'),(17,62,'Cl','u l d'),(113,62,'Cl','u r d')]
-F('N04s',[[H(lw(130,60,[(65,30,'S','u d'),(20,30,'H'),(110,30,'H')],[(0,1),(0,2)]),'H₂S'),H(lw(140,60,[(70,30,'Be'),(22,30,'F','u l d'),(118,30,'F','u r d')],[(0,1),(0,2)]),'BeF₂')],[H(lw(132,124,SI,[(0,i) for i in range(1,5)]),'SiCl₄'),H(lw(150,120,[(68,65,'C'),(68,22,'O','ul ur'),(30,89,'O','ul l d'),(106,89,'O','ur r d')],[(0,1,'='),(0,2),(0,3)],br(5,5,130,115,'2−')),'CO₃²⁻')],[H(lw(180,96,[(75,65,'C'),(75,20,'O','ul ur'),(30,65,'H'),(120,65,'O','u d'),(162,65,'H')],[(0,1,'='),(0,2),(0,3),(3,4)]),'HCOOH')]])
+F('N04s',[[H(lw(130,60,[(65,30,'S','u d'),(20,30,'H'),(110,30,'H')],[(0,1),(0,2)]),'H₂S'),H(lw(140,60,[(70,30,'Be'),(22,30,'F','u l d'),(118,30,'F','u r d')],[(0,1),(0,2)]),'BeF₂')],[H(lw(132,124,SI,[(0,i) for i in range(1,5)]),'SiCl₄'),H(lw(150,120,[(68,65,'C'),(68,22,'O','ul ur'),(30,89,'O','75 -195 -105'),(106,89,'O','-255 -345 -75')],[(0,1,'='),(0,2),(0,3)],br(5,5,130,115,'2−')),'CO₃²⁻')],[H(lw(180,96,[(75,65,'C'),(75,20,'O','ul ur'),(30,65,'H'),(120,65,'O','u d'),(162,65,'H')],[(0,1,'='),(0,2),(0,3),(3,4)]),'HCOOH')]])
 # ---- VSEPR shapes
 tet=lambda c,x,lp=0: lw(120,118,[(60,55,c),(60,12,x),(20,72,x),(74,100,x),(102,66,x)],[(0,1),(0,2),(0,3,'w'),(0,4,'h')])
 def lpl(x,y,a,L=30,w=12): # lone pair lobe with two dots
@@ -84,26 +84,26 @@ def lpl(x,y,a,L=30,w=12): # lone pair lobe with two dots
 def pyr(c,x,ang='',extra=''): return lw(130,110,[(65,50,c),(20,72,x),(56,96,x),(110,72,x)],[(0,1),(0,2,'w'),(0,3,'h')],lpl(65,50,-90)+extra)
 def bent(c,x,ang='',lab=1): return lw(130,100,[(65,46,c),(27,80,x),(103,80,x)],[(0,1),(0,2)],lpl(65,46,-122)+lpl(65,46,-58)+(arc(65,46,24,138,42,ang) if ang else ''))
 def tbp(c,ax,eq,ext=''): return lw(150,150,[(70,75,c),(70,16,ax),(70,134,ax),(18,75,eq),(108,48,eq),(108,102,eq)],[(0,1),(0,2),(0,3),(0,4,'h'),(0,5,'w')],ext)
-tri=lambda c,x: lw(120,100,[(60,54,c),(60,12,x),(22,80,x),(98,80,x)],[(0,1),(0,2),(0,3)],arc(60,54,20,30,-90,'120°',34))
+tri=lambda c,x: lw(120,100,[(60,54,c),(60,12,x),(22,80,x),(98,80,x)],[(0,1),(0,2),(0,3)],arc(60,54,20,30,-90,'120°',40))
 F('N07s',[[H(lw(150,40,[(75,18,'Be'),(22,18,'Cl'),(128,18,'Cl')],[(0,1),(0,2)],tx(75,40,'180°',13,col=BL)),'BeCl₂: linear')],[H(tri('B','Cl'),'BCl₃: trigonal planar'),H(tet('Si','Cl'),'SiCl₄: tetrahedral')],[H(tbp('As','F','F'),'AsF₅: trigonal bipyramidal')],[H(bent('S','H'),'H₂S: bent'),H(pyr('P','H'),'PH₃: trigonal pyramidal')],'Yellow lobe = lone pair'])
 F('N08s',[[H(pyr('N','H'),'NH₃: 1 lone pair<br>H–N–H = 107°'),H(bent('O','H'),'H₂O: 2 lone pairs<br>H–O–H = 104.5°')],'Yellow lobe = lone pair'])
 hyb=lw(130,116,[(65,65,'C'),(65,18,'O'),(22,92,'O'),(108,92,'O')],[(0,1),(0,2),(0,3)],ln(70,54,70,30,RD,1.6,'3 3')+ln(53,66,30,80.5,RD,1.6,'3 3')+ln(77,66,100,80.5,RD,1.6,'3 3')+br(4,4,122,112,'2−'))
 F('N11s',['Canonical forms',[H(xo3('C',[0],'−')),'↔',H(xo3('C',[1],'−'))],['↔',H(xo3('C',[2],'−'))],'Resonance hybrid: three equal C–O bonds',[H(hyb,'red dashes = part double bond')]])
-p1=lw(160,130,[(80,60,'P'),(80,18,'H'),(40,60,'O','u d'),(120,60,'O','u d'),(4+0,60,''),(80,100,'O','l d r')],[(0,1,"'"),(0,2,"'"),(0,3,"'"),(0,5,"'")],tx(6,65.8,'H',16)+tx(154,65.8,'H',16)+pair(20,60,0,'',n=2,far=-4)+pair(134,60,0,'',n=2,far=-4))
+p1=lw(160,160,[(80,60,'P'),(80,18,'H'),(40,60,'O','u d'),(120,60,'O','u d'),(80,100,'O','l d r')],[(0,1,"'"),(0,2,"'"),(0,3,"'"),(0,4,"'")],tx(6,65.8,'H',16)+tx(154,65.8,'H',16)+pair(20,60,0,'',n=2,far=-4)+pair(134,60,0,'',n=2,far=-4))
 p2=lw(160,160,[(80,60,'P','u'),(40,60,'O','u d'),(120,60,'O','u d'),(80,100,'O','l r'),(80,140,'H')],[(0,1,"'"),(0,2,"'"),(0,3,"'"),(3,4,"'")],tx(6,65.8,'H',16)+tx(154,65.8,'H',16)+pair(20,60,0,'',n=2,far=-4)+pair(134,60,0,'',n=2,far=-4))
 F('N12',[[H(p1,'(1)'),H(p2,'(2)')]])
-def ono(a): return lw(150,72,[(75,24,'N','1u','+',(17,-9)),(30,52,'O','l d' if a else 'ul l d','' if a else '−',(-4,-19) if 0 else (6,-21)),(120,52,'O','ur r d' if a else 'r d','−' if a else '',(-6,-21))],[(0,1,'=' if a else '-'),(0,2,'-' if a else '=')])
+def ono(a): return lw(150,72,[(75,24,'N','1u','+',(17,-9)),(30,52,'O','l d' if a else '75 -195 -105','' if a else '−',(-19,-13)),(120,52,'O','-255 -345 -75' if a else 'r d','−' if a else '',(19,-13))],[(0,1,'=' if a else '-'),(0,2,'-' if a else '=')])
 F('N13s',['SO₃',[H(xo3('S',[0],'−','2+')),'↔',H(xo3('S',[1],'−','2+'))],['↔',H(xo3('S',[2],'−','2+'))],'NO₂ (one unpaired electron on N)',[H(ono(1)),'↔',H(ono(0))],'NO₃⁻',[H(xo3('N',[0],'−','+')),'↔',H(xo3('N',[1],'−','+'))],['↔',H(xo3('N',[2],'−','+'))]])
 # ---- electron transfer
 b1=lambda s: '#1f6fd0'
-ka=lw(350,64,[(20,32,'K','1r:b'),(62,32,'S','u d 1l 1r'),(104,32,'K','1l:b'),(206,32,'K','','+'),(262,32,'S','u d l:b r:b'),(322,32,'K','','+')],(),curve(36,20,42,8,49,20)+curve(88,20,82,8,75,20)+arr(128,32,168,32,'#111')+br(238,8,286,56,'2−'))
+ka=lw(350,64,[(20,32,'K','1r:b'),(62,32,'S','u d 1l 1r'),(104,32,'K','1l:b'),(206,32,'K','','+'),(262,32,'S','u d l:m r:m'),(322,32,'K','','+')],(),curve(36,20,42,8,49,20)+curve(88,20,82,8,75,20)+arr(128,32,168,32,'#111')+br(238,8,286,56,'2−'))
 ca=lw(350,64,[(28,32,'Ca','r:b'),(86,32,'O','u d 1l 1r'),(204,32,'Ca','','2+',(20,-10)),(272,32,'O','u d l:b r')],(),curve(48,20,60,4,73,22)+curve(48,44,60,60,73,42)+arr(118,32,164,32,'#111')+br(248,8,296,56,'2−'))
-al=lw(350,64,[(28,32,'Al','r:b 1u:b'),(86,32,'N','u 1l 1r 1d'),(204,32,'Al','','3+',(20,-10)),(272,32,'N','u d l:b r')],(),curve(48,22,60,4,73,22)+curve(48,44,60,60,73,42)+arr(118,32,164,32,'#111')+br(248,8,296,56,'3−'))
+al=lw(350,64,[(28,32,'Al','r:b 1u:b'),(86,32,'N','u 1l 1r 1d'),(204,32,'Al','','3+',(20,-10)),(272,32,'N','u d:m l:m r:m')],(),curve(28,12,84,-22,101,23)+curve(48,22,60,4,73,22)+curve(48,44,60,60,73,42)+arr(118,32,164,32,'#111')+br(248,8,296,56,'3−'))
 F('N14s',['(a) Two K atoms give one electron each to S',[H(ka)],'(b) Ca gives two electrons to O',[H(ca)],'(c) Al gives three electrons to N',[H(al)],'Blue dots: electrons of the metal atom'])
 dp=lambda x1,y1,x2,y2: arr(x1,y1,x2,y2)+ln(x1+6*cos(atan2(y2-y1,x2-x1))-4*sin(atan2(y2-y1,x2-x1)),y1+6*sin(atan2(y2-y1,x2-x1))+4*cos(atan2(y2-y1,x2-x1)),x1+6*cos(atan2(y2-y1,x2-x1))+4*sin(atan2(y2-y1,x2-x1)),y1+6*sin(atan2(y2-y1,x2-x1))-4*cos(atan2(y2-y1,x2-x1)),RD)
-h2od=lw(190,130,[(80,56,'O'),(34,98,'H'),(126,98,'H')],[(0,1),(0,2)],dp(32,80,60,54)+dp(128,80,100,54)+arr(80,40,80,8,BL,2.6,10)+tx(90,20,'net μ',13,'start',BL))
+h2od=lw(190,110,[(80,56,'O'),(34,98,'H'),(126,98,'H')],[(0,1),(0,2)],dp(32,80,60,54)+dp(128,80,100,54)+arr(80,40,80,8,BL,2.6,10)+tx(90,20,'net μ',13,'start',BL))
 F('N15s',['CO₂: linear, bond dipoles cancel',[H(lw(200,56,[(100,20,'C'),(35,20,'O'),(165,20,'O')],[(0,1,'='),(0,2,'=')],dp(88,42,42,42)+dp(112,42,158,42)),'net μ = 0')],'H₂O: bent, bond dipoles add up',[H(h2od,'net μ = 1.85 D')]])
-F('N18s',[[H(lw(190,80,[(40,40,'H','','δ+',(0,-24)),(130,40,'Cl','u d r','δ−',(25,-24))],(),''.join(dot(98,40+t) for t in(-3.6,3.6))+ln(52,40,90,40)+ln(106,40,114,40)+dp(50,68,122,68)),'shared pair lies closer to Cl')]])
+F('N18s',[[H(lw(190,80,[(40,40,'H','','δ+',(0,-24)),(130,40,'Cl','u d r','δ−',(25,-24))],(),''.join(dot(103,40+t) for t in(-3.6,3.6))+dp(50,68,122,68)),'shared pair lies closer to Cl')]])
 wr=lw(230,110,[(75,60,'C'),(125,60,'C','d'),(75,18,'H'),(30,60,'H'),(75,100,'H'),(125,18,'O','l r'),(170,60,'O','d'),(212,60,'H')],[(0,1),(0,2),(3,0,'='),(0,4),(1,5),(1,6),(6,7)])
 rt=lw(230,110,[(75,60,'C'),(125,60,'C'),(75,18,'H'),(30,60,'H'),(75,100,'H'),(125,18,'O','ul ur'),(170,60,'O','u d'),(212,60,'H')],[(0,1),(0,2),(3,0),(0,4),(1,5,'='),(1,6),(6,7)])
 F('N20',[[H(wr)]]); F('N20s',[[H(rt,'correct Lewis structure')]])
@@ -119,7 +119,7 @@ def nx3(x,up,mu):
 F('N23s',[[H(nx3('H',1,0),'NH₃: dipoles add<br>μ = 4.90 × 10⁻³⁰ C m'),H(nx3('F',0,0),'NF₃: dipoles oppose<br>μ = 0.80 × 10⁻³⁰ C m')],'Red arrows: bond dipoles (towards the more electronegative atom)'])
 # ---- hybrid orbitals
 def hy(cx,cy,angs,L=46,w=15): return ''.join(lobe(cx,cy,a+180,13,5,OR)+lobe(cx,cy,a,L,w) for a in angs)+nuc(cx,cy)
-sp3=lambda: lobe(65,62,-90,46,15)+lobe(65,62,160,46,15)+lobe(65,62,22,42,14,'#cfe3f5')+lobe(65,62,72,48,17)+nuc(65,62)
+sp3=lambda: lobe(65,62,-90,46,15)+lobe(65,62,160,46,15)+lobe(65,62,22,42,14,'#cfe3f5')+lobe(65,62,72,48,17)+''.join(lobe(65,62,t,13,5,OR) for t in(90,-20,202,252))+nuc(65,62)
 F('N24s',[[H(svg(120,60,hy(60,26,[0,180])+tx(60,58,'180°',13,col=BL)),'sp: linear')],[H(svg(120,100,hy(60,52,[-90,30,150])+tx(98,44,'120°',13,col=BL)),'sp²: trigonal planar'),H(svg(130,116,sp3()+tx(103,44,'109.5°',13,col=BL)),'sp³: tetrahedral')],'Large lobe = front lobe used for bonding'])
 F('N25s',[[H(lw(130,100,[(60,54,'Al'),(60,12,'Cl'),(18,80,'Cl'),(102,80,'Cl')],[(0,1),(0,2),(0,3)]),'AlCl₃: sp²<br>trigonal planar'),'+ Cl⁻ →',H(lw(150,122,[(64,58,'Al'),(64,16,'Cl'),(20,76,'Cl'),(78,104,'Cl'),(108,70,'Cl')],[(0,1),(0,2),(0,3,'w'),(0,4,'h')],br(4,3,126,117,'−')),'AlCl₄⁻: sp³<br>tetrahedral')]])
 F('N26s',['Before',[H(lw(120,100,[(60,54,'B'),(60,12,'F'),(22,80,'F'),(98,80,'F')],[(0,1),(0,2),(0,3)]),'BF₃: B is sp²'),'+',H(pyr('N','H'),'NH₃: N is sp³')],'After',[H(lw(210,110,[(75,55,'B'),(135,55,'N'),(50,16,'F'),(28,72,'F'),(68,98,'F'),(160,16,'H'),(182,72,'H'),(142,98,'H')],[(0,2),(0,3,'h'),(0,4,'w'),(1,5),(1,6,'h'),(1,7,'w')],arr(121,55,87,55,'#111')),'F₃B←NH₃: both B and N are sp³')]])
@@ -127,8 +127,8 @@ F('N26s',['Before',[H(lw(120,100,[(60,54,'B'),(60,12,'F'),(22,80,'F'),(98,80,'F'
 def pp(x,y,a=90,L=44,w=17,f=LB): return lobe(x,y,-a,L,w,f)+lobe(x,y,180-a,L,w,OR)
 eth=svg(330,170,ln(120,85,210,85,w=2.2)+ln(108,79,66,56)+ln(222,79,264,56)+ln(108,92,66,116)+ln(222,92,264,116)+pp(120,85,90,56,20)+pp(210,85,90,56,20)
   +f'<path d="M126,34Q165,16 204,34M126,136Q165,154 204,136" fill="none" stroke="{RD}" stroke-width="1.8" stroke-dasharray="5 3"/>'+tx(56,56,'H',16)+tx(274,56,'H',16)+tx(56,126,'H',16)+tx(274,126,'H',16)+nuc(120,85)+nuc(210,85)+tx(106,90,'C',15)+tx(224,90,'C',15)+tx(165,80,'σ',16,col=BL,w=700)+tx(165,18,'π',16,col=RD,w=700)+tx(165,163,'π',16,col=RD,w=700))
-ety=svg(330,170,ln(120,85,210,85,w=2.2)+ln(104,85,62,85)+ln(226,85,268,85)+pp(120,85,35,46,13,'#cfe8c8')+pp(210,85,35,46,13,'#cfe8c8')+pp(120,85,90,56,17)+pp(210,85,90,56,17)
-  +f'<path d="M126,34Q165,16 204,34M126,136Q165,154 204,136" fill="none" stroke="{RD}" stroke-width="1.8" stroke-dasharray="5 3"/><path d="M154,54Q200,40 242,54M88,116Q130,130 174,118" fill="none" stroke="#2e8b57" stroke-width="1.8" stroke-dasharray="5 3"/>'+tx(52,91,'H',16)+tx(278,91,'H',16)+nuc(120,85)+nuc(210,85)+tx(165,80,'σ',16,col=BL,w=700)+tx(165,18,'π',16,col=RD,w=700)+tx(264,54,'π′',16,col='#2e8b57',w=700))
+ety=svg(330,170,ln(120,85,210,85,w=2.2)+ln(98,85,62,85)+ln(232,85,268,85)+pp(120,85,35,46,13,'#cfe8c8')+pp(210,85,35,46,13,'#cfe8c8')+pp(120,85,90,56,17)+pp(210,85,90,56,17)
+  +f'<path d="M126,34Q165,16 204,34M126,136Q165,154 204,136" fill="none" stroke="{RD}" stroke-width="1.8" stroke-dasharray="5 3"/><path d="M154,54Q200,40 242,54M88,116Q130,130 174,118" fill="none" stroke="#2e8b57" stroke-width="1.8" stroke-dasharray="5 3"/>'+tx(52,91,'H',16)+tx(278,91,'H',16)+tx(107,90,'C',15)+tx(224,90,'C',15)+nuc(120,85)+nuc(210,85)+tx(165,80,'σ',16,col=BL,w=700)+tx(165,18,'π',16,col=RD,w=700)+tx(264,54,'π′',16,col='#2e8b57',w=700))
 F('N27s',['C₂H₄: one σ bond + one π bond',[H(eth)],'C₂H₂: one σ bond + two π bonds',[H(ety)],'Dashed lines: sideways overlap of the unhybridised 2p orbitals'])
 sig=lambda x,y,s='σ',c=BL: tx(x,y,s,14,col=c,w=700)
 F('N28s',[[H(lw(200,50,[(20,32,'H'),(70,32,'C'),(130,32,'C'),(180,32,'H')],[(0,1),(1,2,'#'),(2,3)],sig(45,24)+sig(100,20,'σ + 2π')+sig(155,24)),'(a) C₂H₂: 3 σ, 2 π')],[H(lw(200,110,[(70,55,'C'),(130,55,'C'),(30,20,'H'),(30,90,'H'),(170,20,'H'),(170,90,'H')],[(0,1,'='),(0,2),(0,3),(1,4),(1,5)],sig(100,43,'σ + π')+sig(56,32)+sig(56,88)+sig(144,32)+sig(144,88)),'(b) C₂H₄: 5 σ, 1 π')]])
@@ -153,8 +153,8 @@ def morse():
         if y>16 and X(r)<335: pts.append(f'{X(r):.1f},{y:.1f}')
     m=74+435.8*.27; x=X(74)
     s=arr(50,232,50,10,'#111',1.6)+arr(50,232,346,232,'#111',1.6)+ln(50,74,335,74,'#888',1.2,'5 4')+f'<polyline points="{" ".join(pts)}" fill="none" stroke="{BL}" stroke-width="2.6"/>'
-    s+=ln(50,m,x,m,'#888',1.2,'4 3')+ln(x,m,x,232,'#888',1.2,'4 3')+tx(x,250,'74 pm',13)+tx(44,m+5,'−436',13,'end')+tx(44,79,'0',13,'end')+tx(262,66,'separate H atoms',13)+tx(116,m-4,'stable H_2: energy minimum',13,'start',BL)+tx(250,250,'distance between nuclei',13)
-    s+=f'<text transform="translate(14,140) rotate(-90)" text-anchor="middle" font-size="13" {FF}>energy / kJ mol⁻¹</text>'
+    s+=ln(50,m,x,m,'#888',1.2,'4 3')+ln(x,m,x,232,'#888',1.2,'4 3')+tx(x,250,'74 pm',13)+tx(44,m+5,'−436',13,'end')+tx(44,79,'0',13,'end')+tx(262,66,'separate H atoms',13)+tx(112,m+22,'stable H_2: energy minimum',13,'start',BL)+tx(250,250,'distance between nuclei',13)
+    s+=tx(58,20,'energy / kJ mol⁻¹',13,'start')
     return svg(356,258,s)
 F('N33s',[[H(morse())]])
 def box(x,y,n,ar): 

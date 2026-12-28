@@ -95,7 +95,8 @@ def mo(name,atom,p,occ,n2=False,s2=True):
     for x0,sg in((14,1),(268,1)):
         for i,e in enumerate(p): o+=box(x0+13+i*26,Y['ao'],e)
     o+=box(53,Y['as'],2)+box(307,Y['as'],2)+tx(53,Y['ao']+28,'2p')+tx(307,Y['ao']+28,'2p')+tx(53,Y['as']+28,'2s')+tx(307,Y['as']+28,'2s')
-    L=lambda x,y,s,c: tx(x,y-15,s,sz=13,c=c)
+    HL='paint-order="stroke" stroke="#fff" stroke-width="4"'
+    L=lambda x,y,s,c: tx(x,y-19,s,sz=13,c=c,ex=HL)
     o+=box(C,Y['ss'],occ['ss'],RED)+L(C,Y['ss'],'σ*2p_z',RED)
     for i,x in enumerate((C-24,C+24)):
         o+=box(x,Y['ps'],occ['ps'][i],RED)+box(x,yp,occ['p'][i],BLUE)
@@ -105,9 +106,9 @@ def mo(name,atom,p,occ,n2=False,s2=True):
     return svg(360,380,o)
 def ladder(name,occ,n2=False):  # 2p part only
     Y={'ss':34,'ps':84,'A':134,'B':184}; yp,ys=(Y['B'],Y['A']) if n2 else (Y['A'],Y['B']); C=80; o=''
-    o+=box(C,Y['ss'],occ['ss'],RED)+tx(C,Y['ss']-15,'σ*2p_z',sz=13,c=RED)
-    for i,x in enumerate((C-26,C+26)): o+=box(x,Y['ps'],occ['ps'][i],RED)+box(x,yp,occ['p'][i],BLUE)+tx(x,Y['ps']-15,'π*2p_'+'xy'[i],sz=13,c=RED)+tx(x,yp-15,'π2p_'+'xy'[i],sz=13,c=BLUE)
-    o+=box(C,ys,occ['sg'],BLUE)+tx(C,ys-15,'σ2p_z',sz=13,c=BLUE)
+    o+=box(C,Y['ss'],occ['ss'],RED)+tx(C,Y['ss']-19,'σ*2p_z',sz=13,c=RED)
+    for i,x in enumerate((C-26,C+26)): o+=box(x,Y['ps'],occ['ps'][i],RED)+box(x,yp,occ['p'][i],BLUE)+tx(x,Y['ps']-19,'π*2p_'+'xy'[i],sz=13,c=RED)+tx(x,yp-19,'π2p_'+'xy'[i],sz=13,c=BLUE)
+    o+=box(C,ys,occ['sg'],BLUE)+tx(C,ys-19,'σ2p_z',sz=13,c=BLUE)
     return svg(160,202,o)
 O_=lambda sg,p,ps,ss=0: dict(sg=sg,p=p,ps=ps,ss=ss)
 # ---- rings ----
@@ -134,7 +135,7 @@ def pchain():
     o='';W=370
     def unit(x):
         A,q=ring('a',x+48,40,20,{1,3,5},0); at=dict(A); at.update(H=(x+4,62,'H'),O=(x+4,34,'O'),N=(x+98,40,'N'),p=(x+126,18,'O'),m=(x+126,62,'O'))
-        return lw(W,84,at,['a3-O','O-H','a0-N','N=p','N-m'],ex=q,size=14)
+        return lw(W,84,at,['a3-O','O-H','a0-N','N=p','N-m'],ex=q+tx(x+98,28,'+',sz=12,c=RED)+tx(x+140,58,'–',sz=12,c=RED),size=14)
     u=[re.sub(r'^<svg[^>]*>|</svg>$','',unit(x)) for x in(10,200)]
     return svg(W,84,u[0]+u[1]+ln(147,62,196,62,RED,2,'stroke-dasharray="4 4"')+tx(171,80,'H-bond',sz=12,c=RED))
 # ---- special pictures ----
@@ -147,7 +148,7 @@ def ov(a):
     return svg(184,164,o)
 def nod():
     d='stroke-dasharray="5 4"'; V=lambda x: ln(x,8,x,92,RED,1.8,d); Z=lambda x1,x2: ln(x1,50,x2,50,RED,1.8,d); n=lambda x: f'<circle cx="{x}" cy="50" r="2.6" fill="#111"/>'
-    a=svg(165,96,ell(52,50,25,25,PB)+ell(113,50,25,25,PK)+tx(44,55,'+')+tx(121,55,'–')+n(52)+n(113)+V(82.5))
+    a=svg(165,96,ell(52,50,25,25,PB)+ell(113,50,25,25,PK)+tx(40,55,'+')+tx(126,55,'–')+n(52)+n(113)+V(82.5))
     b=svg(190,96,ell(25,50,20,13,PK)+ell(65,50,18,13,PB)+ell(125,50,18,13,PK)+ell(165,50,20,13,PB)+tx(22,55,'–')+tx(66,55,'+')+tx(125,55,'–')+tx(168,55,'+')+V(46)+V(95)+V(144.5)+n(46)+n(144.5))
     c=svg(165,96,ell(82,26,52,16,PB)+ell(82,74,52,16,PK)+tx(82,31,'+')+tx(82,79,'–')+Z(4,160)+n(50)+n(114))
     e=svg(190,96,''.join(ell(x,y,17,18,k,r) for x,y,k,r in((48,27,PB,-20),(48,73,PK,20),(142,27,PK,20),(142,73,PB,-20)))+tx(46,31,'+')+tx(46,79,'–')+tx(144,31,'–')+tx(144,79,'+')+Z(6,184)+V(95)+n(58)+n(132))
