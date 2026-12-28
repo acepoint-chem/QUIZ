@@ -20,3 +20,8 @@ s=open(p,encoding='utf8').read()
 if 'an.length < 2 && /[a-z]/' not in s:   # a single letter must not count as a key point when other wordings exist
     rep('const an = normTxt(a); return an && ','const an = normTxt(a); if (an.length < 2 && /[a-z]/.test(an) && alts.length > 1) return false; return an && ')
     open(p,'w',encoding='utf8').write(s); print('kwCheck patched')
+
+s=open(p,encoding='utf8').read()
+if '/\\d/.test(w) ? 0' not in s:   # but-1-ene must not pass for but-2-ene
+    rep('const wordOk = w => { const tol = w.length >= 9','const wordOk = w => { const tol = /\\d/.test(w) ? 0 : w.length >= 9')
+    open(p,'w',encoding='utf8').write(s); print('digit words exact')

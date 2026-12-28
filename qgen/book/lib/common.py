@@ -60,7 +60,7 @@ def lev(a,b):
     return p[-1]
 def miss(text,k):
     n=' '+norm(text)+' '; W=n.split()
-    ok=lambda w: any(x==w or ((t:=2 if len(w)>=9 else 1 if len(w)>=5 else 0) and abs(len(x)-len(w))<=t and lev(x,w)<=t) for x in W)
+    ok=lambda w: any(x==w or ((t:=0 if re.search(r'\d',w) else 2 if len(w)>=9 else 1 if len(w)>=5 else 0) and abs(len(x)-len(w))<=t and lev(x,w)<=t) for x in W)
     return not any((an:=norm(a)) and (' '+an+' ' in n or all(ok(w) for w in an.split())) for a in k.split('/') if a.strip())
 
 # text of a fix as it stands inside the JSON of the field ('"a", "b"' = whole list items)

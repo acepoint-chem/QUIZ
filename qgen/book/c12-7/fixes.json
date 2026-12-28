@@ -1,0 +1,92 @@
+[
+ {
+  "id": "c12-7-E31",
+  "old": "o-nitrophenol is more volatile / o-nitrophenol",
+  "new": "o-nitrophenol is more volatile",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-E32",
+  "old": "o-nitrophenol is the stronger acid / o-nitrophenol",
+  "new": "o-nitrophenol is the stronger acid / o-nitrophenol is more acidic",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-E28",
+  "old": "2-chloroethanol",
+  "new": "2-chloroethanol is the stronger acid / 2-chloroethanol is more acidic",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-E47",
+  "old": "phenol is nitrated more easily / phenol",
+  "new": "phenol is nitrated more easily",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-E43",
+  "old": "nucleophilic attack of water / attack of water",
+  "new": "nucleophilic attack of water / water attacks the carbocation",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-E46",
+  "old": "\"aspirin\"",
+  "new": "\"acetylation / acetylated / CH₃COO–C₆H₄–COOH\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-E54",
+  "old": "weak / van der Waals forces",
+  "new": "van der Waals forces",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-N08",
+  "old": "\"2-nitrophenol / ortho\", \"intramolecular\", \"4-nitrophenol\"",
+  "new": "\"2-nitrophenol is steam volatile / ortho isomer / 2-nitrophenol escapes\", \"intramolecular\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-N09",
+  "old": "C₆H₅OH / phenol",
+  "new": "C₆H₅OH / C₆H₅–OH",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-N10",
+  "old": "C₆H₅OH / phenol",
+  "new": "C₆H₅OH / C₆H₅–OH",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-N19",
+  "old": "CH₂=CH₂ / ethene",
+  "new": "CH₂=CH₂ + H⁺ / C=C bond forms / double bond forms",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-N29",
+  "old": "two ortho carbons and on the para carbon / ortho and para",
+  "new": "negative charge on ortho and para / negative charge at ortho and para / richer in electrons",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-T02",
+  "old": "C=C–C–OH / next to C=C",
+  "new": "(i) and (iii) have no C=C bond / only double bonds are in the benzene ring",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-S06",
+  "old": "(CH₃)₃C–ONa / alkoxide",
+  "new": "(CH₃)₃C–ONa / crowded group in the alkoxide / sodium tert-butoxide",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-7-E48",
+  "old": "So the phenoxide ion is more reactive than phenol towards electrophilic substitution and can react with CO₂.",
+  "new": "So an electrophile attacks the ring of the phenoxide ion faster, and even CO₂ can react. The phenoxide ion is more reactive than phenol here.",
+  "field": "answer"
+ }
+]

@@ -88,7 +88,7 @@ def tb(g,x=0,y=0,l=MeL,p='',gx=36):
 Tb=lambda g,label='',**k: H(mk(*tb(g,**k)),label)
 F('S06',['The proposed reaction',[f('C_2H_5ONa'),'+',Tb('Cl')],['↓'],[Tb('OC_2H_5','tert-butyl ethyl ether'),'+',f('NaCl')]])
 A,B=tb('Cl'); A.update(d=(0,32,'CH_2'),h=(0,64,'H'),e=(-85,64,'C_2H_5|O')); B.append(('d','h'))
-F('S06s',['(i) What really happens: elimination',[H(mk(A,B,[(('e',9,-4),('h',-8,-3),-14),(('d','h'),('c','d'),-16),(('c','g'),('g',4,-9),-16)],L=[('e','u'),('e','d')],C=[('e',14,-13,'–')])),'→'],[H(mk({'a':(0,0,'C'),'u':(0,-32,Me),'d':(0,32,Me),'g':(40,0,'CH_2')},[('a','u'),('a','d'),('a','g',2)]),'2-methylpropene'),'+',f('C_2H_5OH'),'+',f('Cl^–')],
+F('S06s',['(i) What really happens: elimination',[H(mk(A,B,[(('e',15,-1),('h',-8,-1),-14),(('d','h'),('c','d'),-16),(('c','g'),('g',4,-9),-16)],L=[('e','u'),('e','d'),('e','r')],C=[('e',17,-14,'–')])),'→'],[H(mk({'a':(0,0,'C'),'u':(0,-32,Me),'d':(0,32,Me),'g':(40,0,'CH_2')},[('a','u'),('a','d'),('a','g',2)]),'2-methylpropene'),'+',f('C_2H_5OH'),'+',f('Cl^–')],
  '(ii) The right pair',[Tb('ONa'),'+',f('CH_3CH_2Cl')],['↓'],[Tb('OC_2H_5','tert-butyl ethyl ether'),'+',f('NaCl')]])
 PhO=lambda: H(mk(*(lambda a,b:({**a[0],**b[0],'c':(48,0,'CH_2'),'o':(88,0,'O')},a[1]+b[1]+[('1','c'),('c','o'),('o','q4')]))(ring(rot=90),ring(cx=134,p='q',rot=90))),'(iii)')
 F('S07',[[S('CCC(C)COCC','(i)')],[S('CCCOC(C)(C)CC','(ii)')],[PhO()]])

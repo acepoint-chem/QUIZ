@@ -133,7 +133,7 @@ F('E44s',['O=C=O: the two bond dipoles cancel',[H(co2())],'R–O–R: the two bo
 
 SAL='OC1=CC=CC=C1C(=O)O'
 F('E46s',[[S(B('O'),'phenol'),ar('NaOH'),S(B('[O-]'),'phenoxide ion')],[ar('(1) CO<sub>2</sub>','(2) H<sup>+</sup>'),S(SAL,'2-hydroxybenzoic acid<br>(salicylic acid)')],[ar('(CH<sub>3</sub>CO)<sub>2</sub>O','H<sup>+</sup>'),S('CC(=O)OC1=CC=CC=C1C(=O)O','aspirin')]])
-F('E50s',[[S('CC(C)(C)[O-]','base'),'+',S('CC(C)(C)Br','3° halide')],[ar('elimination'),S('C=C(C)C','2-methylpropene'),'+',S('CC(C)(C)O')]])
+F('E50s',[[S('CC(C)(C)[O-]','base'),'+',S('CC(C)(C)Br','3° halide')],[ar('elimination'),S('C=C(C)C','2-methylpropene'),'+',S('CC(C)(C)O')],['+',H('<span style="font-size:15px">Br<sup>–</sup></span>')]])
 def ang(l,r,t,lonely=True):
     o=tx(80,40,'O')+tx(26,92,l)+tx(134,92,r)+ln(71,43,42,76)+ln(89,43,120,76)+lp(72,20)+lp(89,20)
     return svg(160,125,o+f'<path d="M66,56Q80,68 95,56" fill="none" stroke="{RD}" stroke-width="1.8"/>'+tx(80,82,t,14,col=RD,w=600))
