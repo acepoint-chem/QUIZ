@@ -1,0 +1,524 @@
+[
+ {
+  "id": "c12-10-T03",
+  "old": "\"C-5\"",
+  "new": "\"C-5 / C5 / fifth carbon\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-T03",
+  "old": "\"ring cannot open\"",
+  "new": "\"ring cannot open / ring does not open / cannot open / no free –CHO\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-T08",
+  "old": "\"A = U\"",
+  "new": "\"A = U / adenine = uracil / A and U / unequal amounts\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-T08",
+  "old": "\"A pairs with T\"",
+  "new": "\"A pairs with T / adenine pairs with thymine / base pairing / bases are not paired\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N02",
+  "old": "\"Tollens' reagent\"",
+  "new": "\"Tollens' reagent / Tollens / Tollen\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N02",
+  "old": "\"Fehling's solution\"",
+  "new": "\"Fehling's solution / Fehling solution / Fehling\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N02",
+  "old": "\"carbon is free / ring can open\"",
+  "new": "\"carbon is free / ring can open / free aldehyde / free anomeric carbon / not locked / free –CHO\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N05",
+  "old": "\"oxygen atom\"",
+  "new": "\"oxygen atom / oxygen / C–O–C\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N05",
+  "old": "\"two monosaccharide units\"",
+  "new": "\"two monosaccharide units / two monosaccharides / two sugar units\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N05",
+  "old": "\"water is lost / molecule of water\"",
+  "new": "\"water is lost / molecule of water / loss of water\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N08",
+  "old": "\"α-D-glucose / alpha-D-glucose / α-glucose / alpha glucose\", \"β-D-glucose / beta-D-glucose / β-glucose / beta glucose\", \"C-1 to C-4\"",
+  "new": "\"α-linkages and β-linkages / linkages / linkage\", \"C-1 to C-4 / C1-C4 / C1 to C4 / 1,4 / 1→4\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N09",
+  "old": "\"aldehyde group\"",
+  "new": "\"aldehyde group / –CHO / aldehydic group\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N10",
+  "old": "\"Schiff's test\"",
+  "new": "\"Schiff's test / Schiff test / Schiff\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N10",
+  "old": "\"NaHSO₃ / sodium hydrogensulphite\"",
+  "new": "\"NaHSO₃ / sodium hydrogensulphite / sodium bisulphite\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N10",
+  "old": "\"α-form / two crystalline forms\"",
+  "new": "\"two crystalline forms / two crystal forms / two forms / anomers\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N11",
+  "old": "\"body cannot make them / cannot be synthesised\"",
+  "new": "\"body cannot make them / cannot be synthesised / cannot be made / not synthesised / cannot synthesise\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N12",
+  "old": "\"–CO–NH– / amide bond\"",
+  "new": "\"–CO–NH– / CO–NH / CONH / amide bond / amide linkage\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N12",
+  "old": "\"water molecule is lost\"",
+  "new": "\"water molecule is lost / loss of water / water is lost / molecule of water\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N12",
+  "old": "\"loss of biological activity\"",
+  "new": "\"loss of biological activity / loses its biological activity / biological activity is lost\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N12",
+  "old": "\"temperature or pH\"",
+  "new": "\"temperature or pH / temperature and pH / change in pH / heat\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N12",
+  "old": "\"primary structure does not change\"",
+  "new": "\"primary structure does not change / primary structure remains / primary structure is not\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N14",
+  "old": "\"–NH–\"",
+  "new": "\"–NH– / NH / N–H\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N14",
+  "old": "\"C=O\"",
+  "new": "\"C=O / CO / carbonyl\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N14",
+  "old": "\"adjacent turn / same chain\"",
+  "new": "\"adjacent turn / same chain / next turn / intramolecular\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N16",
+  "old": "\"–COO⁻ group accepts H⁺\", \"–NH₃⁺ group gives H⁺\", \"acid\", \"base\"",
+  "new": "\"–COO⁻ group accepts H⁺ / COO⁻ accepts H⁺ / COO⁻ takes H⁺ / COO⁻ gains H⁺ / H₃N⁺–CHR–COOH / COO⁻ accepts a proton\", \"–NH₃⁺ group gives H⁺ / NH₃⁺ gives H⁺ / NH₃⁺ loses H⁺ / NH₃⁺ donates H⁺ / H₂N–CHR–COO⁻ / NH₃⁺ gives a proton\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N18",
+  "old": "\"Primary structure: remains intact\"",
+  "new": "\"Primary structure: remains intact / primary structure does not change / primary structure is not changed / primary structure remains\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N19",
+  "old": "\"Fat soluble: vitamins A, D, E and K\"",
+  "new": "\"Fat soluble: vitamins A, D, E and K / fat soluble A, D, E, K\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N19",
+  "old": "\"Water soluble: B group vitamins and vitamin C\"",
+  "new": "\"Water soluble: B group vitamins and vitamin C / water soluble B, C\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N22",
+  "old": "\"Nucleoside = base + sugar\"",
+  "new": "\"Nucleoside = base + sugar / nucleoside base sugar\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N22",
+  "old": "\"Nucleotide = base + sugar + phosphate\"",
+  "new": "\"Nucleotide = base + sugar + phosphate / nucleotide base sugar phosphate / nucleotide phosphoric acid\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N22",
+  "old": "\"C-1′\"",
+  "new": "\"C-1′ / C1′ / 1′ carbon / 1′ position\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N22",
+  "old": "\"C-5′\"",
+  "new": "\"C-5′ / C5′ / 5′ carbon / 5′ position\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N23",
+  "old": "\"Adenine (A) pairs with thymine (T)\"",
+  "new": "\"Adenine (A) pairs with thymine (T) / adenine pairs with thymine / A pairs with T / A = T / adenine and thymine\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N23",
+  "old": "\"Guanine (G) pairs with cytosine (C)\"",
+  "new": "\"Guanine (G) pairs with cytosine (C) / guanine pairs with cytosine / G pairs with C / G ≡ C / guanine and cytosine\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N23",
+  "old": "\"order of bases\"",
+  "new": "\"order of bases / sequence of bases / sequence\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N24",
+  "old": "\"thymine in DNA and uracil in RNA\"",
+  "new": "\"thymine in DNA and uracil in RNA / uracil in RNA / RNA has uracil / RNA contains uracil / DNA has thymine\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N24",
+  "old": "\"double strand\"",
+  "new": "\"double strand / double-stranded / two strands / double helix\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N24",
+  "old": "\"single strand\"",
+  "new": "\"single strand / single-stranded / one strand\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N25",
+  "old": "\"Messenger RNA / m-RNA\"",
+  "new": "\"Messenger RNA / m-RNA / mRNA\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N25",
+  "old": "\"Ribosomal RNA / r-RNA\"",
+  "new": "\"Ribosomal RNA / r-RNA / rRNA\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N25",
+  "old": "\"Transfer RNA / t-RNA\"",
+  "new": "\"Transfer RNA / t-RNA / tRNA\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E30",
+  "old": "\"n-hexane\", \"HI\", \"straight chain\"",
+  "new": "\"n-hexane / hexane\", \"HI / hydroiodic acid / hydrogen iodide\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E31",
+  "old": "\"5′ carbon / 5′\"",
+  "new": "\"5′ carbon / 5′ / C-5′ / C5′ / fifth carbon\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E32",
+  "old": "\"glycosidic linkage\"",
+  "new": "\"glycosidic linkage / glycosidic bond / glycosidic / glycoside linkage\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E33",
+  "old": "\"bromine water\", \"nitric acid\"",
+  "new": "\"bromine water / Br₂ water / Br₂\", \"nitric acid / HNO₃\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E33",
+  "old": "\"CHO group and the CH₂OH group / both the CHO group and the CH₂OH group\"",
+  "new": "\"both the CHO group and the CH₂OH group / CHO and CH₂OH / both ends / mild\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E35",
+  "old": "\"C-5 / lowest chiral carbon\"",
+  "new": "\"C-5 / C5 / lowest chiral carbon / last chiral carbon / lowest asymmetric carbon / fifth carbon\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E36",
+  "old": "\"C-4 / lowest chiral carbon\"",
+  "new": "\"C-4 / C4 / lowest chiral carbon / last chiral carbon / lowest asymmetric carbon / fourth carbon\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E37",
+  "old": "\"mixture of equal amounts / glucose and D-(–)-fructose\"",
+  "new": "\"mixture of equal amounts / glucose and fructose / equimolar mixture\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E37",
+  "old": "\"sign of rotation\"",
+  "new": "\"sign of rotation / sign of optical rotation / sign changes / rotation is inverted / rotation changes\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E38",
+  "old": "\"α-amino acids\", \"R–CH(NH₂)–COOH\"",
+  "new": "\"R–CH(NH₂)–COOH / RCH(NH₂)COOH / H₂N–CHR–COOH / H₂NCHRCOOH / NH₂–CHR–COOH / R–CH(NH₂)COOH\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E39",
+  "old": "\"NH\", \"C=O group\", \"adjacent turn\"",
+  "new": "\"–NH– / NH / N–H\", \"C=O group / C=O / CO / carbonyl\", \"adjacent turn / next turn / neighbouring turn / same chain\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E41",
+  "old": "\"lactic acid\", \"bacteria\"",
+  "new": "\"lactic acid\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E42",
+  "old": "\"acetic anhydride\", \"glucose pentaacetate / pentaacetate\", \"different carbon atoms\"",
+  "new": "\"acetic anhydride / (CH₃CO)₂O / acetylation\", \"glucose pentaacetate / pentaacetate / penta acetate / five acetyl groups\", \"different carbon atoms / different carbons / stable\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E43",
+  "old": "\"CHO group\"",
+  "new": "\"CHO group / CHO / aldehyde group / aldehydic group\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E43",
+  "old": "\"C-1\"",
+  "new": "\"C-1 / C1 / first carbon / anomeric\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E43",
+  "old": "\"ring cannot open / cannot open\"",
+  "new": "\"ring cannot open / cannot open / does not open / open chain\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E45",
+  "old": "\"laevorotation of fructose is larger / larger than the dextrorotation\"",
+  "new": "\"laevorotation of fructose is larger / larger than the dextrorotation / laevorotation is more / laevorotation is greater / more than glucose / greater than glucose\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E46",
+  "old": "\"loses a proton\", \"accepts a proton\"",
+  "new": "\"loses a proton / gives a proton / donates a proton / loses H⁺ / gives H⁺ / COO⁻\", \"accepts a proton / gains a proton / takes a proton / accepts H⁺ / takes H⁺ / NH₃⁺\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E47",
+  "old": "\"H₂N–CH₂–CO–NH–CH(CH₃)–COOH\", \"COOH group of glycine\", \"NH₂ group of alanine\", \"–CO–NH–\"",
+  "new": "\"H₂N–CH₂–CO–NH–CH(CH₃)–COOH / H₂N–CH₂–CONH–CH(CH₃)–COOH / H₂NCH₂CONHCH(CH₃)COOH / NH₂–CH₂–CO–NH–CH(CH₃)–COOH / NH₂CH₂CONHCH(CH₃)COOH\", \"COOH group of glycine / COOH of glycine / carboxyl group of glycine\", \"NH₂ group of alanine / NH₂ of alanine / amino group of alanine\", \"–CO–NH– / CO–NH / CONH / amide\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E48",
+  "old": "\"globules unfold / helices uncoil\"",
+  "new": "\"globules unfold / helices uncoil / helix uncoils / unfold / uncoil\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E48",
+  "old": "\"primary structure does not change\"",
+  "new": "\"primary structure does not change / secondary and tertiary structures / three-dimensional shape\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E49",
+  "old": "\"another path / lower activation energy\"",
+  "new": "\"another path / lower activation energy / lowers the activation energy / reduces the activation energy / alternative path / alternate path\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E50",
+  "old": "\"bromine water\"",
+  "new": "\"bromine water / Br₂ water / Br₂\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E50",
+  "old": "\"carbonyl group\"",
+  "new": "\"carbonyl group / carbonyl / C=O\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E51",
+  "old": "\"two ester bonds\"",
+  "new": "\"two ester bonds / two ester linkages / 2 ester bonds / two ester\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E53",
+  "old": "\"α-D-glucose\", \"β-D-glucose\", \"C-1 to C-4\", \"C-1 to C-6\", \"β-glycosidic linkages\"",
+  "new": "\"α-D-glucose / glucose\", \"C-1 to C-4 / C1-C4 / C1 to C4 / 1,4 / 1→4\", \"C-1 to C-6 / C1-C6 / C1 to C6 / 1,6 / 1→6\", \"α- and β-glycosidic linkages / glycosidic\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E55",
+  "old": "\"α-carbon\", \"left side\", \"right side\", \"L-alanine\", \"D-alanine\"",
+  "new": "\"α-carbon / glyceraldehyde\", \"NH₂ on the left side / amino group on the left / left\", \"NH₂ on the right side / amino group on the right / right\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E56",
+  "old": "\"nitric acid\", \"one OH group is primary / CH₂OH\", \"four OH groups\"",
+  "new": "\"nitric acid / HNO₃\", \"CH₂OH group / CH₂OH\", \"four OH groups / other four / CHOH\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E57",
+  "old": "\"globules unfold\"",
+  "new": "\"globules unfold / helices uncoil / helix uncoils / unfold / uncoil\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E57",
+  "old": "\"primary structure remains\"",
+  "new": "\"primary structure remains / primary structure does not change / primary structure is not\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E67",
+  "old": "\"NaHSO₃\", \"hydroxylamine\", \"C-5\"",
+  "new": "\"NaHSO₃ / sodium hydrogensulphite / sodium bisulphite\", \"hydroxylamine / NH₂OH\", \"C-5 / C5 / fifth carbon\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E67",
+  "old": "\"C-1\"",
+  "new": "\"C-1 / C1 / first carbon\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E69",
+  "old": "\"α-D-glucose\", \"β-D-glucose\"",
+  "new": "\"α-D-glucose / glucose\", \"branched\", \"straight chain / unbranched chain / no branches / C-1 to C-4\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E70",
+  "old": "\"peptide bonds\"",
+  "new": "\"peptide bonds / peptide linkages / –CO–NH–\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E70",
+  "old": "\"intramolecular / same chain\"",
+  "new": "\"intramolecular / same chain / within the chain / one chain\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E71",
+  "old": "\"2-deoxyribose\"",
+  "new": "\"2-deoxyribose / deoxyribose / 2-deoxy-D-ribose\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E71",
+  "old": "\"phosphoric acid\", \"adenine\", \"thymine\"",
+  "new": "\"phosphoric acid / H₃PO₄\", \"adenine\", \"guanine\", \"cytosine\", \"thymine\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E71",
+  "old": "\"A pairs with T\", \"G pairs with C\"",
+  "new": "\"A pairs with T / adenine pairs with thymine / A = T / A and T\", \"G pairs with C / guanine pairs with cytosine / G ≡ C / G and C\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-T04",
+  "old": "\"zwitter ion / dipolar ion\"",
+  "new": "\"zwitter ion / zwitterion / dipolar ion\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-T04",
+  "old": "\"halo acid has no basic group / no zwitter ion / does not form a zwitter ion\"",
+  "new": "\"halo acid has no basic group / no zwitter ion / does not form a zwitter ion / no zwitterion / does not form a zwitterion / halo acid has no charges\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-N16",
+  "old": "\"zwitter ion\"",
+  "new": "\"zwitter ion / zwitterion / dipolar ion\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E46",
+  "old": "\"zwitter ion / dipolar ion\"",
+  "new": "\"zwitter ion / zwitterion / dipolar ion\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E67",
+  "old": "\"cyclic hemiacetal / six-membered ring\"",
+  "new": "\"cyclic hemiacetal / hemiacetal / six-membered ring / pyranose\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-10-E46",
+  "old": "Strong electrostatic forces act between such ions, as in a salt.",
+  "new": "Strong electrostatic forces act between such ions, as in a salt, so the melting point is high.\nWater molecules attract these charges, so amino acids dissolve in water. Simple amines and carboxylic acids do not form such ions.",
+  "field": "answer"
+ },
+ {
+  "id": "c12-10-N24",
+  "old": "both have adenine, guanine and cytosine. The fourth base is thymine in DNA and uracil in RNA.",
+  "new": "A, G and C occur in both. DNA also has thymine, but RNA has uracil in its place.",
+  "field": "answer"
+ },
+ {
+  "id": "c12-10-E62",
+  "old": "In maltose, C-1 of one glucose unit is linked to C-4 of another glucose unit.",
+  "new": "The linkage in maltose joins C-1 of the first glucose unit to C-4 of the second.",
+  "field": "q"
+ }
+]
