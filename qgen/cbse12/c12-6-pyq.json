@@ -1,0 +1,2234 @@
+[
+ {
+  "id": "c12-6-R03",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Reactions of Haloarenes",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) Arrange in increasing order of ease of nucleophilic substitution: chlorobenzene (I), 2,4,6-trinitrochlorobenzene (II), 2,4-dinitrochlorobenzene (III), 4-nitrochlorobenzene (IV).\n(b) How does a nitro group at the ortho or para position increase the reactivity?",
+  "answer": "(a) I < IV < III < II: more NO₂ groups at ortho and para positions, faster reaction.\n(b) NO₂ withdraws electrons and lowers the electron density of the ring, so the nucleophile attacks more easily. It also stabilises the negatively charged intermediate, because the charge can spread to the oxygen atoms of NO₂. This is possible only from the ortho and para positions.",
+  "marks": 3,
+  "keywords": [
+   "I < IV < III < II",
+   "withdraws electrons",
+   "stabilises the negative intermediate / carbanion/stabilises/negatively charged"
+  ],
+  "explain": "From the meta position the charge cannot reach the NO₂ group.",
+  "aimg": [
+   "img/cbse/c12-6-MEI.webp"
+  ],
+  "ways": [
+   "p-Chloronitrobenzene reacts with NaOH at 443 K but chlorobenzene only at 623 K and 300 atm. Why? (2025)",
+   "Which is more reactive, chlorobenzene or 2,4,6-trinitrochlorobenzene? The trinitro compound. (2024)",
+   "Product of hydrolysis of 2,4,6-trinitrochlorobenzene: picric acid. (2023)",
+   "Product of p-nitrochlorobenzene with NaOH at 443 K, then acid: p-nitrophenol. (2024)",
+   "Assertion–Reason: NO₂ at the ortho or para position increases the reactivity because it decreases the electron density of the ring. Both true, and R explains A. (2025)",
+   "2,4-Dinitrochlorobenzene with NaOH at 368 K, then acid: 2,4-dinitrophenol. (2026)"
+  ]
+ },
+ {
+  "id": "c12-6-R01",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "Reactions of Haloarenes",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Haloarenes are much less reactive than haloalkanes towards nucleophilic substitution. Give the reasons.",
+  "answer": "Any two or three, as the marks ask:\n(1) Resonance gives the C–X bond partial double bond character, so it is shorter, stronger and hard to break.\n(2) The C of C–X is sp²; it is more electronegative than the sp³ carbon of a haloalkane and holds the bond pair more tightly.\n(3) The phenyl cation is unstable, so S_N1 does not take place.\n(4) The electron-rich ring repels the nucleophile.",
+  "marks": 3,
+  "keywords": [
+   "partial double bond / resonance",
+   "sp² carbon/sp²/sp²",
+   "phenyl cation unstable/phenyl cation",
+   "repulsion by the ring/repels/repulsion"
+  ],
+  "explain": "C–Cl is 169 pm in chlorobenzene and 177 pm in haloalkanes.",
+  "aimg": [
+   "img/cbse/c12-6-RES.webp"
+  ],
+  "ways": [
+   "Why is the C–Cl bond shorter in chlorobenzene than in CH₃Cl? (2025)",
+   "Why are haloalkanes more reactive than haloarenes? (2024)",
+   "Assertion–Reason: chlorobenzene resists substitution; its C–Cl bond is weakened by resonance. R is false: the bond becomes stronger. (2023)",
+   "Assertion–Reason: substitution of chlorobenzene is easier than that of chloroethane. A is false. (2025)"
+  ]
+ },
+ {
+  "id": "c12-6-R04",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Polyhalogen Compounds",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is chloroform stored in closed, dark coloured bottles? Name the poisonous gas and write the equation.",
+  "answer": "In the presence of air and light chloroform is slowly oxidised to carbonyl chloride, called phosgene, which is very poisonous:\n2CHCl₃ + O₂ → 2COCl₂ + 2HCl (light)\nDark, closed bottles filled to the top keep out light and air.",
+  "marks": 2,
+  "keywords": [
+   "oxidised by air in light / oxidised",
+   "phosgene / COCl₂",
+   "2CHCl₃ + O₂"
+  ],
+  "explain": "Write both the name (phosgene) and the formula (COCl₂).",
+  "ways": [
+   "MCQ: which poisonous gas forms when air oxidises chloroform in sunlight? Phosgene, not tear gas or mustard gas. (2026, 2024, 2023)",
+   "Write the equation for the oxidation of chloroform by air and light. (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R06",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Elimination and Reactions with Metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) What does ethyl chloride give with (i) aqueous KOH and (ii) alcoholic KOH?\n(b) Why are the products different?",
+  "answer": "(a) (i) Ethanol: CH₃CH₂Cl + KOH(aq) → CH₃CH₂OH + KCl (substitution)\n(ii) Ethene: CH₃CH₂Cl + KOH(alc) → CH₂=CH₂ + KCl + H₂O (β-elimination)\n(b) In water OH⁻ is heavily hydrated; it is a weaker base and acts as a nucleophile. In alcohol, KOH gives alkoxide ions RO⁻, which are stronger bases and remove a β-hydrogen.",
+  "marks": 3,
+  "keywords": [
+   "ethanol",
+   "ethene",
+   "OH- nucleophile / substitution",
+   "RO- strong base, β-hydrogen/strong base/stronger bases/alkoxide"
+  ],
+  "explain": "Aqueous → substitution; alcoholic → elimination.",
+  "ways": [
+   "What happens when ethyl chloride is treated with aqueous KOH, or with alcoholic KOH? Ethanol; ethene. (2026, 2024)",
+   "MCQ: what type of reaction is alkyl halide → alcohol with aqueous NaOH? Substitution. (2025)",
+   "MCQ: what type of reaction is alkyl halide → alkene with alcoholic KOH? Dehydrohalogenation. (2023)",
+   "Main product of n-butyl chloride with alcoholic KOH: but-1-ene. (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R08",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Elimination and Reactions with Metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the product and the name of the reaction (sodium, dry ether in each):\n(a) chlorobenzene + methyl chloride\n(b) chlorobenzene alone\n(c) 1-chlorobutane alone",
+  "answer": "(a) Toluene, Wurtz–Fittig reaction: C₆H₅Cl + CH₃Cl + 2Na → C₆H₅CH₃ + 2NaCl\n(b) Biphenyl (diphenyl), Fittig reaction: 2C₆H₅Cl + 2Na → C₆H₅–C₆H₅ + 2NaCl\n(c) Octane, Wurtz reaction: 2CH₃CH₂CH₂CH₂Cl + 2Na → CH₃(CH₂)₆CH₃ + 2NaCl",
+  "marks": 3,
+  "keywords": [
+   "toluene, Wurtz-Fittig / toluene",
+   "biphenyl / diphenyl",
+   "Fittig",
+   "octane, Wurtz"
+  ],
+  "explain": "Aryl + alkyl = Wurtz–Fittig; aryl + aryl = Fittig; alkyl + alkyl = Wurtz.",
+  "ways": [
+   "MCQ: reagents for chlorobenzene → toluene in one step: CH₃Cl, Na, dry ether. (2025)",
+   "MCQ: reagents for chlorobenzene → diphenyl in one step: Na, dry ether. (2025)",
+   "How do you convert chlorobenzene to biphenyl? (2025)",
+   "What happens when 1-chlorobutane is treated with sodium in dry ether? (2026)"
+  ]
+ },
+ {
+  "id": "c12-6-R09",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) Which isomer of C₄H₉Br reacts fastest by S_N1, and why?\n(b) Arrange in increasing order of S_N1 reactivity: 2-bromo-2-methylbutane, 1-bromopentane, 2-bromopentane.",
+  "answer": "(a) 2-Bromo-2-methylpropane, (CH₃)₃CBr. It is tertiary and forms the most stable carbocation (+I effect and hyperconjugation of three CH₃ groups), so the slow ionisation step is fastest.\n(b) 1-Bromopentane (1°) < 2-bromopentane (2°) < 2-bromo-2-methylbutane (3°)",
+  "marks": 3,
+  "keywords": [
+   "2-bromo-2-methylpropane / (CH₃)₃CBr",
+   "tertiary carbocation",
+   "1-bromopentane < 2-bromopentane < 2-bromo-2-methylbutane"
+  ],
+  "explain": "S_N1: 3° > 2° > 1°, the same order as carbocation stability.",
+  "ways": [
+   "Which isomer of C₄H₉Br is most reactive in S_N1? (2026)",
+   "Which is more reactive in S_N1: 2-bromo-2-methylbutane or 1-bromopentane? The tertiary one. (2026)",
+   "MCQ: fastest S_N1 among 2-chlorobutane, 1-bromobutane, 2-bromo-2-methylpropane and 1-chloro-2,2-dimethylpropane. (2025)",
+   "Why do tertiary alkyl halides undergo S_N1 faster? (2023)",
+   "tert-Butyl chloride or 3-chloropentane? tert-Butyl chloride. (2025)",
+   "2-Bromopropane or 2-bromo-2-methylpropane? The tertiary one. (2024)"
+  ]
+ },
+ {
+  "id": "c12-6-R02",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) What is an ambident nucleophile? Give an example.\n(b) Haloalkanes give alkyl cyanides with KCN but isocyanides with AgCN. Why?",
+  "answer": "(a) A nucleophile with two nucleophilic centres, which can attack through either one, e.g. CN⁻ (through C or N) and NO₂⁻ (through N or O).\n(b) KCN is ionic and gives free CN⁻ ions. They attack mainly through carbon, because the C–C bond is more stable than a C–N bond: R–X + KCN → R–CN + KX\nAgCN is mainly covalent, so only the lone pair on N is free to attack: R–X + AgCN → R–NC + AgX",
+  "marks": 3,
+  "keywords": [
+   "two nucleophilic centres",
+   "KCN ionic, attack through C",
+   "AgCN covalent, attack through N"
+  ],
+  "explain": "KCN → cyanide; AgCN → isocyanide.",
+  "ways": [
+   "Chloroethane gives propanenitrile with KCN but ethyl isocyanide with AgCN. Why? (2025)",
+   "Why does NaCN give both cyanides and isocyanides? CN⁻ can attack through C or N. (2024)",
+   "CH₃CH(OH)CH₃ + PCl₅ → A; A + AgCN → B. A = 2-chloropropane, B = isopropyl isocyanide. (2023)",
+   "Assertion–Reason: AgCN and CH₃Cl give methyl cyanide. A is false. (2025)"
+  ]
+ },
+ {
+  "id": "c12-6-R07",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "q": "Which haloalkane is most reactive towards S_N2 reaction?",
+  "options": [
+   "CH₃CH₂I",
+   "CH₃CH₂Br",
+   "CH₃CH₂Cl",
+   "CH₃CH₂F"
+  ],
+  "answer": 0,
+  "explain": "The alkyl group is the same, so the leaving group decides. I⁻ is the largest and the best leaving group, and the C–I bond is the weakest. Order: R–I > R–Br > R–Cl > R–F. The same order holds for S_N1.\nKey idea: Same alkyl group, so compare the leaving groups.",
+  "traps": [
+   "A more polar C–X bond does not mean a faster reaction; C–F is the most polar but the strongest."
+  ],
+  "marks": 1,
+  "ways": [
+   "Why is CH₃I more reactive than CH₃Br in S_N2? (2026)",
+   "Which is faster in S_N2: CH₃CH₂I or CH₃CH₂Br (2024); CH₃CH₂I or CH₃CH₂Cl (2023)? The iodide each time.",
+   "Which is more reactive in S_N1: (CH₃)₃C–Br or (CH₃)₃C–I? The iodide. (2024)",
+   "Assertion–Reason: iodoethane reacts more easily than chloroethane because the C–I bond is weaker. Both true. (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R11",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "q": "Which molecule is chiral?",
+  "options": [
+   "Propan-2-ol",
+   "Butan-2-ol",
+   "1-Bromobutane",
+   "2-Bromopropane"
+  ],
+  "answer": 1,
+  "explain": "C-2 of butan-2-ol carries H, OH, CH₃ and C₂H₅: four different groups.\nKey idea: Look for a carbon with four different groups.",
+  "traps": [
+   "Propan-2-ol and 2-bromopropane have two CH₃ groups on C-2."
+  ],
+  "marks": 1,
+  "ways": [
+   "MCQ with 2-bromobutane, 1-bromobutane, 2-bromopropane and 1-bromopropane: 2-bromobutane is chiral. (2025)",
+   "In which molecule is the carbon marked * chiral? (2024, 2023)",
+   "What is chirality? The property of not being superimposable on the mirror image. (2026)",
+   "Which is optically active, 2-bromopentane or 1-bromopentane? 2-Bromopentane. (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R20",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/4"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What is a racemic mixture? Why is it optically inactive?",
+  "answer": "A racemic mixture contains equal amounts of the two enantiomers, (+) and (–). The rotation caused by one is cancelled by the equal and opposite rotation of the other.\nExample: (±)-butan-2-ol",
+  "marks": 2,
+  "keywords": [
+   "equal amounts of enantiomers",
+   "rotations cancel/cancelled/cancel"
+  ],
+  "explain": "It is written with dl or (±) before the name.",
+  "ways": [
+   "Define racemic mixture. (2026, 2025)",
+   "(±)-Butan-2-ol is optically inactive although it has a chiral carbon. Why? (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R05",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Elimination and Reactions with Metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the major alkene formed with alcoholic KOH, and name the rule:\n(a) 2-bromobutane\n(b) 2-bromopentane\n(c) 1-bromo-1-methylcyclohexane",
+  "answer": "(a) But-2-ene, CH₃CH=CHCH₃ (minor: but-1-ene)\n(b) Pent-2-ene, CH₃CH₂CH=CHCH₃ (minor: pent-1-ene)\n(c) 1-Methylcyclohexene (minor: methylidenecyclohexane)\nSaytzeff rule: the major product is the alkene with more alkyl groups on the C=C carbons, because it is more stable.",
+  "marks": 3,
+  "keywords": [
+   "but-2-ene",
+   "pent-2-ene",
+   "1-methylcyclohexene",
+   "Saytzeff rule"
+  ],
+  "explain": "Dehydrohalogenation = β-elimination: H leaves from the β carbon, X from the α carbon.",
+  "aimg": [
+   "img/cbse/c12-6-P3s.webp"
+  ],
+  "ways": [
+   "How do you convert 2-bromobutane to but-2-ene? (2025)",
+   "CH₃CH₂CH(Br)CH₃ gives but-1-ene and but-2-ene: which is major? (2025)",
+   "Major alkene from 2-bromopentane: pent-2-ene. (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R10",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What is racemisation? Why does it take place when an optically active halide reacts by S_N1?",
+  "answer": "Racemisation is the conversion of one enantiomer into a mixture of equal amounts of both enantiomers.\nIn S_N1 the halide first forms a carbocation, which is planar (sp²). The nucleophile can attack it from either side with equal ease, so equal amounts of the two enantiomers form.",
+  "marks": 2,
+  "keywords": [
+   "equal amounts of both enantiomers",
+   "planar carbocation",
+   "attack from both sides/either side/both sides"
+  ],
+  "explain": "\"Planar carbocation\" is the key phrase for the mark.",
+  "ways": [
+   "Hydrolysis of 2-bromobutane gives (±)-butan-2-ol: is it S_N1 or S_N2? S_N1. (2024)",
+   "Define racemisation. Which of S_N1 and S_N2 shows it, and why? (2025)",
+   "MCQ: in which reaction does racemisation take place? S_N1. (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R15",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Preparation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Explain Finkelstein reaction with an equation. Why is dry acetone used?",
+  "answer": "Alkyl chlorides or bromides react with NaI in dry acetone to give alkyl iodides:\nCH₃Cl + NaI → CH₃I + NaCl\nNaI dissolves in dry acetone but NaCl and NaBr do not. They settle out, which pushes the reaction forward (Le Chatelier).",
+  "marks": 2,
+  "keywords": [
+   "NaI, dry acetone",
+   "CH₃I / R-I",
+   "NaX precipitates/precipitates/insoluble/does not dissolve/settles"
+  ],
+  "explain": "Swarts reaction is the similar method for alkyl fluorides.",
+  "ways": [
+   "MCQ: CH₃Cl + NaI (dry acetone) → A + B. A = CH₃I, B = NaCl. (2026)",
+   "What happens when methyl bromide is treated with NaI in dry acetone? CH₃I forms. (2025)",
+   "Equation for 1-iodobutane from 1-chlorobutane. (2023)",
+   "MCQ: which is a halogen exchange reaction? R–X + NaI → R–I + NaX. (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R19",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Elimination and Reactions with Metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2025,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) What forms when bromobenzene is treated with Mg in dry ether?\n(b) Why must Grignard reagents be prepared under anhydrous conditions?\n(c) What does CH₃CH₂MgCl give with water?",
+  "answer": "(a) Phenylmagnesium bromide, C₆H₅MgBr (a Grignard reagent)\n(b) They react at once with water, or any proton source, and are destroyed: RMgX + H₂O → RH + Mg(OH)X\n(c) Ethane: CH₃CH₂MgCl + H₂O → CH₃CH₃ + Mg(OH)Cl",
+  "marks": 3,
+  "keywords": [
+   "C₆H₅MgBr",
+   "RMgX + H₂O → RH",
+   "ethane"
+  ],
+  "explain": "Part (b) is the one asked most often.",
+  "ways": [
+   "What forms when bromobenzene is treated with Mg in dry ether? C₆H₅MgBr. (2023)",
+   "A + Mg → CH₃CH₂MgCl; then H₂O → B. A = chloroethane, B = ethane. (2025)"
+  ]
+ },
+ {
+  "id": "c12-6-R12",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Allyl chloride and benzyl chloride are primary halides, yet they are hydrolysed (S_N1) much faster than n-propyl chloride. Why?",
+  "answer": "Both form carbocations that are stabilised by resonance:\nCH₂=CH–CH₂⁺ ↔ ⁺CH₂–CH=CH₂ (allyl)\nC₆H₅CH₂⁺: the positive charge spreads over the benzene ring (benzyl)\nThe n-propyl carbocation, CH₃CH₂CH₂⁺, has no resonance, so it forms with difficulty.",
+  "marks": 2,
+  "keywords": [
+   "allyl carbocation",
+   "benzyl carbocation / C₆H₅CH₂+",
+   "resonance"
+  ],
+  "explain": "Do not mix up vinyl (CH₂=CHCl, very unreactive) with allyl (CH₂=CHCH₂Cl, very reactive).",
+  "ways": [
+   "Which undergoes S_N1 faster: CH₃CH₂CH₂Cl or CH₂=CHCH₂Cl? The allyl one. (2024, 2023)",
+   "MCQ: which is hydrolysed most easily by aqueous KOH? CH₂=CHCH₂Br, not CH₂=CHBr. (2025)",
+   "MCQ: fastest S_N1 among 3-bromocyclohexene, bromocyclohexane, (bromomethyl)cyclohexane and bromobenzene: 3-bromocyclohexene, an allylic halide. (2024)",
+   "Benzyl chloride or (chloromethyl)cyclohexane in S_N1? Benzyl chloride. (2025)"
+  ]
+ },
+ {
+  "id": "c12-6-R13",
+  "year": 2026,
+  "paper": "56/5",
+  "topic": "Classification and Naming",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "q": "In which halide is X bonded to an sp² carbon?",
+  "options": [
+   "Alkyl halide",
+   "Allyl halide",
+   "Benzyl halide",
+   "Vinyl halide"
+  ],
+  "answer": 3,
+  "explain": "In a vinyl halide, CH₂=CH–X, the halogen is on the C=C carbon itself, which is sp². In allyl (CH₂=CH–CH₂–X) and benzyl (C₆H₅–CH₂–X) halides it is on an sp³ carbon next to the C=C bond or the ring. Aryl halides also have X on an sp² carbon.\nKey idea: Look at the carbon that carries X, not at its neighbours.",
+  "traps": [
+   "Vinyl: X on C=C. Allyl: X on the carbon next to C=C."
+  ],
+  "marks": 1,
+  "ways": [
+   "Which is an allylic halide: CH₃CH=CHBr or CH₂=CHCH(Br)CH₃? The second. (2024)",
+   "MCQ: which compound is a vinyl halide? (2023)",
+   "What type of halide is the given compound? Vinylic. (2026)",
+   "MCQ: which is a benzylic halide? X must be on the carbon joined to the ring, as in C₆H₅–C(CH₃)₂–X. (2024)"
+  ]
+ },
+ {
+  "id": "c12-6-R14",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Physical Properties",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Arrange in increasing order of boiling point and give the reason: 1-bromobutane, 1-iodobutane, butane, 1-chlorobutane.",
+  "answer": "Butane < 1-chlorobutane < 1-bromobutane < 1-iodobutane\nFor the same alkyl group, the size and mass of the halogen increase from Cl to I, so the van der Waals forces become stronger and the boiling point rises. Butane is non-polar and lightest, so it boils lowest.",
+  "marks": 2,
+  "keywords": [
+   "butane < 1-chlorobutane < 1-bromobutane < 1-iodobutane",
+   "van der Waals forces",
+   "size and mass"
+  ],
+  "explain": "For the same alkyl group: R–I > R–Br > R–Cl > R–F.",
+  "ways": [
+   "Assertion–Reason: b.p. RI > RBr > RCl > RF; R says van der Waals forces fall in the same order. R explains A. (2025)",
+   "The same A, but R says halides boil higher than hydrocarbons of similar mass. Both true, but R does not explain A. (2025)",
+   "Assertion–Reason: n-butyl chloride boils higher than n-butyl bromide. A is false. (2025)",
+   "Order of chloromethane, bromomethane, dibromomethane, bromoform: it rises in this order. (2024)"
+  ]
+ },
+ {
+  "id": "c12-6-R16",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "q": "Which statement about a pair of enantiomers is NOT true?",
+  "options": [
+   "They have the same chemical reactivity.",
+   "They have the same specific rotation.",
+   "They have the same melting and boiling points.",
+   "They have the same refractive index."
+  ],
+  "answer": 1,
+  "explain": "Enantiomers are non-superimposable mirror images. They rotate plane polarised light by equal amounts but in opposite directions, so their specific rotations differ in sign. Their other physical properties are the same.\nKey idea: Think about what a mirror image does to plane polarised light.",
+  "traps": [
+   "Same size of rotation is not the same rotation: the sign is opposite."
+  ],
+  "marks": 1,
+  "ways": [
+   "What are enantiomers? Stereoisomers that are non-superimposable mirror images of each other. (2025, 2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R18",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Physical Properties",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "(a) Why does p-dichlorobenzene melt at a higher temperature than its o- and m-isomers?\n(b) Why does o-dichlorobenzene boil at a slightly higher temperature than p-dichlorobenzene?",
+  "answer": "(a) The para isomer is more symmetrical, so it fits better into the crystal lattice and more energy is needed to melt it.\n(b) In the ortho isomer the two C–Cl dipoles add up, so it is polar and has dipole–dipole forces. In the para isomer they cancel (μ = 0).",
+  "marks": 2,
+  "keywords": [
+   "symmetrical",
+   "fits better in the crystal lattice/crystal lattice/lattice/packing",
+   "ortho polar / dipole"
+  ],
+  "explain": "Part (a) comes almost every time; (b) was added once. Symmetry → melting point; polarity → boiling point.",
+  "ways": [
+   "o-Dichlorobenzene has the higher boiling point but p-dichlorobenzene the higher melting point. Why? (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R17",
+  "year": 2025,
+  "paper": "56/2",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ],
+   [
+    2024,
+    "Visually impaired Compartment"
+   ],
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Arrange in increasing order of S_N2 reactivity and give the reason: 2-bromo-2-methylbutane, 1-bromopentane, 2-bromopentane.",
+  "answer": "2-Bromo-2-methylbutane (3°) < 2-bromopentane (2°) < 1-bromopentane (1°)\nIn S_N2 the nucleophile must attack from the back. Alkyl groups on the C–X carbon crowd it (steric hindrance), so the tertiary halide is slowest and the primary one fastest.",
+  "marks": 3,
+  "keywords": [
+   "2-bromo-2-methylbutane < 2-bromopentane < 1-bromopentane",
+   "steric hindrance/crowding/crowded/crowd/hindrance/bulky"
+  ],
+  "explain": "Read \"increasing\" or \"decreasing\" twice before you write the order.",
+  "ways": [
+   "Why are tertiary alkyl halides least reactive in S_N2? (2025)",
+   "Why does CH₃Cl react faster than (CH₃)₃CCl with OH⁻ in S_N2? (2025)",
+   "MCQ: a primary alkyl halide prefers S_N2. (2024)"
+  ]
+ },
+ {
+  "id": "c12-6-R21",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Physical Properties",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "q": "Three isomers are given:\n(i) (CH₃)₂CHCH₂Br\n(ii) CH₃CH₂CH₂CH₂Br\n(iii) (CH₃)₃CBr\nWhat is the increasing order of their boiling points?",
+  "options": [
+   "(ii) < (i) < (iii)",
+   "(i) < (ii) < (iii)",
+   "(iii) < (i) < (ii)",
+   "(iii) < (ii) < (i)"
+  ],
+  "answer": 2,
+  "explain": "More branching → less surface area → weaker van der Waals forces → lower boiling point.\nKey idea: The most branched isomer boils lowest.",
+  "marks": 1,
+  "ways": [
+   "Why does tert-butyl bromide boil lower than n-butyl bromide? (2024)",
+   "Which isomer of C₄H₉Cl has the lowest boiling point? (CH₃)₃CCl. (2024)",
+   "Order of 1-chloropropane, isopropyl chloride and 1-chlorobutane: isopropyl chloride < 1-chloropropane < 1-chlorobutane. (2026, 2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R23",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "Reactions of Haloarenes",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2023,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the major product when chlorobenzene reacts with:\n(a) CH₃COCl, anhydrous AlCl₃\n(b) CH₃Cl, anhydrous AlCl₃\n(c) conc. H₂SO₄, heat",
+  "answer": "Cl is ortho/para directing and the ortho position is crowded, so the para product is major each time:\n(a) 1-(4-Chlorophenyl)ethanone, p-ClC₆H₄COCH₃ (4-chloroacetophenone)\n(b) 1-Chloro-4-methylbenzene, p-ClC₆H₄CH₃\n(c) 4-Chlorobenzenesulphonic acid, p-ClC₆H₄SO₃H\nThe ortho isomers form in smaller amounts.",
+  "marks": 3,
+  "keywords": [
+   "4-chloroacetophenone",
+   "1-chloro-4-methylbenzene / p-chlorotoluene",
+   "4-chlorobenzenesulphonic acid",
+   "ortho isomer minor / smaller amounts"
+  ],
+  "explain": "With AlCl₃ the Cl stays on the ring. With Na in dry ether it is replaced.",
+  "ways": [
+   "Equation for chlorobenzene with CH₃Cl and anhydrous AlCl₃. (2023)",
+   "Complete the sulphonation of chlorobenzene. (2026)",
+   "Chlorobenzene with CH₃COCl and anhydrous AlCl₃: 4-chloroacetophenone (major). (2026, 2025, 2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R24",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/5"
+   ],
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "q": "What takes place when alkyl halides undergo bimolecular nucleophilic substitution?",
+  "options": [
+   "Retention of configuration",
+   "Formation of a racemic mixture",
+   "Inversion of configuration",
+   "Formation of a carbocation"
+  ],
+  "answer": 2,
+  "explain": "In S_N2 the nucleophile attacks from the side opposite to the leaving group, in one step, so the configuration is inverted. There is no carbocation.\nKey idea: Bimolecular means S_N2, with attack from the back.",
+  "traps": [
+   "Racemic mixture and carbocation belong to S_N1."
+  ],
+  "marks": 1,
+  "ways": [
+   "Which gives inversion with aqueous alkali: 1-chloropropane or 2-chloro-2-methylpropane? 1-Chloropropane, as it is primary (S_N2). (2025)",
+   "Assertion–Reason: S_N2 shows inversion; it goes through a carbocation. R is false. (2024)",
+   "MCQ: in which reaction does inversion take place? S_N2. (2023)",
+   "MCQ: which statement is not correct for S_N1? That it results in inversion of configuration. (2026)"
+  ]
+ },
+ {
+  "id": "c12-6-R26",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Classification and Naming",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2025,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the IUPAC names of:\n(a) CH₃CH(CH₃)CH(Br)CH₃\n(b) (CH₃)₃C–CH₂Br\n(c) CH₂=CH–CH₂–CH₂–Cl\n(d) p-Br–C₆H₄–Cl\n(e) the compound in the picture",
+  "answer": "(a) 2-Bromo-3-methylbutane\n(b) 1-Bromo-2,2-dimethylpropane\n(c) 4-Chlorobut-1-ene\n(d) 1-Bromo-4-chlorobenzene\n(e) 3-Bromo-1-chlorocyclohex-1-ene",
+  "marks": 3,
+  "keywords": [
+   "2-bromo-3-methylbutane",
+   "1-bromo-2,2-dimethylpropane",
+   "4-chlorobut-1-ene",
+   "1-bromo-4-chlorobenzene",
+   "3-bromo-1-chlorocyclohex-1-ene"
+  ],
+  "explain": "C=C gets the lowest number first. If two numberings tie, the group first in the alphabet (bromo) gets the lower number.",
+  "img": [
+   "img/cbse/c12-6-P4.webp"
+  ],
+  "ways": [
+   "MCQ: IUPAC name of (CH₃)₃C–CH₂Br: 1-bromo-2,2-dimethylpropane. (2024)",
+   "MCQ: name of p-CH₃–C₆H₄–Cl: 1-chloro-4-methylbenzene. (2025)"
+  ]
+ },
+ {
+  "id": "c12-6-R50",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Preparation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2025,
+    "56/6"
+   ],
+   [
+    2024,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the major monohalogen product:\n(a) ethylbenzene + Cl₂ in UV light\n(b) 1-chloro-4-ethylbenzene + Br₂ on heating\nWhy does the halogen go to this position?",
+  "answer": "(a) C₆H₅–CH(Cl)–CH₃, 1-chloro-1-phenylethane\n(b) p-Cl–C₆H₄–CH(Br)–CH₃, 1-bromo-1-(4-chlorophenyl)ethane\nHeat or UV light gives free radicals. The H on the carbon next to the ring is replaced because the benzylic free radical is the most stable, by resonance with the ring.",
+  "marks": 3,
+  "keywords": [
+   "C₆H₅–CH(Cl)–CH₃/1-chloro-1-phenylethane/CHCl",
+   "CH(Br)–CH₃/CHBr/1-bromo-1-(4-chlorophenyl)ethane",
+   "benzylic free radical/benzylic"
+  ],
+  "explain": "Heat or light → side chain. Lewis acid in the dark → ring.",
+  "ways": [
+   "m-Nitroethylbenzene + Br₂, heat: Br goes to the CH₂ next to the ring. (2026)",
+   "o-Nitroethylbenzene + Br₂, heat: the same position. (2025)",
+   "p-Nitrocumene, O₂N–C₆H₄–CH(CH₃)₂ + Br₂, heat: O₂N–C₆H₄–C(Br)(CH₃)₂. (2026)"
+  ]
+ },
+ {
+  "id": "c12-6-R22",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Reactions of Haloarenes",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2026,
+    "56/5"
+   ],
+   [
+    2024,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Chlorine is electron withdrawing, yet it is ortho/para directing in electrophilic aromatic substitution. Why?",
+  "answer": "Cl withdraws electrons through the σ bond (–I effect), which deactivates the ring. But it also gives a lone pair to the ring by resonance (+R effect). This stabilises the intermediate carbocation when attack is at the ortho or para position. So the –I effect controls the reactivity and the +R effect controls the position.",
+  "marks": 2,
+  "keywords": [
+   "-I effect deactivates / deactivates",
+   "+R effect / resonance",
+   "stabilises ortho, para intermediate"
+  ],
+  "explain": "Reactivity ← –I; orientation ← +R.",
+  "aimg": [
+   "img/cbse/c12-6-RES.webp"
+  ],
+  "ways": [
+   "Although chlorine has a strong –I effect, it is ortho/para directing. Why? (2026)"
+  ]
+ },
+ {
+  "id": "c12-6-R31",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Elimination and Reactions with Metals",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2023,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "tert-Butyl bromide gives mainly an alkene, and not an ether, with sodium methoxide. Why? Write the equation.",
+  "answer": "CH₃O⁻ is a strong base and tert-butyl bromide is a crowded tertiary halide, so S_N2 cannot take place. The base removes a β-hydrogen and elimination gives 2-methylpropene:\n(CH₃)₃CBr + CH₃ONa → (CH₃)₂C=CH₂ + CH₃OH + NaBr\nAlcoholic KOH gives the same alkene.",
+  "marks": 2,
+  "keywords": [
+   "tertiary / crowded",
+   "strong base, β-elimination",
+   "2-methylpropene"
+  ],
+  "explain": "To make tert-butyl methyl ether use CH₃Br + (CH₃)₃CONa.",
+  "ways": [
+   "Major product of (CH₃)₃CBr + KOH in ethanol with heat: 2-methylpropene. (2026)"
+  ]
+ },
+ {
+  "id": "c12-6-R25",
+  "year": 2025,
+  "paper": "56/7",
+  "topic": "Preparation",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/7"
+   ],
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2025,
+    "Visually impaired"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "q": "Which reaction is best for making alkyl fluorides?",
+  "options": [
+   "Finkelstein reaction",
+   "Swarts reaction",
+   "Sandmeyer reaction",
+   "Wurtz reaction"
+  ],
+  "answer": 1,
+  "explain": "CH₃Br + AgF → CH₃F + AgBr. Heating an alkyl chloride or bromide with AgF, Hg₂F₂, CoF₂ or SbF₃ is the Swarts reaction.\nKey idea: Remember which name goes with which halogen.",
+  "traps": [
+   "Finkelstein gives iodides and Sandmeyer gives aryl halides."
+  ],
+  "marks": 1,
+  "ways": [
+   "What happens when methyl bromide is treated with AgF? CH₃F forms. (2025)"
+  ]
+ },
+ {
+  "id": "c12-6-R30",
+  "year": 2026,
+  "paper": "56/7 Compartment",
+  "topic": "Preparation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/7 Compartment"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2024,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is thionyl chloride preferred to PCl₃ or PCl₅ for making alkyl chlorides from alcohols?",
+  "answer": "With SOCl₂ the by-products SO₂ and HCl are gases and escape, so the alkyl chloride is obtained pure:\nR–OH + SOCl₂ → R–Cl + SO₂ + HCl\nPCl₃ and PCl₅ leave H₃PO₃ or POCl₃ in the mixture.",
+  "marks": 2,
+  "keywords": [
+   "SO₂ and HCl gases escape",
+   "pure"
+  ],
+  "explain": "Look for the reagent whose by-products are all gases.",
+  "ways": [
+   "Assertion–Reason: phosphorus halides are preferred to SOCl₂; SOCl₂ gives pure halides. A is false, R is true. (2026)",
+   "MCQ: preferred reagent for alkyl halide from alcohol: SOCl₂. (2026)"
+  ]
+ },
+ {
+  "id": "c12-6-R38",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Preparation",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the major product of CH₃CH=C(CH₃)₂ + HBr.",
+  "answer": "CH₃CH₂–C(Br)(CH₃)₂, 2-bromo-2-methylbutane.\nH goes to the C=C carbon that has more H atoms and Br to the other one (Markovnikov rule), through the tertiary carbocation.",
+  "marks": 1,
+  "keywords": [
+   "2-bromo-2-methylbutane"
+  ],
+  "explain": "No peroxide is mentioned, so follow Markovnikov.",
+  "ways": [
+   "Styrene + HBr: C₆H₅–CH(Br)–CH₃, 1-bromo-1-phenylethane. (2024)",
+   "1-Methylcyclohexene + HBr: 1-bromo-1-methylcyclohexane. (2025)"
+  ]
+ },
+ {
+  "id": "c12-6-R39",
+  "year": 2026,
+  "paper": "Visually impaired",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "Visually impaired"
+   ],
+   [
+    2026,
+    "Visually impaired Compartment"
+   ],
+   [
+    2025,
+    "56/6"
+   ]
+  ],
+  "type": "written",
+  "q": "Write two differences between S_N1 and S_N2 reactions.",
+  "answer": "Any two:\n(1) S_N1 takes place in two steps through a carbocation; S_N2 takes place in one step through a transition state.\n(2) S_N1: rate = k[RX], first order. S_N2: rate = k[RX][Nu], second order.\n(3) S_N1 at a chiral carbon gives racemisation; S_N2 gives inversion.\n(4) Reactivity in S_N1: 3° > 2° > 1°. In S_N2: 1° > 2° > 3°.",
+  "marks": 2,
+  "keywords": [
+   "two steps / one step",
+   "first order / second order",
+   "racemisation / inversion",
+   "3° > 2° > 1° / reverse"
+  ],
+  "explain": "Write it as two columns, comparing the same point on each line.",
+  "ways": [
+   "Which statement is not correct for S_N1? It gives inversion. (2026)"
+  ]
+ },
+ {
+  "id": "c12-6-R51",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2023,
+    "56/5"
+   ],
+   [
+    2023,
+    "Visually impaired Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "(Chloromethyl)cyclohexane, C₆H₁₁–CH₂Cl, is more reactive towards S_N2 than chlorocyclohexane, C₆H₁₁–Cl. Why?",
+  "answer": "C₆H₁₁–CH₂Cl is a primary halide and C₆H₁₁–Cl is a secondary halide. In S_N2 the nucleophile attacks from the back of the carbon, and there is less crowding (steric hindrance) at a primary carbon.",
+  "marks": 2,
+  "keywords": [
+   "primary / 1°/primary",
+   "less steric hindrance / crowding/steric hindrance"
+  ],
+  "explain": "S_N2 order: 1° > 2° > 3°.",
+  "ways": [
+   "Which is more reactive towards S_N2, and why? The same pair of compounds. (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R52",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ],
+   [
+    2024,
+    "56/4"
+   ],
+   [
+    2024,
+    "Visually impaired"
+   ]
+  ],
+  "type": "written",
+  "q": "What happens when methyl chloride is treated with KCN?",
+  "answer": "Methyl cyanide (ethanenitrile) is formed: CH₃Cl + KCN → CH₃CN + KCl",
+  "marks": 1,
+  "keywords": [
+   "CH₃CN/methyl cyanide/ethanenitrile"
+  ],
+  "explain": "The product has one more carbon atom, so KCN is used to lengthen a chain."
+ },
+ {
+  "id": "c12-6-R27",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Classification and Naming",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Draw the structures of:\n(a) 4-bromo-3-methylpent-2-ene\n(b) 1-chloro-4-ethylcyclohexane",
+  "answer": "(a) CH₃–CH=C(CH₃)–CH(Br)–CH₃\n(b) A cyclohexane ring with Cl on C-1 and C₂H₅ on C-4\nBoth are drawn below.",
+  "marks": 2,
+  "keywords": [
+   "CH₃CH=C(CH₃)CH(Br)CH₃/ch3 ch c ch3 ch br ch3/CH₃-CH=C(CH₃)-CH(Br)-CH₃",
+   "ring with Cl and C₂H₅ at 1,4/cyclohexane ring"
+  ],
+  "explain": "Draw the parent chain or ring first, number it, then add the groups.",
+  "aimg": [
+   "img/cbse/c12-6-P1s.webp",
+   "img/cbse/c12-6-P5s.webp"
+  ]
+ },
+ {
+  "id": "c12-6-R28",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Elimination and Reactions with Metals",
+  "level": "hard",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2025,
+    "56/7"
+   ]
+  ],
+  "type": "written",
+  "q": "A primary alkyl halide A, C₄H₉I, gives B with alcoholic KOH. B reacts with HI to give C, an isomer of A. With sodium in dry ether A gives D, C₈H₁₈, which is different from the product that n-butyl iodide gives with sodium.\nWrite the structures of A, B, C and D, and the equation for A with alcoholic KOH.",
+  "answer": "A = (CH₃)₂CHCH₂I (1-iodo-2-methylpropane)\nB = (CH₃)₂C=CH₂ (2-methylpropene)\nC = (CH₃)₃CI (2-iodo-2-methylpropane)\nD = (CH₃)₂CHCH₂CH₂CH(CH₃)₂ (2,5-dimethylhexane)\n(CH₃)₂CHCH₂I + KOH(alc) → (CH₃)₂C=CH₂ + KI + H₂O",
+  "marks": 3,
+  "keywords": [
+   "(CH₃)₂CHCH₂I",
+   "(CH₃)₂C=CH₂",
+   "(CH₃)₃CI",
+   "2,5-dimethylhexane"
+  ],
+  "explain": "To find the halide from a Wurtz product, cut the alkane at its middle C–C bond.",
+  "ways": [
+   "Which isomer of C₄H₉Br gives 2,5-dimethylhexane with sodium in dry ether? (CH₃)₂CHCH₂Br. (2026)"
+  ]
+ },
+ {
+  "id": "c12-6-R29",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Alkyl halides are polar, but they do not dissolve in water. Why?",
+  "answer": "To dissolve, they must break the hydrogen bonds between water molecules. The new attractions between alkyl halide and water are weaker and release less energy than is needed. Alkyl halides cannot form hydrogen bonds with water.",
+  "marks": 2,
+  "keywords": [
+   "hydrogen bonds of water/hydrogen bonds",
+   "weaker new attractions / less energy"
+  ],
+  "explain": "Being polar is not enough; it is hydrogen bonding with water that counts."
+ },
+ {
+  "id": "c12-6-R37",
+  "year": 2026,
+  "paper": "56/2",
+  "topic": "Preparation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/2"
+   ],
+   [
+    2024,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the major product when cyclohexene is heated with Br₂. Why does Br₂ not add to the C=C bond?",
+  "answer": "3-Bromocyclohexene. Heat (or UV light) gives free radicals, and free radical substitution takes place at the allylic carbon, next to C=C. Addition would take place with Br₂ in CCl₄ at room temperature.",
+  "marks": 2,
+  "keywords": [
+   "3-bromocyclohexene",
+   "allylic",
+   "free radical"
+  ],
+  "explain": "Heat or light → substitution; Br₂/CCl₄ → addition.",
+  "aimg": [
+   "img/cbse/c12-6-P2s.webp"
+  ],
+  "ways": [
+   "Cyclohexene with Br₂ in UV light gives the same product. (2024)"
+  ]
+ },
+ {
+  "id": "c12-6-R53",
+  "year": 2026,
+  "paper": "56/4",
+  "topic": "Preparation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/4"
+   ],
+   [
+    2025,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the major product when 4-(hydroxymethyl)phenol, p-HO–C₆H₄–CH₂OH, is heated with HCl. Why does only one OH group react?",
+  "answer": "p-HO–C₆H₄–CH₂Cl, 4-(chloromethyl)phenol.\nThe alcoholic OH is replaced by Cl. The phenolic OH does not react, because its C–O bond has partial double bond character due to resonance and is hard to break.",
+  "marks": 2,
+  "keywords": [
+   "4-(chloromethyl)phenol/CH₂Cl",
+   "partial double bond / resonance"
+  ],
+  "explain": "HX replaces an alcoholic OH, never a phenolic OH.",
+  "ways": [
+   "p-HO–C₆H₄–CH₂CH₂OH + HBr: p-HO–C₆H₄–CH₂CH₂Br. (2026)"
+  ]
+ },
+ {
+  "id": "c12-6-R32",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Elimination and Reactions with Metals",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ],
+   [
+    2023,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Identify A and B:\n(i) CH₃CH₂CH₂Cl + KOH (ethanol, heat) → A; A + HBr → B\n(ii) CH₃CH=CH₂ + HBr (peroxide) → A; A + aq. KOH → B\n(iii) CH₃CH₂CHClCH₃ + alc. KOH (heat) → A; A + HBr → B",
+  "answer": "(i) A = CH₃CH=CH₂ (propene); B = CH₃CHBrCH₃ (2-bromopropane)\n(ii) A = CH₃CH₂CH₂Br (1-bromopropane); B = CH₃CH₂CH₂OH (propan-1-ol)\n(iii) A = CH₃CH=CHCH₃ (but-2-ene); B = CH₃CH₂CHBrCH₃ (2-bromobutane)",
+  "marks": 3,
+  "keywords": [
+   "propene, 2-bromopropane",
+   "1-bromopropane, propan-1-ol",
+   "but-2-ene, 2-bromobutane"
+  ],
+  "explain": "HBr alone → Markovnikov. HBr with peroxide → anti-Markovnikov.",
+  "ways": [
+   "The same sequence starting from 1-bromopropane: A = propene, B = 2-bromopropane. (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R33",
+  "year": 2025,
+  "paper": "56/1",
+  "topic": "Preparation",
+  "level": "medium",
+  "asked": [
+   [
+    2025,
+    "56/1"
+   ],
+   [
+    2023,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "How do you convert:\n(a) propene to 1-iodopropane\n(b) but-1-ene to 1-iodobutane?",
+  "answer": "Add HBr with peroxide, then exchange the halogen with NaI in dry acetone.\n(a) CH₃CH=CH₂ + HBr → CH₃CH₂CH₂Br (peroxide); + NaI → CH₃CH₂CH₂I + NaBr\n(b) CH₃CH₂CH=CH₂ + HBr → CH₃CH₂CH₂CH₂Br (peroxide); + NaI → CH₃CH₂CH₂CH₂I + NaBr",
+  "marks": 2,
+  "keywords": [
+   "HBr, peroxide",
+   "NaI, dry acetone"
+  ],
+  "explain": "HI with peroxide will not work: only HBr shows the peroxide effect.",
+  "ways": [
+   "Equation for 1-iodobutane from but-1-ene. (2023)"
+  ]
+ },
+ {
+  "id": "c12-6-R34",
+  "year": 2024,
+  "paper": "56/3",
+  "topic": "Physical Properties",
+  "level": "medium",
+  "asked": [
+   [
+    2024,
+    "56/3"
+   ],
+   [
+    2024,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "The dipole moment of chlorobenzene is lower than that of cyclohexyl chloride. Why?",
+  "answer": "In chlorobenzene the C of C–Cl is sp², which is more electronegative than the sp³ carbon of cyclohexyl chloride, so less negative charge collects on Cl. The +R effect of Cl opposes its –I effect, and the C–Cl bond is shorter. So the dipole moment is lower.",
+  "marks": 2,
+  "keywords": [
+   "sp² carbon more electronegative",
+   "+R opposes -I/+R/opposes"
+  ],
+  "explain": "μ = charge × distance: both are smaller in chlorobenzene.",
+  "ways": [
+   "Why does cyclohexyl chloride have a higher dipole moment than chlorobenzene? (2024)"
+  ]
+ },
+ {
+  "id": "c12-6-R35",
+  "year": 2026,
+  "paper": "56/1",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Compound X, C₄H₉Br, gives an alcohol with aqueous KOH, and the rate depends only on the concentration of X. An optically active isomer Y also gives an alcohol, but its rate depends on both Y and KOH.\n(a) Write the structures of X and Y.\n(b) Which of them undergoes racemisation, and why?\n(c) Which of them gives a product with inverted configuration, and why?",
+  "answer": "(a) X = (CH₃)₃CBr (2-bromo-2-methylpropane); Y = CH₃CH(Br)CH₂CH₃ (2-bromobutane)\n(b) X, because it reacts by S_N1 through a planar carbocation, which can be attacked from both sides.\n(c) Y, because it reacts by S_N2: OH⁻ attacks from the side opposite to Br.",
+  "marks": 3,
+  "keywords": [
+   "X = (CH₃)₃CBr",
+   "Y = 2-bromobutane",
+   "X: SN1, planar carbocation",
+   "Y: SN2, back attack/SN2/opposite/opposite to Br/opposite side/back attack"
+  ],
+  "explain": "X itself has no chiral carbon, so no racemic mixture is really seen from it. The CBSE marking scheme accepts X (S_N1) and also accepts Y with a reason."
+ },
+ {
+  "id": "c12-6-R36",
+  "year": 2026,
+  "paper": "56/3",
+  "topic": "Preparation",
+  "level": "medium",
+  "asked": [
+   [
+    2026,
+    "56/3"
+   ]
+  ],
+  "type": "written",
+  "q": "Aryl halides cannot be made by treating phenol with concentrated halogen acids or phosphorus halides. Why?",
+  "answer": "In phenol a lone pair of oxygen is in resonance with the ring, so the C–O bond has partial double bond character. It is strong and does not break easily, so OH is not replaced by X.",
+  "marks": 2,
+  "keywords": [
+   "partial double bond",
+   "resonance"
+  ],
+  "explain": "Aryl halides are made from arenes (X₂ + Lewis acid) or from diazonium salts."
+ },
+ {
+  "id": "c12-6-R40",
+  "year": 2025,
+  "paper": "56/4",
+  "topic": "Polyhalogen Compounds",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/4"
+   ]
+  ],
+  "q": "Among the polyhalogen compounds, what is DDT?",
+  "options": [
+   "A greenhouse gas",
+   "A fertiliser",
+   "A biodegradable insecticide",
+   "A non-biodegradable insecticide"
+  ],
+  "answer": 3,
+  "explain": "DDT kills insects but is very stable. Living things break it down only slowly, so it collects in fatty tissue.\nKey idea: Think of why the use of DDT was banned.",
+  "marks": 1
+ },
+ {
+  "id": "c12-6-R41",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Polyhalogen Compounds",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ]
+  ],
+  "q": "Which of these compounds is a freon?",
+  "options": [
+   "CCl₂F₂",
+   "CCl₂Br₂",
+   "CH₂Cl–CHCl₂",
+   "CHCl₂–CHCl₂"
+  ],
+  "answer": 0,
+  "explain": "Freons are chlorofluorocarbons of methane and ethane. CCl₂F₂ is freon 12.\nKey idea: A freon must contain both chlorine and fluorine.",
+  "marks": 1
+ },
+ {
+  "id": "c12-6-R42",
+  "year": 2025,
+  "paper": "56/5",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2025,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the main product of the reaction of ethyl bromide with alcoholic silver nitrite.",
+  "answer": "Nitroethane, CH₃CH₂NO₂:\nC₂H₅Br + AgNO₂ → C₂H₅NO₂ + AgBr\nAgNO₂ is mainly covalent, so NO₂⁻ attacks through nitrogen.",
+  "marks": 1,
+  "keywords": [
+   "nitroethane / C₂H₅NO₂"
+  ],
+  "explain": "With KNO₂ or NaNO₂ (ionic) the main product is ethyl nitrite, C₂H₅–O–N=O.\nThe board asked this with four options; it is given here as a one-line answer."
+ },
+ {
+  "id": "c12-6-R54",
+  "year": 2025,
+  "paper": "56/S Compartment",
+  "topic": "Elimination and Reactions with Metals",
+  "level": "hard",
+  "asked": [
+   [
+    2025,
+    "56/S Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Start with 1-bromo-2-methylpropane, (CH₃)₂CHCH₂Br, and identify A to F:\n(i) + Mg, dry ether → A; A + H₂O → B\n(ii) + NaOC₂H₅ → C\n(iii) + alcoholic KOH → D; D + HBr → E; E + Na, dry ether → F",
+  "answer": "A = (CH₃)₂CHCH₂MgBr\nB = (CH₃)₂CHCH₃, 2-methylpropane\nC = (CH₃)₂CHCH₂–O–C₂H₅, 1-ethoxy-2-methylpropane\nD = (CH₃)₂C=CH₂, 2-methylpropene\nE = (CH₃)₃CBr, 2-bromo-2-methylpropane\nF = (CH₃)₃C–C(CH₃)₃, 2,2,3,3-tetramethylbutane",
+  "marks": 3,
+  "keywords": [
+   "A = (CH₃)₂CHCH₂MgBr/MgBr",
+   "B = 2-methylpropane/2-methylpropane",
+   "C = 1-ethoxy-2-methylpropane/1-ethoxy-2-methylpropane",
+   "D = 2-methylpropene/2-methylpropene",
+   "E = (CH₃)₃CBr/2-bromo-2-methylpropane",
+   "F = (CH₃)₃C–C(CH₃)₃/2,2,3,3-tetramethylbutane"
+  ],
+  "explain": "D to E follows Markovnikov, so Br goes to the tertiary carbon."
+ },
+ {
+  "id": "c12-6-R43",
+  "year": 2023,
+  "paper": "56/2",
+  "topic": "Preparation",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/2"
+   ]
+  ],
+  "type": "written",
+  "q": "Which isomer of C₅H₁₀ gives only one monochloro compound, C₅H₉Cl, in bright sunlight?",
+  "answer": "Cyclopentane. All its ten H atoms are equivalent, so only chlorocyclopentane forms.",
+  "marks": 1,
+  "keywords": [
+   "cyclopentane"
+  ],
+  "explain": "The same question is in NCERT (Exercise 6.5)."
+ },
+ {
+  "id": "c12-6-R44",
+  "year": 2023,
+  "paper": "56/4",
+  "topic": "Elimination and Reactions with Metals",
+  "level": "hard",
+  "asked": [
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "An alkyl halide A, C₆H₁₃Cl, gives two isomeric alkenes B and C, C₆H₁₂, with alcoholic KOH. Both alkenes give 2,3-dimethylbutane on hydrogenation. Write the structures of A, B and C.",
+  "answer": "The carbon skeleton is that of 2,3-dimethylbutane. Two alkenes form only if Cl is on C-2:\nA = (CH₃)₂C(Cl)–CH(CH₃)₂: 2-chloro-2,3-dimethylbutane\nB = CH₂=C(CH₃)–CH(CH₃)₂: 2,3-dimethylbut-1-ene\nC = (CH₃)₂C=C(CH₃)₂: 2,3-dimethylbut-2-ene (major)",
+  "marks": 2,
+  "keywords": [
+   "2-chloro-2,3-dimethylbutane",
+   "2,3-dimethylbut-1-ene",
+   "2,3-dimethylbut-2-ene"
+  ],
+  "explain": "With Cl on C-1 only one alkene could form, so A must be the tertiary chloride."
+ },
+ {
+  "id": "c12-6-R45",
+  "year": 2023,
+  "paper": "56/4",
+  "topic": "Elimination and Reactions with Metals",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/4"
+   ]
+  ],
+  "type": "written",
+  "q": "Write the main product when 1-phenyl-2-chloropropane is treated with alcoholic KOH.",
+  "answer": "1-Phenylpropene, C₆H₅–CH=CH–CH₃.\nHCl is lost so that the C=C bond is in conjugation with the benzene ring, which makes this alkene more stable than C₆H₅CH₂CH=CH₂.",
+  "marks": 1,
+  "keywords": [
+   "1-phenylpropene",
+   "conjugation"
+  ],
+  "explain": "The board asked this with four options; it is given here as a one-line answer."
+ },
+ {
+  "id": "c12-6-R46",
+  "year": 2023,
+  "paper": "56/C Compartment",
+  "topic": "Preparation",
+  "level": "easy",
+  "asked": [
+   [
+    2023,
+    "56/C Compartment"
+   ]
+  ],
+  "type": "written",
+  "q": "Why is sulphuric acid not used when an alcohol reacts with KI?",
+  "answer": "H₂SO₄ is an oxidising agent. It oxidises the HI formed from KI to I₂, so no HI is left to react with the alcohol. H₃PO₄ is used instead.",
+  "marks": 2,
+  "keywords": [
+   "oxidising agent",
+   "HI oxidised to I₂"
+  ],
+  "explain": "H₃PO₄ gives HI from KI but does not oxidise it."
+ },
+ {
+  "id": "c12-6-R47",
+  "year": 2023,
+  "paper": "56/5",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "medium",
+  "asked": [
+   [
+    2023,
+    "56/5"
+   ]
+  ],
+  "type": "written",
+  "q": "Polar solvents favour S_N1 reactions. Why is ethanol less polar than water?",
+  "answer": "In ethanol one H of water is replaced by C₂H₅, a non-polar group with a +I effect. This lowers the polarity of the O–H bond and of the molecule as a whole.",
+  "marks": 1,
+  "keywords": [
+   "+I effect / non-polar group"
+  ],
+  "explain": "This was part of a passage-based question on solvents in S_N1 and S_N2."
+ },
+ {
+  "id": "c12-6-R48",
+  "year": 2020,
+  "paper": "56/1",
+  "topic": "SN1 and SN2 Reactions",
+  "level": "easy",
+  "asked": [
+   [
+    2020,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Which instrument measures the angle through which plane polarised light is rotated?",
+  "answer": "Polarimeter",
+  "marks": 1,
+  "keywords": [
+   "polarimeter"
+  ],
+  "explain": "A compound that rotates the plane of polarised light is called optically active."
+ },
+ {
+  "id": "c12-6-R49",
+  "year": 2020,
+  "paper": "56/1",
+  "topic": "Polyhalogen Compounds",
+  "level": "easy",
+  "asked": [
+   [
+    2020,
+    "56/1"
+   ]
+  ],
+  "type": "written",
+  "q": "Give one use of iodoform, CHI₃.",
+  "answer": "It was used as an antiseptic, because it sets free iodine.",
+  "marks": 1,
+  "keywords": [
+   "antiseptic"
+  ],
+  "explain": "The free iodine is the antiseptic, not iodoform itself."
+ }
+]
