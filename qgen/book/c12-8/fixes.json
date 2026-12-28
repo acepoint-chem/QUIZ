@@ -1,0 +1,92 @@
+[
+ {
+  "id": "c12-8-S02",
+  "old": "only weak van der Waals forces, so the lowest boiling point.",
+  "new": "only weak van der Waals forces, and a slightly smaller molar mass (58 g mol⁻¹, against 72 to 74 g mol⁻¹ for the others). So it has the lowest boiling point.",
+  "field": "answer"
+ },
+ {
+  "id": "c12-8-S05",
+  "old": "\"KMnO₄ and KOH\"",
+  "new": "\"KMnO₄ and KOH / KMnO₄, KOH\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-S05",
+  "old": "\"KMnO₄ and H₂SO₄\"",
+  "new": "\"KMnO₄ and H₂SO₄ / KMnO₄, H₂SO₄\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-T07",
+  "old": "KMnO₄ cuts the side chain next to the ring, whatever its length, if the carbon on the ring has at least one H or is already oxidised.",
+  "new": "KMnO₄ keeps only the first carbon of the side chain and turns it into –COOH, whatever the length of the chain. This first carbon must have at least one H or be already oxidised.",
+  "field": "explain"
+ },
+ {
+  "id": "c12-8-T08",
+  "old": "\"–I effect\"",
+  "new": "\"more electronegative\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-N12",
+  "old": "\"–I effect\"",
+  "new": "\"withdraws electrons\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-N05",
+  "old": "\"C=N–OH\"",
+  "new": "\"(CH₂)₂C=N–OH / three-membered ring\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-N05",
+  "old": "\"C=N–NH–CO–NH₂\"",
+  "new": "\"(CH₂)₃C=N–NH–CO–NH₂ / four-membered ring\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-N09",
+  "old": "\"α-H\"",
+  "new": "\"loss of water / loses water\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-N07",
+  "old": "\"no α-H\"",
+  "new": "\"no α-H / no α-hydrogen\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-N10",
+  "old": "\"no α-H\"",
+  "new": "\"no α-H / no α-hydrogen\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-N16",
+  "old": "\"no α-H\"",
+  "new": "\"no α-H / no α-hydrogen\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-N19",
+  "old": "\"18.60%\"",
+  "new": "\"18.60% / 18.6%\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-E20",
+  "old": "\"iodine and NaOH\"",
+  "new": "\"iodine and NaOH / I₂ and NaOH\"",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-8-E45",
+  "old": "Aromatic aldehydes are almost as reactive as formaldehyde.",
+  "new": "The reactivity of aromatic aldehydes is nearly equal to that of formaldehyde.",
+  "field": "q"
+ }
+]
