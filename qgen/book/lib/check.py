@@ -1,6 +1,7 @@
 # python3 lib/check.py c11-1 [ncert|exemplar]   -> must print OK
 import sys,re,json,os,importlib.util,collections
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from common import *
+LOOSE=set('ion ions base acid stable lower higher electrons electron ionic covalent decreases increases equal different positive negative atoms small large order rate energy water'.split())
 def load(ch,kind):
     f={'ncert':'ncert','exemplar':'ex'}[kind]; p=f'{BOOK}/{ch}/{f}.py'
     if not os.path.exists(p): return []
@@ -10,6 +11,11 @@ def load(ch,kind):
         for x in json.load(open(fp,encoding='utf8')):
             q=by.get(x['id'])
             if q: a,b=(jt(x[z]) for z in('old','new')); q[x['field']]=json.loads(json.dumps(q[x['field']],ensure_ascii=False).replace(a,b,1))
+    for q in L:   # drop loose key-point words that accept almost any answer
+        for i,w in enumerate(q.get('keywords',[])):
+            alt=[a.strip() for a in w.split('/')]
+            keep=alt[:1]+[a for a in alt[1:] if norm(a) not in LOOSE and not re.fullmatch('[a-z]',norm(a))]
+            if len(keep)<len(alt) and norm(keep[0]) and not miss(q['answer'].replace('S_N','SN'),' / '.join(keep)): q['keywords'][i]=' / '.join(keep)
     return L
 def check(ch,kinds=('ncert','exemplar'),pics=True):
     meta=json.load(open(f'{BOOK}/{ch}/meta.json',encoding='utf8')); D={}; err=[]; warn=[]

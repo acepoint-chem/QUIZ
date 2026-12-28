@@ -104,7 +104,7 @@ def E65s():
     s+=f'<circle cx="{X(m):.1f}" cy="{Y(V(m)):.1f}" r="3.5" fill="{R}"/>'
     s+=tx(150,40,'slope of chord','start',14,G)+tx(150,58,'gives average rate','start',14,G)+ln(148,50,X(14),Y(V(a)+(V(b)-V(a))*6/42)-3,G,1)
     s+=tx(196,100,'slope of tangent at t','start',14,R)+tx(196,118,'gives rate at t','start',14,R)+ln(193,112,X(27),Y(V(m)+k*3)-4,R,1)
-    s+=tx(200,275,'Time →')
+    s+=tx(200,275,'Time →')+vt(13,170,'Concentration of R →')
     return svg(352,282,s)
 def ball(x,y,r,t,col): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{col}" stroke="#333" stroke-width="1.2"/>'+tx(x,y+5,t,sz=14)
 def E62s(ok):

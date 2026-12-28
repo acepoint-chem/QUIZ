@@ -1,0 +1,50 @@
+[
+ {
+  "id": "c12-3-N17",
+  "old": " Some copies of the book print mg; the amount taken in is 1 μg, so the answers are in μg.",
+  "new": " The amount taken in is 1 μg, so the answers are in μg.",
+  "field": "explain"
+ },
+ {
+  "id": "c12-3-N04",
+  "old": "Some copies of the book print s⁻¹ in the answer; here time is in minutes, so it is min⁻¹.",
+  "new": "Here time is in minutes, so it is min⁻¹ and not s⁻¹.",
+  "field": "explain"
+ },
+ {
+  "id": "c12-3-N09",
+  "old": "(i) Rate = –d[R] ÷ dt = k[A][B]²",
+  "new": "(i) Rate = –d[R] ÷ dt = k[A][B]², where [R] is the concentration of a reactant",
+  "field": "answer"
+ },
+ {
+  "id": "c12-3-N22",
+  "old": "= –9.65, so k = 6.4 × 10⁻⁵ s⁻¹",
+  "new": "= –9.65, so k = e to the power (–9.65) = 6.4 × 10⁻⁵ s⁻¹",
+  "field": "answer"
+ },
+ {
+  "id": "c12-3-N22",
+  "old": "= –7.18, so k = 7.6 × 10⁻⁴ s⁻¹",
+  "new": "= –7.18, so k = e to the power (–7.18) = 7.6 × 10⁻⁴ s⁻¹",
+  "field": "answer"
+ },
+ {
+  "id": "c12-3-S03",
+  "old": "half order / order = ½",
+  "new": "half order / order = 0.5 / order is 0.5",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-3-E42",
+  "old": "slope is –k / –k",
+  "new": "slope is –k / slope = -k / minus k",
+  "field": "keywords"
+ },
+ {
+  "id": "c12-3-E66",
+  "old": "k′ / k[H₂O]",
+  "new": "k[H₂O] / pseudo first order rate constant",
+  "field": "keywords"
+ }
+]

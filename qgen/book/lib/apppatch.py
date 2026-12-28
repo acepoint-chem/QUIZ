@@ -15,3 +15,8 @@ const hwKey = q => (q.paper === "Solved example" ? "S" : q.paper === "Intext" ? 
     rep('<div class="err" id="hwNumErr"></div>` : ""}','<div class="err" id="hwNumErr"></div>${has("Solved example") || has("Intext") ? `<p class="muted small">Exercise: just the number (${esc(ex.length ? ex[0].qno : "1.1")}). ${has("Solved example") ? "Solved example: put S in front (S" + esc(list.find(q => q.paper === "Solved example").qno) + "). " : ""}${has("Intext") ? "Intext: put I in front (I" + esc(list.find(q => q.paper === "Intext").qno) + ")." : ""}</p>` : ""}` : ""}')
     rep('(q.qno ? " Q" + q.qno : "") : "")','(q.qno ? (q.paper === "Solved example" ? " " : " Q") + q.qno : "") : "")')
     open(p,'w',encoding='utf8').write(s); print('app patched')
+
+s=open(p,encoding='utf8').read()
+if 'an.length < 2 && /[a-z]/' not in s:   # a single letter must not count as a key point when other wordings exist
+    rep('const an = normTxt(a); return an && ','const an = normTxt(a); if (an.length < 2 && /[a-z]/.test(an) && alts.length > 1) return false; return an && ')
+    open(p,'w',encoding='utf8').write(s); print('kwCheck patched')

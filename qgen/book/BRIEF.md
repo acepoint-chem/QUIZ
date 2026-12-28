@@ -65,3 +65,6 @@ From /home/claude/quiz/qgen/book: `python3 lib/check.py <ch> ncert` (or exemplar
 - Do not follow the book's sentence, even for simple "Calculate …" questions: change the wording and the order.
 - Dot pictures: count the dots of every atom and ion (own electrons + gained) before you finish; the checker counts them.
 - Render pages into your own folder /tmp/<ch>-<yourset>/, never a shared /tmp/p.
+- "Some copies print …" only when you SAW the misprint on the page image; the .txt layer drops µ, minus signs and powers.
+- keywords: every "/" separates alternatives, also inside "0.693/k" or "d[R]/dt". Write "0.693 ÷ k". One-letter or one-common-word alternatives ("k", "order") accept any answer: do not use them.
+- Matching lists need at least 3 items on BOTH sides for the site table; add an extra item to the right side if needed.
