@@ -436,6 +436,7 @@ body.examon main{max-width:1120px}
 <div id="toast" class="toast"></div>
 
 <script src="data/jeem-pyq.js"></script>
+<script src="data/karnataka.js"></script>
 <script>
 /* =====================================================================
    1. CONTENT: courses, chapters, questions
@@ -452,6 +453,10 @@ const CATALOGUE = [
     {id:"cbse10", name:"CBSE Class 10 Chemistry", desc:"NCERT, NCERT Exemplar and CBSE board PYQs", status:"live", ncert:true},
     {id:"cbse11", name:"CBSE Class 11 Chemistry", desc:"NCERT, NCERT Exemplar and CBSE past questions", status:"live", ncert:true},
     {id:"cbse12", name:"CBSE Class 12 Chemistry", desc:"NCERT, NCERT Exemplar and CBSE board PYQs", status:"live", ncert:true}
+  ]},
+  {group:"Karnataka", courses:[
+    {id:"kpuc2", name:"Karnataka 2nd PUC Chemistry", desc:"Karnataka board PYQs 2025–2026, chapter by chapter", status:"live", srcs:["kbpyq"]},
+    {id:"kcet",  name:"KCET Chemistry", desc:"KCET PYQs 2025–2026, chapter by chapter", status:"live", srcs:["cetpyq"]}
   ]},
   {group:"US", courses:[
     {id:"ap", name:"AP Chemistry", desc:"College Board", status:"soon"}
@@ -5049,12 +5054,14 @@ function toast(t){ const el = $("toast"); el.textContent = t; el.classList.add("
 function chapterOf(cid, chid){ return (CHAPTERS[cid]||[]).find(c => c.id === chid); }
 // Every question knows its chapter; QIDX finds any question in a course by its id
 const QIDX = {};
-const SRC = [["ncert","NCERT"],["exemplar","NCERT Exemplar"],["pyq","CBSE PYQs"],["npyq","NEET PYQs"],["jpyq","JEE PYQs"]], SRCNAME = Object.fromEntries(SRC);
+const SRC = [["ncert","NCERT"],["exemplar","NCERT Exemplar"],["pyq","CBSE PYQs"],["npyq","NEET PYQs"],["jpyq","JEE PYQs"],["kbpyq","Karnataka board PYQs"],["cetpyq","KCET PYQs"]], SRCNAME = Object.fromEntries(SRC);
 const srcsOf = cid => (COURSE[cid].srcs || ["ncert","exemplar","pyq"]).map(k => [k, SRCNAME[k]]);
-const PYQ_PFX = {pyq:"CBSE ", npyq:"NEET ", jpyq:"JEE "};
+const PYQ_PFX = {pyq:"CBSE ", npyq:"NEET ", jpyq:"JEE ", kbpyq:"2nd PUC ", cetpyq:"KCET "};
 const allQs = ch => [...ch.qs, ...SRC.flatMap(([k]) => ch[k] || [])];
 // JEE Main PYQs 2019–2025 live in data/jeem-pyq.js (kept out of this file for size); add them to each chapter
 try { if (window.JEEM_PYQ_EXTRA) (CHAPTERS.jeem || []).forEach(ch => { const x = window.JEEM_PYQ_EXTRA[ch.id]; if (x) { const have = new Set((ch.jpyq || []).map(q => q.id)); ch.jpyq = [...(ch.jpyq || []), ...x.filter(q => !have.has(q.id))]; } }); } catch (e) { console.warn("JEE Main PYQ data", e); }
+// Karnataka 2nd PUC and KCET live in data/karnataka.js
+if (window.KARNATAKA) Object.assign(CHAPTERS, window.KARNATAKA);
 Object.entries(CHAPTERS).forEach(([cid, chs]) => { QIDX[cid] = {}; chs.forEach(ch => {
   // Questions marked test:true are kept only for the chapter test and never appear in practice
   ch.tq = ch.qs.filter(q => q.test); ch.qs = ch.qs.filter(q => !q.test);
@@ -5070,7 +5077,7 @@ const qImgs = q => (q.img || []).map(src => `<img class="qimg" src="${esc(src)}"
 // Pictures that belong to the solution (structures, set-ups): aimg:[...]
 // Clubbed past-paper questions: asked:[[year, paper], ...] = every paper that tested this idea, ways:[...] = the other forms it was asked in
 const askedYears = q => { const m = new Map(); q.asked.forEach(([y]) => m.set(y, (m.get(y)||0) + 1)); return [...m].map(([y,n]) => y + (n > 1 ? " ×" + n : "")).join(", "); };
-const askedHTML = q => !(q.asked||[]).length ? "" : `<div class="askd"><b>🔁 Asked ${q.asked.length === 1 ? "once" : q.asked.length + " times"} in CBSE</b> <span>${esc(askedYears(q))}</span></div>`;
+const askedHTML = q => !(q.asked||[]).length ? "" : `<div class="askd"><b>🔁 Asked ${q.asked.length === 1 ? "once" : q.asked.length + " times"} in ${q.src === "kbpyq" ? "2nd PUC" : "CBSE"}</b> <span>${esc(askedYears(q))}</span></div>`;
 const waysHTML = q => !(q.asked||[]).length ? "" : `<div class="ways">${(q.ways||[]).length ? `<b>Also asked in these ways</b><ul>${q.ways.map(w => `<li>${fx(w)}</li>`).join("")}</ul>` : ""}<div class="muted small">Papers: ${esc([...new Set(q.asked.map(a => a[0]))].map(y => y + ": " + q.asked.filter(a => a[0] === y).map(a => a[1]).join(", ")).join(" · "))}</div></div>`;
 const aImgs = q => aPics(q) + waysHTML(q);
 const aPics = q => (q.aimg||[]).length ? `<div class="qzoom" data-zoom="${esc(q.aimg.join("|"))}">${q.aimg.map(src => `<img class="qimg" src="${esc(src)}" alt="Drawing for the solution" draggable="false" loading="lazy" oncontextmenu="return false">`).join("")}</div>` : "";
@@ -5965,7 +5972,7 @@ function startHomework(id){
    ===================================================================== */
 const SECONDS = 45, MAX_WARN = 3, NEED = {0:5, 1:10};
 const MODE_NAME = {ncert:"NCERT", exemplar:"NCERT Exemplar", pyq:"CBSE PYQs", adaptive:"Smart practice", easy:"All Easy", medium:"All Medium", hard:"All Hard", test:"Chapter test", custom:"Create a Quiz",
-  mistakes:"My Mistakes", revision:"Quick Revision", homework:"Homework", exam:"Exam mode", ladder:"Ladder"};
+  mistakes:"My Mistakes", revision:"Quick Revision", homework:"Homework", exam:"Exam mode", ladder:"Ladder", kbpyq:"Karnataka board PYQs", cetpyq:"KCET PYQs"};
 const CHEERS = [["🎯","Bullseye!","Spot on."],["🚀","Nailed it!","Keep going."],["🧪","Chemistry champ!","That's correct."],["😎","Too easy for you!","Correct answer."],
   ["⚗️","Perfect reaction!","Right answer."],["⭐","Superstar!","Correct."],["🙌","Yes!","Well done."],["🧠","Big brain!","Correct."]];
 const LEVELUP = ["🏆","Level up!","Questions get harder now."];
@@ -6040,7 +6047,7 @@ function nextQ(){
   $("qnum").textContent = Q.fixed ? `Question ${Q.asked.length+1} of ${Q.total}` : `Question ${Q.asked.length+1}`;
   $("lvl").textContent = LN[q.level]; $("lvl").className = "pill " + q.level;
   $("streak").textContent = streakText();
-  $("topic").textContent = "Topic: " + q.topic + (q.src ? " · " + SRCNAME[q.src] + (q.asked ? "" : q.year ? " " + q.year : "") + (q.paper && !q.asked ? " · " + q.paper + (q.qno ? " Q" + q.qno : "") : "") : "") + (q.marks ? ` · ${q.marks} mark${q.marks>1?"s":""}` : "") + (q.time ? (q.time === 60 ? " · Calculation: 1 minute" : ` · ${q.time/60} minutes`) : "");
+  $("topic").textContent = "Topic: " + q.topic + (q.src ? " · " + SRCNAME[q.src] + (q.asked ? "" : q.year ? " " + q.year : "") + (q.paper && !q.asked ? " · " + q.paper + (q.qno ? " Q" + q.qno : "") : "") : "") + (q.marks ? ` · ${q.marks} mark${q.marks>1?"s":""}` : "") + (q.time ? (q.time === 60 ? " · Calculation: 1 minute" : q.time % 30 ? "" : ` · ${q.time/60} minutes`) : "");
   $("qtext").innerHTML = qHTML(q); $("feedback").innerHTML = ""; $("hintBox").innerHTML = ""; Q.hinted = false; Q.skipping = false;
   $("pyqTools").style.display = isPYQ(q) ? "flex" : "none"; $("hintBtn").disabled = false; $("nextBtn").style.display = "none"; $("nextBtn").disabled = false;
   const box = $("opts"); box.innerHTML = ""; box.className = q.lettered ? "lt" : "";
@@ -6082,7 +6089,7 @@ function nextQ(){
   window.scrollTo(0,0);
 }
 /* ---------- Past-paper questions: hint and skip ---------- */
-const isPYQ = q => !!q && ["pyq","jpyq","npyq"].includes(q.src);
+const isPYQ = q => !!q && ["pyq","jpyq","npyq","kbpyq","cetpyq"].includes(q.src);
 function tagEntry(entry){ if (Q.skipping) entry.skipped = true; if (Q.hinted) entry.hint = true; if ($("pyqTools")) $("pyqTools").style.display = "none"; }
 function hintText(q){
   if (q.hint) return q.hint;

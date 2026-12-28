@@ -23,3 +23,7 @@
 - In keywords write SN1/SN2 (not S_N1): the key-point list does not turn _ into a subscript. Do not use a/b inside a keyword: "/" separates alternatives.
 - Exemplar 10 misprints: Q82 key (iii)->(e) is not in the list (means f, SN1); Q83 key and drawings disagree; Q34 calls the transition state an intermediate.
 - 2026-12-28 (Gunjan): CBSE PYQs that ask the same thing in different words are CLUBBED into one question per concept. Fields: asked:[[year,"56/3"],...] (one entry per code series; sets /1 /2 /3 of a series count once) gives the "Asked N times in CBSE" badge; ways:[...] lists the other forms in the solution. c12-6: 92 -> 49 (qgen/cbse12/src/hx_pyq_club.py; hx_pyq.py is the old unclubbed list). Do this for every CBSE chapter from the start.
+
+- 2026-12-28 Karnataka: two new courses, kpuc2 (Karnataka 2nd PUC, 89 questions) and kcet (KCET, 106 questions), papers 2025 and 2026. Data in data/karnataka.js, built by qgen/karnataka/src/build.py (puc.py, kcet.py, figs.py, kcommon.py); index.html merges it into CHAPTERS. New question sources kbpyq and cetpyq. Test: node qgen/karnataka/screen-test.js.
+- Repeated 2nd PUC questions use the asked badge (asked:[[year,"Q22"],...]).
+- KCET question numbers are those of one paper code (D3 in 2026, D4 in 2025): other codes number them differently. KCET 2026 Q21 follows NCERT (MoO3), not the unofficial key.
