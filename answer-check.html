@@ -185,6 +185,32 @@
   @media(max-width:820px){.hgrid,.up,.faq{grid-template-columns:minmax(0,1fr)}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.sheet{max-width:440px}}
   @media(max-width:559px){.g4{grid-template-columns:minmax(0,1fr)}.sheet{transform:none}.paper{grid-template-columns:minmax(0,1fr) auto}.paper div{grid-column:1/-1;grid-row:2}.sheet .ln{font-size:21px}}
   .pick{background:#fff;border-left:0;border:1px solid var(--gold);border-radius:14px;padding:14px 20px;margin:-16px 0 16px}
+  /* guided layout (30 Dec) */
+  .picks{align-items:stretch}
+  .pk{display:flex;flex-direction:column;gap:12px;border-width:2px}
+  .pk h3{font-size:22px!important;font-weight:800!important;margin:0!important}
+  .pk p{flex:1;font-size:15px!important}.pk .code{font-size:13px;color:var(--muted)}
+  .pk .btn{text-align:center}
+  .btn-line{display:inline-block}
+  .btn-line:hover{background:var(--soft)}
+  .btn-wa{text-align:center}
+  .step a.lk,.card a.lk{color:var(--blue2);font-weight:700;text-decoration:underline}
+  .mini{font-size:15px;font-weight:600;color:#17703f;margin:-20px 0 22px}
+  .upcard{border:2px solid var(--blue);max-width:760px}
+  .upcard .which{background:var(--soft);border-radius:12px;padding:12px 16px;margin:14px 0;font-size:15.5px;color:var(--ink)}
+  .which b{white-space:nowrap}
+  .upcard .gm{font-weight:600;color:var(--ink);font-size:15px;margin:18px 0 12px}
+  .bigsheet{transform:none;max-width:680px;background:#fff}
+  .bigsheet .q{padding-right:0;margin:18px 0 2px}.bigsheet .q:first-of-type{padding-right:70px}
+  .bigsheet .top3{border:2px solid #cd1419;border-radius:12px;padding:12px 16px;margin-top:20px}
+  .bigsheet .top3 b{font:700 15px Montserrat,sans-serif}.bigsheet .top3 ol{padding-left:22px;font-size:18px;line-height:1.5}
+  .mocks{margin-top:38px}.mocks h3.t{font-size:20px;color:var(--blue);margin-bottom:4px}.mocks .papers{margin-top:16px}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 20px}
+  .faq summary{cursor:pointer;font-weight:700;color:var(--blue);padding:16px 0;font-size:16px}
+  .faq details p{color:var(--muted);font-size:15px;padding-bottom:16px}.faq{align-items:start}
+  summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  @media(max-width:820px){.hgrid .sheet{display:none}.picks{grid-template-columns:minmax(0,1fr)!important}}
+  @media(max-width:559px){.bigsheet{padding:18px 16px}.bigsheet .ln{font-size:18px}.hero-actions .btn{flex:1 1 100%;text-align:center}.paper .btn{grid-column:1/-1;text-align:center}.paper b{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -207,10 +233,10 @@
     <div>
       <span class="tag">CBSE Class 12 Chemistry · 2027 boards</span>
       <h1>Write it. Upload it. Get it <span>checked</span>.</h1>
-      <p class="lead">Practise full written answers on ACE POINT papers. Get your sheet back with red-pen marks, step by step, and the top 3 mistakes to fix.</p>
+      <p class="lead">Write one practice test by hand and send us your sheets. You get them back with red-pen marks and your top 3 mistakes.</p>
       <div class="hero-actions">
-        <a class="btn btn-white" href="#papers">Get a paper ↓</a>
-        <a class="btn btn-ghost" href="#upload">Upload answers</a>
+        <a class="btn btn-white" id="heroBtn" href="#papers">Get my free check ↓</a>
+        <a class="btn btn-ghost" href="#upload">I have written it: upload</a>
       </div>
       <p class="by" id="seatLine"></p>
     </div>
@@ -226,67 +252,96 @@
   </div>
 </header>
 
-<section>
-  <div class="wrap">
-    <h2>How it works</h2>
-    <div class="grid g4 steps">
-      <div class="step"><h3>Download a paper</h3><p>Every paper has its own number, like CBSE12-T01P.</p></div>
-      <div class="step"><h3>Write by hand</h3><p>Use a timer and blue or black pen. Number every answer.</p></div>
-      <div class="step"><h3>Upload your sheets</h3><p>Scan them into one PDF and choose your paper number.</p></div>
-      <div class="step"><h3>Get your result</h3><p>Your checked sheet is shared privately to your Gmail, usually within 48 hours.</p></div>
-    </div>
-  </div>
-</section>
-
 <section id="papers" class="soft">
   <div class="wrap">
-    <h2>Practice papers</h2>
-    <p class="sub">We check ACE POINT papers only, because each one has its own marking scheme. Please don't upload other question papers.</p>
-    <p class="pick"><b>Free check:</b> choose any one Test 1: Physical, Inorganic or Organic. Free for the first 10 students.</p>
-    <div class="papers" id="paperList"></div>
+    <h2>Pick your free test</h2>
+    <p class="sub">Choose one. Each test is 25 marks and takes 1 hour.</p>
+    <p class="mini" id="seatNote"></p>
+    <div class="grid g3 picks" id="pickList"></div>
   </div>
 </section>
 
-<section id="plans">
+<section id="how">
   <div class="wrap">
-    <h2>Choose your checking</h2>
-    <p class="sub" id="batches"></p>
-    <div class="grid g3" id="planList"></div>
-    <p class="tiny">After you pay, upload with the same Gmail you used for the payment, so we can match your seat.</p>
+    <h2>What to do</h2>
+    <div class="grid g4 steps">
+      <div class="step"><h3>Download</h3><p>Pick Physical, Inorganic or Organic above.</p></div>
+      <div class="step"><h3>Write by hand</h3><p>Set a 1-hour timer. Use a blue or black pen and number every answer.</p></div>
+      <div class="step"><h3>Scan into one PDF</h3><p>Open the Google Drive app, tap the scan (camera) button, take every page, then save as PDF.</p></div>
+      <div class="step"><h3>Upload</h3><p>Your checked sheet comes to your Gmail, usually within 48 hours.</p></div>
+    </div>
   </div>
 </section>
 
 <section id="upload" class="soft">
-  <div class="wrap up">
-    <div>
-      <h2>Upload your answers</h2>
-      <p class="sub">The upload form asks for your name, Gmail, paper number and answer sheet.</p>
-      <label for="pno">Which paper did you write?</label>
-      <select id="pno"></select>
-      <a class="btn btn-blue" id="upBtn" target="_blank" rel="noopener">Open the upload form →</a>
-      <p class="tiny" id="upNote"></p>
-    </div>
-    <div class="card">
-      <h3>Before you upload</h3>
+  <div class="wrap">
+    <h2>Upload your answers</h2>
+    <div class="card upcard">
+      <h3>Check these first</h3>
       <ul class="ticks">
         <li>One PDF, with pages in the right order</li>
         <li>Good light, no shadows, no page cut off</li>
-        <li>Paper number and your name on page 1</li>
+        <li>Your name and paper number on page 1</li>
         <li>Under 18? Ask a parent before you upload</li>
       </ul>
+      <p class="which" id="which"></p>
+      <p class="gm" id="upNote">Google will ask you to sign in. Use the Gmail where you want your result.</p>
+      <a class="btn btn-blue" id="upBtn" target="_blank" rel="noopener">Open the upload form →</a>
+      <p class="tiny">We check ACE POINT papers only. <a class="lk" data-wa="Hi, I need help uploading my answer sheet for checking.">Stuck? Ask on WhatsApp</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="sample">
+  <div class="wrap">
+    <h2>What you get back</h2>
+    <p class="sub">A sample we made to show how a checked sheet looks.</p>
+    <div class="sheet bigsheet">
+      <small>Sample checked sheet</small>
+      <p class="q">Q1. Write the IUPAC name of (CH₃)₂CHCl. (1)</p>
+      <div class="ln"><i>2-chloro propane</i><em>✓ 1</em></div>
+      <p class="red">Write it as one word: 2-chloropropane</p>
+      <p class="q">Q2. Give one test to distinguish phenol from ethanol. (2)</p>
+      <div class="ln"><i>Add FeCl₃ solution</i><em>✓ ½</em></div>
+      <div class="ln"><i>Phenol gives a violet colour</i><em>✓ ½</em></div>
+      <div class="ln"><i>Ethanol gives no violet colour</i><em>✓ ½</em></div>
+      <p class="red">Write “neutral FeCl₃” (½ lost)</p>
+      <p class="q">Q3. Why does (CH₃)₃CBr react faster than CH₃CH₂CH₂CH₂Br by S<sub>N</sub>1? (2)</p>
+      <div class="ln"><i>It forms a 3° carbocation</i><em>✓ ½</em></div>
+      <div class="ln"><i>in the slow step.</i><em>✓ ½</em></div>
+      <div class="ln"><i>3° is more stable than 1°</i><em>✓ ½</em></div>
+      <p class="red">Say why: +I effect and hyperconjugation (½ lost)</p>
+      <div class="top3 red"><b>Top 3 mistakes to fix</b><ol><li>Name the full reagent: neutral FeCl₃</li><li>Give the reason, not only the fact</li><li>Write IUPAC names as one word</li></ol></div>
+      <span class="mk">4<u></u>5</span>
+    </div>
+  </div>
+</section>
+
+<section id="plans" class="soft">
+  <div class="wrap">
+    <h2>Want more papers checked?</h2>
+    <p class="sub" id="batches"></p>
+    <div class="grid g3" id="planList"></div>
+    <p class="tiny" id="payNote">After you pay, upload with the same Gmail you used for the payment, so we can match your seat.</p>
+    <div class="mocks">
+      <h3 class="t">Full mock papers</h3>
+      <p class="tiny" id="mockNote"></p>
+      <div class="papers" id="mockList"></div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>Good to know</h2>
+    <h2>Questions</h2>
     <div class="faq">
-      <div class="card"><h3>Who checks my paper?</h3><p>AI marks it step by step against the marking scheme. On the free check and Premium, Gunjan then checks it herself. Basic is AI-marked only, and your sheet will say so.</p></div>
-      <div class="card"><h3>Are these my board marks?</h3><p>No. They are practice marks to show where you lose marks. Your board examiner may mark differently.</p></div>
-      <div class="card"><h3>What if I disagree with a mark?</h3><p>Send the question number on WhatsApp and we will look at it again.</p></div>
-      <div class="card"><h3>Who can see my answers?</h3><p>Your sheet is used only to check your paper, using an AI tool. Your result is shared only with the Gmail you give, and we delete your sheet if you ask.</p></div>
+      <details><summary>Who checks my paper?</summary><p>AI marks it step by step against the marking scheme. On the free check and Premium, Gunjan then checks it herself. Basic is AI-marked only, and your sheet will say so.</p></details>
+      <details><summary>Are these my board marks?</summary><p>No. They are practice marks to show where you lose marks. Your board examiner may mark differently.</p></details>
+      <details><summary>What if I disagree with a mark?</summary><p>Send us the question number on WhatsApp and we will look at it again.</p></details>
+      <details><summary>Can I send a different question paper?</summary><p>No. We check ACE POINT papers only, because each one has its own marking scheme.</p></details>
+      <details><summary>Who can see my answers?</summary><p>Your sheet is used only to check your paper, using an AI tool. Your result is shared only with the Gmail you give, and we delete your sheet if you ask.</p></details>
     </div>
+    <p style="margin-top:24px"><a class="btn btn-wa" data-wa="Hi, I have a question about ACE POINT answer checking.">Ask us on WhatsApp</a></p>
   </div>
 </section>
 
@@ -303,18 +358,20 @@
    FORM_PAPER_ENTRY: the form's entry id for "Paper number", e.g. "entry.123"; fills it in for the student.
    PAPERS: add file:"link to the PDF" to open a download.
    PAY: payment page links (Instamojo or Razorpay); "" shows "Payment opens soon".
-   SEATS: change by hand as seats fill; 0 shows "Full". */
+   SEATS: change by hand as seats fill; 0 shows "Full".
+   WA: WhatsApp number (same as notes.html). free:1 marks the three free tests. */
+const WA = "918168901598";
 const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfdvLLW7FRye-j8TbsVFmo_f1MIxRc61KVz2TjAWgUBrKfq3w/viewform", FORM_PAPER_ENTRY = "";
 const PAY = { basic:"", premium:"" };
 const SEATS = { free:10, basic:10, premium:5 };
 const BATCHES = "Paid batches: January (11 to 28 January) and February (8 to 26 February), before the Chemistry board exam on 27 February 2027.";
 const PAPERS = [
-  { no:"CBSE12-T01P", name:"Test 1 · Physical", info:"25 marks · 1 hour · Solutions, Electrochemistry, Chemical Kinetics", file:"papers/CBSE12-T01P.pdf" },
-  { no:"CBSE12-T01I", name:"Test 1 · Inorganic", info:"25 marks · 1 hour · d- and f-Block, Coordination Compounds", file:"papers/CBSE12-T01I.pdf" },
-  { no:"CBSE12-T01O", name:"Test 1 · Organic", info:"25 marks · 1 hour · Haloalkanes to Amines, Biomolecules", file:"papers/CBSE12-T01O.pdf" },
-  { no:"CBSE12-M01", name:"Full mock 1", info:"70 marks · 3 hours · full syllabus · checked with Basic and Premium", file:"papers/CBSE12-M01.pdf" },
-  { no:"CBSE12-M02", name:"Full mock 2", info:"70 marks · 3 hours · full syllabus · checked with Premium", file:"papers/CBSE12-M02.pdf" },
-  { no:"CBSE12-M03", name:"Full mock 3", info:"70 marks · 3 hours · full syllabus · checked with Premium", file:"papers/CBSE12-M03.pdf" }
+  { no:"CBSE12-T01P", name:"Test 1 · Physical", free:1, subject:"Physical", info:"Solutions, Electrochemistry, Chemical Kinetics", file:"papers/CBSE12-T01P.pdf" },
+  { no:"CBSE12-T01I", name:"Test 1 · Inorganic", free:1, subject:"Inorganic", info:"d- and f-Block, Coordination Compounds", file:"papers/CBSE12-T01I.pdf" },
+  { no:"CBSE12-T01O", name:"Test 1 · Organic", free:1, subject:"Organic", info:"Haloalkanes to Amines, Biomolecules", file:"papers/CBSE12-T01O.pdf" },
+  { no:"CBSE12-M01", name:"Full mock 1", info:"70 marks · 3 hours · full syllabus", plan:"Basic or Premium", file:"papers/CBSE12-M01.pdf" },
+  { no:"CBSE12-M02", name:"Full mock 2", info:"70 marks · 3 hours · full syllabus", plan:"Premium", file:"papers/CBSE12-M02.pdf" },
+  { no:"CBSE12-M03", name:"Full mock 3", info:"70 marks · 3 hours · full syllabus", plan:"Premium", file:"papers/CBSE12-M03.pdf" }
 ];
 const PLANS = [
   { id:"free", name:"Free check", price:"₹0", per:"one time", pts:["One 25-mark test: Physical, Inorganic or Organic","AI-marked, then checked by Gunjan","Red-pen PDF and top 3 mistakes"], left:"free seats" },
@@ -324,24 +381,39 @@ const PLANS = [
 /* ===== end of edit area ===== */
 {
 const $ = i => document.getElementById(i);
-$("seatLine").textContent = SEATS.free ? `First check free for ${SEATS.free} students · By Gunjan, IIT Madras alumna` : "By Gunjan, IIT Madras alumna";
+const wa = m => "https://wa.me/" + WA + "?text=" + encodeURIComponent(m);
+const waBtn = (t, m, c) => `<a class="btn ${c || "btn-wa"}" target="_blank" rel="noopener" href="${wa(m)}">${t}</a>`;
+const dl = (p, c, t) => `<a class="btn ${c}" data-got="${p.no}" download="ACE POINT ${p.no}.pdf" href="${p.file}">${t}</a>`;
+const paid = PAY.basic || PAY.premium;
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = wa(a.dataset.wa); a.target = "_blank"; a.rel = "noopener"; });
+$("seatLine").textContent = SEATS.free ? "Free for the first 10 students · By Gunjan, IIT Madras alumna" : "By Gunjan, IIT Madras alumna";
+$("seatNote").textContent = SEATS.free ? "Free checks are open for the first 10 students." : "All free checks are taken. You can still download a test and practise.";
+if (!SEATS.free) $("heroBtn").textContent = "Get a test ↓";
 $("batches").textContent = BATCHES;
-$("paperList").innerHTML = PAPERS.map(p => `<div class="paper"><b>${p.no}</b><div><h3>${p.name}</h3><p>${p.info}</p></div>${p.file
-  ? `<a class="btn btn-blue btn-sm" ${p.file.startsWith("http") ? `target="_blank" rel="noopener"` : `download="ACE POINT ${p.no}.pdf"`} href="${p.file}">Download PDF</a>` : `<span class="pill soon" style="align-self:center">Coming soon</span>`}</div>`).join("");
+$("pickList").innerHTML = PAPERS.filter(p => p.free && p.file).map(p => `<div class="card pk"><h3>${p.subject}</h3><p>${p.info}</p><span class="code">Paper number ${p.no}</span>${dl(p, "btn-blue", "1. Download test")}<a class="btn btn-line" data-up="${p.no}" href="#upload">2. Upload my answers</a></div>`).join("");
+$("mockNote").textContent = paid ? "70 marks, 3 hours, full syllabus. Checked with a paid plan." : "70 marks, 3 hours, full syllabus. Practise with them free now. Checking needs a paid plan, which opens soon.";
+$("mockList").innerHTML = PAPERS.filter(p => !p.free && p.file).map(p => `<div class="paper"><b>${p.name}</b><div><p>Checking: ${p.plan}${paid ? "" : " (opens soon)"} · ${p.no}</p></div>${dl(p, "btn-line", "Download to practise")}${paid ? `<a class="btn btn-line" data-up="${p.no}" href="#upload">Upload my answers</a>` : ""}</div>`).join("");
+$("payNote").hidden = !paid;
 $("planList").innerHTML = PLANS.map(p => {
   const n = SEATS[p.id], cls = p.top ? "btn-blue" : "btn-line";
-  const btn = !n ? `<span class="btn off">Full</span>` : p.id === "free" ? `<a class="btn ${cls}" href="#papers">Start with test 1</a>`
-    : PAY[p.id] ? `<a class="btn ${cls}" target="_blank" rel="noopener" href="${PAY[p.id]}">Pay ${p.price}</a>` : `<span class="btn off">Pay ${p.price} · opens soon</span>`;
-  return `<div class="card plan${p.top ? " top" : ""}"><h3>${p.name}</h3><div class="amt">${p.price} <small>${p.per}</small></div><ul class="ticks">${p.pts.map(x => `<li>${x}</li>`).join("")}</ul><span class="left">${n} ${p.left}</span>${btn}</div>`;
+  const btn = !n ? `<span class="btn off">Full</span>` : p.id === "free" ? `<a class="btn ${cls}" href="#papers">Pick a free test</a>`
+    : PAY[p.id] ? `<a class="btn ${cls}" target="_blank" rel="noopener" href="${PAY[p.id]}">Pay ${p.price}</a>` : waBtn("Tell me when it opens", `Hi, please tell me when the ${p.name} answer-checking plan (${p.price} a month) opens.`);
+  const seat = !n ? "" : p.id === "free" ? "Open now" : PAY[p.id] ? `${n} ${p.left}` : `Opens soon · ${n} ${p.left}`;
+  return `<div class="card plan${p.top ? " top" : ""}"><h3>${p.name}</h3><div class="amt">${p.price} <small>${p.per}</small></div><ul class="ticks">${p.pts.map(x => `<li>${x}</li>`).join("")}</ul><span class="left">${seat}</span>${btn}</div>`;
 }).join("");
-$("pno").innerHTML = PAPERS.filter(p => p.file).map(p => `<option value="${p.no}">${p.no} · ${p.name}</option>`).join("");
+/* the paper the student chose or last downloaded, so the upload box can name it */
+let cur = ""; try { cur = localStorage.getItem("ap_ac_paper") || ""; } catch (e) {}
 const upd = () => {
-  const b = $("upBtn");
-  if (!FORM_URL) { b.removeAttribute("href"); b.classList.add("off"); b.textContent = "Uploads open soon"; $("upNote").textContent = ""; return; }
-  b.href = FORM_URL + (FORM_PAPER_ENTRY ? (FORM_URL.includes("?") ? "&" : "?") + "usp=pp_url&" + FORM_PAPER_ENTRY + "=" + encodeURIComponent($("pno").value) : "");
-  $("upNote").textContent = "You need to be signed in to Google to upload.";
+  const b = $("upBtn"), p = PAPERS.find(x => x.no === cur && x.file);
+  $("which").innerHTML = p ? `Your paper: <b>${p.name}</b><br>In the form, choose <b>${p.no}</b>.` : "The form asks for your paper number. It is printed on your question paper, like <b>CBSE12-T01P</b>.";
+  if (!FORM_URL) { b.removeAttribute("href"); b.classList.add("off"); b.textContent = "Uploads open soon"; return; }
+  b.href = FORM_URL + (FORM_PAPER_ENTRY && p ? (FORM_URL.includes("?") ? "&" : "?") + "usp=pp_url&" + FORM_PAPER_ENTRY + "=" + encodeURIComponent(p.no) : "");
 };
-$("pno").addEventListener("change", upd); upd();
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-up],[data-got]"); if (!a) return;
+  cur = a.dataset.up || a.dataset.got; try { localStorage.setItem("ap_ac_paper", cur); } catch (e) {} upd();
+});
+upd();
 }
 </script>
 </body>
