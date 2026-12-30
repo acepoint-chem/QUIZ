@@ -233,6 +233,23 @@
   </div>
 </nav>
 
+<style>
+  .climb{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,6vw,72px);align-items:center;max-width:880px;margin:0 auto}
+  .climbv{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:9/16;background:#79dcf2;box-shadow:0 20px 44px -22px rgba(0,66,122,.6)}
+  .climbv video{display:block;width:100%;height:100%;object-fit:cover}
+  .climbv div{position:absolute;right:10px;bottom:10px;display:flex;gap:8px}
+  .climbv button{width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,42,80,.72);color:#fff;font-size:18px;line-height:1;cursor:pointer}
+  .climbv button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  @media(max-width:700px){.climb{grid-template-columns:1fr;gap:24px}.climbv{width:min(270px,78vw);margin:0 auto}.climb .sub{margin-bottom:20px}}
+    .acbar{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--gold);color:#06294a;padding:13px 18px;font-weight:700;font-size:16px;line-height:1.3;text-decoration:none}
+  .acbar b{background:#00427a;color:#fff;border-radius:999px;padding:8px 14px;font-size:14px;white-space:nowrap}
+  .acbar:focus-visible{outline:3px solid #00427a;outline-offset:-4px}
+  .acv{aspect-ratio:4/5;background:#00427a}
+  .acs{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px;font-weight:600}
+  .acs li{display:flex;gap:12px;align-items:center}.acs b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#06294a;display:grid;place-items:center;font-size:15px}
+  @media(max-width:700px){.climb .acv{width:min(340px,88vw)}}
+</style>
+<a class="acbar" href="answer-check.html"><span>CBSE Class 12: get your written answers checked</span><b>See how →</b></a>
 <header class="hero" id="top">
   <button class="sndbtn" id="sndBtn" type="button" aria-pressed="false">🔇 Bubble sounds</button>
   <svg class="chemart" viewBox="0 0 300 260" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -260,6 +277,31 @@
     <p class="by">By Gunjan · IIT Madras alumna</p>
   </div>
 </header>
+
+<section id="answer-check">
+  <div class="wrap climb">
+    <div class="climbv acv">
+      <video id="acVid" muted loop playsinline preload="none" poster="vid/answer-check-how-it-works.webp" src="vid/answer-check-how-it-works.mp4" aria-label="Animation of answer checking in 4 steps: download a paper, write it by hand, upload your answers with one form, and get the sheet back with red-pen marks."></video>
+      <div><button type="button" id="acPlay" aria-label="Play">▶</button></div>
+    </div>
+    <div>
+      <div class="eyebrow">CBSE Class 12 answer checking</div>
+      <h2>Get your written answers checked</h2>
+      <ol class="acs"><li><b>1</b>Download a paper</li><li><b>2</b>Write it by hand</li><li><b>3</b>Upload one PDF</li><li><b>4</b>Get it back with marks and mistakes</li></ol>
+      <a class="btn btn-blue" href="answer-check.html">Get your answers checked →</a>
+    </div>
+  </div>
+  <script>
+  {
+    const v=document.getElementById("acVid"),p=document.getElementById("acPlay");
+    let stopped=matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const go=()=>{const r=v.play();if(r)r.catch(()=>{})};
+    v.onplay=v.onpause=()=>{p.textContent=v.paused?"▶":"⏸";p.setAttribute("aria-label",v.paused?"Play":"Pause")};
+    p.onclick=()=>{if(v.paused){stopped=false;go()}else{stopped=true;v.pause()}};
+    if("IntersectionObserver" in window)new IntersectionObserver(e=>{if(e[0].isIntersecting){if(!stopped)go()}else v.pause()},{threshold:.35}).observe(v);
+  }
+  </script>
+</section>
 
 <section class="apbsec" aria-label="ACE POINT highlights"><div class="wrap"><div class="apb" id="apb">
   <button class="apb-nav apb-prev" id="apbPrev" aria-label="Previous">‹</button><button class="apb-nav apb-next" id="apbNext" aria-label="Next">›</button>
@@ -308,14 +350,7 @@ loop();
 
 <section id="climb" class="soft">
   <style>
-  .climb{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,6vw,72px);align-items:center;max-width:880px;margin:0 auto}
-  .climbv{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:9/16;background:#79dcf2;box-shadow:0 20px 44px -22px rgba(0,66,122,.6)}
-  .climbv video{display:block;width:100%;height:100%;object-fit:cover}
-  .climbv div{position:absolute;right:10px;bottom:10px;display:flex;gap:8px}
-  .climbv button{width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,42,80,.72);color:#fff;font-size:18px;line-height:1;cursor:pointer}
-  .climbv button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-  @media(max-width:700px){.climb{grid-template-columns:1fr;gap:24px}.climbv{width:min(270px,78vw);margin:0 auto}.climb .sub{margin-bottom:20px}}
-  </style>
+</style>
   <div class="wrap climb">
     <div class="climbv">
       <video id="climbVid" muted loop playsinline preload="none" poster="vid/climb-the-ladder.webp" src="vid/climb-the-ladder.mp4" aria-label="Animation: a student climbs a ladder by answering one chemistry question at each step, from Step 1 to Step 5, and reaches the goal at the top."></video>
