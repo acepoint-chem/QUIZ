@@ -4,7 +4,7 @@
    FORM_PAPER_ENTRY: the form's entry id for "Paper number", e.g. "entry.123"; fills it in for the student.
    PAPERS: free:1 = Test 1 papers (free check, and both paid plans); test:1 = other 25-mark tests (paid plans); basic:1 = mock included in Basic; Premium gets all.
    PAY: Instamojo links; "" shows "Tell me when it opens".
-   PAY_MODE: "whatsapp" = the student asks for a UPI QR on WhatsApp and Gunjan unlocks by hand; "" = the Instamojo links in PAY.
+   PAY_MODE: "whatsapp" = the page shows img/pay-basic.png / pay-premium.png (UPI QR with the amount; remake them if prices change), the student sends the screenshot on WhatsApp, Gunjan unlocks by hand; "" = the Instamojo links in PAY.
    AUTO_URL: only for Instamojo; the payment helper (Google Apps Script web app, ends in /exec); "" = Gunjan unlocks by hand in the dashboard.
    SEATS: change by hand as seats fill; 0 shows "Full".  DAYS: how long one payment lasts.  WA: WhatsApp number (same as notes.html). */
 window.ACHECK = {
