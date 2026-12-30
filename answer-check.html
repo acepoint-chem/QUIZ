@@ -325,7 +325,7 @@
     <h2>Want more papers checked?</h2>
     <p class="sub">Pick a monthly plan for more tests and full mocks.</p>
     <div class="grid g3" id="planList"></div>
-    <p class="tiny" id="payNote">Log in with Google, pay, and your upload buttons open in the same account. Already paid? <a class="lk" href="./?app=1#checking">Open my uploads</a></p>
+    <p class="tiny" id="payNote">Log in with Google and pay with a UPI QR that we send on WhatsApp. Your upload buttons open in the same account after we check the payment. Already paid? <a class="lk" href="./?app=1#checking">Open my uploads</a></p>
     <div class="mocks">
       <h3 class="t">More 25-mark tests</h3>
       <p class="tiny">Each test mixes two sections. A paid plan covers any four 25-mark tests, Test 1 papers included.</p>
@@ -344,7 +344,7 @@
     <h2>Questions</h2>
     <div class="faq">
       <details><summary>Who checks my paper?</summary><p>AI marks it step by step against the marking scheme. On the free check and Premium, Gunjan then checks it herself. Basic is AI-marked only, and your sheet will say so.</p></details>
-      <details><summary>I have paid. How do I upload?</summary><p><a class="lk" href="./?app=1#checking" style="color:var(--blue2);font-weight:700;text-decoration:underline">Open my uploads</a> and log in with the Google account you used before paying. You do not need a payment ID.</p></details>
+      <details><summary>I have paid. How do I upload?</summary><p><a class="lk" href="./?app=1#checking" style="color:var(--blue2);font-weight:700;text-decoration:underline">Open my uploads</a> and log in with the same Google account. They open after we see your payment. If it takes long, message us on WhatsApp.</p></details>
       <details><summary>Are these my board marks?</summary><p>No. They are practice marks to show where you lose marks. Your board examiner may mark differently.</p></details>
       <details><summary>What if I disagree with a mark?</summary><p>Send us the question number on WhatsApp and we will look at it again.</p></details>
       <details><summary>Can I send a different question paper?</summary><p>No. We check ACE POINT papers only, because each one has its own marking scheme.</p></details>
@@ -361,7 +361,7 @@
   </div>
 </footer>
 
-<script src="data/answer-check.js?v=4"></script>
+<script src="data/answer-check.js?v=5"></script>
 <script>
 /* papers, plans, prices, seats and links are in data/answer-check.js */
 const {WA, FORM_URL, FORM_PAPER_ENTRY, PAY, SEATS, PAPERS, PLANS} = window.ACHECK;
@@ -384,7 +384,7 @@ $("payNote").hidden = !paid;
 $("planList").innerHTML = PLANS.map(p => {
   const n = SEATS[p.id], cls = p.top ? "btn-blue" : "btn-line";
   const btn = !n ? `<span class="btn off">Full</span>` : p.id === "free" ? `<a class="btn ${cls}" href="#papers">Pick a free test</a>`
-    : PAY[p.id] ? `<a class="btn ${cls}" href="./?app=1#pay-${p.id}">Log in and pay ${p.price}</a>` : waBtn("Tell me when it opens", `Hi, please tell me when the ${p.name} answer-checking plan (${p.price} a month) opens.`);
+    : PAY[p.id] ? `<a class="btn ${cls}" href="./?app=1#pay-${p.id}">Get ${p.name} · ${p.price}</a>` : waBtn("Tell me when it opens", `Hi, please tell me when the ${p.name} answer-checking plan (${p.price} a month) opens.`);
   const seat = !n ? "" : p.id === "free" ? "Open now" : PAY[p.id] ? `${n} ${p.left}` : `Opens soon · ${n} ${p.left}`;
   return `<div class="card plan${p.top ? " top" : ""}"><h3>${p.name}</h3><div class="amt">${p.price} <small>${p.per}</small></div><ul class="ticks">${p.pts.map(x => `<li>${x}</li>`).join("")}</ul><span class="left">${seat}</span>${btn}</div>`;
 }).join("");

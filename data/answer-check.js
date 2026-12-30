@@ -4,12 +4,14 @@
    FORM_PAPER_ENTRY: the form's entry id for "Paper number", e.g. "entry.123"; fills it in for the student.
    PAPERS: free:1 = Test 1 papers (free check, and both paid plans); test:1 = other 25-mark tests (paid plans); basic:1 = mock included in Basic; Premium gets all.
    PAY: Instamojo links; "" shows "Tell me when it opens".
-   AUTO_URL: the payment helper (Google Apps Script web app, ends in /exec); "" = Gunjan unlocks by hand in the dashboard.
+   PAY_MODE: "whatsapp" = the student asks for a UPI QR on WhatsApp and Gunjan unlocks by hand; "" = the Instamojo links in PAY.
+   AUTO_URL: only for Instamojo; the payment helper (Google Apps Script web app, ends in /exec); "" = Gunjan unlocks by hand in the dashboard.
    SEATS: change by hand as seats fill; 0 shows "Full".  DAYS: how long one payment lasts.  WA: WhatsApp number (same as notes.html). */
 window.ACHECK = {
   WA: "918168901598",
   FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLSfdvLLW7FRye-j8TbsVFmo_f1MIxRc61KVz2TjAWgUBrKfq3w/viewform", FORM_PAPER_ENTRY: "",
-  AUTO_URL: "https://script.google.com/macros/s/AKfycbwzzK6ZXUfjfoJK-c5r7wUvPeyyneww7jJNjfpu5tfj-4RW-fJUWzewzBDwiAtC4pWL/exec",
+  PAY_MODE: "whatsapp",
+  AUTO_URL: "",
   DAYS: 30,
   PAY: { basic:"https://www.instamojo.com/@acepoint/lf3ff86f99a3b4b4a9c0afe1c31be9d44/", premium:"https://www.instamojo.com/@acepoint/ld7ed1d9b91664dac80205f409600a472/" },
   SEATS: { free:10, basic:10, premium:5 },

@@ -445,7 +445,7 @@ body.examon main{max-width:1120px}
 
 <script src="data/jeem-pyq.js"></script>
 <script src="data/karnataka.js"></script>
-<script src="data/answer-check.js?v=4"></script>
+<script src="data/answer-check.js?v=5"></script>
 <script>
 /* =====================================================================
    1. CONTENT: courses, chapters, questions
@@ -10120,6 +10120,9 @@ function acLoginHTML(){ const p = acHash().plan && acPlan(acHash().plan), back =
     <p>${back ? "Use the same Google account as before." : p ? `<b>${esc(p.name)} plan</b> · ${esc(p.price)} ${esc(p.per)}. Your uploads open in this account once your payment is confirmed.` : "Paid students upload their answer sheets here."}</p>
     <button class="btn block" id="gIn" style="background:#fff;color:var(--navy);border:2px solid var(--navy)">${GOOGLE_BTN}</button>
     <p class="small muted" style="margin-top:12px">New student? The same button makes your account.</p><p class="small"><a href="answer-check.html">← Back to the papers</a></p></div>`; }
+// Paying by QR on WhatsApp (30 Dec 2026): the student asks for the QR, Gunjan sends it, checks her account and unlocks in the dashboard
+const acQR = AC.PAY_MODE === "whatsapp";
+const acQRMsg = plan => { const u = me(), p = acPlan(plan); return `Hi, I want the ${p.name} answer-checking plan (${p.price}). Please send me the payment QR.\nName: ${u.name}\nGmail: ${u.email}`; };
 let AC_T = null, AC_RUN = 0;
 Views.checking = () => { const u = me(), x = acNow(u), back = acGet("ap_ac_back"), pend = acGet(acKey("sent")), went = acGet(acKey("went")), old = (u.acheck||[]).slice().sort((a,b) => b.until - a.until)[0];
   const top = `<button class="back" id="bk">← Home</button>`, sm = "padding:9px 14px;font-size:14px;text-decoration:none;display:inline-block";
@@ -10133,6 +10136,12 @@ Views.checking = () => { const u = me(), x = acNow(u), back = acGet("ap_ac_back"
     <h2>Full mocks <span class="muted small">· ${x.plan === "premium" ? "all three" : "Mock 1 is in your plan"}</span></h2><div class="card">${M.map(row).join("")}</div>
     <p class="small muted">Upload each paper once. Your checked sheet comes to your Gmail.</p>${help("Hi, I need help with answer checking.")}`; }
   if (back && back.status && !/^(credit|success|successful|completed)$/i.test(back.status)) return `${top}<div class="card acbox">${acSteps(1)}<h1>The payment did not go through</h1><p>You can try again. If money left your account, tell us on WhatsApp.</p><button class="btn block" id="acRetry">Try again</button>${help("Hi, my answer-checking payment failed.")}</div>`;
+  if (acQR && pend) return `${top}<div class="card acbox">${acSteps(1)}<h1>Pay with the QR on WhatsApp</h1>
+    <p><b>${esc(acPlan(pend.plan).name)} plan · ${esc(acPlan(pend.plan).price)}</b></p>
+    <ol class="acol"><li>Send the message on WhatsApp. We reply with the QR.</li><li>Pay, then send the payment screenshot there.</li><li>We check it and open your uploads on this page.</li></ol>
+    <a class="btn block" style="display:block;text-align:center;text-decoration:none;background:#1f9d55" href="${esc(acWa(acQRMsg(pend.plan)))}" target="_blank" rel="noopener">Open WhatsApp</a>
+    <button class="btn ghost block" id="acRe">I have paid: check now</button><span id="acSpin" hidden></span>
+    <p class="small muted">You can close this page. Come back any time from Student login.</p><p class="small"><button class="link" id="acReset">Change plan</button></p></div>`;
   if (back || pend) return `${top}<div class="card acbox">${acSteps(1)}<div class="acspin" id="acSpin"></div><h1 id="acH">${pend ? "We are checking your payment" : "Confirming your payment…"}</h1>
     <p id="acP">${pend ? "Your uploads will open on this page once it is confirmed. You don't need to do anything." : "This takes a few seconds. Please keep this page open."}</p><button class="btn ghost block" id="acRe">Check again</button>${help("Hi, I have paid for answer checking but my uploads are not open.")}
     ${pend ? '<p class="small"><button class="link" id="acReset">I have not paid yet</button></p>' : ""}</div>`;
@@ -10142,9 +10151,9 @@ Views.checking = () => { const u = me(), x = acNow(u), back = acGet("ap_ac_back"
   return `${top}<div class="card acbox">${acSteps(1)}<h1>${sel ? "Pay to open your uploads" : "Choose your plan"}</h1>
     ${old ? `<div class="note">Your ${esc(acPlan(old.plan).name)} plan ended on ${fmtDay(old.until)}.</div>` : ""}
     ${pay.map(p => `<button class="acplan${sel === p.id ? " on" : ""}" data-acpl="${p.id}" aria-pressed="${sel === p.id}" ${AC.SEATS[p.id] ? "" : "disabled"}><span class="r"></span><span><b>${esc(p.name)} · ${esc(p.price)}</b> <small>${AC.SEATS[p.id] ? esc(p.per) : "Full"}</small><em>${p.pts.map(esc).join(" · ")}</em></span></button>`).join("")}
-    <p class="small">Logged in as <b>${esc(u.email)}</b>. Type this same Gmail on the payment page.</p>
-    <button class="btn block" id="acPayGo" ${sel ? "" : "disabled"}>${sel ? "Pay " + esc(acPlan(sel).price) + " →" : "Choose a plan above"}</button>
-    <p class="small muted">You pay on Instamojo and come back here.</p>
+    <p class="small">Logged in as <b>${esc(u.email)}</b>. ${acQR ? "Your uploads will open in this account." : "Type this same Gmail on the payment page."}</p>
+    <button class="btn block" id="acPayGo" ${sel ? "" : "disabled"}>${sel ? (acQR ? "Get the QR on WhatsApp" : "Pay " + esc(acPlan(sel).price) + " →") : "Choose a plan above"}</button>
+    <p class="small muted">${acQR ? "Pay " + (sel ? esc(acPlan(sel).price) : "") + " with any UPI app. We send the QR on WhatsApp." : "You pay on Instamojo and come back here."}</p>
     <p class="small">First time? <a href="answer-check.html#papers">Try one free check</a></p></div>${help("Hi, I have a question about answer checking.")}`; };
 // Ask the payment helper (if it is set up); after that, or without it, tell the teacher. The student never types an ID.
 async function acConfirm(){ const run = ++AC_RUN, live = () => run === AC_RUN && VIEW.name === "checking", nap = t => new Promise(f => setTimeout(f, t));
@@ -10163,12 +10172,14 @@ Views.checking.after = () => { clearTimeout(AC_T);
   on("bk", () => { AC_RUN++; if (acHash()) try { history.replaceState(null, "", location.pathname + location.search); } catch(e) {} const u = me(); go(introSeen(u) ? (u.courses.length ? "home" : "catalogue") : "intro", {onboarding: !u.courses.length}); });
   document.querySelectorAll("[data-acpl]").forEach(b => b.onclick = () => { VIEW.plan = b.dataset.acpl; render(); });
   if (acNow(me()) && acGet("ap_ac_back")){ const b = acGet("ap_ac_back"); acSet("ap_ac_back", null); Store.loadAuto(b.pid).then(() => { if (VIEW.name === "checking") render(); }).catch(e => console.warn(e)); }
-  on("acPayGo", () => { acSet(acKey("went"), {plan:VIEW.plan, ts:Date.now()}); location.href = AC.PAY[VIEW.plan]; });
+  on("acPayGo", async () => {
+    if (acQR){ const plan = VIEW.plan, u = me(), ts = Date.now(); window.open(acWa(acQRMsg(plan)), "_blank"); acSet(acKey("sent"), {plan, ts}); render();
+      try { await Store.report({uid:AUTH_USER.uid, name:u.name, email:AUTH_USER.email, course:"cbse12", chapter:"", qid:AC_QID, reason:"other", text:plan + "|", ts, status:"open"}); } catch(e){ console.warn("request", e); } return; } acSet(acKey("went"), {plan:VIEW.plan, ts:Date.now()}); location.href = AC.PAY[VIEW.plan]; });
   on("acNo", () => { VIEW.plan = (acGet(acKey("went"))||{}).plan; acSet(acKey("went"), null); render(); });
   on("acRetry", () => { VIEW.plan = (acGet(acKey("went"))||{}).plan || ""; acSet("ap_ac_back", null); acSet(acKey("went"), null); render(); });
   on("acReset", () => { AC_RUN++; ["ap_ac_back", acKey("went"), acKey("sent")].forEach(k => acSet(k, null)); render(); });
   on("acYes", () => { acSet("ap_ac_back", {pid:"", status:"", ts:Date.now()}); render(); });
-  on("acRe", () => { $("acRe").disabled = true; acConfirm().finally(() => { if ($("acRe")) $("acRe").disabled = false; }); });
+  on("acRe", () => { $("acRe").disabled = true; acConfirm().finally(() => { if ($("acRe")) { $("acRe").disabled = false; if (acQR) toast("Not open yet. We will open it after checking your payment."); } }); });
   if ($("acSpin")){ if (!acGet(acKey("sent"))) acConfirm(); else { const run = ++AC_RUN, tick = async () => { if (run !== AC_RUN || VIEW.name !== "checking") return; await acConfirm(); if (VIEW.name === "checking" && $("acSpin")) { AC_RUN = run; AC_T = setTimeout(tick, 20000); } }; AC_T = setTimeout(tick, 1500); } }
 };
 // Teacher: payments to check, and who is unlocked
@@ -10185,10 +10196,10 @@ Views.tCheck = () => { if (tOnly()) return Views.teacherLock();
   <h2>Payments to check</h2>
   ${w.map(r => { const p = acParse(r), u = who(r.uid), dup = !!p.pay && TAC.some(x => x.pay && x.pay.toLowerCase() === p.pay.toLowerCase()) || !!p.pay && TACR.some(o => o.id !== r.id && o.uid !== r.uid && acParse(o).pay.toLowerCase() === p.pay.toLowerCase());
     return `<div class="card"><b>${esc(u ? u.name : r.name)}</b> <span class="muted small">${esc(u ? u.email : r.email)}${u && u.phone ? " · " + esc(u.phone) : ""}</span>
-      <p style="margin:6px 0">${esc(acPlan(p.plan).name)} · <b>${esc(acPlan(p.plan).price)}</b> · ${p.pay ? `payment ID <b style="overflow-wrap:anywhere">${esc(p.pay)}</b>` : "says they have paid"}<br><span class="muted small">Sent ${fmtDate(r.ts)}</span></p>
+      <p style="margin:6px 0">${esc(acPlan(p.plan).name)} · <b>${esc(acPlan(p.plan).price)}</b> · ${p.pay ? `payment ID <b style="overflow-wrap:anywhere">${esc(p.pay)}</b>` : (acQR ? "asked for the QR" : "says they have paid")}<br><span class="muted small">Sent ${fmtDate(r.ts)}</span></p>
       ${dup ? '<div class="note">⚠️ This payment ID was already sent or used before. Check carefully.</div>' : ""}
-      <p class="small muted">Open Instamojo › Payments and find this ${p.pay ? "ID" : "Gmail, name or phone"}. If the amount matches, unlock.</p>
-      <div class="row" style="justify-content:flex-start"><button class="btn" style="${sm}" data-acok="${esc(r.id)}" ${u ? "" : "disabled"}>Paid: unlock ${esc(acPlan(p.plan).name)}</button><button class="link" style="color:var(--red)" data-acno="${esc(r.id)}">Not found: remove</button></div></div>`; }).join("") || '<div class="card"><p class="muted">No payments waiting.</p></div>'}
+      <p class="small muted">${acQR && !p.pay ? "Send the QR on WhatsApp. Unlock only after you see the money in your own UPI or bank app, not from the screenshot alone." : `Open Instamojo › Payments and find this ${p.pay ? "ID" : "Gmail, name or phone"}. If the amount matches, unlock.`}</p>
+      <div class="row" style="justify-content:flex-start"><button class="btn" style="${sm}" data-acok="${esc(r.id)}" ${u ? "" : "disabled"}>Paid: unlock ${esc(acPlan(p.plan).name)}</button><button class="link" style="color:var(--red)" data-acno="${esc(r.id)}">${acQR ? "Not paid" : "Not found"}: remove</button>${u && u.phone ? `<a class="btn ghost" style="${sm};text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/${esc(u.phone.replace(/\D/g, ""))}">WhatsApp</a>` : ""}</div></div>`; }).join("") || '<div class="card"><p class="muted">No payments waiting.</p></div>'}
   ${AC.AUTO_URL ? `<h2>Paid and unlocked automatically</h2><div class="card" id="acAuto"><p class="muted">Loading…</p></div>` : ""}
   <h2>Unlocked by you</h2><div class="card">${TAC.map(x => { const u = who(x.students[0]), on = x.until > Date.now();
     return `<div class="review"><b>${esc(u ? u.name : "Deleted student")}</b> <span class="badge ${on ? "live" : "soon"}">${esc(acPlan(x.plan).name)} · ${on ? "until" : "ended"} ${fmtDay(x.until)}</span><div class="muted small" style="overflow-wrap:anywhere">${esc(u ? u.email : "")}${x.pay ? " · " + esc(x.pay) : ""}</div><button class="link small" style="color:var(--red)" data-acoff="${esc(x.id)}">Lock again</button></div>`; }).join("") || '<p class="muted">Nobody yet.</p>'}</div>
