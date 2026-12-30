@@ -320,7 +320,7 @@
 <section id="plans" class="soft">
   <div class="wrap">
     <h2>Want more papers checked?</h2>
-    <p class="sub" id="batches"></p>
+    <p class="sub">Pick a monthly plan for more tests and full mocks.</p>
     <div class="grid g3" id="planList"></div>
     <p class="tiny" id="payNote">After you pay, upload with the same Gmail you used for the payment, so we can match your seat.</p>
     <div class="mocks">
@@ -364,7 +364,6 @@ const WA = "918168901598";
 const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfdvLLW7FRye-j8TbsVFmo_f1MIxRc61KVz2TjAWgUBrKfq3w/viewform", FORM_PAPER_ENTRY = "";
 const PAY = { basic:"", premium:"" };
 const SEATS = { free:10, basic:10, premium:5 };
-const BATCHES = "Paid batches: January (11 to 28 January) and February (8 to 26 February), before the Chemistry board exam on 27 February 2027.";
 const PAPERS = [
   { no:"CBSE12-T01P", name:"Test 1 · Physical", free:1, subject:"Physical", info:"Solutions, Electrochemistry, Chemical Kinetics", file:"papers/CBSE12-T01P.pdf" },
   { no:"CBSE12-T01I", name:"Test 1 · Inorganic", free:1, subject:"Inorganic", info:"d- and f-Block, Coordination Compounds", file:"papers/CBSE12-T01I.pdf" },
@@ -389,7 +388,6 @@ document.querySelectorAll("[data-wa]").forEach(a => { a.href = wa(a.dataset.wa);
 $("seatLine").textContent = SEATS.free ? "Free for the first 10 students · By Gunjan, IIT Madras alumna" : "By Gunjan, IIT Madras alumna";
 $("seatNote").textContent = SEATS.free ? "Free checks are open for the first 10 students." : "All free checks are taken. You can still download a test and practise.";
 if (!SEATS.free) $("heroBtn").textContent = "Get a test ↓";
-$("batches").textContent = BATCHES;
 $("pickList").innerHTML = PAPERS.filter(p => p.free && p.file).map(p => `<div class="card pk"><h3>${p.subject}</h3><p>${p.info}</p><span class="code">Paper number ${p.no}</span>${dl(p, "btn-blue", "1. Download test")}<a class="btn btn-line" data-up="${p.no}" href="#upload">2. Upload my answers</a></div>`).join("");
 $("mockNote").textContent = paid ? "70 marks, 3 hours, full syllabus. Checked with a paid plan." : "70 marks, 3 hours, full syllabus. Practise with them free now. Checking needs a paid plan, which opens soon.";
 $("mockList").innerHTML = PAPERS.filter(p => !p.free && p.file).map(p => `<div class="paper"><b>${p.name}</b><div><p>Checking: ${p.plan}${paid ? "" : " (opens soon)"} · ${p.no}</p></div>${dl(p, "btn-line", "Download to practise")}${paid ? `<a class="btn btn-line" data-up="${p.no}" href="#upload">Upload my answers</a>` : ""}</div>`).join("");
