@@ -1,13 +1,15 @@
 /* ===== ANSWER CHECKING: edit here (used by answer-check.html and the student login in index.html) =====
-   After ANY edit here, raise the number in "answer-check.js?v=2" in answer-check.html and index.html, or visitors keep seeing the old list for a while.
+   After ANY edit here, raise the number in "answer-check.js?v=N" in answer-check.html and index.html, or visitors keep seeing the old list for a while.
    FORM_URL: upload form for the FREE check. A separate form for paid students is typed in the teacher dashboard, not here (this file is public).
    FORM_PAPER_ENTRY: the form's entry id for "Paper number", e.g. "entry.123"; fills it in for the student.
    PAPERS: free:1 = Test 1 papers (free check, and both paid plans); test:1 = other 25-mark tests (paid plans); basic:1 = mock included in Basic; Premium gets all.
    PAY: Instamojo links; "" shows "Tell me when it opens".
+   AUTO_URL: the payment helper (Google Apps Script web app, ends in /exec); "" = Gunjan unlocks by hand in the dashboard.
    SEATS: change by hand as seats fill; 0 shows "Full".  DAYS: how long one payment lasts.  WA: WhatsApp number (same as notes.html). */
 window.ACHECK = {
   WA: "918168901598",
   FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLSfdvLLW7FRye-j8TbsVFmo_f1MIxRc61KVz2TjAWgUBrKfq3w/viewform", FORM_PAPER_ENTRY: "",
+  AUTO_URL: "",
   DAYS: 30,
   PAY: { basic:"https://www.instamojo.com/@acepoint/lf3ff86f99a3b4b4a9c0afe1c31be9d44/", premium:"https://www.instamojo.com/@acepoint/ld7ed1d9b91664dac80205f409600a472/" },
   SEATS: { free:10, basic:10, premium:5 },

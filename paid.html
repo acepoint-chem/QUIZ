@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Opening your uploads · ACE POINT Chemistry</title>
+<style>body{font-family:system-ui,sans-serif;color:#00427a;text-align:center;padding:80px 20px}a{color:#0a5aa0}</style></head>
+<body><h1>Thank you. Opening your uploads…</h1><p><a href="./?app=1#checking">Tap here if nothing happens</a></p>
+<script>
+/* Instamojo sends the student here after paying. The payment is remembered on this device; index.html confirms it. */
+(function(){ var q = (location.search + "&" + location.hash).replace(/[?#]/g, "&"), g = function(k){ var m = new RegExp("&" + k + "=([^&]*)", "i").exec("&" + q); return m ? decodeURIComponent(m[1].replace(/\+/g, " ")) : ""; };
+  var pid = g("payment_id"); if (!/^[A-Za-z0-9_-]{4,60}$/.test(pid)) pid = "";
+  try { localStorage.setItem("ap_ac_back", JSON.stringify({pid: pid, status: g("payment_status").slice(0, 20), ts: Date.now()})); } catch (e) {}
+  location.replace("./?app=1#checking"); })();
+</script></body></html>

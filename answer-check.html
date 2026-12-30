@@ -325,7 +325,7 @@
     <h2>Want more papers checked?</h2>
     <p class="sub">Pick a monthly plan for more tests and full mocks.</p>
     <div class="grid g3" id="planList"></div>
-    <p class="tiny" id="payNote">After you pay, open <a class="lk" href="./?app=1#checking">Student login: Answer checking</a> and enter your payment ID. We check it and unlock your uploads there.</p>
+    <p class="tiny" id="payNote">Log in with Google, pay, and your upload buttons open in the same account. Already paid? <a class="lk" href="./?app=1#checking">Open my uploads</a></p>
     <div class="mocks">
       <h3 class="t">More 25-mark tests</h3>
       <p class="tiny">Each test mixes two sections. A paid plan covers any four 25-mark tests, Test 1 papers included.</p>
@@ -344,7 +344,7 @@
     <h2>Questions</h2>
     <div class="faq">
       <details><summary>Who checks my paper?</summary><p>AI marks it step by step against the marking scheme. On the free check and Premium, Gunjan then checks it herself. Basic is AI-marked only, and your sheet will say so.</p></details>
-      <details><summary>I have paid. How do I upload?</summary><p>Open Student login with your Gmail, go to Answer checking and enter your payment ID from Instamojo. Once we check it, your upload buttons open there.</p></details>
+      <details><summary>I have paid. How do I upload?</summary><p><a class="lk" href="./?app=1#checking" style="color:var(--blue2);font-weight:700;text-decoration:underline">Open my uploads</a> and log in with the Google account you used before paying. You do not need a payment ID.</p></details>
       <details><summary>Are these my board marks?</summary><p>No. They are practice marks to show where you lose marks. Your board examiner may mark differently.</p></details>
       <details><summary>What if I disagree with a mark?</summary><p>Send us the question number on WhatsApp and we will look at it again.</p></details>
       <details><summary>Can I send a different question paper?</summary><p>No. We check ACE POINT papers only, because each one has its own marking scheme.</p></details>
@@ -361,7 +361,7 @@
   </div>
 </footer>
 
-<script src="data/answer-check.js?v=2"></script>
+<script src="data/answer-check.js?v=3"></script>
 <script>
 /* papers, plans, prices, seats and links are in data/answer-check.js */
 const {WA, FORM_URL, FORM_PAPER_ENTRY, PAY, SEATS, PAPERS, PLANS} = window.ACHECK;
@@ -376,7 +376,7 @@ $("seatLine").textContent = SEATS.free ? "Free for the first 10 students · By G
 $("seatNote").textContent = SEATS.free ? "Free checks are open for the first 10 students." : "All free checks are taken. You can still download a test and practise.";
 if (!SEATS.free) $("heroBtn").textContent = "Get a test ↓";
 $("pickList").innerHTML = PAPERS.filter(p => p.free && p.file).map(p => `<div class="card pk"><h3>${p.subject}</h3><p>${p.info}</p><span class="code">Paper number ${p.no}</span>${dl(p, "btn-blue", "1. Download test")}<a class="btn btn-line" data-up="${p.no}" href="#upload">2. Upload my answers</a></div>`).join("");
-$("mockNote").textContent = paid ? "70 marks, 3 hours, full syllabus. Anyone can download them. To upload, pay for a plan and use Student login." : "70 marks, 3 hours, full syllabus. Practise with them free now. Checking needs a paid plan, which opens soon.";
+$("mockNote").textContent = paid ? "70 marks, 3 hours, full syllabus. Anyone can download them. To upload, log in and pay for a plan." : "70 marks, 3 hours, full syllabus. Practise with them free now. Checking needs a paid plan, which opens soon.";
 const row = p => `<div class="paper"><b>${p.name}</b><div>${p.test ? `<p>${p.info}</p>` : ""}<p>Checking: ${p.plan}${paid ? "" : " (opens soon)"} · ${p.no}</p></div><div class="acts">${dl(p, "btn-line", paid ? "1. Download" : "Download to practise")}${paid ? `<a class="btn btn-line" href="./?app=1#checking">2. Upload (paid)</a>` : ""}</div></div>`;
 $("testList").innerHTML = PAPERS.filter(p => p.test && p.file).map(row).join("");
 $("mockList").innerHTML = PAPERS.filter(p => !p.free && !p.test && p.file).map(row).join("");
@@ -384,7 +384,7 @@ $("payNote").hidden = !paid;
 $("planList").innerHTML = PLANS.map(p => {
   const n = SEATS[p.id], cls = p.top ? "btn-blue" : "btn-line";
   const btn = !n ? `<span class="btn off">Full</span>` : p.id === "free" ? `<a class="btn ${cls}" href="#papers">Pick a free test</a>`
-    : PAY[p.id] ? `<a class="btn ${cls}" target="_blank" rel="noopener" href="${PAY[p.id]}">Pay ${p.price}</a>` : waBtn("Tell me when it opens", `Hi, please tell me when the ${p.name} answer-checking plan (${p.price} a month) opens.`);
+    : PAY[p.id] ? `<a class="btn ${cls}" href="./?app=1#pay-${p.id}">Log in and pay ${p.price}</a>` : waBtn("Tell me when it opens", `Hi, please tell me when the ${p.name} answer-checking plan (${p.price} a month) opens.`);
   const seat = !n ? "" : p.id === "free" ? "Open now" : PAY[p.id] ? `${n} ${p.left}` : `Opens soon · ${n} ${p.left}`;
   return `<div class="card plan${p.top ? " top" : ""}"><h3>${p.name}</h3><div class="amt">${p.price} <small>${p.per}</small></div><ul class="ticks">${p.pts.map(x => `<li>${x}</li>`).join("")}</ul><span class="left">${seat}</span>${btn}</div>`;
 }).join("");

@@ -33,6 +33,14 @@ input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
 button{font:inherit;cursor:pointer;border:none;border-radius:10px}
 .btn{background:var(--blue);color:#fff;padding:13px 22px;font-weight:700;font-size:16px;border-radius:999px}
 .btn.block{width:100%;margin-top:14px}
+.acbox{max-width:560px;margin-left:auto;margin-right:auto}.acbox h1{margin:16px 0 6px}
+.acst{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--muted)}.acst div{display:flex;align-items:center;gap:6px}.acst b{width:26px;height:26px;border-radius:50%;background:#eceff4;display:grid;place-items:center}.acst i{flex:1;height:2px;background:var(--line)}
+.acst .now{color:var(--navy)}.acst .now b{background:var(--navy);color:#fff}.acst .done{color:var(--green)}.acst .done b{background:var(--greenbg)}
+.acplan{display:flex;gap:12px;width:100%;text-align:left;background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:14px;margin:10px 0;font:inherit}.acplan.on{border-color:var(--navy);background:var(--sky)}.acplan:disabled{opacity:.5}.acplan em{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:4px}.acplan b{font-size:17px}
+.acplan .r{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #9fb0c5;margin-top:2px}.acplan.on .r{border:7px solid var(--navy)}
+.acol{padding-left:20px;margin:8px 0 0;font-size:15px}.acol li{margin:5px 0}
+.acrow{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line)}.acrow:last-child{border-bottom:0}.acrow span{display:block;font-size:12.5px;color:var(--muted)}.acrow .acb{display:flex;gap:8px;align-items:center}.acrow.lock b{color:var(--muted)}@media(max-width:560px){.acrow .acb{width:100%}.acrow .acb>*{flex:1;text-align:center}}
+.acspin{width:44px;height:44px;border-radius:50%;border:5px solid var(--sky);border-top-color:var(--navy);margin:20px auto 0;animation:acsp 1s linear infinite}@keyframes acsp{to{transform:rotate(360deg)}}
 .btn:disabled{background:#9db3d8;cursor:not-allowed}
 .btn.ghost{background:#fff;color:var(--blue);border:1px solid var(--blue)}
 .btn.gold{background:#fff;color:var(--navy);font-weight:700}
@@ -437,7 +445,7 @@ body.examon main{max-width:1120px}
 
 <script src="data/jeem-pyq.js"></script>
 <script src="data/karnataka.js"></script>
-<script src="data/answer-check.js?v=2"></script>
+<script src="data/answer-check.js?v=3"></script>
 <script>
 /* =====================================================================
    1. CONTENT: courses, chapters, questions
@@ -7856,6 +7864,7 @@ function kickedOut(){
   if (Q && Q.active){ finishQuiz(false, true); setTimeout(out, 1500); } else out();
   return false;
 }
+const acHash = () => { const m = /^#(?:checking|pay-(basic|premium))$/.exec(location.hash); return m ? {plan:m[1]||""} : null; }; // links into answer checking
 const AC_TYPE = "answercheck", AC_QID = "ANSWER-CHECK";
 const isTeacher = () => !!(AUTH_USER && AUTH_USER.email === TEACHER_EMAIL);
 
@@ -7897,7 +7906,13 @@ const Store = {
   },
   // Answer checking (30 Dec 2026): an unlock is a teacher-written entry in "homework" with type "answercheck", so a student can never unlock themselves
   async loadCheck(){ const {F, db} = FB; const hs = await F.getDocs(F.query(F.collection(db, "homework"), F.where("students", "array-contains", ME.uid)));
-    ME.acheck = hs.docs.map(d => ({...d.data(), id:d.id})).filter(h => h.type === AC_TYPE); },
+    ME.acheck = [...(ME.acheck||[]).filter(x => x.auto), ...hs.docs.map(d => ({...d.data(), id:d.id})).filter(h => h.type === AC_TYPE)]; },
+  // Payments confirmed by Instamojo itself: the payment helper (Google Apps Script) keeps the list and answers only for the signed-in Gmail
+  async loadAuto(pid){ if (!AC.AUTO_URL || !AUTH_USER) return null;
+    const res = await fetch(AC.AUTO_URL, {method:"POST", body: JSON.stringify({op:"status", idToken: await AUTH_USER.getIdToken(), payment_id: pid||""})});
+    const d = await res.json(); if (!d || !d.ok) throw new Error(d && d.error || "helper");
+    if (ME){ ME.acheck = (ME.acheck||[]).filter(x => !x.auto); if (d.plan) ME.acheck.push({auto:true, plan:d.plan, until:d.until, ts:d.ts, form:d.form||"", students:[ME.uid]}); }
+    return d; },
   // One device at a time: each sign-in gets a new session code; any other device with an older code is logged out
   async startSession(){
     const {F, db} = FB, uid = AUTH_USER.uid, k = "ap_sess_" + uid;
@@ -8312,7 +8327,7 @@ function render(){
 }
 $("logo").onclick = () => { if (Q && Q.active) return; go(me() ? "home" : "welcome"); };
 // Teacher area is hidden: open it with the private address ending in #teacher
-function checkTeacherHash(){ if (Q && Q.active) return; if (location.hash === "#teacher") go("teacherLock"); else if (location.hash === "#checking" && me()) go("checking"); }
+function checkTeacherHash(){ if (Q && Q.active) return; if (location.hash === "#teacher") go("teacherLock"); else if (acHash() && me()) go("checking", acHash()); }
 window.addEventListener("hashchange", checkTeacherHash);
 
 const Views = {};
@@ -8366,7 +8381,7 @@ const CHEM_DECOR = `<svg class="chemdeco" viewBox="0 0 300 260" aria-hidden="tru
   <g class="bub"><circle cx="128" cy="196" r="4"/><circle cx="142" cy="186" r="3"/><circle cx="134" cy="172" r="2.5"/><circle cx="233" cy="165" r="3"/><circle cx="229" cy="150" r="2"/></g>
   <g class="atom"><ellipse cx="44" cy="58" rx="30" ry="11"/><ellipse cx="44" cy="58" rx="30" ry="11" transform="rotate(60 44 58)"/><ellipse cx="44" cy="58" rx="30" ry="11" transform="rotate(-60 44 58)"/><circle cx="44" cy="58" r="3.5" fill="currentColor"/></g>
 </svg>`;
-Views.welcome = () => `
+Views.welcome = () => acHash() ? acLoginHTML() : `
   <div class="welc">
   <div class="hero hero-w">
     ${CHEM_DECOR}
@@ -8375,7 +8390,6 @@ Views.welcome = () => `
     <h1>Smart Chemistry Practice for Every Exam</h1>
     <div class="byline">By Gunjan · IIT Madras alumna</div>
     <p>Quizzes that get harder as you get better, with clear explanations for every answer.</p>
-    ${location.hash === "#checking" ? '<p><b>Sign in to open Answer checking.</b> Paid students upload their answer sheets here.</p>' : ""}
     <button class="btn gold block" id="gIn">${GOOGLE_BTN}</button>
     <p class="small" style="margin-top:12px;opacity:.9">New or returning student, use the same button. Your progress is saved to your account.</p>
     </div>
@@ -8394,7 +8408,7 @@ Views.profile = () => `
   <div class="card">
     <div class="steps"><span class="on"></span><span class="on"></span><span></span></div>
     <h1>Welcome to ACE POINT!</h1>
-    <p class="muted">Step 1 of 2 · A few details about you</p>
+    <p class="muted">${acHash() ? "Just once: a few details, then you can pay" : "Step 1 of 2 · A few details about you"}</p>
     <label for="su_name">Full name</label><input id="su_name" autocomplete="name" value="${esc(ME.name)}">
     <label>Gmail</label><input value="${esc(ME.email)}" disabled>
     <label for="su_phone">Mobile number</label>
@@ -8417,7 +8431,7 @@ Views.profile.after = () => {
     $("su_err").textContent = e; if (e) return;
     const btn = $("su_go"); btn.disabled = true;
     const u = {uid:ME.uid, email:ME.email, name, phone: cc + " " + phone, cls, courses:[], created:Date.now(), attempts:[], homework:[]};
-    try { await Store.saveProfile(u); ME = u; try { await Store.startSession(); } catch(e){ console.warn(e); } go("intro", {then: location.hash === "#checking" ? "checking" : "catalogue"}); }
+    try { await Store.saveProfile(u); ME = u; try { await Store.startSession(); } catch(e){ console.warn(e); } if (acHash()) go("checking", acHash()); else go("intro", {then:"catalogue"}); }
     catch(err){ console.error(err); btn.disabled = false; $("su_err").textContent = "Couldn't save. Please check your internet and try again."; }
   };
 };
@@ -8602,6 +8616,7 @@ Views.home.after = () => { annWire(); $("howBtn").onclick = showHowVideo; try { 
   document.querySelectorAll(".tile[data-hw]").forEach(t => t.onclick = () => startHomework(t.dataset.hw));
   document.querySelectorAll(".tile[data-rev]").forEach(t => t.onclick = () => { const [cid, ch] = t.dataset.rev.split("|"); startRevision(cid, ch); });
   if ($("goAna")) $("goAna").onclick = () => go("analysis");
+  if (AC.AUTO_URL && acShow(me()) && !acNow(me()) && !ME.acAsked){ ME.acAsked = true; Store.loadAuto().then(() => { if (acNow(me()) && VIEW.name === "home") render(); }).catch(e => console.warn("payments", e)); }
   if ($("acTile")) $("acTile").onclick = () => go("checking");
   $("myErr").onclick = () => go("errors");
   $("addCourse").onclick = () => go("catalogue");
@@ -10095,44 +10110,66 @@ const acHas = (plan, p) => plan === "premium" || !!p.free || !!p.basic;
 const acShow = u => !!acNow(u) || (u.courses||[]).includes("cbse12") || u.cls === "Class 12";
 const acWa = m => "https://wa.me/" + AC.WA + "?text=" + encodeURIComponent(m);
 const acForm = (x, p) => { const f = /^https:\/\//.test(x.form||"") ? x.form : AC.FORM_URL; return f + (AC.FORM_PAPER_ENTRY && f === AC.FORM_URL ? "?usp=pp_url&" + AC.FORM_PAPER_ENTRY + "=" + encodeURIComponent(p.no) : ""); };
-const acSentKey = () => "ap_ac_sent_" + AUTH_USER.uid;
-function acSent(){ try { return JSON.parse(localStorage.getItem(acSentKey()) || "null"); } catch(e){ return null; } }
-Views.checking = () => { const u = me(), x = acNow(u), sent = acSent(), old = (u.acheck||[]).slice().sort((a,b) => b.until - a.until)[0];
-  const sm = "padding:9px 14px;font-size:14px;text-decoration:none;display:inline-block";
-  const top = `<button class="back" id="bk">← Home</button>`;
-  const help = `<p class="small muted">Need help? <a href="${acWa("Hi, I need help with answer checking. My Gmail is " + u.email)}" target="_blank" rel="noopener">Ask on WhatsApp</a></p>`;
-  if (x) return `${top}
-  <div class="card"><h1>✍️ Answer checking</h1><p><b>${esc(acPlan(x.plan).name)} plan</b> <span class="badge live">Active until ${fmtDay(x.until)}</span></p>
-    <p class="small">In the form, use this Gmail: <b>${esc(u.email)}</b>. Uploads from another Gmail can't be matched to your payment.</p></div>
-  <div class="grid">${AC.PAPERS.filter(p => p.file).map(p => { const ok = acHas(x.plan, p);
-    return `<div class="card" style="margin:0"><div style="font-weight:700">${esc(p.name)}</div><div class="small muted">${esc(p.info)} · Paper number <b>${esc(p.no)}</b></div>
-      <div class="row" style="justify-content:flex-start"><a class="btn ghost" style="${sm}" href="${esc(p.file)}" download="ACE POINT ${esc(p.no)}.pdf">1. Download</a>${ok ? `<a class="btn" style="${sm}" data-acup="${esc(p.no)}" href="${esc(acForm(x, p))}" target="_blank" rel="noopener">2. Upload my answers</a>` : `<span class="badge soon" style="align-self:center">🔒 Premium only</span>`}</div></div>`; }).join("")}</div>
-  <p class="small muted">Your plan covers any <b>four</b> 25-mark tests and ${x.plan === "premium" ? "3 full mocks" : "Full mock 1"}. Upload one PDF, with your name and the paper number on page 1. Upload each paper once.</p>${help}`;
-  const wait = sent && !(old && old.ts > sent.ts);
-  return `${top}
-  <div class="card"><h1>✍️ Answer checking</h1><p class="muted">CBSE Class 12 Chemistry. Uploads open here after your payment is checked.</p>
-    ${old ? `<div class="note">Your ${esc(acPlan(old.plan).name)} plan ended on ${fmtDay(old.until)}.</div>` : ""}</div>
-  ${wait ? `<div class="card"><h2 style="margin-top:0">⏳ We are checking your payment</h2><p>${esc(acPlan(sent.plan).name)} · payment ID <b>${esc(sent.pay)}</b></p><p class="small muted">Your upload buttons will open on this page once it is checked.</p>
-    <button class="btn block" id="acRe">Check again</button><p class="small"><button class="link" id="acWrong">I typed the wrong payment ID</button></p></div>` : `
-  <div class="card"><h2 style="margin-top:0">1. Pay for a plan</h2>
-    ${AC.PLANS.filter(p => AC.PAY[p.id]).map(p => `<div class="review"><b>${esc(p.name)} · ${esc(p.price)} ${esc(p.per)}</b><ul class="small" style="padding-left:20px;margin:6px 0">${p.pts.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
-      ${AC.SEATS[p.id] ? `<a class="btn ghost" style="${sm}" href="${esc(AC.PAY[p.id])}" target="_blank" rel="noopener">Pay ${esc(p.price)}</a>` : '<span class="badge soon">Full</span>'}</div>`).join("")}</div>
-  <div class="card"><h2 style="margin-top:0">2. Send your payment ID</h2><p class="small muted">Instamojo gives you a payment ID after you pay. Look in your payment email or message.</p>
-    <label for="acPl">Plan you paid for</label><select id="acPl"><option value="">Choose…</option>${AC.PLANS.filter(p => p.id !== "free").map(p => `<option value="${p.id}">${esc(p.name)} · ${esc(p.price)}</option>`).join("")}</select>
-    <label for="acPay">Payment ID</label><input id="acPay" maxlength="60" autocomplete="off" autocapitalize="characters" placeholder="Paste it here">
-    <div class="err" id="acErr"></div><button class="btn block" id="acGo">Send my payment ID</button></div>`}
-  <p class="small">Not paid? <a href="answer-check.html#papers">Try one free check</a></p>${help}`; };
-Views.checking.after = () => {
-  const strip = () => { if (location.hash === "#checking") try { history.replaceState(null, "", location.pathname + location.search); } catch(e) {} };
-  $("bk").onclick = () => { strip(); const u = me(); go(u.courses.length ? "home" : "catalogue", {onboarding: !u.courses.length}); };
-  if ($("acRe")) $("acRe").onclick = async () => { $("acRe").disabled = true; try { await Store.loadCheck(); if (!acNow(me())) toast("Not unlocked yet. Please check again later."); } catch(e){ console.error(e); toast("Couldn't check. Please try again."); } render(); };
-  if ($("acWrong")) $("acWrong").onclick = () => { try { localStorage.removeItem(acSentKey()); } catch(e) {} render(); };
-  if ($("acGo")) $("acGo").onclick = async () => { const plan = $("acPl").value, pay = $("acPay").value.replace(/\s+/g, "");
-    const e = !plan ? "Please choose your plan." : !/^[A-Za-z0-9_-]{8,60}$/.test(pay) ? "Please enter the full payment ID (letters and numbers only)." : "";
-    $("acErr").textContent = e; if (e) return; $("acGo").disabled = true; const u = me(), ts = Date.now();
-    try { await Store.report({uid:AUTH_USER.uid, name:u.name, email:AUTH_USER.email, course:"cbse12", chapter:"", qid:AC_QID, reason:"other", text:plan + "|" + pay, ts, status:"open"});
-      try { localStorage.setItem(acSentKey(), JSON.stringify({plan, pay, ts})); } catch(x) {} toast("Sent. We will check your payment."); render(); }
-    catch(err){ console.error(err); $("acGo").disabled = false; $("acErr").textContent = "Couldn't send. Please try again, or ask on WhatsApp."; } };
+const acKey = k => "ap_ac_" + k + "_" + (AUTH_USER ? AUTH_USER.uid : "");
+const acGet = k => { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch(e){ return null; } };
+const acSet = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} };
+// "ap_ac_back" is written by paid.html when Instamojo sends the student back: {pid, status, ts}
+const acSteps = n => `<div class="acst">${["Log in","Pay","Upload"].map((t,i) => `<div class="${i < n ? "done" : i === n ? "now" : ""}"><b>${i < n ? "✓" : i+1}</b>${t}</div>`).join("<i></i>")}</div>`;
+function acLoginHTML(){ const p = acHash().plan && acPlan(acHash().plan), back = acGet("ap_ac_back");
+  return `<div class="card acbox">${acSteps(0)}<h1>${back ? "Log in to open your uploads" : p ? "Log in, then pay " + esc(p.price) : "Log in to upload your answers"}</h1>
+    <p>${back ? "Use the same Google account as before." : p ? `<b>${esc(p.name)} plan</b> · ${esc(p.price)} ${esc(p.per)}. Your uploads open in this account once your payment is confirmed.` : "Paid students upload their answer sheets here."}</p>
+    <button class="btn block" id="gIn" style="background:#fff;color:var(--navy);border:2px solid var(--navy)">${GOOGLE_BTN}</button>
+    <p class="small muted" style="margin-top:12px">New student? The same button makes your account.</p><p class="small"><a href="answer-check.html">← Back to the papers</a></p></div>`; }
+let AC_T = null, AC_RUN = 0;
+Views.checking = () => { const u = me(), x = acNow(u), back = acGet("ap_ac_back"), pend = acGet(acKey("sent")), went = acGet(acKey("went")), old = (u.acheck||[]).slice().sort((a,b) => b.until - a.until)[0];
+  const top = `<button class="back" id="bk">← Home</button>`, sm = "padding:9px 14px;font-size:14px;text-decoration:none;display:inline-block";
+  const help = m => `<p class="small muted">Need help? <a href="${acWa(m + " My Gmail is " + u.email)}" target="_blank" rel="noopener">Ask on WhatsApp</a></p>`;
+  if (x) { const row = p => { const ok = acHas(x.plan, p);
+      return `<div class="acrow${ok ? "" : " lock"}"><div><b>${esc(p.name)}</b><span>${esc(p.no)}</span></div><div class="acb"><a class="btn ghost" style="${sm}" href="${esc(p.file)}" download="ACE POINT ${esc(p.no)}.pdf">Download</a>${ok ? `<a class="btn" style="${sm}" data-acup="${esc(p.no)}" href="${esc(acForm(x, p))}" target="_blank" rel="noopener">Upload</a>` : '<span class="badge soon">🔒 Premium</span>'}</div></div>`; };
+    const L = AC.PAPERS.filter(p => p.file), T = L.filter(p => p.free || p.test), M = L.filter(p => !p.free && !p.test);
+    return `${top}<div class="card acbox">${acSteps(2)}<h1>Your uploads are open 🎉</h1><p><b>${esc(acPlan(x.plan).name)} plan</b> <span class="badge live">until ${fmtDay(x.until)}</span></p>
+      <ol class="acol"><li>Download a paper and write it by hand.</li><li>Scan all pages into <b>one PDF</b>. Put your name and the paper number on page 1.</li><li>Tap Upload. In the form use <b>${esc(u.email)}</b>.</li></ol></div>
+    <h2>25-mark tests <span class="muted small">· choose any four</span></h2><div class="card">${T.map(row).join("")}</div>
+    <h2>Full mocks <span class="muted small">· ${x.plan === "premium" ? "all three" : "Mock 1 is in your plan"}</span></h2><div class="card">${M.map(row).join("")}</div>
+    <p class="small muted">Upload each paper once. Your checked sheet comes to your Gmail.</p>${help("Hi, I need help with answer checking.")}`; }
+  if (back && back.status && !/^(credit|success|successful|completed)$/i.test(back.status)) return `${top}<div class="card acbox">${acSteps(1)}<h1>The payment did not go through</h1><p>You can try again. If money left your account, tell us on WhatsApp.</p><button class="btn block" id="acRetry">Try again</button>${help("Hi, my answer-checking payment failed.")}</div>`;
+  if (back || pend) return `${top}<div class="card acbox">${acSteps(1)}<div class="acspin" id="acSpin"></div><h1 id="acH">${pend ? "We are checking your payment" : "Confirming your payment…"}</h1>
+    <p id="acP">${pend ? "Your uploads will open on this page once it is confirmed. You don't need to do anything." : "This takes a few seconds. Please keep this page open."}</p><button class="btn ghost block" id="acRe">Check again</button>${help("Hi, I have paid for answer checking but my uploads are not open.")}
+    ${pend ? '<p class="small"><button class="link" id="acReset">I have not paid yet</button></p>' : ""}</div>`;
+  if (went) return `${top}<div class="card acbox">${acSteps(1)}<h1>Did you finish paying?</h1><p>${esc(acPlan(went.plan).name)} plan · ${esc(acPlan(went.plan).price)}</p>
+    <button class="btn block" id="acYes">Yes, I have paid</button><button class="btn ghost block" id="acNo">Not yet</button></div>`;
+  const pay = AC.PLANS.filter(p => AC.PAY[p.id]), sel = pay.some(p => p.id === VIEW.plan) ? VIEW.plan : "";
+  return `${top}<div class="card acbox">${acSteps(1)}<h1>${sel ? "Pay to open your uploads" : "Choose your plan"}</h1>
+    ${old ? `<div class="note">Your ${esc(acPlan(old.plan).name)} plan ended on ${fmtDay(old.until)}.</div>` : ""}
+    ${pay.map(p => `<button class="acplan${sel === p.id ? " on" : ""}" data-acpl="${p.id}" aria-pressed="${sel === p.id}" ${AC.SEATS[p.id] ? "" : "disabled"}><span class="r"></span><span><b>${esc(p.name)} · ${esc(p.price)}</b> <small>${AC.SEATS[p.id] ? esc(p.per) : "Full"}</small><em>${p.pts.map(esc).join(" · ")}</em></span></button>`).join("")}
+    <p class="small">Logged in as <b>${esc(u.email)}</b>. Type this same Gmail on the payment page.</p>
+    <button class="btn block" id="acPayGo" ${sel ? "" : "disabled"}>${sel ? "Pay " + esc(acPlan(sel).price) + " →" : "Choose a plan above"}</button>
+    <p class="small muted">You pay on Instamojo and come back here.</p>
+    <p class="small">First time? <a href="answer-check.html#papers">Try one free check</a></p></div>${help("Hi, I have a question about answer checking.")}`; };
+// Ask the payment helper (if it is set up); after that, or without it, tell the teacher. The student never types an ID.
+async function acConfirm(){ const run = ++AC_RUN, live = () => run === AC_RUN && VIEW.name === "checking", nap = t => new Promise(f => setTimeout(f, t));
+  const back = acGet("ap_ac_back"), went = acGet(acKey("went")), pid = back && back.pid || "", from = Math.max(back && back.ts || 0, went && went.ts || 0) - DAY;
+  const open = () => { const x = acNow(me()); if (!x) return false; ["ap_ac_back", acKey("went"), acKey("sent")].forEach(k => acSet(k, null)); render(); window.scrollTo(0,0); return true; };
+  for (let i = 0; i < (AC.AUTO_URL ? 12 : 1); i++){
+    try { await Store.loadAuto(pid); } catch(e){ console.warn("payments", e); }
+    if (!acNow(me())) try { await Store.loadCheck(true); } catch(e){ console.warn(e); }
+    if (!live()) return; if (open()) return;
+    if (AC.AUTO_URL) await nap(3500); if (!live()) return; }
+  if (!acGet(acKey("sent"))){ const u = me(), plan = went && went.plan || "basic", ts = Date.now();
+    try { await Store.report({uid:AUTH_USER.uid, name:u.name, email:AUTH_USER.email, course:"cbse12", chapter:"", qid:AC_QID, reason:"other", text:plan + "|" + pid, ts, status:"open"}); acSet(acKey("sent"), {plan, pid, ts}); if (live()) render(); }
+    catch(e){ console.error(e); if (live()){ $("acH").textContent = "We could not confirm it yet"; $("acP").textContent = "Please tap Check again, or tell us on WhatsApp."; $("acSpin").style.display = "none"; } } } }
+Views.checking.after = () => { clearTimeout(AC_T);
+  const on = (id, f) => { if ($(id)) $(id).onclick = f; };
+  on("bk", () => { AC_RUN++; if (acHash()) try { history.replaceState(null, "", location.pathname + location.search); } catch(e) {} const u = me(); go(introSeen(u) ? (u.courses.length ? "home" : "catalogue") : "intro", {onboarding: !u.courses.length}); });
+  document.querySelectorAll("[data-acpl]").forEach(b => b.onclick = () => { VIEW.plan = b.dataset.acpl; render(); });
+  if (acNow(me()) && acGet("ap_ac_back")){ const b = acGet("ap_ac_back"); acSet("ap_ac_back", null); Store.loadAuto(b.pid).then(() => { if (VIEW.name === "checking") render(); }).catch(e => console.warn(e)); }
+  on("acPayGo", () => { acSet(acKey("went"), {plan:VIEW.plan, ts:Date.now()}); location.href = AC.PAY[VIEW.plan]; });
+  on("acNo", () => { VIEW.plan = (acGet(acKey("went"))||{}).plan; acSet(acKey("went"), null); render(); });
+  on("acRetry", () => { VIEW.plan = (acGet(acKey("went"))||{}).plan || ""; acSet("ap_ac_back", null); acSet(acKey("went"), null); render(); });
+  on("acReset", () => { AC_RUN++; ["ap_ac_back", acKey("went"), acKey("sent")].forEach(k => acSet(k, null)); render(); });
+  on("acYes", () => { acSet("ap_ac_back", {pid:"", status:"", ts:Date.now()}); render(); });
+  on("acRe", () => { $("acRe").disabled = true; acConfirm().finally(() => { if ($("acRe")) $("acRe").disabled = false; }); });
+  if ($("acSpin")){ if (!acGet(acKey("sent"))) acConfirm(); else { const run = ++AC_RUN, tick = async () => { if (run !== AC_RUN || VIEW.name !== "checking") return; await acConfirm(); if (VIEW.name === "checking" && $("acSpin")) { AC_RUN = run; AC_T = setTimeout(tick, 20000); } }; AC_T = setTimeout(tick, 1500); } }
 };
 // Teacher: payments to check, and who is unlocked
 const acWait = () => TACR.filter(r => r.status !== "done");
@@ -10146,13 +10183,14 @@ Views.tCheck = () => { if (tOnly()) return Views.teacherLock();
   return `<button class="back" id="bk">← Dashboard</button>${tTabsHTML("acheck")}
   <div class="card"><h1>✍️ Answer checking</h1><div class="stat"><div><b>${w.length}</b><span>To check</span></div><div><b>${n("basic")}</b><span>Basic active</span></div><div><b>${n("premium")}</b><span>Premium active</span></div></div></div>
   <h2>Payments to check</h2>
-  ${w.map(r => { const p = acParse(r), u = who(r.uid), dup = TAC.some(x => x.pay && x.pay.toLowerCase() === p.pay.toLowerCase()) || TACR.some(o => o.id !== r.id && o.uid !== r.uid && acParse(o).pay.toLowerCase() === p.pay.toLowerCase());
+  ${w.map(r => { const p = acParse(r), u = who(r.uid), dup = !!p.pay && TAC.some(x => x.pay && x.pay.toLowerCase() === p.pay.toLowerCase()) || !!p.pay && TACR.some(o => o.id !== r.id && o.uid !== r.uid && acParse(o).pay.toLowerCase() === p.pay.toLowerCase());
     return `<div class="card"><b>${esc(u ? u.name : r.name)}</b> <span class="muted small">${esc(u ? u.email : r.email)}${u && u.phone ? " · " + esc(u.phone) : ""}</span>
-      <p style="margin:6px 0">${esc(acPlan(p.plan).name)} · <b>${esc(acPlan(p.plan).price)}</b> · payment ID <b style="overflow-wrap:anywhere">${esc(p.pay)}</b><br><span class="muted small">Sent ${fmtDate(r.ts)}</span></p>
+      <p style="margin:6px 0">${esc(acPlan(p.plan).name)} · <b>${esc(acPlan(p.plan).price)}</b> · ${p.pay ? `payment ID <b style="overflow-wrap:anywhere">${esc(p.pay)}</b>` : "says they have paid"}<br><span class="muted small">Sent ${fmtDate(r.ts)}</span></p>
       ${dup ? '<div class="note">⚠️ This payment ID was already sent or used before. Check carefully.</div>' : ""}
-      <p class="small muted">Find this ID in Instamojo and see that the amount and name match. Then unlock.</p>
+      <p class="small muted">Open Instamojo › Payments and find this ${p.pay ? "ID" : "Gmail, name or phone"}. If the amount matches, unlock.</p>
       <div class="row" style="justify-content:flex-start"><button class="btn" style="${sm}" data-acok="${esc(r.id)}" ${u ? "" : "disabled"}>Paid: unlock ${esc(acPlan(p.plan).name)}</button><button class="link" style="color:var(--red)" data-acno="${esc(r.id)}">Not found: remove</button></div></div>`; }).join("") || '<div class="card"><p class="muted">No payments waiting.</p></div>'}
-  <h2>Unlocked students</h2><div class="card">${TAC.map(x => { const u = who(x.students[0]), on = x.until > Date.now();
+  ${AC.AUTO_URL ? `<h2>Paid and unlocked automatically</h2><div class="card" id="acAuto"><p class="muted">Loading…</p></div>` : ""}
+  <h2>Unlocked by you</h2><div class="card">${TAC.map(x => { const u = who(x.students[0]), on = x.until > Date.now();
     return `<div class="review"><b>${esc(u ? u.name : "Deleted student")}</b> <span class="badge ${on ? "live" : "soon"}">${esc(acPlan(x.plan).name)} · ${on ? "until" : "ended"} ${fmtDay(x.until)}</span><div class="muted small" style="overflow-wrap:anywhere">${esc(u ? u.email : "")}${x.pay ? " · " + esc(x.pay) : ""}</div><button class="link small" style="color:var(--red)" data-acoff="${esc(x.id)}">Lock again</button></div>`; }).join("") || '<p class="muted">Nobody yet.</p>'}</div>
   <h2>Unlock a student yourself</h2><div class="card"><p class="small muted">Use this if a student paid but could not send the ID. They must have signed in to the site once.</p>
     <label for="acStu">Student</label><select id="acStu"><option value="">Choose…</option>${TUSERS.slice().sort((a,b) => (a.name||"").localeCompare(b.name||"")).map(u => `<option value="${esc(u.uid)}">${esc(u.name)} · ${esc(u.email)}</option>`).join("")}</select>
@@ -10161,6 +10199,9 @@ Views.tCheck = () => { if (tOnly()) return Views.teacherLock();
   <h2>Paid upload form</h2><div class="card"><p class="small muted">Paste the link of a separate Google Form for paid students. It is shown only to students you unlock after saving. Empty = the same form as the free check.</p>
     <input id="acF" type="url" placeholder="https://docs.google.com/forms/…" value="${esc(acFormDef())}"><button class="btn ghost block" id="acFs">Save link</button></div>`; };
 Views.tCheck.after = () => { if (!$("acFs")) return; $("bk").onclick = () => go("teacher"); tTabsWire();
+  if ($("acAuto")) (async () => { let h; try { const d = await (await fetch(AC.AUTO_URL, {method:"POST", body: JSON.stringify({op:"list", idToken: await AUTH_USER.getIdToken()})})).json(); if (!d.ok) throw new Error(d.error);
+      h = d.rows.map(x => `<div class="review"><b>${esc(x.name||x.email)}</b> <span class="badge ${x.until > Date.now() ? "live" : "soon"}">${esc(acPlan(x.plan).name)} · until ${fmtDay(x.until)}</span><div class="muted small" style="overflow-wrap:anywhere">₹${esc(x.amount)} · ${esc(x.claimed || x.email + " (not opened yet)")} · ${esc(x.pid)}</div></div>`).join("") || '<p class="muted">No payments yet.</p>'; }
+    catch(e){ console.error(e); h = '<p class="muted">Could not load the payments. Please refresh.</p>'; } if ($("acAuto")) $("acAuto").innerHTML = h; })();
   const bad = e => { console.error(e); toast("Couldn't save. Please check your internet and try again."); };
   document.querySelectorAll("[data-acok]").forEach(b => b.onclick = async () => { const r = TACR.find(x => x.id === b.dataset.acok), p = acParse(r); b.disabled = true;
     try { await acUnlock(r.uid, p.plan, p.pay); toast("Unlocked. The student can upload now."); } catch(e){ b.disabled = false; return bad(e); }
@@ -10181,7 +10222,7 @@ function routeAfterAuth(){
   if (!AUTH_USER) return go("welcome");
   if (ME && ME.profileMissing) return go("profile");
   if (!ME) return go("offline");
-  if (location.hash === "#checking") return introSeen(ME) ? go("checking") : go("intro", {then:"checking"});
+  if (acHash()) return go("checking", acHash());
   if (!introSeen(ME)) return go("intro", {then: ME.courses.length ? "home" : "catalogue"});
   go(ME.courses.length ? "home" : "catalogue", {onboarding: !ME.courses.length});
 }
