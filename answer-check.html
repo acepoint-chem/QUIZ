@@ -327,6 +327,11 @@
     <div class="grid g3" id="planList"></div>
     <p class="tiny" id="payNote">After you pay, open <a class="lk" href="./?app=1#checking">Student login: Answer checking</a> and enter your payment ID. We check it and unlock your uploads there.</p>
     <div class="mocks">
+      <h3 class="t">More 25-mark tests</h3>
+      <p class="tiny">Each test mixes two sections. A paid plan covers any four 25-mark tests, Test 1 papers included.</p>
+      <div class="papers" id="testList"></div>
+    </div>
+    <div class="mocks">
       <h3 class="t">Full mock papers</h3>
       <p class="tiny" id="mockNote"></p>
       <div class="papers" id="mockList"></div>
@@ -372,7 +377,9 @@ $("seatNote").textContent = SEATS.free ? "Free checks are open for the first 10 
 if (!SEATS.free) $("heroBtn").textContent = "Get a test ↓";
 $("pickList").innerHTML = PAPERS.filter(p => p.free && p.file).map(p => `<div class="card pk"><h3>${p.subject}</h3><p>${p.info}</p><span class="code">Paper number ${p.no}</span>${dl(p, "btn-blue", "1. Download test")}<a class="btn btn-line" data-up="${p.no}" href="#upload">2. Upload my answers</a></div>`).join("");
 $("mockNote").textContent = paid ? "70 marks, 3 hours, full syllabus. Anyone can download them. To upload, pay for a plan and use Student login." : "70 marks, 3 hours, full syllabus. Practise with them free now. Checking needs a paid plan, which opens soon.";
-$("mockList").innerHTML = PAPERS.filter(p => !p.free && p.file).map(p => `<div class="paper"><b>${p.name}</b><div><p>Checking: ${p.plan}${paid ? "" : " (opens soon)"} · ${p.no}</p></div><div class="acts">${dl(p, "btn-line", paid ? "1. Download" : "Download to practise")}${paid ? `<a class="btn btn-line" href="./?app=1#checking">2. Upload (paid)</a>` : ""}</div></div>`).join("");
+const row = p => `<div class="paper"><b>${p.name}</b><div>${p.test ? `<p>${p.info}</p>` : ""}<p>Checking: ${p.plan}${paid ? "" : " (opens soon)"} · ${p.no}</p></div><div class="acts">${dl(p, "btn-line", paid ? "1. Download" : "Download to practise")}${paid ? `<a class="btn btn-line" href="./?app=1#checking">2. Upload (paid)</a>` : ""}</div></div>`;
+$("testList").innerHTML = PAPERS.filter(p => p.test && p.file).map(row).join("");
+$("mockList").innerHTML = PAPERS.filter(p => !p.free && !p.test && p.file).map(row).join("");
 $("payNote").hidden = !paid;
 $("planList").innerHTML = PLANS.map(p => {
   const n = SEATS[p.id], cls = p.top ? "btn-blue" : "btn-line";
