@@ -9,7 +9,7 @@
 window.ACHECK = {
   WA: "918168901598",
   FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLSfdvLLW7FRye-j8TbsVFmo_f1MIxRc61KVz2TjAWgUBrKfq3w/viewform", FORM_PAPER_ENTRY: "",
-  AUTO_URL: "",
+  AUTO_URL: "https://script.google.com/macros/s/AKfycbwzzK6ZXUfjfoJK-c5r7wUvPeyyneww7jJNjfpu5tfj-4RW-fJUWzewzBDwiAtC4pWL/exec",
   DAYS: 30,
   PAY: { basic:"https://www.instamojo.com/@acepoint/lf3ff86f99a3b4b4a9c0afe1c31be9d44/", premium:"https://www.instamojo.com/@acepoint/ld7ed1d9b91664dac80205f409600a472/" },
   SEATS: { free:10, basic:10, premium:5 },
