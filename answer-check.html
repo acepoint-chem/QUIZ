@@ -198,6 +198,8 @@
   .mini{font-size:15px;font-weight:600;color:#17703f;margin:-20px 0 22px}
   .upcard{border:2px solid var(--blue);max-width:760px}
   .upcard .which{background:var(--soft);border-radius:12px;padding:12px 16px;margin:14px 0;font-size:15.5px;color:var(--ink)}
+  .acts{display:flex;gap:10px;flex-wrap:wrap}
+  @media(max-width:559px){.paper .acts{grid-column:1/-1;grid-row:auto}.acts .btn{flex:1 1 auto}}
   .which b{white-space:nowrap}
   .upcard .gm{font-weight:600;color:var(--ink);font-size:15px;margin:18px 0 12px}
   .bigsheet{transform:none;max-width:680px;background:#fff}
@@ -362,7 +364,7 @@
    WA: WhatsApp number (same as notes.html). free:1 marks the three free tests. */
 const WA = "918168901598";
 const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfdvLLW7FRye-j8TbsVFmo_f1MIxRc61KVz2TjAWgUBrKfq3w/viewform", FORM_PAPER_ENTRY = "";
-const PAY = { basic:"", premium:"" };
+const PAY = { basic:"https://www.instamojo.com/@acepoint/lf3ff86f99a3b4b4a9c0afe1c31be9d44/", premium:"https://www.instamojo.com/@acepoint/ld7ed1d9b91664dac80205f409600a472/" };
 const SEATS = { free:10, basic:10, premium:5 };
 const PAPERS = [
   { no:"CBSE12-T01P", name:"Test 1 · Physical", free:1, subject:"Physical", info:"Solutions, Electrochemistry, Chemical Kinetics", file:"papers/CBSE12-T01P.pdf" },
@@ -390,7 +392,7 @@ $("seatNote").textContent = SEATS.free ? "Free checks are open for the first 10 
 if (!SEATS.free) $("heroBtn").textContent = "Get a test ↓";
 $("pickList").innerHTML = PAPERS.filter(p => p.free && p.file).map(p => `<div class="card pk"><h3>${p.subject}</h3><p>${p.info}</p><span class="code">Paper number ${p.no}</span>${dl(p, "btn-blue", "1. Download test")}<a class="btn btn-line" data-up="${p.no}" href="#upload">2. Upload my answers</a></div>`).join("");
 $("mockNote").textContent = paid ? "70 marks, 3 hours, full syllabus. Checked with a paid plan." : "70 marks, 3 hours, full syllabus. Practise with them free now. Checking needs a paid plan, which opens soon.";
-$("mockList").innerHTML = PAPERS.filter(p => !p.free && p.file).map(p => `<div class="paper"><b>${p.name}</b><div><p>Checking: ${p.plan}${paid ? "" : " (opens soon)"} · ${p.no}</p></div>${dl(p, "btn-line", "Download to practise")}${paid ? `<a class="btn btn-line" data-up="${p.no}" href="#upload">Upload my answers</a>` : ""}</div>`).join("");
+$("mockList").innerHTML = PAPERS.filter(p => !p.free && p.file).map(p => `<div class="paper"><b>${p.name}</b><div><p>Checking: ${p.plan}${paid ? "" : " (opens soon)"} · ${p.no}</p></div><div class="acts">${dl(p, "btn-line", paid ? "1. Download" : "Download to practise")}${paid ? `<a class="btn btn-line" data-up="${p.no}" href="#upload">2. Upload my answers</a>` : ""}</div></div>`).join("");
 $("payNote").hidden = !paid;
 $("planList").innerHTML = PLANS.map(p => {
   const n = SEATS[p.id], cls = p.top ? "btn-blue" : "btn-line";
