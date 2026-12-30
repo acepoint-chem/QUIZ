@@ -1,0 +1,26 @@
+/* ===== ANSWER CHECKING: edit here (used by answer-check.html and the student login in index.html) =====
+   FORM_URL: upload form for the FREE check. A separate form for paid students is typed in the teacher dashboard, not here (this file is public).
+   FORM_PAPER_ENTRY: the form's entry id for "Paper number", e.g. "entry.123"; fills it in for the student.
+   PAPERS: free:1 = the 25-mark tests (free check, and both paid plans); basic:1 = mock included in Basic; Premium gets all.
+   PAY: Instamojo links; "" shows "Tell me when it opens".
+   SEATS: change by hand as seats fill; 0 shows "Full".  DAYS: how long one payment lasts.  WA: WhatsApp number (same as notes.html). */
+window.ACHECK = {
+  WA: "918168901598",
+  FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLSfdvLLW7FRye-j8TbsVFmo_f1MIxRc61KVz2TjAWgUBrKfq3w/viewform", FORM_PAPER_ENTRY: "",
+  DAYS: 30,
+  PAY: { basic:"https://www.instamojo.com/@acepoint/lf3ff86f99a3b4b4a9c0afe1c31be9d44/", premium:"https://www.instamojo.com/@acepoint/ld7ed1d9b91664dac80205f409600a472/" },
+  SEATS: { free:10, basic:10, premium:5 },
+  PAPERS: [
+  { no:"CBSE12-T01P", name:"Test 1 · Physical", free:1, subject:"Physical", info:"Solutions, Electrochemistry, Chemical Kinetics", file:"papers/CBSE12-T01P.pdf" },
+  { no:"CBSE12-T01I", name:"Test 1 · Inorganic", free:1, subject:"Inorganic", info:"d- and f-Block, Coordination Compounds", file:"papers/CBSE12-T01I.pdf" },
+  { no:"CBSE12-T01O", name:"Test 1 · Organic", free:1, subject:"Organic", info:"Haloalkanes to Amines, Biomolecules", file:"papers/CBSE12-T01O.pdf" },
+  { no:"CBSE12-M01", name:"Full mock 1", info:"70 marks · 3 hours · full syllabus", plan:"Basic or Premium", basic:1, file:"papers/CBSE12-M01.pdf" },
+  { no:"CBSE12-M02", name:"Full mock 2", info:"70 marks · 3 hours · full syllabus", plan:"Premium", file:"papers/CBSE12-M02.pdf" },
+  { no:"CBSE12-M03", name:"Full mock 3", info:"70 marks · 3 hours · full syllabus", plan:"Premium", file:"papers/CBSE12-M03.pdf" }
+],
+  PLANS: [
+  { id:"free", name:"Free check", price:"₹0", per:"one time", pts:["One 25-mark test: Physical, Inorganic or Organic","AI-marked, then checked by Gunjan","Red-pen PDF and top 3 mistakes"], left:"free seats" },
+  { id:"basic", name:"Basic", price:"₹199", per:"a month", pts:["Four 25-mark tests","1 full 70-mark mock","AI-marked against the marking scheme","Red-pen PDF and top 3 mistakes"], left:"seats" },
+  { id:"premium", name:"Premium", price:"₹499", per:"a month", pts:["Four 25-mark tests","3 full 70-mark mocks","Every paper also checked by Gunjan, IIT Madras alumna","Red-pen PDF, top 3 mistakes and her comment"], left:"seats", top:1 }
+]
+};

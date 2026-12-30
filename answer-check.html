@@ -194,7 +194,7 @@
   .btn-line{display:inline-block}
   .btn-line:hover{background:var(--soft)}
   .btn-wa{text-align:center}
-  .step a.lk,.card a.lk{color:var(--blue2);font-weight:700;text-decoration:underline}
+  .step a.lk,.card a.lk,.tiny a.lk{color:var(--blue2);font-weight:700;text-decoration:underline}
   .mini{font-size:15px;font-weight:600;color:#17703f;margin:-20px 0 22px}
   .upcard{border:2px solid var(--blue);max-width:760px}
   .upcard .which{background:var(--soft);border-radius:12px;padding:12px 16px;margin:14px 0;font-size:15.5px;color:var(--ink)}
@@ -277,7 +277,7 @@
 
 <section id="upload" class="soft">
   <div class="wrap">
-    <h2>Upload your answers</h2>
+    <h2>Upload your free test</h2>
     <div class="card upcard">
       <h3>Check these first</h3>
       <ul class="ticks">
@@ -286,6 +286,7 @@
         <li>Your name and paper number on page 1</li>
         <li>Under 18? Ask a parent before you upload</li>
       </ul>
+      <p class="tiny" style="margin-top:14px"><b>Paid student?</b> Upload from <a class="lk" href="./?app=1#checking">Student login</a> instead.</p>
       <p class="which" id="which"></p>
       <p class="gm" id="upNote">Google will ask you to sign in. Use the Gmail where you want your result.</p>
       <a class="btn btn-blue" id="upBtn" target="_blank" rel="noopener">Open the upload form →</a>
@@ -324,7 +325,7 @@
     <h2>Want more papers checked?</h2>
     <p class="sub">Pick a monthly plan for more tests and full mocks.</p>
     <div class="grid g3" id="planList"></div>
-    <p class="tiny" id="payNote">After you pay, upload with the same Gmail you used for the payment, so we can match your seat.</p>
+    <p class="tiny" id="payNote">After you pay, open <a class="lk" href="./?app=1#checking">Student login: Answer checking</a> and enter your payment ID. We check it and unlock your uploads there.</p>
     <div class="mocks">
       <h3 class="t">Full mock papers</h3>
       <p class="tiny" id="mockNote"></p>
@@ -338,6 +339,7 @@
     <h2>Questions</h2>
     <div class="faq">
       <details><summary>Who checks my paper?</summary><p>AI marks it step by step against the marking scheme. On the free check and Premium, Gunjan then checks it herself. Basic is AI-marked only, and your sheet will say so.</p></details>
+      <details><summary>I have paid. How do I upload?</summary><p>Open Student login with your Gmail, go to Answer checking and enter your payment ID from Instamojo. Once we check it, your upload buttons open there.</p></details>
       <details><summary>Are these my board marks?</summary><p>No. They are practice marks to show where you lose marks. Your board examiner may mark differently.</p></details>
       <details><summary>What if I disagree with a mark?</summary><p>Send us the question number on WhatsApp and we will look at it again.</p></details>
       <details><summary>Can I send a different question paper?</summary><p>No. We check ACE POINT papers only, because each one has its own marking scheme.</p></details>
@@ -354,32 +356,10 @@
   </div>
 </footer>
 
+<script src="data/answer-check.js"></script>
 <script>
-/* ===== EDIT HERE =====
-   FORM_URL: the Google Form link; "" keeps uploads closed.
-   FORM_PAPER_ENTRY: the form's entry id for "Paper number", e.g. "entry.123"; fills it in for the student.
-   PAPERS: add file:"link to the PDF" to open a download.
-   PAY: payment page links (Instamojo or Razorpay); "" shows "Payment opens soon".
-   SEATS: change by hand as seats fill; 0 shows "Full".
-   WA: WhatsApp number (same as notes.html). free:1 marks the three free tests. */
-const WA = "918168901598";
-const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfdvLLW7FRye-j8TbsVFmo_f1MIxRc61KVz2TjAWgUBrKfq3w/viewform", FORM_PAPER_ENTRY = "";
-const PAY = { basic:"https://www.instamojo.com/@acepoint/lf3ff86f99a3b4b4a9c0afe1c31be9d44/", premium:"https://www.instamojo.com/@acepoint/ld7ed1d9b91664dac80205f409600a472/" };
-const SEATS = { free:10, basic:10, premium:5 };
-const PAPERS = [
-  { no:"CBSE12-T01P", name:"Test 1 · Physical", free:1, subject:"Physical", info:"Solutions, Electrochemistry, Chemical Kinetics", file:"papers/CBSE12-T01P.pdf" },
-  { no:"CBSE12-T01I", name:"Test 1 · Inorganic", free:1, subject:"Inorganic", info:"d- and f-Block, Coordination Compounds", file:"papers/CBSE12-T01I.pdf" },
-  { no:"CBSE12-T01O", name:"Test 1 · Organic", free:1, subject:"Organic", info:"Haloalkanes to Amines, Biomolecules", file:"papers/CBSE12-T01O.pdf" },
-  { no:"CBSE12-M01", name:"Full mock 1", info:"70 marks · 3 hours · full syllabus", plan:"Basic or Premium", file:"papers/CBSE12-M01.pdf" },
-  { no:"CBSE12-M02", name:"Full mock 2", info:"70 marks · 3 hours · full syllabus", plan:"Premium", file:"papers/CBSE12-M02.pdf" },
-  { no:"CBSE12-M03", name:"Full mock 3", info:"70 marks · 3 hours · full syllabus", plan:"Premium", file:"papers/CBSE12-M03.pdf" }
-];
-const PLANS = [
-  { id:"free", name:"Free check", price:"₹0", per:"one time", pts:["One 25-mark test: Physical, Inorganic or Organic","AI-marked, then checked by Gunjan","Red-pen PDF and top 3 mistakes"], left:"free seats" },
-  { id:"basic", name:"Basic", price:"₹199", per:"a month", pts:["Four 25-mark tests","1 full 70-mark mock","AI-marked against the marking scheme","Red-pen PDF and top 3 mistakes"], left:"seats" },
-  { id:"premium", name:"Premium", price:"₹499", per:"a month", pts:["Four 25-mark tests","3 full 70-mark mocks","Every paper also checked by Gunjan, IIT Madras alumna","Red-pen PDF, top 3 mistakes and her comment"], left:"seats", top:1 }
-];
-/* ===== end of edit area ===== */
+/* papers, plans, prices, seats and links are in data/answer-check.js */
+const {WA, FORM_URL, FORM_PAPER_ENTRY, PAY, SEATS, PAPERS, PLANS} = window.ACHECK;
 {
 const $ = i => document.getElementById(i);
 const wa = m => "https://wa.me/" + WA + "?text=" + encodeURIComponent(m);
@@ -391,8 +371,8 @@ $("seatLine").textContent = SEATS.free ? "Free for the first 10 students · By G
 $("seatNote").textContent = SEATS.free ? "Free checks are open for the first 10 students." : "All free checks are taken. You can still download a test and practise.";
 if (!SEATS.free) $("heroBtn").textContent = "Get a test ↓";
 $("pickList").innerHTML = PAPERS.filter(p => p.free && p.file).map(p => `<div class="card pk"><h3>${p.subject}</h3><p>${p.info}</p><span class="code">Paper number ${p.no}</span>${dl(p, "btn-blue", "1. Download test")}<a class="btn btn-line" data-up="${p.no}" href="#upload">2. Upload my answers</a></div>`).join("");
-$("mockNote").textContent = paid ? "70 marks, 3 hours, full syllabus. Checked with a paid plan." : "70 marks, 3 hours, full syllabus. Practise with them free now. Checking needs a paid plan, which opens soon.";
-$("mockList").innerHTML = PAPERS.filter(p => !p.free && p.file).map(p => `<div class="paper"><b>${p.name}</b><div><p>Checking: ${p.plan}${paid ? "" : " (opens soon)"} · ${p.no}</p></div><div class="acts">${dl(p, "btn-line", paid ? "1. Download" : "Download to practise")}${paid ? `<a class="btn btn-line" data-up="${p.no}" href="#upload">2. Upload my answers</a>` : ""}</div></div>`).join("");
+$("mockNote").textContent = paid ? "70 marks, 3 hours, full syllabus. Anyone can download them. To upload, pay for a plan and use Student login." : "70 marks, 3 hours, full syllabus. Practise with them free now. Checking needs a paid plan, which opens soon.";
+$("mockList").innerHTML = PAPERS.filter(p => !p.free && p.file).map(p => `<div class="paper"><b>${p.name}</b><div><p>Checking: ${p.plan}${paid ? "" : " (opens soon)"} · ${p.no}</p></div><div class="acts">${dl(p, "btn-line", paid ? "1. Download" : "Download to practise")}${paid ? `<a class="btn btn-line" href="./?app=1#checking">2. Upload (paid)</a>` : ""}</div></div>`).join("");
 $("payNote").hidden = !paid;
 $("planList").innerHTML = PLANS.map(p => {
   const n = SEATS[p.id], cls = p.top ? "btn-blue" : "btn-line";

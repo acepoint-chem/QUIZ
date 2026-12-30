@@ -437,6 +437,7 @@ body.examon main{max-width:1120px}
 
 <script src="data/jeem-pyq.js"></script>
 <script src="data/karnataka.js"></script>
+<script src="data/answer-check.js"></script>
 <script>
 /* =====================================================================
    1. CONTENT: courses, chapters, questions
@@ -7844,6 +7845,7 @@ let FB = null;          // firebase handles
 let AUTH_USER = null;   // signed-in Google account
 let ME = null;          // the student's profile + attempts
 let TUSERS = [];        // teacher view: all students
+let TAC = [], TACR = []; // answer checking: unlocked students, payments waiting
 let THW = [], TREP = [], TEXTRA_ERR = false; // teacher view: homework, reported questions
 let FRESH_LOGIN = false, SESS_UNSUB = null, KICKED = false;
 function kickedOut(){
@@ -7854,6 +7856,7 @@ function kickedOut(){
   if (Q && Q.active){ finishQuiz(false, true); setTimeout(out, 1500); } else out();
   return false;
 }
+const AC_TYPE = "answercheck", AC_QID = "ANSWER-CHECK";
 const isTeacher = () => !!(AUTH_USER && AUTH_USER.email === TEACHER_EMAIL);
 
 const Store = {
@@ -7888,10 +7891,13 @@ const Store = {
     if (open.length) setTimeout(() => toast("Your last quiz wasn't finished. It has been saved with the answers you gave."), 800);
     if (ME.acepoint){ // homework is only for ACE POINT students
       try { const hs = await F.getDocs(F.query(F.collection(db, "homework"), F.where("students", "array-contains", uid)));
-            ME.homework = hs.docs.map(d => ({...d.data(), id:d.id})); }
+            const all = hs.docs.map(d => ({...d.data(), id:d.id})); ME.homework = all.filter(h => h.type !== AC_TYPE); ME.acheck = all.filter(h => h.type === AC_TYPE); }
       catch(e){ console.warn("homework", e); }
-    }
+    } else { try { await Store.loadCheck(); } catch(e){ console.warn("answer checking", e); } }
   },
+  // Answer checking (30 Dec 2026): an unlock is a teacher-written entry in "homework" with type "answercheck", so a student can never unlock themselves
+  async loadCheck(){ const {F, db} = FB; const hs = await F.getDocs(F.query(F.collection(db, "homework"), F.where("students", "array-contains", ME.uid)));
+    ME.acheck = hs.docs.map(d => ({...d.data(), id:d.id})).filter(h => h.type === AC_TYPE); },
   // One device at a time: each sign-in gets a new session code; any other device with an older code is logged out
   async startSession(){
     const {F, db} = FB, uid = AUTH_USER.uid, k = "ap_sess_" + uid;
@@ -7909,7 +7915,7 @@ const Store = {
     const p = new FB.U.GoogleAuthProvider(); p.setCustomParameters({prompt:"select_account"});
     await FB.U.signInWithPopup(FB.auth, p);
   },
-  signOut(){ TUSERS = []; THW = []; TREP = []; if (SESS_UNSUB){ SESS_UNSUB(); SESS_UNSUB = null; }
+  signOut(){ TUSERS = []; THW = []; TREP = []; TAC = []; TACR = []; if (SESS_UNSUB){ SESS_UNSUB(); SESS_UNSUB = null; }
     try { if (AUTH_USER) localStorage.removeItem("ap_sess_" + AUTH_USER.uid); } catch(e) {}
     return FB.U.signOut(FB.auth); },
   saveProfile(u){
@@ -7931,7 +7937,9 @@ const Store = {
     TUSERS.sort((a,b) => (!!b.acepoint - !!a.acepoint) || ((b.attempts.at(-1)?.ts||b.created||0) - (a.attempts.at(-1)?.ts||a.created||0)));
     TEXTRA_ERR = false;
     try { THW = (await F.getDocs(F.collection(db, "homework"))).docs.map(d => ({...d.data(), id:d.id})); } catch(e){ console.warn(e); THW = []; TEXTRA_ERR = true; }
+    TAC = THW.filter(h => h.type === AC_TYPE).sort((a,b) => b.ts - a.ts); THW = THW.filter(h => h.type !== AC_TYPE);
     try { TREP = (await F.getDocs(F.collection(db, "reports"))).docs.map(d => ({...d.data(), id:d.id})); } catch(e){ console.warn(e); TREP = []; TEXTRA_ERR = true; }
+    TACR = TREP.filter(r => r.qid === AC_QID).sort((a,b) => a.ts - b.ts); TREP = TREP.filter(r => r.qid !== AC_QID);
   },
   async loadAttempts(uid){ const {F, db} = FB; const at = await F.getDocs(F.collection(db, "users", uid, "attempts")); return at.docs.map(x => x.data()).sort((a,b) => a.ts - b.ts); },
   async deleteStudent(uid){
@@ -7940,6 +7948,9 @@ const Store = {
     for (const d of at.docs) await F.deleteDoc(F.doc(db, "users", uid, "attempts", d.id));
     for (const h of THW.filter(h => (h.students||[]).includes(uid))){ // take them off homework lists
       try { await F.updateDoc(F.doc(db, "homework", h.id), {students:(h.students||[]).filter(x => x !== uid)}); } catch(e){ console.warn(e); } }
+    for (const h of TAC.filter(h => (h.students||[]).includes(uid))){ try { await F.deleteDoc(F.doc(db, "homework", h.id)); } catch(e){ console.warn(e); } }
+    for (const x of TACR.filter(x => x.uid === uid)){ try { await F.deleteDoc(F.doc(db, "reports", x.id)); } catch(e){ console.warn(e); } }
+    TAC = TAC.filter(h => !(h.students||[]).includes(uid)); TACR = TACR.filter(x => x.uid !== uid);
     await F.deleteDoc(F.doc(db, "users", uid));
   },
   setAcepoint(uid, on){ const {F, db} = FB; return F.updateDoc(F.doc(db, "users", uid), {acepoint:on}); },
@@ -8293,7 +8304,7 @@ function header(){
   const db = $("dashBtn"); if (db) db.onclick = () => { location.hash = "#teacher"; go("teacherLock"); };
   $("foot").style.display = VIEW.name === "quiz" ? "none" : "";
 }
-const NEEDS_STUDENT = ["intro","ladder","catalogue","pay","home","course","chapter","report","analysis","errors","examIntro"];
+const NEEDS_STUDENT = ["intro","ladder","catalogue","pay","home","course","chapter","report","analysis","errors","examIntro","checking"];
 function render(){
   if (NEEDS_STUDENT.includes(VIEW.name) && !me()) VIEW = {name: AUTH_USER ? (ME && ME.profileMissing ? "profile" : "loading") : "welcome"};
   header(); const app = $("app");
@@ -8301,7 +8312,7 @@ function render(){
 }
 $("logo").onclick = () => { if (Q && Q.active) return; go(me() ? "home" : "welcome"); };
 // Teacher area is hidden: open it with the private address ending in #teacher
-function checkTeacherHash(){ if (location.hash === "#teacher" && !(Q && Q.active)) { go("teacherLock"); } }
+function checkTeacherHash(){ if (Q && Q.active) return; if (location.hash === "#teacher") go("teacherLock"); else if (location.hash === "#checking" && me()) go("checking"); }
 window.addEventListener("hashchange", checkTeacherHash);
 
 const Views = {};
@@ -8364,6 +8375,7 @@ Views.welcome = () => `
     <h1>Smart Chemistry Practice for Every Exam</h1>
     <div class="byline">By Gunjan · IIT Madras alumna</div>
     <p>Quizzes that get harder as you get better, with clear explanations for every answer.</p>
+    ${location.hash === "#checking" ? '<p><b>Sign in to open Answer checking.</b> Paid students upload their answer sheets here.</p>' : ""}
     <button class="btn gold block" id="gIn">${GOOGLE_BTN}</button>
     <p class="small" style="margin-top:12px;opacity:.9">New or returning student, use the same button. Your progress is saved to your account.</p>
     </div>
@@ -8405,7 +8417,7 @@ Views.profile.after = () => {
     $("su_err").textContent = e; if (e) return;
     const btn = $("su_go"); btn.disabled = true;
     const u = {uid:ME.uid, email:ME.email, name, phone: cc + " " + phone, cls, courses:[], created:Date.now(), attempts:[], homework:[]};
-    try { await Store.saveProfile(u); ME = u; try { await Store.startSession(); } catch(e){ console.warn(e); } go("intro", {then:"catalogue"}); }
+    try { await Store.saveProfile(u); ME = u; try { await Store.startSession(); } catch(e){ console.warn(e); } go("intro", {then: location.hash === "#checking" ? "checking" : "catalogue"}); }
     catch(err){ console.error(err); btn.disabled = false; $("su_err").textContent = "Couldn't save. Please check your internet and try again."; }
   };
 };
@@ -8579,6 +8591,7 @@ Views.home = () => { const u = me(); if (!u) return Views.welcome();
         <div class="d">${esc(COURSE[h.course]?.name||"")} · ${h.n} questions${done ? "" : " · tap to start"}</div></button>`; }).join("")}</div>` : ""}
   ${rev.length ? `<h2>Time to revise 🔁</h2><div class="grid">${rev.map(r => `<button class="tile" data-rev="${r.cid}|${r.ch}"><div class="t">${esc(chapterOf(r.cid, r.ch).name)} <span class="badge soon">${Math.floor((Date.now()-r.ts)/DAY)} days ago</span></div>
       <div class="d">${esc(COURSE[r.cid].name)} · Quick Revision: about 10 questions in 10 minutes</div></button>`).join("")}</div>` : ""}
+  ${acShow(u) ? `<button class="tile" id="acTile"><div class="t">✍️ Answer checking ${acNow(u) ? '<span class="badge live">Unlocked</span>' : ""}</div><div class="d">${acNow(u) ? "Upload your answer sheets" : "CBSE Class 12: get your written answers checked"}</div></button>` : ""}
   <h2>My courses</h2>
   <div class="grid">${u.courses.filter(c => COURSE[c]).map(cid => { const c = COURSE[cid]; const at = attemptsFor(u,cid); const m = mistakesOf(u,cid).length;
      return `<button class="tile" data-c="${cid}"><div class="t">${esc(c.name)}</div><div class="d">${(CHAPTERS[cid]||[]).length} chapter(s) · ${at.length} quiz(zes) taken${m?` · ${m} mistake(s) to fix`:""}</div></button>`; }).join("") || '<p class="muted">No courses yet.</p>'}</div>
@@ -8589,6 +8602,7 @@ Views.home.after = () => { annWire(); $("howBtn").onclick = showHowVideo; try { 
   document.querySelectorAll(".tile[data-hw]").forEach(t => t.onclick = () => startHomework(t.dataset.hw));
   document.querySelectorAll(".tile[data-rev]").forEach(t => t.onclick = () => { const [cid, ch] = t.dataset.rev.split("|"); startRevision(cid, ch); });
   if ($("goAna")) $("goAna").onclick = () => go("analysis");
+  if ($("acTile")) $("acTile").onclick = () => go("checking");
   $("myErr").onclick = () => go("errors");
   $("addCourse").onclick = () => go("catalogue");
 };
@@ -9742,11 +9756,11 @@ Views.ladder.after = () => { const {cid, chid} = VIEW, ch = chapterOf(cid, chid)
   document.querySelectorAll(".lstep[data-c]").forEach(b => b.onclick = () => startLadder(cid, chid, b.dataset.c, +b.dataset.k));
   document.querySelectorAll(".lstep[data-go]").forEach(b => b.onclick = () => ladGoOther(ch)); };
 /* ---------- Teacher dashboard (organised into tabs, 3 Dec 2026) ---------- */
-const TTABS = [["home","🏠 Overview"],["students","👥 Students"],["hw","📚 Homework"],["ladders","🪜 Ladders"],["errors","🔍 Errors"],["reports","🚩 Reports"],["bank","📊 Bank"]];
+const TTABS = [["home","🏠 Overview"],["students","👥 Students"],["hw","📚 Homework"],["ladders","🪜 Ladders"],["errors","🔍 Errors"],["reports","🚩 Reports"],["acheck","✍️ Checking"],["bank","📊 Bank"]];
 function tTabsHTML(on){ const open = TREP.filter(r => r.status !== "done").length;
-  return `<div class="tabs ttabs">${TTABS.map(([k,l]) => `<button data-tt="${k}" class="${k===on?"on":""}"><i class="te">${l.split(" ")[0]}</i> ${l.split(" ").slice(1).join(" ")}${k==="reports"&&open?` <span class="tcount">${open}</span>`:""}</button>`).join("")}</div>`; }
+  return `<div class="tabs ttabs">${TTABS.map(([k,l]) => `<button data-tt="${k}" class="${k===on?"on":""}"><i class="te">${l.split(" ")[0]}</i> ${l.split(" ").slice(1).join(" ")}${k==="reports"&&open?` <span class="tcount">${open}</span>`:""}${k==="acheck"&&acWait().length?` <span class="tcount">${acWait().length}</span>`:""}</button>`).join("")}</div>`; }
 function tTabsWire(){ document.querySelectorAll("[data-tt]").forEach(b => b.onclick = () => { const k = b.dataset.tt;
-  if (k === "hw") return go("tHomework"); if (k === "errors") return go("tErrors"); if (k === "reports") return go("tReports"); go("teacher", {tt:k}); }); }
+  if (k === "hw") return go("tHomework"); if (k === "errors") return go("tErrors"); if (k === "reports") return go("tReports"); if (k === "acheck") return go("tCheck"); go("teacher", {tt:k}); }); }
 function tLast(u){ const a = u.attempts||[]; return a.length ? Math.max(...a.map(x => x.ts||0)) : 0; }
 function tAcc(u){ const a = u.attempts||[]; const r = a.reduce((s,x)=>s+(x.right||0),0), n = a.reduce((s,x)=>s+(x.total||0),0); return n ? Math.round(r/n*100) : null; }
 function tCourses(u){ return (u.courses||[]).map(c=>esc(COURSE[c]?.name||c)).join(", ") || "No course"; }
@@ -9783,6 +9797,7 @@ function tOverviewHTML(){
   const recent = at.slice().sort((p,q) => (q.x.ts||0) - (p.x.ts||0)).slice(0, 10);
   return `<div class="card"><div class="stat"><div><b>${aps.length}</b><span>ACE POINT students</span></div><div><b>${week.length}</b><span>Quizzes this week</span></div><div><b>${TUSERS.length - aps.length}</b><span>Other sign-ups</span></div></div></div>
   <h2>Needs your attention</h2><div class="card tlist">
+    ${item(acWait().length, `answer-checking payment${acWait().length===1?"":"s"} to check`, "acheck")}
     ${item(openRep, `reported question${openRep===1?"":"s"} waiting`, "reports")}
     ${item(late.length, `overdue homework${late.length?": "+late.slice(0,4).map(o => esc(o.u.name.split(" ")[0])).join(", ")+(late.length>4?" …":""):""}`, "hw")}
     ${item(stuck.length, `stuck on a ladder step${stuck.length?": "+[...new Set(stuck.map(o => o.u.name.split(" ")[0]))].slice(0,4).map(esc).join(", "):""}`, "ladders")}
@@ -10071,6 +10086,94 @@ Views.tReports.after = () => { $("bk").onclick = () => go("teacher"); tTabsWire(
     try { await Store.deleteReport(b.dataset.rd); TREP = TREP.filter(x => x.id !== b.dataset.rd); go("tReports"); } catch(e){ console.error(e); toast("Couldn't delete. Please try again."); } });
 };
 
+/* ---------- Answer checking: paid uploads (30 Dec 2026) ----------
+   Student: pays on Instamojo, sends the payment ID (saved in "reports", qid ANSWER-CHECK). Teacher: checks it in Instamojo and unlocks (saved in "homework", type answercheck). */
+const AC = window.ACHECK || {PAPERS:[], PLANS:[], PAY:{}, DAYS:30, WA:"", FORM_URL:""};
+const acPlan = id => AC.PLANS.find(p => p.id === id) || {id, name:id, price:""};
+const acNow = u => (u.acheck||[]).filter(x => x.until > Date.now()).sort((a,b) => (b.plan === "premium") - (a.plan === "premium") || b.until - a.until)[0];
+const acHas = (plan, p) => plan === "premium" || !!p.free || !!p.basic;
+const acShow = u => !!acNow(u) || (u.courses||[]).includes("cbse12") || u.cls === "Class 12";
+const acWa = m => "https://wa.me/" + AC.WA + "?text=" + encodeURIComponent(m);
+const acForm = (x, p) => { const f = /^https:\/\//.test(x.form||"") ? x.form : AC.FORM_URL; return f + (AC.FORM_PAPER_ENTRY && f === AC.FORM_URL ? "?usp=pp_url&" + AC.FORM_PAPER_ENTRY + "=" + encodeURIComponent(p.no) : ""); };
+const acSentKey = () => "ap_ac_sent_" + AUTH_USER.uid;
+function acSent(){ try { return JSON.parse(localStorage.getItem(acSentKey()) || "null"); } catch(e){ return null; } }
+Views.checking = () => { const u = me(), x = acNow(u), sent = acSent(), old = (u.acheck||[]).slice().sort((a,b) => b.until - a.until)[0];
+  const sm = "padding:9px 14px;font-size:14px;text-decoration:none;display:inline-block";
+  const top = `<button class="back" id="bk">← Home</button>`;
+  const help = `<p class="small muted">Need help? <a href="${acWa("Hi, I need help with answer checking. My Gmail is " + u.email)}" target="_blank" rel="noopener">Ask on WhatsApp</a></p>`;
+  if (x) return `${top}
+  <div class="card"><h1>✍️ Answer checking</h1><p><b>${esc(acPlan(x.plan).name)} plan</b> <span class="badge live">Active until ${fmtDay(x.until)}</span></p>
+    <p class="small">In the form, use this Gmail: <b>${esc(u.email)}</b>. Uploads from another Gmail can't be matched to your payment.</p></div>
+  <div class="grid">${AC.PAPERS.filter(p => p.file).map(p => { const ok = acHas(x.plan, p);
+    return `<div class="card" style="margin:0"><div style="font-weight:700">${esc(p.name)}</div><div class="small muted">${esc(p.info)} · Paper number <b>${esc(p.no)}</b></div>
+      <div class="row" style="justify-content:flex-start"><a class="btn ghost" style="${sm}" href="${esc(p.file)}" download="ACE POINT ${esc(p.no)}.pdf">1. Download</a>${ok ? `<a class="btn" style="${sm}" data-acup="${esc(p.no)}" href="${esc(acForm(x, p))}" target="_blank" rel="noopener">2. Upload my answers</a>` : `<span class="badge soon" style="align-self:center">🔒 Premium only</span>`}</div></div>`; }).join("")}</div>
+  <p class="small muted">Upload one PDF, with your name and the paper number on page 1. Upload each paper once.</p>${help}`;
+  const wait = sent && !(old && old.ts > sent.ts);
+  return `${top}
+  <div class="card"><h1>✍️ Answer checking</h1><p class="muted">CBSE Class 12 Chemistry. Uploads open here after your payment is checked.</p>
+    ${old ? `<div class="note">Your ${esc(acPlan(old.plan).name)} plan ended on ${fmtDay(old.until)}.</div>` : ""}</div>
+  ${wait ? `<div class="card"><h2 style="margin-top:0">⏳ We are checking your payment</h2><p>${esc(acPlan(sent.plan).name)} · payment ID <b>${esc(sent.pay)}</b></p><p class="small muted">Your upload buttons will open on this page once it is checked.</p>
+    <button class="btn block" id="acRe">Check again</button><p class="small"><button class="link" id="acWrong">I typed the wrong payment ID</button></p></div>` : `
+  <div class="card"><h2 style="margin-top:0">1. Pay for a plan</h2>
+    ${AC.PLANS.filter(p => AC.PAY[p.id]).map(p => `<div class="review"><b>${esc(p.name)} · ${esc(p.price)} ${esc(p.per)}</b><ul class="small" style="padding-left:20px;margin:6px 0">${p.pts.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+      ${AC.SEATS[p.id] ? `<a class="btn ghost" style="${sm}" href="${esc(AC.PAY[p.id])}" target="_blank" rel="noopener">Pay ${esc(p.price)}</a>` : '<span class="badge soon">Full</span>'}</div>`).join("")}</div>
+  <div class="card"><h2 style="margin-top:0">2. Send your payment ID</h2><p class="small muted">Instamojo gives you a payment ID after you pay. Look in your payment email or message.</p>
+    <label for="acPl">Plan you paid for</label><select id="acPl"><option value="">Choose…</option>${AC.PLANS.filter(p => p.id !== "free").map(p => `<option value="${p.id}">${esc(p.name)} · ${esc(p.price)}</option>`).join("")}</select>
+    <label for="acPay">Payment ID</label><input id="acPay" maxlength="60" autocomplete="off" autocapitalize="characters" placeholder="Paste it here">
+    <div class="err" id="acErr"></div><button class="btn block" id="acGo">Send my payment ID</button></div>`}
+  <p class="small">Not paid? <a href="answer-check.html#papers">Try one free check</a></p>${help}`; };
+Views.checking.after = () => {
+  const strip = () => { if (location.hash === "#checking") try { history.replaceState(null, "", location.pathname + location.search); } catch(e) {} };
+  $("bk").onclick = () => { strip(); const u = me(); go(u.courses.length ? "home" : "catalogue", {onboarding: !u.courses.length}); };
+  if ($("acRe")) $("acRe").onclick = async () => { $("acRe").disabled = true; try { await Store.loadCheck(); if (!acNow(me())) toast("Not unlocked yet. Please check again later."); } catch(e){ console.error(e); toast("Couldn't check. Please try again."); } render(); };
+  if ($("acWrong")) $("acWrong").onclick = () => { try { localStorage.removeItem(acSentKey()); } catch(e) {} render(); };
+  if ($("acGo")) $("acGo").onclick = async () => { const plan = $("acPl").value, pay = $("acPay").value.replace(/\s+/g, "");
+    const e = !plan ? "Please choose your plan." : !/^[A-Za-z0-9_-]{8,60}$/.test(pay) ? "Please enter the full payment ID (letters and numbers only)." : "";
+    $("acErr").textContent = e; if (e) return; $("acGo").disabled = true; const u = me(), ts = Date.now();
+    try { await Store.report({uid:AUTH_USER.uid, name:u.name, email:AUTH_USER.email, course:"cbse12", chapter:"", qid:AC_QID, reason:"other", text:plan + "|" + pay, ts, status:"open"});
+      try { localStorage.setItem(acSentKey(), JSON.stringify({plan, pay, ts})); } catch(x) {} toast("Sent. We will check your payment."); render(); }
+    catch(err){ console.error(err); $("acGo").disabled = false; $("acErr").textContent = "Couldn't send. Please try again, or ask on WhatsApp."; } };
+};
+// Teacher: payments to check, and who is unlocked
+const acWait = () => TACR.filter(r => r.status !== "done");
+const acParse = r => { const [plan, pay] = String(r.text||"").split("|"); return {plan: plan === "premium" ? "premium" : "basic", pay: pay||""}; };
+function acFormDef(){ try { const v = localStorage.getItem("ap_ac_form"); if (v !== null) return v; } catch(e) {} return (TAC[0] && TAC[0].form) || ""; }
+async function acUnlock(uid, plan, pay){ const ts = Date.now(), d = {type:AC_TYPE, students:[uid], plan, pay, form:acFormDef(), ts, until:ts + AC.DAYS*DAY};
+  const id = await Store.addHomework(d); TAC.unshift({...d, id}); }
+Views.tCheck = () => { if (tOnly()) return Views.teacherLock();
+  const who = uid => Store.getUser(uid), sm = "padding:8px 14px;font-size:14px", w = acWait(), act = TAC.filter(x => x.until > Date.now());
+  const n = k => act.filter(x => x.plan === k).length;
+  return `<button class="back" id="bk">← Dashboard</button>${tTabsHTML("acheck")}
+  <div class="card"><h1>✍️ Answer checking</h1><div class="stat"><div><b>${w.length}</b><span>To check</span></div><div><b>${n("basic")}</b><span>Basic active</span></div><div><b>${n("premium")}</b><span>Premium active</span></div></div></div>
+  <h2>Payments to check</h2>
+  ${w.map(r => { const p = acParse(r), u = who(r.uid), dup = TAC.some(x => x.pay && x.pay.toLowerCase() === p.pay.toLowerCase()) || TACR.some(o => o.id !== r.id && o.uid !== r.uid && acParse(o).pay.toLowerCase() === p.pay.toLowerCase());
+    return `<div class="card"><b>${esc(u ? u.name : r.name)}</b> <span class="muted small">${esc(u ? u.email : r.email)}${u && u.phone ? " · " + esc(u.phone) : ""}</span>
+      <p style="margin:6px 0">${esc(acPlan(p.plan).name)} · <b>${esc(acPlan(p.plan).price)}</b> · payment ID <b style="overflow-wrap:anywhere">${esc(p.pay)}</b><br><span class="muted small">Sent ${fmtDate(r.ts)}</span></p>
+      ${dup ? '<div class="note">⚠️ This payment ID was already sent or used before. Check carefully.</div>' : ""}
+      <p class="small muted">Find this ID in Instamojo and see that the amount and name match. Then unlock.</p>
+      <div class="row" style="justify-content:flex-start"><button class="btn" style="${sm}" data-acok="${esc(r.id)}" ${u ? "" : "disabled"}>Paid: unlock ${esc(acPlan(p.plan).name)}</button><button class="link" style="color:var(--red)" data-acno="${esc(r.id)}">Not found: remove</button></div></div>`; }).join("") || '<div class="card"><p class="muted">No payments waiting.</p></div>'}
+  <h2>Unlocked students</h2><div class="card">${TAC.map(x => { const u = who(x.students[0]), on = x.until > Date.now();
+    return `<div class="review"><b>${esc(u ? u.name : "Deleted student")}</b> <span class="badge ${on ? "live" : "soon"}">${esc(acPlan(x.plan).name)} · ${on ? "until" : "ended"} ${fmtDay(x.until)}</span><div class="muted small" style="overflow-wrap:anywhere">${esc(u ? u.email : "")}${x.pay ? " · " + esc(x.pay) : ""}</div><button class="link small" style="color:var(--red)" data-acoff="${esc(x.id)}">Lock again</button></div>`; }).join("") || '<p class="muted">Nobody yet.</p>'}</div>
+  <h2>Unlock a student yourself</h2><div class="card"><p class="small muted">Use this if a student paid but could not send the ID. They must have signed in to the site once.</p>
+    <label for="acStu">Student</label><select id="acStu"><option value="">Choose…</option>${TUSERS.slice().sort((a,b) => (a.name||"").localeCompare(b.name||"")).map(u => `<option value="${esc(u.uid)}">${esc(u.name)} · ${esc(u.email)}</option>`).join("")}</select>
+    <label for="acSp">Plan</label><select id="acSp"><option value="basic">Basic</option><option value="premium">Premium</option></select>
+    <label for="acSi">Payment ID (optional)</label><input id="acSi" maxlength="60"><button class="btn block" id="acMan">Unlock for ${AC.DAYS} days</button></div>
+  <h2>Paid upload form</h2><div class="card"><p class="small muted">Paste the link of a separate Google Form for paid students. It is shown only to students you unlock after saving. Empty = the same form as the free check.</p>
+    <input id="acF" type="url" placeholder="https://docs.google.com/forms/…" value="${esc(acFormDef())}"><button class="btn ghost block" id="acFs">Save link</button></div>`; };
+Views.tCheck.after = () => { if (!$("acFs")) return; $("bk").onclick = () => go("teacher"); tTabsWire();
+  const bad = e => { console.error(e); toast("Couldn't save. Please check your internet and try again."); };
+  document.querySelectorAll("[data-acok]").forEach(b => b.onclick = async () => { const r = TACR.find(x => x.id === b.dataset.acok), p = acParse(r); b.disabled = true;
+    try { await acUnlock(r.uid, p.plan, p.pay); toast("Unlocked. The student can upload now."); } catch(e){ b.disabled = false; return bad(e); }
+    r.status = "done"; try { await Store.setReport(r.id, "done"); } catch(e){ console.warn(e); } go("tCheck"); });
+  document.querySelectorAll("[data-acno]").forEach(b => b.onclick = () => confirmBox("Remove this request?", "Use this when the payment ID is not in Instamojo. The student can send it again.", "Remove", async () => {
+    try { await Store.deleteReport(b.dataset.acno); TACR = TACR.filter(x => x.id !== b.dataset.acno); go("tCheck"); } catch(e){ bad(e); } }, "Cancel"));
+  document.querySelectorAll("[data-acoff]").forEach(b => b.onclick = () => confirmBox("Lock uploads again?", "The student will not be able to upload from their login.", "Lock", async () => {
+    try { await Store.deleteHomework(b.dataset.acoff); TAC = TAC.filter(x => x.id !== b.dataset.acoff); go("tCheck"); } catch(e){ bad(e); } }, "Cancel"));
+  $("acMan").onclick = async () => { const uid = $("acStu").value; if (!uid) return toast("Choose a student first."); $("acMan").disabled = true;
+    try { await acUnlock(uid, $("acSp").value, $("acSi").value.trim()); toast("Unlocked."); go("tCheck"); } catch(e){ $("acMan").disabled = false; bad(e); } };
+  $("acFs").onclick = () => { const v = $("acF").value.trim(); if (v && !/^https:\/\/(docs\.google\.com\/forms|forms\.gle)\//.test(v)) return toast("Please paste a Google Form link."); try { localStorage.setItem("ap_ac_form", v); } catch(e) {} toast("Saved for students you unlock from now on."); };
+};
+
 /* ---------- Boot ---------- */
 function routeAfterAuth(){
   if (Q && Q.active) return;
@@ -10078,6 +10181,7 @@ function routeAfterAuth(){
   if (!AUTH_USER) return go("welcome");
   if (ME && ME.profileMissing) return go("profile");
   if (!ME) return go("offline");
+  if (location.hash === "#checking") return introSeen(ME) ? go("checking") : go("intro", {then:"checking"});
   if (!introSeen(ME)) return go("intro", {then: ME.courses.length ? "home" : "catalogue"});
   go(ME.courses.length ? "home" : "catalogue", {onboarding: !ME.courses.length});
 }
